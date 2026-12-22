@@ -31,7 +31,7 @@ Text, names, numbers and photos in a part are samples. Put in your own. Photos l
 claude mcp add --transport http okkernoot https://okkernoot.dev/mcp
 ```
 
-Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use an MCP server. The free parts need no key.
+Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use an MCP server. It asks you to log in once, and a free account is enough for the free parts. Copying from this repository or from the site needs no account.
 
 ## What is in here
 
