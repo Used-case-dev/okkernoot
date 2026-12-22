@@ -10,13 +10,14 @@ import { mount } from "./okkernoot.js";
   host: { class: "okk" },
   styleUrls: ["./okkernoot.css"],
   template: `
-    <div style="position: relative; height: 380px; padding: 24px 28px">
-      <button
-        class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
-        type="button"
-        id="tsb"
-      >Show a message</button>
-      <div class="absolute right-5 bottom-5 w-85 h-16" id="ts" aria-live="polite"></div>
+    <div
+      class="x-tt relative w-full min-h-105 overflow-hidden text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] motion-reduce:[&_*]:transition-none!"
+      id="x-tt"
+    >
+      <ul
+        class="absolute left-1/2 bottom-10 w-93 max-w-[calc(100%_-_32px)] h-19 m-0 p-0 list-none transform-[translateX(-50%)] [&_li]:py-0 [&_li]:inset-x-0 [&_li]:gap-3.5 [&_li]:rounded-[26px] [&_li]:absolute [&_li]:bottom-0 [&_li]:grid [&_li]:grid-cols-[48px_minmax(0,1fr)_auto] [&_li]:items-center [&_li]:h-19 [&_li]:pr-4 [&_li]:pl-3.5 [&_li]:bg-(--surface-raised) [&_li]:shadow-(--shadow-pop) [&_li]:origin-[50%_100%] [&_li]:[transition:transform_.6s_var(--spring),opacity_.35s] [&_li]:touch-pan-y [&_li]:select-none [&_li]:cursor-grab [&_img]:size-12 [&_img]:rounded-[16px] [&_img]:object-cover [&_img]:pointer-events-none [&_b]:text-[15.5px]/[22px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.016em] [&_b]:text-(--ink-strong) [&_span]:overflow-hidden [&_span]:whitespace-nowrap [&_span]:text-ellipsis [&_button]:py-0 [&_button]:px-3 [&_button]:rounded-[12px] [&_button]:border-0 [&_button]:text-[14.5px]/[20px] [&_button]:h-9 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [[data-theme=glass]_&_li]:bg-[#434348] [&_li.drag]:transition-none [&_li.drag]:cursor-grabbing [&_button:hover]:bg-(--surface-chip) [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)]"
+        aria-live="polite"
+      ></ul>
     </div>
   `,
 })
@@ -25,94 +26,14 @@ export class ToastStack {
 
   ngAfterViewInit() {
     this.stop = mount(this.root, ({ query, repeat }) => {
-      var S = query("#ts"),
-        list = [],
-        open = false,
-        n = 0;
-      var I = {
-        ok: '<path d="m5 12 4 4 10-10"/>',
-        up: '<path d="M12 19V5M6 11l6-6 6 6"/>',
-        arch: '<rect x="3" y="5" width="18" height="4" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>',
-      };
-      function el(t) {
-        var d = document.createElement("div");
-        d.className = "cf-tstack-t absolute inset-x-0 bottom-0 flex items-center gap-3 min-h-13 py-2.5 pr-4.5 pl-4 rounded-[16px] bg-[color-mix(in_srgb,var(--action),var(--surface)_calc(var(--d,0)_*_16%))] text-[13.5px]/[20px] text-(--on-action) font-normal shadow-(--shadow-pop) [transition:transform_420ms_var(--ease-out),opacity_300ms,background-color_300ms] origin-[bottom_center] [font-feature-settings:normal] animate-[cf-toast-in_var(--dur-slow)_var(--ease-out)_backwards] [&>*]:transition-opacity [&>*]:duration-200 [&>*]:ease-[ease] [&:has(button)]:pr-2.5 [&>svg]:opacity-70 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:block [&_b]:font-medium [&_small]:opacity-70 [&_small]:text-[12.5px] [&_button]:py-0 [&_button]:px-2.5 [&_button]:rounded-[7px] [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:text-inherit [&_button]:opacity-75 [&_button]:font-medium [&_button]:cursor-pointer [&_button]:[font-feature-settings:normal] [&_button:hover]:opacity-100 [&_button:hover]:bg-[rgba(127,127,127,.2)] [&.is-back>*]:opacity-0!";
-        d.innerHTML =
-          '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-          I[t.i] +
-          "</svg><div><b>" +
-          t.t +
-          "</b>" +
-          (t.p != null ? '<div class="cf-pbar-track flex gap-0.5 h-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out) [.cf-tstack-t_&]:h-[3px] [.cf-tstack-t_&]:mt-1.5 [.cf-tstack-t_&]:bg-[color-mix(in_srgb,var(--on-action)_20%,transparent)] [.cf-tstack-t_&_i]:bg-(--on-action) [&&_i.b]:bg-(--ink-muted)"><i style="width:' + t.p + '%"></i></div>' : "") +
-          (t.s ? "<small>" + t.s + "</small>" : "") +
-          "</div>" +
-          (t.a ? '<button type="button">' + t.a + "</button>" : "");
-        return d;
-      }
-      function lay() {
-        list.forEach(function (x, i) {
-          var y = open ? -i * 62 : -i * 10,
-            s = open ? 1 : 1 - i * 0.05;
-          x.style.transform = "translateY(" + y + "px) scale(" + s + ")";
-          x.style.opacity = i > 2 ? 0 : 1;
-          x.style.zIndex = 50 - i;
-          x.style.setProperty("--d", open ? 0 : i);
-          x.classList.toggle("is-back", !open && i > 0);
-        });
-      }
-      function add(t) {
-        var d = el(t);
-        S.appendChild(d);
-        list.unshift(d);
-        if (list.length > 4) {
-          var old = list.pop();
-          old.remove();
-        }
-        lay();
-        if (t.p != null) {
-          var p = t.p,
-            bar = d.querySelector("i"),
-            iv = repeat(function () {
-              p = Math.min(100, p + 6);
-              bar.style.width = p + "%";
-              if (p >= 100) {
-                clearInterval(iv);
-                d.querySelector("b").textContent = "schedule-january.pdf uploaded";
-                d.querySelector(".cf-pbar-track").remove();
-              }
-            }, 260);
-        }
-      }
-      S.addEventListener("mouseenter", function () {
-        open = true;
-        lay();
-      });
-      S.addEventListener("mouseleave", function () {
-        open = false;
-        lay();
-      });
-      S.addEventListener("click", function (e) {
-        var b = e.target.closest("button");
-        if (b) {
-          var d = b.closest(".cf-tstack-t");
-          list.splice(list.indexOf(d), 1);
-          d.remove();
-          lay();
-        }
-      });
-      var T = [
-        { i: "ok", t: "Link copied" },
-        { i: "arch", t: "Task archived", a: "Undo" },
-        { i: "up", t: "schedule-january.pdf uploading", p: 20 },
-        { i: "ok", t: "Invitation sent", s: "to emma@lightroom.com" },
-      ];
-      query("#tsb").onclick = function () {
-        add(T[n++ % T.length]);
-      };
-      add(T[0]);
-      add(T[1]);
-      add(T[2]);
-      n = 3;
+      /* New ones come in at the front. Point at the pile and it opens, throw one aside and it is gone. */
+      var w = query("#x-tt"), u = w.firstElementChild, n = 0, open = false, seen = false, M = [["photos/head-emma.jpg", "Emma has the keys", "She opens tomorrow at seven", "Fine"], ["photos/table.jpg", "Table for eight is taken", "Saturday, half past six", "See"], ["photos/head-arjun.jpg", "Arjun wrote back", "The lamp fits, I measured it", "Read"], ["photos/bike-shop.jpg", "The bike is ready", "You can get it until six", "Route"], ["photos/bread.jpg", "Bread is almost gone", "Four left, bake more?", "Bake"]];
+      function put() { var L = [].slice.call(u.children); L.forEach(function (l, i) { var k = L.length - 1 - i; l.style.zIndex = i; l.style.pointerEvents = open || !k ? "" : "none"; l.style.opacity = k > (open ? 3 : 2) ? 0 : 1; l.style.transform = open ? "translateY(" + -k * 86 + "px)" : "translateY(" + -k * 13 + "px) scale(" + (1 - k * .06) + ")"; l.setAttribute("aria-hidden", !open && k > 0); }); u.style.height = open ? Math.min(4, L.length) * 86 - 10 + "px" : "76px"; }
+      function add() { var m = M[n++ % M.length], l = document.createElement("li"), sx = null, dx = 0, lx, lt, v = 0; l.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + m[0] + '" alt="" draggable="false"><span><b>' + m[1] + "</b>" + m[2] + '</span><button type="button">' + m[3] + "</button>"; l.style.transform = "translateY(90px) scale(.94)"; l.style.opacity = 0; u.append(l); void l.offsetWidth; put(); while (u.children.length > 5) u.firstChild.remove();
+        function off(d) { l.classList.remove("drag"); l.style.transition = "transform .3s cubic-bezier(.3,.3,.6,1), opacity .3s"; l.style.transform += " translateX(" + d * 460 + "px)"; l.style.opacity = 0; setTimeout(function () { l.remove(); put(); }, 220); } l.querySelector("button").onclick = function () { off(1); };
+        l.onpointerdown = function (e) { if (e.target.tagName === "BUTTON") return; sx = lx = e.clientX; lt = e.timeStamp; v = dx = 0; l.setPointerCapture(e.pointerId); l.classList.add("drag"); }; l.onpointermove = function (e) { if (sx === null) return; dx = e.clientX - sx; v = (e.clientX - lx) / Math.max(1, e.timeStamp - lt); lx = e.clientX; lt = e.timeStamp; put(); l.style.transform += " translateX(" + dx + "px)"; l.style.opacity = 1 - Math.min(.6, Math.abs(dx) / 420); }; l.onpointerup = l.onpointercancel = function () { if (sx === null) return; sx = null; if (Math.abs(dx + v * 160) > 110) off(dx + v * 160 > 0 ? 1 : -1); else { l.classList.remove("drag"); put(); } }; }
+      u.onpointerenter = function (e) { if (e.pointerType !== "touch") { open = true; put(); } }; u.onpointerleave = function (e) { if (e.pointerType !== "touch") { open = false; put(); } }; u.addEventListener("click", function (e) { if (matchMedia("(pointer: coarse)").matches && !e.target.closest("button")) { open = !open; put(); } }); u.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) { open = true; put(); } }); u.addEventListener("focusout", function () { open = false; put(); });
+      add(); add(); add(); new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(w); repeat(function () { if (seen && !open && !document.hidden) add(); }, 4200);
     });
   }
 

@@ -5,88 +5,12 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "Pagination.css");
 
 const HTML = `
-  <div
-    style="
-    padding: 24px 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    width: 100%;
-    max-width: 640px;
-    margin: 0 auto;
-    box-sizing: border-box;
-  "
-  >
-    <div class="cf-pager" id="pg1">
-      <span class="cf-pager__info"></span>
-      <button class="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
-        <svg
-          viewBox="0 0 24 24"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m14 6-6 6 6 6"></path>
-        </svg>
-      </button>
-      <button class="cf-ib" type="button" data-tip="Next" aria-label="Next" data-m="1">
-        <svg
-          viewBox="0 0 24 24"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m10 6 6 6-6 6"></path>
-        </svg>
-      </button>
-    </div>
-    <nav class="cf-pager" aria-label="Pages" id="pg2">
-      <button class="cf-ib" type="button" aria-label="Previous page" data-m="-1">
-        <svg
-          viewBox="0 0 24 24"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m14 6-6 6 6 6"></path>
-        </svg>
-      </button>
-      <div class="cf-pages"></div>
-      <button class="cf-ib" type="button" aria-label="Next page" data-m="1">
-        <svg
-          viewBox="0 0 24 24"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m10 6 6 6-6 6"></path>
-        </svg>
-      </button>
-    </nav>
-    <div class="cf-loadmore" id="pg3">
-      <span></span>
-      <div class="cf-progress"><i style="animation: none"></i></div>
-      <button class="cf-btn cf-btn--soft" type="button">Load more</button>
+  <div class="x-pg" id="x-pg">
+    <nav class="x-pg__n" aria-label="Pages"></nav>
+    <div class="x-pg__d" role="group" aria-label="Photos"></div>
+    <div class="x-pg__m">
+      <button class="x-pg__b" type="button"><span></span></button>
+      <small aria-live="polite" style="font-size:14px"></small>
     </div>
   </div>
 `;
@@ -99,79 +23,19 @@ customElements.define("okk-pagination", class extends HTMLElement {
     await ready;
     this.style.visibility = "";
     if (this.isConnected) this.stop = mount(this, ({ query }) => {
-      var N = 312,
-        P = 25,
-        last = Math.ceil(N / P);
-      var a = query("#pg1"),
-        ai = a.querySelector(".cf-pager__info"),
-        p1 = 1;
-      function d1() {
-        var s = (p1 - 1) * P + 1,
-          e = Math.min(N, p1 * P);
-        ai.innerHTML = "<b>" + s + "</b> to <b>" + e + "</b> of " + N;
-        a.querySelectorAll(".cf-ib")[0].disabled = p1 === 1;
-        a.querySelectorAll(".cf-ib")[1].disabled = p1 === last;
+      var w = query("#x-pg"), n = w.children[0], d = w.children[1], m = w.children[2], L = '<path d="m14.500 6-6 6 6 6"/>', R = '<path d="m9.500 6 6 6-6 6"/>', A = function (p, t) { return '<button class="a" type="button" aria-label="' + t + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">' + p + "</svg></button>"; }, T = 13, p = 6;
+      n.innerHTML = A(L, "Previous page") + "<b></b><i></i>" + A(R, "Next page");
+      function one() {
+        var s = [1, 2, 3, 4, 5]; if (p > 3 && p < T - 2) s = [1, "", p - 1, p, p + 1, "", T]; else if (p <= 3) s = [1, 2, 3, 4, 5, "", T]; else s = [1, "", T - 4, T - 3, T - 2, T - 1, T];
+        n.children[1].innerHTML = s.map(function (x) { return x === "" ? "<span>…</span>" : '<button type="button" data-p="' + x + '"' + (x === p ? ' aria-current="page"' : "") + ' aria-label="Page ' + x + '">' + x + "</button>"; }).join("");
+        var c = n.querySelector("[aria-current]"); n.children[2].style.transform = "translateX(" + (n.children[1].offsetLeft + c.offsetLeft - (c.offsetParent === n ? n.children[1].offsetLeft : 0)) + "px)"; n.children[0].disabled = p === 1; n.children[3].disabled = p === T;
       }
-      a.addEventListener("click", function (e) {
-        var b = e.target.closest("[data-m]");
-        if (b) {
-          p1 = Math.max(1, Math.min(last, p1 + +b.dataset.m));
-          d1();
-        }
-      });
-      d1();
-      var b = query("#pg2"),
-        ps = b.querySelector(".cf-pages"),
-        p2 = 6;
-      function d2() {
-        var s = [1];
-        if (p2 > 3) s.push("…");
-        for (var i = Math.max(2, p2 - 1); i <= Math.min(last - 1, p2 + 1); i++) s.push(i);
-        if (p2 < last - 2) s.push("…");
-        s.push(last);
-        ps.innerHTML = s
-          .map(function (x) {
-            return x === "…"
-              ? "<span>…</span>"
-              : '<button type="button"' +
-                  (x === p2 ? ' aria-current="page"' : "") +
-                  ' data-p="' +
-                  x +
-                  '">' +
-                  x +
-                  "</button>";
-          })
-          .join("");
-      }
-      b.addEventListener("click", function (e) {
-        var x = e.target.closest("[data-p],[data-m]");
-        if (!x) return;
-        p2 = x.dataset.p ? +x.dataset.p : Math.max(1, Math.min(last, p2 + +x.dataset.m));
-        d2();
-      });
-      d2();
-      var c = query("#pg3"),
-        cs = c.querySelector("span"),
-        bar = c.querySelector("i"),
-        bt = c.querySelector("button"),
-        n = 25;
-      function d3() {
-        cs.textContent = n + " of " + N + " loaded";
-        bar.style.transform = "scaleX(" + n / N + ")";
-        bar.style.transition = "transform .5s var(--ease-out)";
-        bt.hidden = n >= N;
-      }
-      bt.onclick = function () {
-        bt.disabled = true;
-        bt.textContent = "Loading";
-        setTimeout(function () {
-          n = Math.min(N, n + 25);
-          bt.disabled = false;
-          bt.textContent = "Load more";
-          d3();
-        }, 500);
-      };
-      d3();
+      n.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; p = b.dataset.p ? +b.dataset.p : Math.max(1, Math.min(T, p + (b === n.children[0] ? -1 : 1))); one(); }; one();
+      var N = 24, k = 4; d.innerHTML = A(L, "Previous photo") + '<div aria-hidden="true"><span>' + new Array(N + 1).join("<i></i>") + "</span></div>" + A(R, "Next photo");
+      function two() { var s = d.querySelector("span"); [].forEach.call(s.children, function (x, i) { x.className = i === k ? "on" : ""; }); s.style.transform = "translateX(" + (88 - 19.500 - k * 21) + "px)"; d.children[0].disabled = !k; d.children[2].disabled = k === N - 1; }
+      d.children[0].onclick = function () { k--; two(); }; d.children[2].onclick = function () { k++; two(); }; two();
+      var all = 312, seen = 25, b = m.children[0]; function three() { b.style.setProperty("--p", seen / all); b.firstElementChild.textContent = seen >= all ? "Back to the first 25" : "Show " + Math.min(48, all - seen) + " more"; m.children[1].textContent = seen >= all ? "That was everything" : "You have seen " + seen + " of " + all; }
+      b.onclick = function () { seen = seen >= all ? 25 : Math.min(all, seen + 48); three(); }; three();
     });
   }
 

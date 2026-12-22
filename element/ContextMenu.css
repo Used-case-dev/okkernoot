@@ -27,7 +27,7 @@
 .cf-menu__item .ck {margin-left: auto; color: var(--ink-strong);}
 .cf-menu__item[aria-disabled="true"] {color: var(--ink-faint); pointer-events: none;}
 .cf-menu__item .tick {width: 16px; display: inline-grid; place-items: center; color: var(--ink-strong);}
-:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity .18s var(--ease-out), translate .42s var(--spring), display .18s allow-discrete;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
 @keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

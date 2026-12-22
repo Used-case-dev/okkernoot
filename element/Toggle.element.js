@@ -5,10 +5,25 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "Toggle.css");
 
 const HTML = `
-  <div class="cf-row" style="gap: 16px; width: 100%; max-width: 200px; margin: 0 auto; box-sizing: border-box">
-    <button class="cf-toggle" role="switch" aria-checked="true" aria-label="Notifications"></button>
-    <button class="cf-toggle" role="switch" aria-checked="false" aria-label="Sound"></button>
-  </div>
+  <div class="x-to" id="x-to"><label>
+      <span><b>Tell me about new bookings</b>On your phone, right away</span>
+      <button
+        class="x-to__k"
+        type="button"
+        role="switch"
+        aria-checked="true"
+        aria-label="Tell me about new bookings"
+      ></button>
+    </label> <label>
+      <span><b>Sound</b><span data-l>Quiet until you turn it on</span></span>
+      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Sound"></button>
+    </label> <label>
+      <span><b data-n>By day</b>Lights and colors go along</span>
+      <button class="x-to__k x-to__s" type="button" role="switch" aria-checked="false" aria-label="Night"><i></i></button>
+    </label> <label>
+      <span><b>Backup</b>Comes with a plan</span>
+      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Backup" disabled></button>
+    </label></div>
 `;
 
 customElements.define("okk-toggle", class extends HTMLElement {
@@ -18,11 +33,12 @@ customElements.define("okk-toggle", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
-    if (this.isConnected) this.stop = mount(this, ({ queryAll }) => {
-      queryAll(".cf-toggle").forEach(function (t) {
-        t.addEventListener("click", function () {
-          t.setAttribute("aria-checked", t.getAttribute("aria-checked") !== "true");
-        });
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      var w = query("#x-to");
+      w.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b || b.disabled) return;
+        var on = b.getAttribute("aria-checked") !== "true"; b.setAttribute("aria-checked", on);
+        var r = b.parentElement, l = r.querySelector("[data-l]"), n = r.querySelector("[data-n]"); if (l) l.textContent = on ? "A soft bell for every booking" : "Quiet until you turn it on"; if (n) n.textContent = on ? "By night" : "By day";
       });
     });
   }

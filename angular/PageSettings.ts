@@ -142,7 +142,7 @@ import { mount } from "./okkernoot.js";
                 </span>
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Photo</b>Square, at least 400 pixels</span>
                 <button
-                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   data-do="toast:Choose a photo"
                 >Change</button>
@@ -256,7 +256,7 @@ import { mount } from "./okkernoot.js";
                 >
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Google Calendar</b>Both ways, last time a minute ago</span>
                 <button
-                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   data-con
                 >Disconnect</button>
@@ -267,7 +267,7 @@ import { mount } from "./okkernoot.js";
                 <img class="flex-none size-7" src="https://okkernoot.dev/lib/media/brands/stripe.svg" alt="">
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Stripe</b>Your bookings can be paid</span>
                 <button
-                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   data-con
                 >Disconnect</button>
@@ -278,7 +278,7 @@ import { mount } from "./okkernoot.js";
                 <img class="flex-none size-7" src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="">
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Slack</b>New bookings in one channel</span>
                 <button
-                  class="cf-b--main relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--main relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   data-con
                 >Connect</button>
@@ -291,7 +291,7 @@ import { mount } from "./okkernoot.js";
               >
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Take everything with you</b>Bookings, people and invoices as CSV</span>
                 <button
-                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   data-do="busy:Sent to your mail"
                 >Download</button>
@@ -301,7 +301,7 @@ import { mount } from "./okkernoot.js";
               >
                 <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Delete this account</b>You have thirty days to come back</span>
                 <button
-                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed"
+                  class="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                   type="button"
                   style="color: var(--danger)"
                   data-do="toast:Type your name to be sure"
@@ -317,11 +317,11 @@ import { mount } from "./okkernoot.js";
         >
           <span></span>
           <button
-            class="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
+            class="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit active:[transition-duration:.09s] [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
             type="button"
           >Put back</button>
           <button
-            class="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
+            class="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit active:[transition-duration:.09s] [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
             type="button"
           >Save</button>
         </div>

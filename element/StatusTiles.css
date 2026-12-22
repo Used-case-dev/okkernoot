@@ -1,15 +1,12 @@
 /* StatusTiles from Okkernoot, https://okkernoot.dev/lib/#/c/StatusTiles. Text, data and pictures are samples: put in your own. */
 
-.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
-.cf-gbtn {appearance: none; border: 0; background: none; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
-.cf-gbtn:focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 3px;}
-.cf-gtiles {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; width: min(760px, 100%);}
-.cf-gtile {position: relative; display: flex; align-items: flex-start; overflow: hidden; height: 168px; padding: 18px; box-sizing: border-box; border-radius: 32px; background: #131316; color: #fff; text-align: left; box-shadow: inset 0 0 0 1px rgba(255,255,255,.1), inset 0 1px 1px rgba(255,255,255,.24); font: 400 18px/23px var(--font-sans); letter-spacing: -.02em; transition: translate .3s var(--ease-out);}
-.cf-gtile:hover {translate: 0 -3px;}
-.cf-gtile::before {content: ""; position: absolute; left: var(--mx, 20%); top: var(--my, 10%); width: 220px; height: 220px; margin: -110px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.26), transparent); transition: opacity .3s; opacity: .7;}
-.cf-gtile:hover::before {opacity: 1;}
-.cf-gtile__h {position: relative; display: flex; align-items: center; gap: 14px;}
-.cf-gtile__h i {width: 50px; height: 50px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.1); box-shadow: inset 0 1px 1px rgba(255,255,255,.3);}
-.cf-gtile__f {position: absolute; left: 20px; right: 18px; bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end;}
-.cf-gtile__f b {font: 400 44px/44px var(--font-sans); letter-spacing: -.042em; font-variant-numeric: tabular-nums;}
-.cf-gtile__f span {width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.1);}
+.x-st { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 760px; margin: 0 auto; padding: 40px 24px; box-sizing: border-box; font: 400 15px/22px var(--font-sans); color: var(--ink-muted); }
+.x-st__c { display: flex; flex-direction: column; min-width: 0; padding: 24px 24px 22px; border-radius: 28px; background: var(--surface-raised); box-shadow: var(--shadow-pop); }
+.x-st__c b { display: block; height: 58px; overflow: hidden; font: 400 56px/58px var(--font-sans); letter-spacing: -.055em; color: var(--ink-strong); font-variant-numeric: tabular-nums; }
+.x-st__c b span { display: block; } .x-st__c b.up span { animation: x-st-up .5s var(--spring); } .x-st__c b.dn span { animation: x-st-dn .5s var(--spring); } @keyframes x-st-up { from { transform: translateY(100%); } } @keyframes x-st-dn { from { transform: translateY(-100%); } }
+.x-st__d { display: grid; grid-template-columns: repeat(auto-fill, 36px); gap: 7px; align-content: start; min-height: 122px; margin-top: 22px; }
+.x-st__d button { position: relative; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 12px; background: none; cursor: pointer; transition: scale .3s var(--spring), background-color .3s; } .x-st__d button:hover { scale: 1.1; } .x-st__d button:active { scale: .92; } .x-st__d img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 1px; box-sizing: border-box; }
+.x-st__d [data-s="1"]::after, .x-st__d [data-s="2"]::after { content: ""; position: absolute; right: -3px; top: -3px; width: 11px; height: 11px; border-radius: 50%; background: var(--ink-strong); box-shadow: 0 0 0 2.500px var(--surface-raised); } .x-st__d [data-s="2"]::after { background: var(--danger); } .x-st__d [data-s="0"] img { animation: x-st-work 2.4s ease-in-out infinite; animation-delay: calc(var(--i) * -310ms); } @keyframes x-st-work { 50% { translate: 0 -2.500px; rotate: 4deg; } }
+.x-st p { margin: 16px 0 0; min-height: 44px; }
+@media (max-width: 620px) { .x-st { grid-template-columns: minmax(0, 1fr); padding: 24px 20px; } .x-st__d { min-height: 36px; } .x-st p { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .x-st * { animation: none !important; } }

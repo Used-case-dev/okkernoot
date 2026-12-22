@@ -1,6 +1,6 @@
 /* ScoreRing from Okkernoot, https://okkernoot.dev/lib/#/c/ScoreRing. Text, data and pictures are samples: put in your own. */
 
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
 .cf-btn--primary {background: var(--action); color: var(--on-action);}
@@ -37,3 +37,4 @@
 .cf-hscore .ic {pointer-events: none; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;}
 .cf-hscore__c {position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; pointer-events: none; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
 .cf-hscore__c b {font: 400 64px/64px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}

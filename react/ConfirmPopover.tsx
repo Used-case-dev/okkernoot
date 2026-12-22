@@ -147,14 +147,14 @@ export function ConfirmPopover() {
               >
                 <b className="block mb-0.5 font-medium text-(--ink-strong)">Revoke this key?</b>Whatever uses it stops right away.{" "}<div className="flex justify-end gap-1.5 mt-3">
                   <button
-                    className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                    className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     type="button"
                     data-no=""
                   >
                     Cancel
                   </button>
                   <button
-                    className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--danger) text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                    className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--danger) text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     type="button"
                     data-yes=""
                   >

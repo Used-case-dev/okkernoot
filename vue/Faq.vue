@@ -7,37 +7,8 @@ import "./okkernoot.css";
 const root = ref(null);
 let stop;
 onMounted(() => {
-  stop = mount(root.value, ({ query, queryAll }) => {
-    queryAll(".cf-accordion details").forEach(function (d) {
-      var s = d.querySelector("summary"),
-        b = d.querySelector(".cf-accordion-body");
-      s.addEventListener("click", function (e) {
-        e.preventDefault();
-        if (d.open) {
-          b.style.height = b.scrollHeight + "px";
-          requestAnimationFrame(function () {
-            b.style.height = "0px";
-          });
-          setTimeout(function () {
-            d.open = false;
-            b.style.height = "";
-          }, 320);
-        } else {
-          d.open = true;
-          var h = b.scrollHeight;
-          b.style.height = "0px";
-          requestAnimationFrame(function () {
-            b.style.height = h + "px";
-          });
-          setTimeout(function () {
-            b.style.height = "";
-          }, 320);
-        }
-      });
-    });
-    query(".cf-link").addEventListener("click", function (e) {
-      e.preventDefault();
-    });
+  stop = mount(root.value, ({ query, showAs }) => {
+    var l = query("#x-fq .x-fq-l"); [["Can I move my customers over?", "Yes. Send us the list you have now, a photo of a notebook is fine too. We put it in for you and you check it the next day."], ["What if I stop?", "You press stop and it ends that month. Your list stays yours: you download it as one file."], ["Do my customers need an account?", "No. They get a link, pick a time and that is it."], ["Does it work without internet?", "Reading works, changing waits. As soon as you are back online it catches up by itself."], ["Who can see my numbers?", "You and the people you name. We only look when you ask us to, and you see it when we do."]].forEach(function (x, i) { var d = document.createElement("div"); d.innerHTML = '<button type="button" aria-expanded="' + !i + '">' + x[0] + "</button><div><p>" + x[1] + "</p></div>"; if (!i) showAs(d, "on", "on", "[.x-fq-l_&.on>div]:grid-rows-[1fr]"); d.firstChild.onclick = function () { var o = !d.classList.contains("on"); [].forEach.call(l.children, function (k) { var y = o && k === d; k.classList.toggle("on", y); k.firstChild.setAttribute("aria-expanded", y); }); }; l.append(d); });
   });
 });
 onBeforeUnmount(() => stop?.());
@@ -45,121 +16,26 @@ onBeforeUnmount(() => stop?.());
 
 <template>
   <div class="okk" ref="root">
-    <div class="max-w-280 my-0 mx-auto py-14 px-8">
-      <div
-        class="grid grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-12 max-[760px]:gap-5 max-[760px]:grid-cols-[1fr]"
-      >
-        <div>
-          <div
-            class="m-0 text-[40px]/[44px] font-normal tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [@media(orientation:landscape)_and_(max-height:520px)]:text-[28px]/[32px]"
-            style="font-size: 34px; line-height: 40px"
-          >Questions</div>
-          <p
-            class="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-            style="margin-top: 10px"
-          >Is your question not here? Mail <a
-              class="cf-link text-(--ink-strong) [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [transition:text-decoration-color_var(--dur-fast)] [&&]:[text-decoration-color:color-mix(in_srgb,var(--ink-strong)_25%,transparent)] [&&]:hover:[text-decoration-color:var(--ink-strong)]"
-              href="#"
-            >hello@lightroom.com</a>, we answer within one working day.</p>
-        </div>
-        <div
-          class="cf-accordion max-w-none [&_summary]:py-4 [&_summary]:px-0 [&_summary]:gap-3 [&_summary]:text-[15.5px]/[22px] [&_summary]:list-none [&_summary]:flex [&_summary]:items-center [&_summary]:cursor-pointer [&_summary]:font-normal [&_summary]:text-(--ink-strong) [&_summary]:[font-feature-settings:normal] [&_summary::-webkit-details-marker]:hidden"
-          id="fq"
-        >
-          <details class="shadow-[inset_0_-1px_0_var(--line)]" open>
-            <summary>
-              <span class="flex-1">Can I cancel every month?</span>
-              <svg
-                class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
-                viewBox="0 0 24 24"
-                width="16"
-                height="16"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14M5 12h14"></path>
-              </svg>
-            </summary>
-            <div class="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)">
-              <div
-                class="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-              >Yes, in your settings. You pay until the end of the month and keep everything until then.</div>
-            </div>
-          </details>
-          <details class="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
-              <span class="flex-1">Do I get my money back if it does not fit?</span>
-              <svg
-                class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
-                viewBox="0 0 24 24"
-                width="16"
-                height="16"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14M5 12h14"></path>
-              </svg>
-            </summary>
-            <div class="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)">
-              <div
-                class="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-              >Within 14 days of your first payment you get everything back, no questions asked.</div>
-            </div>
-          </details>
-          <details class="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
-              <span class="flex-1">What happens with the data of my members?</span>
-              <svg
-                class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
-                viewBox="0 0 24 24"
-                width="16"
-                height="16"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14M5 12h14"></path>
-              </svg>
-            </summary>
-            <div class="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)">
-              <div
-                class="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-              >It is on servers in the EU and it is yours. You can always export it or have it deleted.</div>
-            </div>
-          </details>
-          <details class="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
-              <span class="flex-1">Can I move over from my current system?</span>
-              <svg
-                class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
-                viewBox="0 0 24 24"
-                width="16"
-                height="16"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14M5 12h14"></path>
-              </svg>
-            </summary>
-            <div class="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)">
-              <div
-                class="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-              >Yes. You import members and class cards with a CSV file. With Team we do it for you.</div>
-            </div>
-          </details>
-        </div>
+    <section
+      class="grid grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-18 w-full max-w-260 my-0 mx-auto py-16 px-9 text-[16px]/[26px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-10 max-[800px]:px-5 max-[800px]:gap-8 max-[800px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
+      id="x-fq"
+    >
+      <div>
+        <h2
+          class="mx-0 mt-0 mb-7.5 font-normal tracking-[-.057em] text-(--ink-strong) text-balance text-[length:clamp(34px,4.8vw,52px)]/[1.08] max-[800px]:mb-5.5"
+        >What people ask before they start</h2>
+        <a
+          class="x-fq-p flex items-center gap-3.5 w-fit text-[15px]/[22px] text-inherit no-underline"
+          href="#"
+        ><img
+            class="size-13 rounded-full object-cover transition-[scale] duration-500 ease-(--spring) [.x-fq-p:hover_&]:scale-108"
+            src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg"
+            alt=""
+          ><span><b class="block text-[16px]/[23px] font-medium tracking-[-.018em] text-(--ink-strong)">Ask Sanne</b>Answers within ten minutes, until six</span></a>
       </div>
-    </div>
+      <div
+        class="x-fq-l [&>div]:my-0 [&>div]:-mx-5 [&>div]:rounded-[24px] [&>div]:transition-[background-color] [&>div]:duration-350 [&>div]:ease-[ease] [&_button]:py-[15px] [&_button]:px-5 [&_button]:border-0 [&_button]:text-[18px]/[27px] [&_button]:w-full [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:tracking-[-.024em] [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_p]:py-0 [&_p]:px-5 [&_p]:mx-0 [&_p]:overflow-hidden [&_p]:-mt-1 [&_p]:mb-0 [&_p]:max-w-130 [&_p]:text-(--ink) max-[800px]:[&>div]:my-0 max-[800px]:[&&>div]:-mx-2.5 max-[800px]:[&&_button]:py-[13px] max-[800px]:[&&_button]:px-2.5 max-[800px]:[&&_button]:text-[17px] max-[800px]:[&_p]:py-0 max-[800px]:[&&_p]:px-2.5 [&>div>div]:grid [&>div>div]:grid-rows-[0fr] [&>div>div]:transition-[grid-template-rows] [&>div>div]:duration-550 [&>div>div]:ease-(--spring) [&_p]:after:block [&_p]:after:h-5 [&>.on]:bg-(--surface-chip) [&_button:focus-visible]:rounded-[24px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:-2px]"
+      ></div>
+    </section>
   </div>
 </template>

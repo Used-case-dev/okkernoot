@@ -80,7 +80,7 @@ export function Breadcrumb() {
               …
             </button>
             <div
-              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
+              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
               hidden
               style={{ minWidth: "180px" }}
             >
@@ -161,7 +161,7 @@ export function Breadcrumb() {
               </svg>
             </button>
             <div
-              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
+              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
               hidden
               style={{ minWidth: "200px" }}
             >
@@ -244,7 +244,7 @@ export function Breadcrumb() {
               </svg>
             </button>
             <div
-              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
+              className="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:left-auto max-[480px]:[.cf-bc>.cf-dd:last-child:not(:first-child)_&]:right-0"
               hidden
               style={{ minWidth: "200px" }}
             >

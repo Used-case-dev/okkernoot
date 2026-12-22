@@ -7,31 +7,11 @@ import "./okkernoot.css";
 const root = ref(null);
 let stop;
 onMounted(() => {
-  stop = mount(root.value, ({ query, queryAll }) => {
-    var r = query("#mlr"),
-      n = 30;
-    function tick() {
-      n--;
-      if (n <= 0) {
-        r.disabled = false;
-        r.textContent = "Send again";
-        return;
-      }
-      r.textContent = "Send again in 0:" + String(n).padStart(2, "0");
-      setTimeout(tick, 1000);
-    }
-    setTimeout(tick, 1000);
-    r.onclick = function () {
-      r.disabled = true;
-      n = 30;
-      r.textContent = "Sent";
-      setTimeout(tick, 1000);
-    };
-    queryAll('a[href="#"]').forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        e.preventDefault();
-      });
-    });
+  stop = mount(root.value, ({ query, repeat }) => {
+    var w = query("#x-ml"), r = w.querySelector(".x-ml-r"), m = w.querySelector(".x-ml-m"), T = 30, t, n;
+    function wait() { n = T; r.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8" pathLength="1"/></svg><span></span>'; step(); t = repeat(step, 1000); }
+    function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
+    wait();
   });
 });
 onBeforeUnmount(() => stop?.());
@@ -39,53 +19,57 @@ onBeforeUnmount(() => stop?.());
 
 <template>
   <div class="okk" ref="root">
-    <div class="flex flex-col gap-3.5 w-[min(380px,100%)] my-0 mx-auto py-14 px-6">
-      <span
-        class="grid items-center justify-items-center size-12 rounded-[14px] bg-(--surface-sunk) text-(--ink-strong) animate-[cf-pop-in_var(--dur-slow)_var(--ease-out)_backwards]"
-      >
-        <svg
-          viewBox="0 0 24 24"
-          width="22"
-          height="22"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <rect x="3" y="5" width="18" height="14" rx="2.5"></rect>
-          <path d="m4 7 8 6 8-6"></path>
-        </svg>
-      </span>
+    <section
+      class="x-ml grid justify-items-center content-center w-full max-w-115 min-h-130 my-0 mx-auto py-10 px-6 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] motion-reduce:[&_*]:animate-none!"
+      id="x-ml"
+    >
+      <h1 class="mx-0 mt-0 mb-2 text-[34px]/[42px] font-normal tracking-[-.05em] text-(--ink-strong)">Look in your mail</h1>
+      <p class="m-0">We sent a link to <b class="font-medium text-(--ink-strong)">nora@studionorth.com</b></p>
       <div
-        class="m-0 font-normal tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [@media(orientation:landscape)_and_(max-height:520px)]:text-[28px]/[32px] [&&]:text-[28px]/[34px]"
-      >Check your mail</div>
-      <p
-        class="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="margin: 0"
-      >We sent a link to <b style="color: var(--ink-strong); font-weight: 500">nora@studionorth.com</b>. It works for 15 minutes.</p>
-      <div class="flex flex-wrap gap-2 mt-1.5">
-        <a
-          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="x-ml-m grid grid-cols-[44px_minmax(0,1fr)_auto] items-center gap-[13px] w-full mx-0 mt-8.5 mb-7.5 py-3.5 pr-4.5 pl-3.5 rounded-[24px] bg-(--surface-raised) text-[14.5px]/[20px] text-left shadow-(--shadow-pop) animate-[x-ml-in_.9s_var(--spring)_both_.35s] [&_span]:overflow-hidden [&_span]:whitespace-nowrap [&_span]:text-ellipsis"
+      ><i
+          class="grid items-center justify-items-center size-11 rounded-[14px] bg-(--ink-strong) text-(--surface)"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 12a8 8 0 0 1 16 0"></path>
+            <path d="M4 12h16"></path>
+            <path d="M8 16h8"></path>
+          </svg>
+        </i><span><b class="block text-[15px]/[21px] font-medium tracking-[-.012em] text-(--ink-strong)">Halfway</b>Your link to come in</span><small class="text-[13px]/[21px] [align-self:start]">now</small></div>
+      <div class="flex gap-2"><a
+          class="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
+          href="https://mail.google.com"
+          target="_blank"
+          rel="noopener"
+        ><img class="size-[21px]" src="https://okkernoot.dev/lib/media/brands-color/gmail.svg" alt="">Open Gmail</a><a
+          class="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
           href="#"
-          data-do="toast:Opens Gmail"
-        ><img class="size-[15px]" src="https://okkernoot.dev/lib/media/brands/gmail.svg" alt="">Open Gmail</a>
-        <button
-          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
-          type="button"
-          id="mlr"
-          disabled
-        >Send again in 0:30</button>
-      </div>
-      <p
-        class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="margin: 8px 0 0"
-      >Wrong address? <a
-          class="text-(--ink-strong) [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [transition:text-decoration-color_var(--dur-fast)] [&&]:[text-decoration-color:color-mix(in_srgb,var(--ink-strong)_25%,transparent)] [&&]:hover:[text-decoration-color:var(--ink-strong)]"
-          href="#"
-          data-do="toast:Back to sign in"
-        >Use another address</a></p>
-    </div>
+        ><svg
+            viewBox="0 0 24 24"
+            width="21"
+            height="21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="3" y="5.500" width="18" height="13.500" rx="3.500"></rect>
+            <path d="m4 8 8 5.500L20 8"></path>
+        </svg>Other mail</a></div>
+      <div
+        class="x-ml-r flex items-center justify-center gap-[9px] h-10 mt-6.5 [&_button]:py-2 [&_button]:px-3 [&_button]:rounded-[12px] [&_button]:border-0 [&_button]:text-[15px]/[22px] [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_svg]:size-5 [&_svg]:transform-[rotate(-90deg)] [&_circle]:fill-none [&_circle]:stroke-(--surface-hover) [&_circle]:[stroke-width:2.5] [&_span]:tabular-nums [&_circle+circle]:stroke-(--ink-strong) [&_circle+circle]:[stroke-linecap:round] [&_circle+circle]:[stroke-dasharray:1] [&_circle+circle]:[stroke-dashoffset:var(--o,0)] [&_circle+circle]:transition-[stroke-dashoffset] [&_circle+circle]:duration-1000 [&_circle+circle]:ease-linear [&_button:hover]:bg-(--surface-chip)"
+        aria-live="polite"
+      ></div>
+    </section>
   </div>
 </template>

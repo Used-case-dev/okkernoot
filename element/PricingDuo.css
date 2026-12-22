@@ -14,7 +14,7 @@
 .cf-k form:has(input:focus-visible):not(:has(input ~ input, label ~ label)) {outline: 1px solid color-mix(in srgb, currentColor 40%, transparent); outline-offset: 2px;}
 .cf-k form:not(:has(input ~ input, label ~ label)) input:focus-visible {outline: none;}
 .cf-i {width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;}
-.cf-kbtn, .cf-k .cf-kbtn {display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; background: var(--secondary); color: var(--on-secondary); font-weight: 500; font-size: 14.5px; white-space: nowrap; transition: opacity .2s, transform .2s, background-color .2s;}
+.cf-kbtn, .cf-k .cf-kbtn {display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; background: var(--secondary); color: var(--on-secondary); font-weight: 500; font-size: 14.5px; white-space: nowrap; transition: opacity .2s var(--ease-out), background-color .2s var(--ease-out), transform .45s var(--spring);}
 .cf-kbtn:hover {opacity: .86;}
 .cf-kbtn:active {transform: scale(.97);}
 .cf-k .cf-kbtn--ink {background: var(--action); color: var(--on-action);}
@@ -22,6 +22,7 @@
 @media (prefers-reduced-motion: reduce) {
   .cf-k *, .cf-k *::before, .cf-k *::after {animation: none !important; transition-duration: .01s !important;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 
 .x-p2 {
   background: var(--surface);

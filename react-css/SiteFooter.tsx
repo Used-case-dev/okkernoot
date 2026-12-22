@@ -1,62 +1,26 @@
 // @ts-nocheck
 "use client";
 /* SiteFooter from Okkernoot, https://okkernoot.dev/lib/#/c/SiteFooter. Text, data and pictures are samples: put in your own. */
-import "./okkernoot.js";
+import { useEffect, useRef } from "react";
+import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
 import "./SiteFooter.css";
 
 export function SiteFooter() {
+  const root = useRef(null);
+  useEffect(() => mount(root.current, ({ query }) => {
+    var w = query("#x-sf"), g = w.firstElementChild, s = w.querySelector(".x-sf__b div"), small = matchMedia("(max-width: 760px)");
+    [["Product", ["Bookings", "Payments", "Classes", "What is new"]], ["For", ["Yoga", "Music lessons", "Workshops", "Gyms"]], ["Help", ["Questions", "Move from another app", "Talk to us"]], ["Halfway", ["Our story", "Prices", "Privacy", "Terms"]]].forEach(function (c) { var d = document.createElement("details"); d.innerHTML = '<summary><h3>' + c[0] + '</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul>' + c[1].map(function (x) { return '<li><a href="#">' + x + "</a></li>"; }).join("") + "</ul>"; g.append(d); });
+    [["instagram", "Instagram"], ["linkedin", "LinkedIn"], ["x", "X"], ["github", "GitHub"]].forEach(function (x) { s.innerHTML += '<a href="#" aria-label="' + x[1] + '" title="' + x[1] + '"><i style="--m:url(https://okkernoot.dev/lib/media/brands/' + x[0] + '.svg)"></i></a>'; });
+    function fit() { [].forEach.call(g.querySelectorAll("details"), function (d) { d.open = !small.matches; }); } fit(); small.addEventListener("change", fit);
+  }), []);
   return (
-    <div className="okk">
-      <footer className="cf-foot">
-        <div className="cf-foot__top">
-          <div>
-            <span className="cf-wordmark" style={{ margin: "0" }}>
-              <b>Light Room</b>
-              <i />
-            </span>
-            <p>Yoga on the Oudegracht in Utrecht. Classes every day, from 07:00 to 21:00.</p>
-          </div>
-          <div>
-            <b>Classes</b>
-            <a>Schedule</a>
-            <a>Class card</a>
-            <a>Workshops</a>
-            <a>Teachers</a>
-          </div>
-          <div>
-            <b>Studio</b>
-            <a>About us</a>
-            <a>Contact</a>
-            <a>Jobs</a>
-          </div>
-          <div>
-            <b>Help</b>
-            <a>Questions</a>
-            <a>Cancel</a>
-            <a>Accessibility</a>
-          </div>
-          <div>
-            <b>Legal</b>
-            <a>Privacy</a>
-            <a>Terms</a>
-            <a>Cookies</a>
-          </div>
-        </div>
-        <div className="cf-foot__bot">
-          <span>Light Room, 2026</span>
-          <span>Reg. 12345678</span>
-          <div className="cf-foot__soc">
-            <a className="cf-ib" data-tip="Instagram" aria-label="Instagram">
-              <img src="https://okkernoot.dev/lib/media/brands/instagram.svg" alt="" />
-            </a>
-            <a className="cf-ib" data-tip="LinkedIn" aria-label="LinkedIn">
-              <img src="https://okkernoot.dev/lib/media/brands/linkedin.svg" alt="" />
-            </a>
-            <a className="cf-ib" data-tip="TikTok" data-tip-align="end" aria-label="TikTok">
-              <img src="https://okkernoot.dev/lib/media/brands/tiktok.svg" alt="" />
-            </a>
-          </div>
+    <div className="okk" ref={root}>
+      <footer className="x-sf" id="x-sf">
+        <div className="x-sf__g"><p>Rooms, hours and money of your studio in one place.</p></div>
+        <div className="x-sf__b">
+          <span>Halfway, 2026</span>
+          <div />
         </div>
       </footer>
     </div>

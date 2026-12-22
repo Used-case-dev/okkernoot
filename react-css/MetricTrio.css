@@ -1,9 +1,13 @@
 /* MetricTrio from Okkernoot, https://okkernoot.dev/lib/#/c/MetricTrio. Text, data and pictures are samples: put in your own. */
 
-.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
-.cf-metric3 {display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; width: min(760px, 100%);}
-.cf-metric3 > div {padding: 18px 20px; border-radius: 24px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line); font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
-.cf-metric3 b {display: block; margin: 12px 0 0; font: 400 38px/42px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong);}
-.cf-metric3 svg {display: block; width: 100%; height: 90px; margin: 10px 0 12px; overflow: visible;}
-.cf-metric3 path.l {fill: none; stroke: var(--ink-strong); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1; animation: cf-drawl 1.3s var(--ease-out) both;}
-@keyframes cf-drawl { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.x-mt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 48px; width: 100%; max-width: 960px; margin: 0 auto; padding: 52px 32px; box-sizing: border-box; font: 400 15.5px/24px var(--font-sans); color: var(--ink-muted); }
+.x-mt figure { display: flex; align-items: end; height: 168px; margin: 0 0 26px; } .x-mt b { display: block; margin-bottom: 6px; font: 500 21px/28px var(--font-sans); letter-spacing: -.034em; color: var(--ink-strong); }
+/* A day, with the hours you get back taken out */
+.x-mt__c { position: relative; width: 164px; height: 164px; } .x-mt__c svg { width: 100%; height: 100%; overflow: visible; } .x-mt__c .f { fill: var(--surface-raised); filter: drop-shadow(0 8px 18px rgba(10,10,11,.12)); } .x-mt__c .p { fill: none; stroke: #f0b44a; stroke-width: 58; stroke-dasharray: var(--s, 0) 1; transform: rotate(-90deg); transform-origin: 82px 82px; opacity: .85; } .x-mt__c line { stroke: var(--ink-strong); stroke-linecap: round; } .x-mt__c .t { stroke: var(--ink-faint); stroke-width: 1.500; }
+/* Twenty people, and who came back */
+.x-mt__p { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; width: 100%; max-width: 218px; } .x-mt__p img { width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; scale: 0; transition: scale .6s var(--spring), filter .4s, opacity .4s; transition-delay: calc(var(--i) * 34ms); } .x-mt.is-in .x-mt__p img { scale: 1; } .x-mt.is-in .x-mt__p img.no { scale: .62; filter: grayscale(1); opacity: .36; }
+/* A pile that grows */
+.x-mt__s { position: relative; width: 100%; height: 100%; } .x-mt__s div { position: absolute; bottom: 0; width: 66px; } .x-mt__s i { position: absolute; left: 0; bottom: calc(var(--k) * 9px); width: 66px; height: 24px; opacity: 0; transform: translateY(-70px); transition: transform .5s cubic-bezier(.4,0,.7,1), opacity .15s; transition-delay: calc(var(--k) * 46ms + var(--g) * 180ms); } .x-mt.is-in .x-mt__s i { opacity: 1; transform: none; } .x-mt__s i::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #c98f2c; translate: 0 6px; } .x-mt__s i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, #f7cf73 0 52%, #e3aa40 54% 60%, #f3c564 62%); }
+.x-mt__s span { position: absolute; bottom: calc(var(--n) * 9px + 28px); width: 66px; text-align: center; font: 500 13.500px/18px var(--font-sans); color: var(--ink-strong); opacity: 0; transition: opacity .4s 1.1s; } .x-mt.is-in .x-mt__s span { opacity: 1; }
+@media (max-width: 760px) { .x-mt { grid-template-columns: minmax(0, 1fr); padding: 32px 24px; gap: 44px; } .x-mt figure { height: auto; margin-bottom: 20px; } .x-mt__s { height: 150px; } }
+@media (prefers-reduced-motion: reduce) { .x-mt * { transition: none !important; } }

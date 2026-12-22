@@ -3,7 +3,7 @@
 .cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
 .cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
 .cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
 .cf-btn--primary {background: var(--action); color: var(--on-action);}
@@ -42,10 +42,11 @@
 .cf-drawer__foot {display: flex; align-items: center; gap: 12px; padding-top: 16px;}
 .cf-rows > * + * {box-shadow: 0 -1px 0 var(--line);}
 :is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
-:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity .18s var(--ease-out), translate .42s var(--spring), display .18s allow-discrete;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
 @media (max-width: 480px) {
   .cf-screenbox {padding: 0 !important; place-items: stretch !important;}
   .cf-screenbox > * {width: 100% !important; height: 640px !important; border-radius: 0;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cf-fade { from { opacity: 0; } }

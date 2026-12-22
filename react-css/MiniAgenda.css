@@ -66,4 +66,5 @@
 @media (prefers-reduced-motion: reduce) {
   .cf-mag__l .cf-ecd {animation: none;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cfEvp { from { opacity: 0; transform: scale(.95) translateY(6px); } }

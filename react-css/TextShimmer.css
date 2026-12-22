@@ -1,17 +1,6 @@
 /* TextShimmer from Okkernoot, https://okkernoot.dev/lib/#/c/TextShimmer. Text, data and pictures are samples: put in your own. */
 
-.cf-txs {position: relative; width: 100%; height: 480px; display: grid; place-content: center; justify-items: center; gap: 26px; border-radius: 32px; background: #08080a; overflow: hidden; color: rgba(255,255,255,.62); font: 400 16px/24px var(--font-sans); --x: -30%;}
-.cf-txs h2 {position: relative; margin: 0; padding: .1em .06em; font: 400 clamp(40px, 8.400vw, 108px)/1.020 var(--font-sans); letter-spacing: -.066em; text-align: center; color: transparent; background: radial-gradient(ellipse 26% 150% at var(--x) 50%, #fff 0%, #d6e2ff 30%, rgba(140,160,215,.55) 58%, transparent 100%), linear-gradient(#34343c, #34343c); -webkit-background-clip: text; background-clip: text;}
-.cf-txs h2::after {content: attr(data-t); position: absolute; inset: 0; padding: inherit; color: transparent; background: radial-gradient(ellipse 20% 130% at var(--x) 50%, #9db9ff 0%, rgba(96,130,255,.5) 45%, transparent 100%); -webkit-background-clip: text; background-clip: text; filter: blur(22px); pointer-events: none;}
-.cf-txs button {height: 46px; padding: 0 24px; border: 0; border-radius: 23px; background: rgba(255,255,255,.09); font: 500 15px/20px var(--font-sans); cursor: pointer;}
-.cf-txs button span {color: transparent; background: linear-gradient(100deg, rgba(255,255,255,.6) 40%, #fff 50%, rgba(255,255,255,.6) 60%) 100% 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; animation: cfTxs 3.200s linear infinite;}
-.cf-txs button:hover {background: rgba(255,255,255,.15);}
-@media (max-width: 600px) {
-  .cf-txs {height: 420px; border-radius: 0;}
-  .cf-txs h2 {font-size: 58px;}
-}
-@media (prefers-reduced-motion: reduce) {
-  .cf-djn .is-in, .cf-chm, .cf-txs button span {animation: none;}
-  .cf-txs {--x: 50% !important;}
-}
-@keyframes cfTxs { from { background-position: 120% 0; } to { background-position: -30% 0; } }
+.x-wp { display: grid; place-items: center; width: 100%; min-height: 480px; padding: 48px 32px; box-sizing: border-box; } .x-wp p { width: 100%; max-width: 900px; margin: 0; font: 400 clamp(32px, 5.4vw, 60px)/1.26 var(--font-sans); letter-spacing: -.05em; color: var(--ink-strong); transition: color .5s; } .x-wp p.is-on { color: var(--ink-faint); }
+.x-wp button { display: inline; padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; color: var(--ink-strong); cursor: pointer; white-space: nowrap; -webkit-tap-highlight-color: transparent; } .x-wp button:focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 4px; border-radius: 10px; }
+.x-wp i { display: inline-block; position: relative; width: 0; height: .92em; margin: 0; vertical-align: -.13em; border-radius: .2em; overflow: hidden; transition: width .7s var(--spring), margin .7s var(--spring); } .x-wp i img { position: absolute; left: 50%; top: 0; width: 1.72em; height: 100%; margin-left: -.86em; object-fit: cover; scale: 1.35; transition: scale .9s var(--ease-out); } .x-wp button[aria-expanded="true"] i { width: 1.72em; margin: 0 .16em 0 .04em; } .x-wp button[aria-expanded="true"] img { scale: 1; }
+@media (max-width: 600px) { .x-wp { min-height: 420px; padding: 32px 20px; } } @media (prefers-reduced-motion: reduce) { .x-wp * { transition: none !important; } }

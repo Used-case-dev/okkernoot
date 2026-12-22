@@ -30,4 +30,5 @@
 @media (prefers-reduced-motion: reduce) {
   .cf-drd__p::after, .cf-drd li, .cf-act__i.is-new, .cf-lvv__p i, .cf-srv__q, .cf-lds__w i, .cf-lkp__k > u, .cf-tsw__p {animation: none;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cfActN { from { opacity: 0; transform: translateY(-20px); margin-bottom: -68px; } }

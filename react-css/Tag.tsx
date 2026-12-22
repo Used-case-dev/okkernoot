@@ -1,22 +1,44 @@
 // @ts-nocheck
 "use client";
 /* Tag from Okkernoot, https://okkernoot.dev/lib/#/c/Tag. Text, data and pictures are samples: put in your own. */
+import { useEffect, useRef } from "react";
+import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
 import "./Tag.css";
 
 export function Tag() {
+  const root = useRef(null);
+  useEffect(() => mount(root.current, ({ query }) => {
+    var w = query("#x-tg"), S = [["Not started", ""], ["Doing", "#2d6be0"], ["Waiting for Emma", "#d98a1c"], ["Done", "#2f8f5b"]], at = 0, b = w.querySelector("[data-state]"), h = b.querySelector(".x-tg__w"), d = b.querySelector("i"), X = ["Bread", "Coffee", "Outside", "Open day"], x = w.querySelector("[data-x]");
+    function put() { h.innerHTML = '<span class="in">' + S[at][0] + "</span>"; d.style.setProperty("--c", S[at][1] || "var(--ink-faint)"); h.style.width = h.firstElementChild.offsetWidth + "px"; b.setAttribute("aria-label", "State: " + S[at][0] + ". Tap for the next one"); }
+    b.onclick = function () { at = (at + 1) % S.length; put(); }; put(); if (document.fonts) document.fonts.ready.then(put);
+    w.querySelector("[data-f]").onclick = function (e) { var t = e.target.closest("button"); if (t) t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") !== "true"); };
+    function fill() { x.innerHTML = X.map(function (t) { return '<span class="x-tg__t">' + t + '<button class="x" type="button" aria-label="Take away ' + t + '"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></span>'; }).join(""); }
+    x.onclick = function (e) { var t = e.target.closest(".x"); if (!t) return; var p = t.parentElement; p.classList.add("off"); setTimeout(function () { p.remove(); if (!x.children.length) { x.innerHTML = '<button class="x-tg__t" type="button">Put them back</button>'; x.firstElementChild.onclick = fill; } }, 260); }; fill();
+  }), []);
   return (
-    <div className="okk">
-      <div
-        className="cf-row"
-        style={{ width: "100%", maxWidth: "620px", margin: "0 auto", boxSizing: "border-box" }}
-      >
-        <span className="cf-tag cf-tag--dot">Not started</span>
-        <span className="cf-tag cf-tag--dot cf-tag--blue">Doing</span>
-        <span className="cf-tag cf-tag--dot cf-tag--green">Ready</span>
-        <span className="cf-tag cf-tag--orange">High</span>
-        <span className="cf-tag cf-tag--red">Blocked</span>
-        <span className="cf-tag">Backend</span>
+    <div className="okk" ref={root}>
+      <div className="x-tg" id="x-tg">
+        <span>State, tap it</span>
+        <div>
+          <button className="x-tg__t" type="button" data-state="">
+            <i />
+            <span className="x-tg__w" />
+          </button>
+        </div>
+        <span>Who</span>
+        <div>
+          <span className="x-tg__t"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" />Emma</span>
+          <span className="x-tg__t"><img src="https://okkernoot.dev/lib/media/photos/head-arjun.jpg" alt="" />Arjun</span>
+        </div>
+        <span>Filter</span>
+        <div data-f="">
+          <button className="x-tg__t" type="button" aria-pressed="true">Design{" "}<em>12</em></button>
+          <button className="x-tg__t" type="button" aria-pressed="false">Website{" "}<em>4</em></button>
+          <button className="x-tg__t" type="button" aria-pressed="false">Photos{" "}<em>31</em></button>
+        </div>
+        <span>To take away</span>
+        <div data-x="" />
       </div>
     </div>
   );

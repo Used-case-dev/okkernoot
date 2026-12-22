@@ -5,54 +5,17 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "SearchResults.css");
 
 const HTML = `
-  <div style="padding: 24px 28px; width: 100%; max-width: 600px; margin: 0 auto; box-sizing: border-box">
-    <label class="cf-search"><svg
-        viewBox="0 0 24 24"
-        width="15"
-        height="15"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.6"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <circle cx="11" cy="11" r="6.5"></circle>
-        <path d="m20 20-4-4"></path>
-      </svg><input class="cf-input" value="Photographer for product photos"></label>
-    <div class="cf-filters" data-press>
-      <button class="cf-filter" aria-pressed="true">Amsterdam</button>
-      <button class="cf-filter" aria-pressed="false">This week</button>
-      <button class="cf-filter" aria-pressed="false">Under $60</button>
-      <button class="cf-filter" aria-pressed="false">With studio</button>
-    </div>
-    <div class="cf-list">
-      <div class="cf-item">
-        <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>
-        <div>
-          <div class="cf-item__t">Mila Jansen</div>
-          <div class="cf-item__s">Photographer · Amsterdam · 4.9 out of 5, 120 reviews</div>
-        </div>
-        <span class="cf-amt">$45 an hour</span>
-      </div>
-      <div class="cf-item">
-        <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-joris.jpg" alt=""></span>
-        <div>
-          <div class="cf-item__t">Daan Visser</div>
-          <div class="cf-item__s">Video maker · Utrecht · 4.8 out of 5, 64 reviews</div>
-        </div>
-        <span class="cf-amt">$60 an hour</span>
-      </div>
-      <div class="cf-item">
-        <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span>
-        <div>
-          <div class="cf-item__t">Nora el Amrani</div>
-          <div class="cf-item__s">Photographer · Haarlem · 5.0 out of 5, 31 reviews</div>
-        </div>
-        <span class="cf-amt">$50 an hour</span>
-      </div>
-    </div>
-  </div>
+  <section class="x-sr" id="x-sr">
+    <input
+      type="search"
+      placeholder="Who do you need?"
+      aria-label="Who do you need?"
+      value="Photographer"
+      autocomplete="off"
+    >
+    <div class="x-sr__f" role="group" aria-label="Filter"></div>
+    <ul></ul>
+  </section>
 `;
 
 customElements.define("okk-search-results", class extends HTMLElement {
@@ -62,14 +25,13 @@ customElements.define("okk-search-results", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
-    if (this.isConnected) this.stop = mount(this, ({ queryAll }) => {
-      queryAll("[data-press]").forEach(function (g) {
-        g.addEventListener("click", function (e) {
-          var c = e.target.closest("button");
-          if (!c) return;
-          c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true");
-        });
-      });
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      var w = query("#x-sr"), i = w.querySelector("input"), f = w.querySelector(".x-sr__f"), u = w.querySelector("ul"), on = {}, calm = matchMedia("(prefers-reduced-motion: reduce)").matches, F = ["This week", "Under $60", "Has a studio", "Close by"],
+        P = [["lina", "Lina Ford", "Photographer, $45 an hour", ["bread", "table", "cafe-latte"], [1, 1, 0, 1]], ["david", "David Moss", "Photographer, $80 an hour", ["dune-house", "canal-house", "home-living"], [0, 0, 1, 1]], ["amara", "Amara Cole", "Photographer, $55 an hour", ["ceramics", "barber-tools", "product-lamp"], [1, 1, 1, 0]], ["joris", "Joris Blake", "Film maker, $70 an hour", ["stage", "fjord", "canal-bike"], [1, 0, 0, 1]], ["noa", "Noa Berg", "Stylist, $50 an hour", ["living-room", "product-lamp", "table"], [0, 1, 1, 1]]];
+      P.forEach(function (p) { var l = p.l = document.createElement("li"); l.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt=""><span><b>' + p[1] + "</b>" + p[2] + '</span><div class="x-sr__p">' + p[3].map(function (x) { return '<img src="https://okkernoot.dev/lib/media/photos/' + x + '.jpg" alt="">'; }).join("") + "</div>"; }); F.forEach(function (x, k) { var b = document.createElement("button"); b.type = "button"; b.textContent = x; b.setAttribute("aria-pressed", false); b.onclick = function () { on[k] = !on[k]; b.setAttribute("aria-pressed", on[k]); draw(); }; f.append(b); });
+      /* What stays slides to its new place, what no longer fits is gone at once. */
+      function draw() { var v = i.value.trim().toLowerCase(), old = [].slice.call(u.querySelectorAll("li")), a = old.map(function (l) { return l.offsetTop; }), L = P.filter(function (p) { return (!v || (p[1] + " " + p[2]).toLowerCase().indexOf(v) >= 0) && F.every(function (_, k) { return !on[k] || p[4][k]; }); }); u.innerHTML = ""; L.forEach(function (p) { u.append(p.l); }); if (!L.length) u.innerHTML = '<div class="x-sr__0">Nobody fits all of that. Turn one filter off.</div>'; if (!calm) L.forEach(function (p) { var k = old.indexOf(p.l), d = k < 0 ? null : a[k] - p.l.offsetTop; if (d === null) p.l.animate([{ opacity: 0, transform: "translateY(16px)" }, { opacity: 1, transform: "none" }], { duration: 380, easing: "cubic-bezier(.22,1,.36,1)" }); else if (d) p.l.animate([{ transform: "translateY(" + d + "px)" }, { transform: "none" }], { duration: 480, easing: "cubic-bezier(.22,1.1,.36,1)" }); }); }
+      i.oninput = draw; draw();
     });
   }
 

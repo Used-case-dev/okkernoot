@@ -11,128 +11,26 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      style="
-    padding: 24px 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    width: 100%;
-    max-width: 640px;
-    margin: 0 auto;
-    box-sizing: border-box;
-  "
+      class="x-pg grid gap-8.5 w-full max-w-155 my-0 mx-auto py-11 px-7 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&>*]:flex [&>*]:items-center [&>*]:justify-center max-[460px]:py-8 max-[460px]:px-3.5 [&_button]:p-0 [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:tracking-[-.01em] [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:[transition:color_.2s,scale_.35s_var(--spring),background-color_.2s] [&_button:disabled]:opacity-30 [&_button:disabled]:cursor-default [&_button:hover:not(:disabled)]:text-(--ink-strong) [&_button:active:not(:disabled)]:scale-92 motion-reduce:[&_*]:transition-none!"
+      id="x-pg"
     >
-      <div
-        class="flex items-center gap-1 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-        id="pg1"
-      >
-        <span class="cf-pager-info mr-auto tabular-nums [&_b]:font-normal [&_b]:text-(--ink-strong)"></span>
-        <button
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
-          type="button"
-          data-tip="Previous"
-          aria-label="Previous"
-          data-m="-1"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="16"
-            height="16"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m14 6-6 6 6 6"></path>
-          </svg>
-        </button>
-        <button
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
-          type="button"
-          data-tip="Next"
-          aria-label="Next"
-          data-m="1"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="16"
-            height="16"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m10 6 6 6-6 6"></path>
-          </svg>
-        </button>
-      </div>
       <nav
-        class="flex items-center gap-1 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+        class="relative gap-0.5 [&_b]:relative [&_b]:z-1 [&_b]:flex [&_b]:font-normal [&_i]:size-10.5 [&_i]:rounded-full [&_i]:absolute [&_i]:left-0 [&_i]:top-0 [&_i]:bg-(--action) [&_i]:transition-[transform] [&_i]:duration-550 [&_i]:ease-(--spring) max-[460px]:[&&_i]:size-9 [&_b_button]:size-10.5 [&_b_button]:grid [&_b_button]:items-center [&_b_button]:justify-items-center [&_b_span]:size-10.5 [&_b_span]:grid [&_b_span]:items-center [&_b_span]:justify-items-center max-[460px]:[&&_b_button]:size-9 max-[460px]:[&&_b_span]:size-9 [&_[aria-current]]:text-(--on-action)!"
         aria-label="Pages"
-        id="pg2"
-      >
-        <button
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
-          type="button"
-          aria-label="Previous page"
-          data-m="-1"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="16"
-            height="16"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m14 6-6 6 6 6"></path>
-          </svg>
-        </button>
-        <div
-          class="cf-pages flex items-center gap-0.5 [&_button]:py-0 [&_button]:px-1.5 [&_button]:rounded-(--radius-md) [&_button]:border-0 [&_button]:text-[13.5px]/none [&_button]:min-w-8 [&_button]:h-8 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_span]:w-6 [&_span]:text-center [&_span]:text-(--ink-faint) [&_button:hover]:bg-(--surface-hover) [&_button:hover]:text-(--ink-strong) [&_button[aria-current=page]]:bg-(--surface-chip) [&_button[aria-current=page]]:text-(--ink-strong) [&_button[aria-current=page]]:font-medium"
-        ></div>
-        <button
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
-          type="button"
-          aria-label="Next page"
-          data-m="1"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="16"
-            height="16"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m10 6 6 6-6 6"></path>
-          </svg>
-        </button>
-      </nav>
+      ></nav>
       <div
-        class="flex flex-col items-center gap-2.5 py-2 px-0 text-[13px]/[18px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
-        id="pg3"
-      >
-        <span></span>
-        <div
-          class="h-0.5 w-40 m-0 overflow-hidden rounded-[2px] bg-(--surface-chip) [&_i]:rounded-[2px] [&_i]:block [&_i]:h-full [&_i]:origin-[left] [&_i]:animate-[cf-load_1.2s_var(--ease-out)_backwards] [&_i]:bg-(--accent)"
-        >
-          <i style="animation: none"></i>
-        </div>
+        class="gap-4! [&_div]:overflow-hidden [&_div]:relative [&_div]:flex [&_div]:items-center [&_div]:h-10.5 [&_div]:w-44 [&_div]:[-webkit-mask-image:linear-gradient(90deg,transparent,#000_26%,#000_74%,transparent)] [&_div]:[mask-image:linear-gradient(90deg,transparent,#000_26%,#000_74%,transparent)] [&_div_span]:flex [&_div_span]:transition-[transform] [&_div_span]:duration-600 [&_div_span]:ease-(--spring) [&_div_i]:my-0 [&_div_i]:mx-[7px] [&_div_i]:size-[7px] [&_div_i]:rounded-[4px] [&_div_i]:flex-none [&_div_i]:bg-(--ink-faint) [&_div_i]:opacity-50 [&_div_i]:[transition:width_.5s_var(--spring),opacity_.3s,background-color_.3s,margin_.5s_var(--spring)] [&_div_i.on]:my-0 [&_div_i.on]:mx-[7px] [&_div_i.on]:w-[25px] [&_div_i.on]:bg-(--ink-strong) [&_div_i.on]:opacity-100"
+        role="group"
+        aria-label="Photos"
+      ></div>
+      <div class="flex-col gap-3.5">
         <button
-          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+          class="relative min-w-58 h-12.5 overflow-hidden rounded-[25px] before:inset-0 before:absolute before:bg-(--surface-hover) before:origin-[0_50%] before:transform-[scaleX(var(--p,.08))] before:transition-[transform] before:duration-800 before:ease-(--spring) [&_span]:relative [&&]:py-0 [&&]:px-6.5 [&&]:bg-(--surface-chip) [&&]:text-(--ink-strong)"
           type="button"
-        >Load more</button>
+        >
+          <span></span>
+        </button>
+        <small aria-live="polite" style="font-size:14px"></small>
       </div>
     </div>
   `,
@@ -141,80 +39,20 @@ export class Pagination {
   root = inject(ElementRef).nativeElement;
 
   ngAfterViewInit() {
-    this.stop = mount(this.root, ({ query }) => {
-      var N = 312,
-        P = 25,
-        last = Math.ceil(N / P);
-      var a = query("#pg1"),
-        ai = a.querySelector(".cf-pager-info"),
-        p1 = 1;
-      function d1() {
-        var s = (p1 - 1) * P + 1,
-          e = Math.min(N, p1 * P);
-        ai.innerHTML = "<b>" + s + "</b> to <b>" + e + "</b> of " + N;
-        a.querySelectorAll(".cf-ib")[0].disabled = p1 === 1;
-        a.querySelectorAll(".cf-ib")[1].disabled = p1 === last;
+    this.stop = mount(this.root, ({ query, showAs }) => {
+      var w = query("#x-pg"), n = w.children[0], d = w.children[1], m = w.children[2], L = '<path d="m14.500 6-6 6 6 6"/>', R = '<path d="m9.500 6 6 6-6 6"/>', A = function (p, t) { return '<button class="a [.x-pg_&&]:size-10.5 [.x-pg_&]:rounded-full [.x-pg_&]:grid [.x-pg_&]:items-center [.x-pg_&]:justify-items-center [.x-pg_&:hover:not(:disabled)]:bg-(--surface-chip)" type="button" aria-label="' + t + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">' + p + "</svg></button>"; }, T = 13, p = 6;
+      n.innerHTML = A(L, "Previous page") + "<b></b><i></i>" + A(R, "Next page");
+      function one() {
+        var s = [1, 2, 3, 4, 5]; if (p > 3 && p < T - 2) s = [1, "", p - 1, p, p + 1, "", T]; else if (p <= 3) s = [1, 2, 3, 4, 5, "", T]; else s = [1, "", T - 4, T - 3, T - 2, T - 1, T];
+        n.children[1].innerHTML = s.map(function (x) { return x === "" ? "<span>…</span>" : '<button type="button" data-p="' + x + '"' + (x === p ? ' aria-current="page"' : "") + ' aria-label="Page ' + x + '">' + x + "</button>"; }).join("");
+        var c = n.querySelector("[aria-current]"); n.children[2].style.transform = "translateX(" + (n.children[1].offsetLeft + c.offsetLeft - (c.offsetParent === n ? n.children[1].offsetLeft : 0)) + "px)"; n.children[0].disabled = p === 1; n.children[3].disabled = p === T;
       }
-      a.addEventListener("click", function (e) {
-        var b = e.target.closest("[data-m]");
-        if (b) {
-          p1 = Math.max(1, Math.min(last, p1 + +b.dataset.m));
-          d1();
-        }
-      });
-      d1();
-      var b = query("#pg2"),
-        ps = b.querySelector(".cf-pages"),
-        p2 = 6;
-      function d2() {
-        var s = [1];
-        if (p2 > 3) s.push("…");
-        for (var i = Math.max(2, p2 - 1); i <= Math.min(last - 1, p2 + 1); i++) s.push(i);
-        if (p2 < last - 2) s.push("…");
-        s.push(last);
-        ps.innerHTML = s
-          .map(function (x) {
-            return x === "…"
-              ? "<span>…</span>"
-              : '<button type="button"' +
-                  (x === p2 ? ' aria-current="page"' : "") +
-                  ' data-p="' +
-                  x +
-                  '">' +
-                  x +
-                  "</button>";
-          })
-          .join("");
-      }
-      b.addEventListener("click", function (e) {
-        var x = e.target.closest("[data-p],[data-m]");
-        if (!x) return;
-        p2 = x.dataset.p ? +x.dataset.p : Math.max(1, Math.min(last, p2 + +x.dataset.m));
-        d2();
-      });
-      d2();
-      var c = query("#pg3"),
-        cs = c.querySelector("span"),
-        bar = c.querySelector("i"),
-        bt = c.querySelector("button"),
-        n = 25;
-      function d3() {
-        cs.textContent = n + " of " + N + " loaded";
-        bar.style.transform = "scaleX(" + n / N + ")";
-        bar.style.transition = "transform .5s var(--ease-out)";
-        bt.hidden = n >= N;
-      }
-      bt.onclick = function () {
-        bt.disabled = true;
-        bt.textContent = "Loading";
-        setTimeout(function () {
-          n = Math.min(N, n + 25);
-          bt.disabled = false;
-          bt.textContent = "Load more";
-          d3();
-        }, 500);
-      };
-      d3();
+      n.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; p = b.dataset.p ? +b.dataset.p : Math.max(1, Math.min(T, p + (b === n.children[0] ? -1 : 1))); one(); }; one();
+      var N = 24, k = 4; d.innerHTML = A(L, "Previous photo") + '<div aria-hidden="true"><span>' + new Array(N + 1).join("<i></i>") + "</span></div>" + A(R, "Next photo");
+      function two() { var s = d.querySelector("span"); [].forEach.call(s.children, function (x, i) { showAs(x, i === k ? "on" : "", "on"); }); s.style.transform = "translateX(" + (88 - 19.500 - k * 21) + "px)"; d.children[0].disabled = !k; d.children[2].disabled = k === N - 1; }
+      d.children[0].onclick = function () { k--; two(); }; d.children[2].onclick = function () { k++; two(); }; two();
+      var all = 312, seen = 25, b = m.children[0]; function three() { b.style.setProperty("--p", seen / all); b.firstElementChild.textContent = seen >= all ? "Back to the first 25" : "Show " + Math.min(48, all - seen) + " more"; m.children[1].textContent = seen >= all ? "That was everything" : "You have seen " + seen + " of " + all; }
+      b.onclick = function () { seen = seen >= all ? 25 : Math.min(all, seen + 48); three(); }; three();
     });
   }
 

@@ -1,6 +1,6 @@
 /* PaymentDone from Okkernoot, https://okkernoot.dev/lib/#/c/PaymentDone. Text, data and pictures are samples: put in your own. */
 
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
 .cf-btn--primary {background: var(--action); color: var(--on-action);}
@@ -56,5 +56,6 @@
 @media (max-width: 480px) {
   .cf-phn__s, .cf-phn__h {display: none;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cf-drawl { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes cf-okpop { from { scale: 0; } }

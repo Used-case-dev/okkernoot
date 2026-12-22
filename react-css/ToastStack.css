@@ -1,35 +1,4 @@
 /* ToastStack from Okkernoot, https://okkernoot.dev/lib/#/c/ToastStack. Text, data and pictures are samples: put in your own. */
 
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
-.cf-btn:hover {background: var(--surface-hover);}
-.cf-btn:active {transform: scale(.98);}
-.cf-btn--soft {background: var(--surface-chip);}
-.cf-btn:disabled {opacity: .4; pointer-events: none;}
-:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-btn {white-space: nowrap; text-decoration: none;}
-.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
-.cf-btn {padding: 0 16px;}
-.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
-.cf-btn--soft:hover {background: var(--surface-hover);}
-.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
-:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
-.cf-tstack {position: absolute; right: 20px; bottom: 20px; width: 340px; height: 64px;}
-.cf-tstack__t {position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 12px; min-height: 52px; box-sizing: border-box; padding: 10px 18px 10px 16px; border-radius: 16px; background: color-mix(in srgb, var(--action), var(--surface) calc(var(--d, 0) * 16%)); color: var(--on-action); box-shadow: var(--shadow-pop); font: 400 13.5px/20px var(--font-sans); transition: transform 420ms var(--ease-out), opacity 300ms, background-color 300ms; transform-origin: bottom center;}
-.cf-tstack__t:has(button) {padding-right: 10px;}
-.cf-tstack__t > * {transition: opacity 200ms;}
-.cf-tstack__t.is-back > * {opacity: 0 !important;}
-.cf-tstack__t > svg {opacity: .7;}
-.cf-tstack__t > div {flex: 1; min-width: 0;}
-.cf-tstack__t b {display: block; font-weight: 500;}
-.cf-tstack__t small {opacity: .7; font-size: 12.5px;}
-.cf-tstack__t button {height: 30px; padding: 0 10px; border: 0; border-radius: 7px; background: transparent; color: inherit; opacity: .75; font: 500 13px/20px var(--font-sans); cursor: pointer;}
-.cf-tstack__t button:hover {opacity: 1; background: rgba(127,127,127,.2);}
-.cf-tstack__t .cf-pbar__track {height: 3px; margin-top: 6px; background: color-mix(in srgb, var(--on-action) 20%, transparent);}
-.cf-tstack__t .cf-pbar__track i {background: var(--on-action);}
-.cf-tstack__t.is-new {animation: cf-toast-in var(--dur-slow) var(--ease-out) backwards;}
-.cf-pbar__track {height: 6px; border-radius: 3px; background: var(--surface-chip); overflow: hidden; display: flex; gap: 2px;}
-.cf-pbar__track i {display: block; height: 100%; border-radius: 3px; background: var(--ink-strong); transition: width 600ms var(--ease-out);}
-.cf-pbar__track i.b {background: var(--ink-muted);}
-.cf-pbar__track i.c {background: var(--ink-faint);}
-:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
-@keyframes cf-toast-in { from { opacity: 0; transform: translateY(12px) scale(.98); filter: blur(4px); } }
+.x-tt { position: relative; width: 100%; min-height: 420px; overflow: hidden; font: 400 14.5px/21px var(--font-sans); color: var(--ink-muted); } .x-tt__s { position: absolute; left: 50%; bottom: 40px; width: 372px; max-width: calc(100% - 32px); height: 76px; margin: 0; padding: 0; list-style: none; transform: translateX(-50%); } .x-tt__s li { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 14px; height: 76px; padding: 0 16px 0 14px; box-sizing: border-box; border-radius: 26px; background: var(--surface-raised); box-shadow: var(--shadow-pop); transform-origin: 50% 100%; transition: transform .6s var(--spring), opacity .35s; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; } [data-theme="glass"] .x-tt__s li { background: #434348; } .x-tt__s li.drag { transition: none; cursor: grabbing; } .x-tt__s img { width: 48px; height: 48px; border-radius: 16px; object-fit: cover; pointer-events: none; } .x-tt__s b { display: block; font: 500 15.5px/22px var(--font-sans); letter-spacing: -.016em; color: var(--ink-strong); } .x-tt__s span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .x-tt__s button { height: 36px; padding: 0 12px; border: 0; border-radius: 12px; background: none; font: 500 14.5px/20px var(--font-sans); color: var(--ink-strong); cursor: pointer; } .x-tt__s button:hover { background: var(--surface-chip); } .x-tt__s button:focus-visible { outline: 1px solid var(--ink-strong); }
+@media (prefers-reduced-motion: reduce) { .x-tt * { transition: none !important; } }

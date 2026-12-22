@@ -3,28 +3,16 @@
 import { onBeforeUnmount, onMounted, ref } from "vue";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
-import "./LogoMarquee.css";
 
 const root = ref(null);
 let stop;
 onMounted(() => {
-  stop = mount(root.value, ({ query }) => {
-    var B = [
-        ["stripe", "Stripe"],
-        ["mollie", "Mollie"],
-        ["supabase", "Supabase"],
-        ["googlecalendar", "Google Calendar"],
-        ["gmail", "Gmail"],
-        ["slack", "Slack"],
-        ["notion", "Notion"],
-        ["netlify", "Netlify"],
-        ["resend", "Resend"],
-        ["figma", "Figma"],
-      ],
-      h = B.map(function (b) {
-        return '<span><img src="https://okkernoot.dev/lib/media/brands/' + b[0] + '.svg" alt="">' + b[1] + "</span>";
-      }).join("");
-    query("#lm").innerHTML = h + h.replace(/<span>/g, '<span aria-hidden="true">');
+  stop = mount(root.value, ({ query, repeat, showAs }) => {
+    var w = query("#x-lm"), u = w.querySelector("ul"), L = [["stripe", "Stripe"], ["notion", "Notion"], ["figma", "Figma"], ["linear", "Linear"], ["shopify", "Shopify"], ["github", "GitHub"], ["slack", "Slack"], ["vercel", "Vercel"], ["resend", "Resend"], ["supabase", "Supabase"], ["googledrive", "Drive"], ["mollie", "Mollie"], ["caldotcom", "Cal.com"], ["posthog", "PostHog"], ["sentry", "Sentry"], ["paypal", "PayPal"], ["netlify", "Netlify"], ["klarna", "Klarna"], ["cloudflare", "Cloudflare"], ["reddit", "Reddit"]], next = 12, last = -1, seen = false;
+    function make(l) { var a = document.createElement("a"); a.href = "#"; a.innerHTML = '<i style="--m:url(https://okkernoot.dev/lib/media/brands/' + l[0] + '.svg)"></i>' + l[1]; return a; }
+    L.slice(0, 12).forEach(function (l) { var e = document.createElement("li"); e.append(make(l)); u.append(e); });
+    function swap() { if (!seen || document.hidden || u.matches(":hover, :focus-within")) return; var k; do k = Math.random() * 12 | 0; while (k === last || u.children[k].children.length > 1); last = k; var e = u.children[k], o = e.firstChild, n = make(L[next % L.length]); if ([].some.call(u.children, function (x) { return x.textContent === n.textContent; })) { next++; return swap(); } next++; showAs(o, "out", "out in"); o.inert = true; showAs(n, "in", "out in"); e.append(n); setTimeout(function () { o.remove(); }, 520); }
+    new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(w); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setTimeout(function () { repeat(swap, 1500); }, 2600);
   });
 });
 onBeforeUnmount(() => stop?.());
@@ -32,19 +20,11 @@ onBeforeUnmount(() => stop?.());
 
 <template>
   <div class="okk" ref="root">
-    <div class="max-w-280 my-0 mx-auto py-14 px-8" style="padding-top: 40px; padding-bottom: 40px">
-      <div
-        class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="text-align: center; margin-bottom: 18px"
-      >Works with</div>
-      <div
-        class="cf-marquee relative overflow-hidden [-webkit-mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]"
-      >
-        <div
-          class="flex gap-14 w-max animate-[cf-marquee_38s_linear_infinite] motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:w-auto motion-reduce:justify-center [&_span]:gap-2.5 [&_span]:text-[17px]/[24px] [&_span]:inline-flex [&_span]:items-center [&_span]:font-medium [&_span]:tracking-[-.01em] [&_span]:text-(--ink-muted) [&_span]:whitespace-nowrap [&_span]:[font-feature-settings:normal] [&_img]:h-5.5 [&_img]:w-auto [&_img]:opacity-60 [.cf-marquee:hover_&]:[animation-play-state:paused]"
-          id="lm"
-        ></div>
-      </div>
+    <div
+      class="x-lm w-full max-w-265 my-0 mx-auto py-13 px-7 max-[760px]:py-8 max-[760px]:px-3.5 [&_ul]:p-0 [&_ul]:m-0 [&_ul]:gap-2 [&_ul]:grid [&_ul]:grid-cols-6 [&_ul]:list-none [&_li]:relative [&_li]:h-23 [&_a]:inset-0 [&_a]:gap-[11px] [&_a]:text-[18px]/[24px] [&_a]:absolute [&_a]:flex [&_a]:items-center [&_a]:justify-center [&_a]:font-medium [&_a]:tracking-[-.03em] [&_a]:text-(--ink-muted) [&_a]:no-underline [&_a]:whitespace-nowrap [&_a]:transition-[color] [&_a]:duration-300 [&_a]:ease-[ease] [&_a]:[font-feature-settings:normal] max-[760px]:[&&_ul]:grid-cols-3 max-[760px]:[&&_li]:h-18 max-[760px]:[&&_a]:gap-2 max-[760px]:[&&_a]:text-[15px] [&_a_i]:size-[25px] [&_a_i]:bg-current [&_a_i]:[-webkit-mask:var(--m)_center_/_contain_no-repeat] [&_a_i]:[mask:var(--m)_center_/_contain_no-repeat] max-[760px]:[&&_a_i]:size-5 [&_.in]:animate-[x-lm-in_.75s_var(--ease-out)_both] [&_.out]:animate-[x-lm-out_.5s_var(--ease-in-out)_forwards] [&_a:hover]:text-(--ink-strong) [&_a:hover]:outline-none [&_a:focus-visible]:text-(--ink-strong) [&_a:focus-visible]:outline-none"
+      id="x-lm"
+    >
+      <ul aria-label="Works with"></ul>
     </div>
   </div>
 </template>

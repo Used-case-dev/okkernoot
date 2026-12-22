@@ -8,65 +8,59 @@ import "./MagicLink.css";
 
 export function MagicLink() {
   const root = useRef(null);
-  useEffect(() => mount(root.current, ({ query, queryAll }) => {
-    var r = query("#mlr"),
-      n = 30;
-    function tick() {
-      n--;
-      if (n <= 0) {
-        r.disabled = false;
-        r.textContent = "Send again";
-        return;
-      }
-      r.textContent = "Send again in 0:" + String(n).padStart(2, "0");
-      setTimeout(tick, 1000);
-    }
-    setTimeout(tick, 1000);
-    r.onclick = function () {
-      r.disabled = true;
-      n = 30;
-      r.textContent = "Sent";
-      setTimeout(tick, 1000);
-    };
-    queryAll('a[href="#"]').forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        e.preventDefault();
-      });
-    });
+  useEffect(() => mount(root.current, ({ query, repeat }) => {
+    var w = query("#x-ml"), r = w.querySelector(".x-ml__r"), m = w.querySelector(".x-ml__m"), T = 30, t, n;
+    function wait() { n = T; r.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8" pathLength="1"/></svg><span></span>'; step(); t = repeat(step, 1000); }
+    function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
+    wait();
   }), []);
   return (
     <div className="okk" ref={root}>
-      <div className="cf-magic">
-        <span className="cf-magic__mail">
-          <svg
-            viewBox="0 0 24 24"
-            width="22"
-            height="22"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <rect x="3" y="5" width="18" height="14" rx="2.5" />
-            <path d="m4 7 8 6 8-6" />
-          </svg>
-        </span>
-        <div className="cf-title">Check your mail</div>
-        <p className="cf-sub" style={{ margin: "0" }}>
-          We sent a link to{" "}<b style={{ color: "var(--ink-strong)", fontWeight: "500" }}>nora@studionorth.com</b>. It works for 15 minutes.
-        </p>
-        <div className="cf-magic__acts">
-          <a className="cf-btn cf-btn--soft" href="#" data-do="toast:Opens Gmail">
-            <img src="https://okkernoot.dev/lib/media/brands/gmail.svg" alt="" />Open Gmail
-          </a>
-          <button className="cf-btn" type="button" id="mlr" disabled>Send again in 0:30</button>
+      <section className="x-ml" id="x-ml">
+        <h1>Look in your mail</h1>
+        <p>We sent a link to{" "}<b>nora@studionorth.com</b></p>
+        <div className="x-ml__m">
+          <i>
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M4 12a8 8 0 0 1 16 0" />
+              <path d="M4 12h16" />
+              <path d="M8 16h8" />
+            </svg>
+          </i>
+          <span><b>Halfway</b>Your link to come in</span>
+          <small>now</small>
         </div>
-        <p className="cf-item__s" style={{ margin: "8px 0 0" }}>
-          Wrong address?{" "}<a className="cf-link" href="#" data-do="toast:Back to sign in">Use another address</a>
-        </p>
-      </div>
+        <div className="x-ml__o">
+          <a href="https://mail.google.com" target="_blank" rel="noopener">
+            <img src="https://okkernoot.dev/lib/media/brands-color/gmail.svg" alt="" />Open Gmail
+          </a>
+          <a href="#">
+            <svg
+              viewBox="0 0 24 24"
+              width="21"
+              height="21"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5.500" width="18" height="13.500" rx="3.500" />
+              <path d="m4 8 8 5.500L20 8" />
+            </svg>Other mail
+          </a>
+        </div>
+        <div className="x-ml__r" aria-live="polite" />
+      </section>
     </div>
   );
 }

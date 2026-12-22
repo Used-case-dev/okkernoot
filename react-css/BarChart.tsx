@@ -9,49 +9,27 @@ import "./BarChart.css";
 export function BarChart() {
   const root = useRef(null);
   useEffect(() => mount(root.current, ({ query }) => {
-    var el = query("#bars");
-    var n = 110;
-    for (var i = 0; i < n; i++) {
-      var b = document.createElement("i");
-      var hi = i >= 78 && i < 88;
-      var warm = i >= 40 && i < 52;
-      b.className = hi ? "hi" : warm ? "warm" : "";
-      b.style.animationDelay = i * 6 + "ms";
-      el.appendChild(b);
-    }
-    [
-      [18, "Bronze", "$435.08"],
-      [47, "Gold", "$1,841.22"],
-      [78, "Platinum", "$4,757.31"],
-    ].forEach(function (m) {
-      var x = document.createElement("div");
-      x.className = "cf-mark";
-      x.style.left = (m[0] / n) * 100 + "%";
-      x.style.height = "130px";
-      x.innerHTML = "<span>" + m[1] + "<b>" + m[2] + "</b></span>";
-      el.appendChild(x);
-    });
+    /* Point at one month, or pull over several and they add up. */
+    var w = query("#x-bc"), n = w.querySelector("b"), p = w.querySelector("p"), c = w.querySelector(".x-bc__c"), M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], V = [4210, 3890, 5120, 5840, 7360, 8140, 9020, 8730, 6480, 5910, 7240, 11380], hi = 11380, a = 11, b = 11, pull = false, at = 0, raf;
+    V.forEach(function (v, i) { var d = document.createElement("div"); d.style.setProperty("--h", v / hi); d.style.setProperty("--i", i); d.innerHTML = "<i></i>" + M[i][0]; c.append(d); });
+    function put() { var l = Math.min(a, b), h = Math.max(a, b), s = 0; V.forEach(function (v, i) { var on = i >= l && i <= h; c.children[i].className = on ? "on" : ""; if (on) s += v; }); p.textContent = l === h ? M[l] : M[l] + " to " + M[h] + ", " + (h - l + 1) + " months"; c.setAttribute("aria-valuenow", b + 1); c.setAttribute("aria-valuetext", p.textContent + ", $" + s.toLocaleString("en-US")); cancelAnimationFrame(raf); (function go() { at += (s - at) * .26; if (Math.abs(s - at) < 1) at = s; n.textContent = "$" + Math.round(at).toLocaleString("en-US"); if (at !== s) raf = requestAnimationFrame(go); })(); }
+    function find(e) { var r = c.getBoundingClientRect(); return Math.max(0, Math.min(11, Math.floor((e.clientX - r.left) / r.width * 12))); }
+    c.onpointerdown = function (e) { pull = true; a = b = find(e); c.setPointerCapture(e.pointerId); put(); }; c.onpointermove = function (e) { var i = find(e); if (pull) { if (i !== b) { b = i; put(); } } else if (e.pointerType !== "touch" && (a === b) && i !== a) { a = b = i; put(); } }; c.onpointerup = c.onpointercancel = function () { pull = false; };
+    c.onkeydown = function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); b = Math.max(0, Math.min(11, b + d)); if (!e.shiftKey) a = b; put(); }; put();
   }), []);
   return (
     <div className="okk" ref={root}>
-      <div style={{ padding: "24px 28px" }}>
+      <div className="x-bc" id="x-bc">
+        <b />
+        <p aria-live="polite" />
         <div
-          style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", gap: "16px 32px", marginBottom: "28px" }}
-        >
-          <div>
-            <div className="cf-meta">Revenue goal</div>
-            <div className="cf-stat__value" style={{ fontSize: "40px" }}>$9,776.80</div>
-          </div>
-          <div style={{ marginLeft: "auto", textAlign: "right" }}>
-            <div className="cf-meta">Month</div>
-            <div style={{ font: "300 22px/28px var(--font-sans)", color: "var(--ink-strong)" }}>$4,500.32</div>
-          </div>
-          <div style={{ textAlign: "right" }}>
-            <div className="cf-meta">Week</div>
-            <div style={{ font: "300 22px/28px var(--font-sans)", color: "var(--ink-strong)" }}>$1,125.70</div>
-          </div>
-        </div>
-        <div id="bars" className="cf-bars" />
+          className="x-bc__c"
+          tabIndex={0}
+          role="slider"
+          aria-label="Sales per month"
+          aria-valuemin="1"
+          aria-valuemax="12"
+        />
       </div>
     </div>
   );

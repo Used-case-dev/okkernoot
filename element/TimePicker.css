@@ -40,7 +40,7 @@
   .cf-seg button {white-space: nowrap; flex: none;}
 }
 .cf-seg__pill--k {left: 0; right: 0; box-shadow: none; clip-path: inset(0 var(--pil-r) 0 var(--pil-l) round var(--radius-pill)); transition: --pil-l 320ms var(--ease-out), --pil-r 240ms var(--ease-out);}
-:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity .18s var(--ease-out), translate .42s var(--spring), display .18s allow-discrete;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
 @media (prefers-reduced-motion: reduce) {

@@ -1,14 +1,9 @@
 /* OrbitLogos from Okkernoot, https://okkernoot.dev/lib/#/c/OrbitLogos. Text, data and pictures are samples: put in your own. */
 
-.cf-orbl {position: relative; width: 520px; max-width: 100%; aspect-ratio: 1; margin: 0 auto;}
-.cf-orbl::before, .cf-orbl::after {content: ""; position: absolute; inset: 21%; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--line);}
-.cf-orbl::after {inset: 2%;}
-.cf-orbl > span {position: absolute; left: 50%; top: 50%; width: 66px; height: 66px; margin: -33px; border-radius: 22px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 14px 26px -14px rgba(10,10,11,.3); display: grid; place-items: center; will-change: translate; cursor: grab; touch-action: none; transition: scale .4s var(--spring);}
-.cf-orbl > span:hover {scale: 1.14; z-index: 3;}
-.cf-orbl > span img {width: 30px; height: 30px; pointer-events: none;}
-.cf-orbl > b {position: absolute; left: 50%; top: 50%; width: 116px; height: 116px; margin: -58px; border-radius: 38px; background: var(--action); color: var(--on-action); display: grid; place-items: center; font: 500 46px/1 var(--font-sans); letter-spacing: -.05em;}
-@media (max-width: 480px) {
-  .cf-orbl > span {width: 50px; height: 50px; margin: -25px; border-radius: 17px;}
-  .cf-orbl > span img {width: 23px; height: 23px;}
-  .cf-orbl > b {width: 84px; height: 84px; margin: -42px; border-radius: 28px; font-size: 34px;}
-}
+.x-ol { position: relative; width: 100%; max-width: 900px; height: 560px; margin: 0 auto; overflow: hidden; text-align: center; font: 400 16px/25px var(--font-sans); color: var(--ink-muted); user-select: none; -webkit-user-select: none; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+.x-ol__w { position: absolute; left: 50%; top: 78px; width: 760px; height: 760px; margin-left: -380px; border-radius: 50%; cursor: grab; touch-action: pan-y; } .x-ol__w:active { cursor: grabbing; } .x-ol__w::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--surface-raised); box-shadow: var(--shadow-pop); } .x-ol__w::after { content: ""; position: absolute; inset: 148px; border-radius: 50%; background: var(--surface); box-shadow: inset 0 2px 8px rgba(10,10,11,.07); }
+.x-ol__w button { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px; padding: 0; border: 0; border-radius: 24px; background: #fff; box-shadow: 0 1px 2px rgba(10,10,11,.08), 0 6px 16px rgba(10,10,11,.1); cursor: inherit; display: grid; place-items: center; will-change: transform; } .x-ol__w button img { width: 44px; height: 44px; object-fit: contain; pointer-events: none; } .x-ol__w button:focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 3px; }
+.x-ol__t { position: absolute; left: 50%; top: 280px; width: 380px; max-width: calc(100% - 40px); transform: translateX(-50%); pointer-events: none; } .x-ol__t div { animation: x-ol-in .5s var(--ease-out); } @keyframes x-ol-in { from { opacity: 0; transform: translateY(12px); filter: blur(5px); } } .x-ol__t b { display: block; margin-bottom: 6px; font: 500 30px/37px var(--font-sans); letter-spacing: -.045em; color: var(--ink-strong); }
+.x-ol__k { position: absolute; left: 50%; top: 52px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--ink-strong); }
+@media (max-width: 600px) { .x-ol { height: 500px; } .x-ol__w { width: 600px; height: 600px; margin-left: -300px; } .x-ol__w::after { inset: 122px; } .x-ol__w button { width: 70px; height: 70px; margin: -35px; border-radius: 20px; } .x-ol__w button img { width: 36px; height: 36px; } .x-ol__t { top: 246px; width: 260px; } .x-ol__t b { font-size: 25px; line-height: 31px; } .x-ol__t { font-size: 15px; line-height: 23px; } }
+@media (prefers-reduced-motion: reduce) { .x-ol__t div { animation: none; } }

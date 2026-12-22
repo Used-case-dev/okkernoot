@@ -1,31 +1,15 @@
 /* CtaSection from Okkernoot, https://okkernoot.dev/lib/#/c/CtaSection. Text, data and pictures are samples: put in your own. */
 
-.cf-title {font: 400 40px/44px var(--font-sans); letter-spacing: -.03em; color: var(--ink-strong); margin: 0; text-wrap: balance;}
-.cf-sub {font: 400 15px/24px var(--font-sans); color: var(--ink-muted); margin: 0;}
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
-.cf-btn:hover {background: var(--surface-hover);}
-.cf-btn:active {transform: scale(.98);}
-.cf-btn--primary {background: var(--action); color: var(--on-action);}
-.cf-btn--primary:hover {background: var(--action); opacity: .86;}
-.cf-btn:disabled {opacity: .4; pointer-events: none;}
-:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-btn {white-space: nowrap; text-decoration: none;}
-.cf-btn--lg {height: 40px; padding: 0 18px; font-size: 14.5px;}
-@media (orientation: landscape) and (max-height: 520px) {
-  .cf-title {font-size: 28px; line-height: 32px;}
-}
-.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
-.cf-btn {padding: 0 16px;}
-.cf-btn--primary {background: var(--action); color: var(--on-action);}
-.cf-btn--primary:hover {background: var(--action); opacity: .88;}
-.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
-:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
-.cf-cta {display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; padding: 72px 32px;}
-.cf-cta .cf-title {max-width: 680px; font-size: 44px; line-height: 48px; letter-spacing: -.035em;}
-.cf-cta__facts {display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; font: 400 13.5px/20px var(--font-sans); color: var(--ink-muted);}
-.cf-cta__facts span {display: inline-flex; align-items: center; gap: 6px;}
-.cf-cta__facts svg {color: var(--ink-strong);}
-@media (max-width: 560px) {
-  .cf-cta .cf-title {font-size: 32px; line-height: 36px;}
-}
-:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
+
+.x-ct { width: 100%; max-width: 960px; margin: 0 auto; padding: 84px 28px 80px; box-sizing: border-box; text-align: center; font: 400 16px/25px var(--font-sans); color: var(--ink-muted); } .x-ct h2 { margin: 0 0 38px; font: 400 clamp(36px, 6.4vw, 72px)/1.14 var(--font-sans); letter-spacing: -.058em; color: var(--ink-strong); text-wrap: balance; }
+.x-ct h2 span { position: relative; display: inline-block; width: 1.22em; height: 1em; margin: 0 .02em; vertical-align: -.14em; cursor: pointer; } .x-ct h2 img { position: absolute; left: 50%; top: 50%; width: 1.3em; height: 1.3em; margin: -.65em; object-fit: contain; transition: transform .7s var(--spring); } .x-ct .go h2 img, .x-ct h2 span:hover img { transform: translateY(-.1em) scale(1.12); }
+.x-ct h2 .k img { transform-origin: 34% 34%; } .x-ct.go h2 .k img, .x-ct h2 .k:hover img { transform: rotate(-74deg); } .x-ct.go h2 .s img, .x-ct h2 .s:hover img { transform: translateY(-.13em) scale(1.12); } .x-ct.go h2 .c img, .x-ct h2 .c:hover img { animation: x-ct-r .55s linear; } @keyframes x-ct-r { 0%, 100% { transform: none; } 12%, 36%, 60%, 84% { transform: rotate(-9deg) translateX(-2px); } 24%, 48%, 72% { transform: rotate(9deg) translateX(2px); } }
+.x-ct > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; } .x-ct .cf-b { height: 54px; padding: 0 30px; border-radius: 27px; font-size: 16px; }
+@media (max-width: 600px) { .x-ct { padding: 60px 20px 56px; } } @media (prefers-reduced-motion: reduce) { .x-ct * { animation: none !important; transition: none !important; } }

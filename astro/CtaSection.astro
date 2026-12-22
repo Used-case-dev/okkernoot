@@ -3,66 +3,56 @@
 import "./okkernoot.css";
 ---
 
-<div class="okk">
-  <div class="flex flex-col items-center gap-4.5 py-18 px-8 text-center">
+<div class="okk" data-okk="CtaSection">
+  <section
+    class="x-ct w-full max-w-240 my-0 mx-auto px-7 pt-21 pb-20 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:px-5 max-[600px]:pt-15 max-[600px]:pb-14"
+    id="x-ct"
+  >
+    <h2
+      class="mx-0 mt-0 mb-9.5 font-normal tracking-[-.058em] text-(--ink-strong) text-balance text-[length:clamp(36px,6.4vw,72px)]/[1.14] motion-reduce:animate-none! motion-reduce:transition-none!"
+    >Your shop <span
+        class="s relative inline-block w-[1.22em] h-[1em] my-0 mx-[.02em] [vertical-align:-.14em] cursor-pointer motion-reduce:animate-none! motion-reduce:transition-none!"
+      >
+        <img
+          class="absolute left-1/2 top-1/2 size-[1.3em] m-[-.65em] object-contain transition-[transform] duration-700 ease-(--spring) [span:hover_&]:transform-[translateY(-.1em)_scale(1.12)] [.x-ct.go_&]:transform-[translateY(-.13em)_scale(1.12)] [.s:hover_&]:transform-[translateY(-.13em)_scale(1.12)] motion-reduce:animate-none! motion-reduce:transition-none!"
+          src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp"
+          alt=""
+        >
+      </span> can be open in four minutes <span
+        class="c relative inline-block w-[1.22em] h-[1em] my-0 mx-[.02em] [vertical-align:-.14em] cursor-pointer motion-reduce:animate-none! motion-reduce:transition-none!"
+      >
+        <img
+          class="absolute left-1/2 top-1/2 size-[1.3em] m-[-.65em] object-contain transition-[transform] duration-700 ease-(--spring) [span:hover_&]:transform-[translateY(-.1em)_scale(1.12)] [.x-ct.go_&]:animate-[x-ct-r_.55s_linear] [.c:hover_&]:animate-[x-ct-r_.55s_linear] motion-reduce:animate-none! motion-reduce:transition-none!"
+          src="https://okkernoot.dev/lib/media/emoji3d/realistic/alarm-clock.webp"
+          alt=""
+        >
+      </span> and the key <span
+        class="k relative inline-block w-[1.22em] h-[1em] my-0 mx-[.02em] [vertical-align:-.14em] cursor-pointer motion-reduce:animate-none! motion-reduce:transition-none!"
+      >
+        <img
+          class="absolute left-1/2 top-1/2 size-[1.3em] m-[-.65em] object-contain transition-[transform] duration-700 ease-(--spring) origin-[34%_34%] [span:hover_&]:transform-[translateY(-.1em)_scale(1.12)] [.x-ct.go_&]:transform-[rotate(-74deg)] [.k:hover_&]:transform-[rotate(-74deg)] motion-reduce:animate-none! motion-reduce:transition-none!"
+          src="https://okkernoot.dev/lib/media/emoji3d/realistic/key.webp"
+          alt=""
+        >
+      </span> is yours</h2>
     <div
-      class="max-w-170 m-0 font-normal text-(--ink-strong) text-balance tracking-[-.035em] [font-feature-settings:normal] [@media(orientation:landscape)_and_(max-height:520px)]:text-[28px]/[32px] [&&]:text-[44px]/[48px] [&&&]:max-[560px]:text-[32px]/[36px]"
-    >Your schedule online, today</div>
-    <p class="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Put your classes in and share the link. Members book and pay themselves.</p>
-    <button
-      class="inline-flex items-center gap-(--space-2) h-10 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-[14.5px]/[20px] text-(--on-action) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
-      type="button"
-      data-do="toast:Opens sign up"
-    >Start for free</button>
-    <div
-      class="flex flex-wrap justify-center gap-y-1.5 gap-x-5.5 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="flex flex-wrap items-center justify-center gap-y-3 gap-x-5 motion-reduce:animate-none! motion-reduce:transition-none!"
     >
-      <span class="inline-flex items-center gap-1.5"><svg
-          class="text-(--ink-strong)"
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>No credit card needed</span>
-      <span class="inline-flex items-center gap-1.5"><svg
-          class="text-(--ink-strong)"
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Cancel any month</span>
-      <span class="inline-flex items-center gap-1.5"><svg
-          class="text-(--ink-strong)"
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Your members stay yours</span>
+      <button
+        class="relative inline-flex items-center justify-center gap-[9px] h-13.5 py-0 px-7.5 rounded-[27px] border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[16px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] motion-reduce:animate-none! motion-reduce:transition-none!"
+        type="button"
+      >Open my shop</button>
+      <span class="motion-reduce:animate-none! motion-reduce:transition-none!">Free until your tenth order</span>
     </div>
-  </div>
+  </section>
 </div>
 
 <script>
-  import "./okkernoot.js";
+  import { mount } from "./okkernoot.js";
+
+  const start = () => document.querySelectorAll('[data-okk="CtaSection"]').forEach(root => mount(root, ({ query }) => {
+    (function () { var w = query("#x-ct"), b = w.querySelector("button"); b.onpointerenter = b.onfocus = function () { w.classList.add("go"); }; b.onpointerleave = b.onblur = function () { w.classList.remove("go"); }; })();
+  }));
+  start();
+  document.addEventListener("astro:page-load", start);
 </script>

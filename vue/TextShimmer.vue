@@ -8,37 +8,12 @@ const root = ref(null);
 let stop;
 onMounted(() => {
   stop = mount(root.value, ({ query }) => {
-    var w = query("#tx"),
-      h = w.querySelector("h2"),
-      x = -30,
-      to = null,
-      t0 = performance.now(),
-      on = 0;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    w.addEventListener("pointermove", function (e) {
-      var r = h.getBoundingClientRect();
-      to = ((e.clientX - r.left) / r.width) * 100;
-    });
-    w.addEventListener("pointerleave", function () {
-      to = null;
-      t0 = performance.now() - ((x + 30) / 160) * 4200;
-    });
-    function go(t) {
-      if (!on) return;
-      if (to === null) {
-        var p = ((t - t0) % 5400) / 4200;
-        x = -30 + Math.min(p, 1) * 160;
-      } else x += (to - x) * 0.12;
-      w.style.setProperty("--x", x.toFixed(2) + "%");
-      requestAnimationFrame(go);
-    }
-    new IntersectionObserver(function (e) {
-      var v = e[0].isIntersecting;
-      if (v && !on) {
-        on = 1;
-        requestAnimationFrame(go);
-      } else if (!v) on = 0;
-    }).observe(w);
+    /* The photo opens between the words and the sentence makes room for it. */
+    var w = query("#x-wp"), p = w.firstElementChild, B = [].slice.call(w.querySelectorAll("button")), at = -1, t;
+    function open(i) { at = i; p.classList.toggle("is-on", i >= 0); B.forEach(function (b, k) { b.setAttribute("aria-expanded", k === i); }); }
+    function auto(ms) { clearTimeout(t); if (matchMedia("(prefers-reduced-motion: reduce)").matches) return; t = setTimeout(function () { open((at + 1) % B.length); auto(2600); }, ms); }
+    B.forEach(function (b, i) { b.onpointerenter = function (e) { if (e.pointerType === "touch") return; clearTimeout(t); open(i); }; b.onfocus = function () { if (b.matches(":focus-visible")) { clearTimeout(t); open(i); } }; b.onclick = function () { clearTimeout(t); if (matchMedia("(pointer: coarse)").matches) open(at === i ? -1 : i); auto(6000); }; });
+    p.onpointerleave = function (e) { if (e.pointerType !== "touch") auto(1800); }; auto(700);
   });
 });
 onBeforeUnmount(() => stop?.());
@@ -47,19 +22,44 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" ref="root">
     <div
-      class="relative grid justify-items-center gap-6.5 w-full h-120 overflow-hidden rounded-[32px] bg-[#08080a] text-[16px]/[24px] text-[rgba(255,255,255,.62)] font-normal [place-content:center] [--x:-30%] [font-feature-settings:normal] max-[600px]:rounded-none max-[600px]:h-105 [&_h2]:py-[.1em] [&_h2]:px-[.06em] [&_h2]:m-0 [&_h2]:text-[length:clamp(40px,8.4vw,108px)]/[1.02] [&_h2]:relative [&_h2]:font-normal [&_h2]:tracking-[-.066em] [&_h2]:text-center [&_h2]:text-transparent [&_h2]:[background:radial-gradient(ellipse_26%_150%_at_var(--x)_50%,#fff_0%,#d6e2ff_30%,rgba(140,160,215,.55)_58%,transparent_100%),linear-gradient(#34343c,#34343c)] [&&_h2]:bg-clip-text max-[600px]:[&&_h2]:text-[58px] [&_h2]:after:inset-0 [&_h2]:after:content-[attr(data-t)] [&_h2]:after:absolute [&_h2]:after:[padding:inherit] [&_h2]:after:text-transparent [&_h2]:after:bg-[radial-gradient(ellipse_20%_130%_at_var(--x)_50%,#9db9ff_0%,rgba(96,130,255,.5)_45%,transparent_100%)] [&_h2]:after:bg-transparent [&_h2]:after:bg-clip-text [&_h2]:after:blur-[22px] [&_h2]:after:pointer-events-none motion-reduce:[--x:50%]!"
-      id="tx"
+      class="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:focus-visible]:rounded-[10px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
+      id="x-wp"
     >
-      <h2 data-t="Out of the dark">Out of the dark</h2>
-      <button
-        class="h-11.5 py-0 px-6 rounded-[23px] border-0 bg-[rgba(255,255,255,.09)] text-[15px]/[20px] font-medium cursor-pointer hover:bg-[rgba(255,255,255,.15)]"
-        type="button"
-        data-do="busy:You are on the list"
-      >
-        <span
-          class="text-transparent [background:linear-gradient(100deg,rgba(255,255,255,.6)_40%,#fff_50%,rgba(255,255,255,.6)_60%)_100%_0_/_300%_100%] animate-[cfTxs_3.2s_linear_infinite] [&&]:bg-clip-text motion-reduce:animate-none"
-        >Tell me when it opens</span>
-      </button>
+      <p
+        class="w-full max-w-225 m-0 font-normal tracking-[-.05em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,60px)]/[1.26] motion-reduce:transition-none!"
+      >A small <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
+          >
+            <img
+              class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+              src="https://okkernoot.dev/lib/media/photos/dune-house.jpg"
+              alt=""
+            >
+        </i>house in the dunes</button> with a <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
+          >
+            <img
+              class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+              src="https://okkernoot.dev/lib/media/photos/table.jpg"
+              alt=""
+            >
+        </i>long table</button>, <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
+          >
+            <img
+              class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+              src="https://okkernoot.dev/lib/media/photos/bread.jpg"
+              alt=""
+            >
+        </i>bread</button> at eight and a <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
+          >
+            <img
+              class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+              src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg"
+              alt=""
+            >
+        </i>bike</button> by the door.</p>
     </div>
   </div>
 </template>

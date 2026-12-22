@@ -1,6 +1,6 @@
 /* InputGroup from Okkernoot, https://okkernoot.dev/lib/#/c/InputGroup. Text, data and pictures are samples: put in your own. */
 
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
 .cf-btn--soft {background: var(--surface-chip);}
@@ -40,3 +40,4 @@
 .cf-affix > .cf-btn {height: 30px;}
 .cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 :is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}

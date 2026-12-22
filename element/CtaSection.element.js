@@ -1,56 +1,17 @@
 /* CtaSection from Okkernoot, https://okkernoot.dev/lib/#/c/CtaSection. Text, data and pictures are samples: put in your own.
    An element of its own, for any site: WordPress, Webflow, Shopify, Laravel, Rails. Upload the files to one folder. */
-import { styles } from "./okkernoot.js";
+import { mount, styles } from "./okkernoot.js";
 
 const ready = styles(import.meta.url, "okkernoot.css", "CtaSection.css");
 
 const HTML = `
-  <div class="cf-cta">
-    <div class="cf-title">Your schedule online, today</div>
-    <p class="cf-sub">Put your classes in and share the link. Members book and pay themselves.</p>
-    <button class="cf-btn cf-btn--primary cf-btn--lg" type="button" data-do="toast:Opens sign up">Start for free</button>
-    <div class="cf-cta__facts">
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>No credit card needed</span>
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Cancel any month</span>
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Your members stay yours</span>
+  <section class="x-ct" id="x-ct">
+    <h2>Your shop <span class="s"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt=""></span> can be open in four minutes <span class="c"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/alarm-clock.webp" alt=""></span> and the key <span class="k"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/key.webp" alt=""></span> is yours</h2>
+    <div>
+      <button class="cf-b cf-b--main" type="button">Open my shop</button>
+      <span>Free until your tenth order</span>
     </div>
-  </div>
+  </section>
 `;
 
 customElements.define("okk-cta-section", class extends HTMLElement {
@@ -60,5 +21,12 @@ customElements.define("okk-cta-section", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      (function () { var w = query("#x-ct"), b = w.querySelector("button"); b.onpointerenter = b.onfocus = function () { w.classList.add("go"); }; b.onpointerleave = b.onblur = function () { w.classList.remove("go"); }; })();
+    });
+  }
+
+  disconnectedCallback() {
+    this.stop?.();
   }
 });

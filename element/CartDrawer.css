@@ -3,7 +3,7 @@
 .cf-title {font: 400 40px/44px var(--font-sans); letter-spacing: -.03em; color: var(--ink-strong); margin: 0; text-wrap: balance;}
 .cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
 .cf-sub {font: 400 15px/24px var(--font-sans); color: var(--ink-muted); margin: 0;}
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
 .cf-btn--primary {background: var(--action); color: var(--on-action);}
@@ -72,4 +72,5 @@
 .cf-cart__scrim {position: absolute; inset: 0; background: rgba(10,10,11,.14); transition: opacity .3s ease;}
 .cf-cart__scrim.is-shut {opacity: 0; pointer-events: none;}
 .cf-cart__foot .cf-btn--primary {width: auto; padding-inline: 28px;}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes t-in-panel { from { opacity: 0; transform: translateX(28px); } }

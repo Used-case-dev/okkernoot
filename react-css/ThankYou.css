@@ -25,5 +25,6 @@
   .cf-thx {min-height: 640px; padding: 40px 24px 28px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: none;}
   .cf-thx dl {width: 100%; box-sizing: border-box;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cfThA { from { transform: scale(0); } }
 @keyframes cfThB { from { stroke-dashoffset: 1; } }

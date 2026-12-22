@@ -83,7 +83,7 @@ export function DummyBrowser() {
                     <span className="opacity-60 max-[480px]:hidden">Prices</span>
                     <span className="opacity-60 max-[480px]:hidden">Customers</span>
                     <button
-                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                       data-do="busy:Trial started"
                     >
                       Try for free
@@ -102,7 +102,7 @@ export function DummyBrowser() {
                         Set up your home once. After that Lumen does it by itself, from morning to night.
                       </p>
                       <button
-                        className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                        className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                         data-do="toast:Opens the collection"
                       >
                         See the lamps
@@ -148,7 +148,7 @@ export function DummyBrowser() {
                     >
                       <b style={{ font: "500 18px/20px var(--font-sans)" }}>$139</b>
                       <button
-                        className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                        className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                         data-do="busy:In your bag"
                       >
                         Add to bag
@@ -233,7 +233,7 @@ export function DummyBrowser() {
                     <span className="opacity-60 max-[480px]:hidden">Audio</span>
                     <span className="opacity-60 max-[480px]:hidden">Bags</span>
                     <button
-                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-white font-medium whitespace-nowrap no-underline text-[#111] text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-white [&&]:hover:opacity-90 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-white font-medium whitespace-nowrap no-underline text-[#111] text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-white [&&]:hover:opacity-90 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                       data-do="toast:Your bag has 2 lamps"
                     >
                       Bag
@@ -353,7 +353,7 @@ export function DummyBrowser() {
                     <span className="opacity-60 max-[480px]:hidden">Prices</span>
                     <span className="opacity-60 max-[480px]:hidden">Customers</span>
                     <button
-                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                      className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                       data-do="busy:Trial started"
                     >
                       Try for free
@@ -372,7 +372,7 @@ export function DummyBrowser() {
                         Set up your home once. After that Lumen does it by itself, from morning to night.
                       </p>
                       <button
-                        className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                        className="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                         data-do="toast:Opens the collection"
                       >
                         See the lamps
@@ -460,7 +460,7 @@ export function DummyBrowser() {
                   <span className="opacity-60 max-[480px]:hidden">Audio</span>
                   <span className="opacity-60 max-[480px]:hidden">Bags</span>
                   <button
-                    className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                    className="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     data-do="toast:Your bag has 2 lamps"
                   >
                     Bag

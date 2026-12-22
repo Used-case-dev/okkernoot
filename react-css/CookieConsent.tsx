@@ -9,81 +9,41 @@ import "./CookieConsent.css";
 export function CookieConsent() {
   const root = useRef(null);
   useEffect(() => mount(root.current, ({ query }) => {
-    var c = query("#ck"),
-      set = c.querySelector(".cf-cookie__set"),
-      acts = c.querySelector(".cf-cookie__acts");
-    c.querySelectorAll(".cf-toggle").forEach(function (t) {
-      t.onclick = function () {
-        t.setAttribute("aria-checked", t.getAttribute("aria-checked") !== "true");
-      };
-    });
-    acts.addEventListener("click", function (e) {
-      var b = e.target.closest("[data-c]");
-      if (!b) return;
-      var k = b.dataset.c;
-      if (k === "choose") {
-        ContentFirst.smooth(function () {
-          set.hidden = false;
-          b.dataset.c = "save";
-          b.textContent = "Save my choice";
-          b.className = "cf-btn cf-btn--soft";
-          acts.querySelector("[data-c=all]").remove();
-        }, ".cf-cookie, .cf-cookie .cf-btn");
-        return;
-      }
-      var choice = {
-        statistics:
-          k === "all" || (k === "save" && c.querySelectorAll(".cf-toggle")[0].getAttribute("aria-checked") === "true"),
-        marketing:
-          k === "all" || (k === "save" && c.querySelectorAll(".cf-toggle")[1].getAttribute("aria-checked") === "true"),
-      };
-      try {
-        localStorage.setItem("cf-cookies", JSON.stringify(choice));
-      } catch (x) {}
-      c.classList.add("is-gone");
-    });
+    var w = query("#x-ck"), c = w.querySelector(".x-ck__c"), m = w.querySelector(".x-ck__m"), b = w.querySelector("[data-c]"), y = w.querySelectorAll("[data-e]")[1], S = m.querySelectorAll("button");
+    [].forEach.call(S, function (s) { s.tabIndex = -1; s.onclick = function () { s.setAttribute("aria-checked", s.getAttribute("aria-checked") !== "true"); }; });
+    b.onclick = function () { var o = m.classList.toggle("on"); b.setAttribute("aria-expanded", o); y.textContent = o ? "Save this" : "Yes, all"; b.textContent = o ? "Back" : "Choose"; [].forEach.call(S, function (s) { s.tabIndex = o ? 0 : -1; }); };
+    [].forEach.call(w.querySelectorAll("[data-e]"), function (e) { e.onclick = function () { c.classList.add("bye"); c.inert = true; w.querySelector(".x-ck__a").focus({ preventScroll: true }); }; });
+    w.querySelector(".x-ck__a").onclick = function () { c.inert = false; c.style.animation = "none"; c.classList.remove("bye"); };
   }), []);
   return (
     <div className="okk" ref={root}>
-      <div
-        style={{ position: "relative", minHeight: "max(440px, 100vh)", background: "var(--surface-sunk)", overflow: "hidden" }}
-      >
-        <div style={{ padding: "28px 32px", maxWidth: "560px" }}>
-          <div className="cf-title" style={{ fontSize: "34px", lineHeight: "38px" }}>Yoga on the Oudegracht</div>
-          <p className="cf-sub" style={{ marginTop: "8px" }}>Small classes, every day from 07:00 to 21:00.</p>
-        </div>
-        <div className="cf-cookie" id="ck" role="dialog" aria-label="Cookies">
-          <b>Cookies</b>Necessary cookies make the site work. If you agree, we also measure how the site is used.{" "}<div className="cf-cookie__set" hidden>
+      <div className="x-ck" id="x-ck">
+        <img src="https://okkernoot.dev/lib/media/photos/home-living.jpg" alt="" />
+        <section className="x-ck__c" aria-label="Cookies">
+          <p>May we count how people use this shop? It helps us see what is hard to find.</p>
+          <div className="x-ck__m">
             <div>
-              <span>Necessary<small>Signing in and your bag</small></span>
-              <span className="cf-item__s">Always on</span>
+              <label>
+                <span>Count visits<small>Without your name</small></span>
+                <button type="button" role="switch" aria-checked="false" />
+              </label>
+              <label>
+                <span>Remember what you looked at<small>To show it again next time</small></span>
+                <button type="button" role="switch" aria-checked="false" />
+              </label>
+              <label>
+                <span>Ads on other sites<small>Shared with Meta and Google</small></span>
+                <button type="button" role="switch" aria-checked="false" />
+              </label>
             </div>
-            <div>
-              <span>Statistics<small>Which pages are read</small></span>
-              <button
-                className="cf-toggle"
-                type="button"
-                role="switch"
-                aria-checked="false"
-                aria-label="Statistics"
-              />
-            </div>
-            <div>
-              <span>Marketing<small>Ads that fit</small></span>
-              <button
-                className="cf-toggle"
-                type="button"
-                role="switch"
-                aria-checked="false"
-                aria-label="Marketing"
-              />
-            </div>
-          </div><div className="cf-cookie__acts">
-            <button className="cf-btn cf-btn--soft" type="button" data-c="needed">Only necessary</button>
-            <button className="cf-btn cf-btn--soft" type="button" data-c="all">Allow all</button>
-            <button className="cf-btn cf-btn--text" type="button" data-c="choose">Choose</button>
           </div>
-        </div>
+          <div className="x-ck__b">
+            <button className="cf-b cf-b--soft" type="button" data-e="">No</button>
+            <button className="cf-b cf-b--soft" type="button" data-e="">Yes, all</button>
+            <button className="cf-b cf-b--text" type="button" data-c="" aria-expanded="false">Choose</button>
+          </div>
+        </section>
+        <button className="x-ck__a" type="button">Cookies</button>
       </div>
     </div>
   );

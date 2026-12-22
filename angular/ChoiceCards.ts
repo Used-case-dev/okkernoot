@@ -10,102 +10,62 @@ import { mount } from "./okkernoot.js";
   host: { class: "okk" },
   styleUrls: ["./okkernoot.css"],
   template: `
-    <div
-      class="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
-      style="gap: 16px; width: 100%; max-width: 640px; margin: 0 auto; box-sizing: border-box"
+    <fieldset
+      class="w-full max-w-130 my-0 mx-auto py-9 px-6 text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_input]:absolute [&_input]:opacity-0"
+      id="x-cc"
+      style="border:0"
     >
-      <div
-        class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
-      >What are you going to build?</div>
-      <div class="grid grid-cols-3 gap-2" data-group>
-        <div
-          class="flex flex-col items-start gap-2.5 min-h-24 p-3.5 rounded-(--radius-lg) bg-(--surface-sunk) cursor-pointer [transition:box-shadow_var(--dur-fast),background-color_var(--dur-fast)] shadow-none hover:bg-(--surface-hover) aria-checked:shadow-none aria-checked:bg-(--accent-soft) aria-checked:text-(--accent-ink)"
-          role="radio"
-          aria-checked="true"
-        >
-          <svg
-            class="text-(--ink-strong)"
-            viewBox="0 0 24 24"
-            width="20"
-            height="20"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M5 20v-8M10 20V5M15 20v-6M20 20V9"></path>
-          </svg>
-          <div class="flex-1 min-w-0">
-            <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Web app</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Sign in and dashboard</div>
-          </div>
-        </div>
-        <div
-          class="flex flex-col items-start gap-2.5 min-h-24 p-3.5 rounded-(--radius-lg) bg-(--surface-sunk) cursor-pointer [transition:box-shadow_var(--dur-fast),background-color_var(--dur-fast)] shadow-none hover:bg-(--surface-hover) aria-checked:shadow-none aria-checked:bg-(--accent-soft) aria-checked:text-(--accent-ink)"
-          role="radio"
-          aria-checked="false"
-        >
-          <svg
-            class="text-(--ink-strong)"
-            viewBox="0 0 24 24"
-            width="20"
-            height="20"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"></path>
-          </svg>
-          <div class="flex-1 min-w-0">
-            <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Website</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Landing page and blog</div>
-          </div>
-        </div>
-        <div
-          class="flex flex-col items-start gap-2.5 min-h-24 p-3.5 rounded-(--radius-lg) bg-(--surface-sunk) cursor-pointer [transition:box-shadow_var(--dur-fast),background-color_var(--dur-fast)] shadow-none hover:bg-(--surface-hover) aria-checked:shadow-none aria-checked:bg-(--accent-soft) aria-checked:text-(--accent-ink)"
-          role="radio"
-          aria-checked="false"
-        >
-          <svg
-            class="block text-(--ink-strong)"
-            viewBox="0 0 24 24"
-            width="20"
-            height="20"
-            fill="currentColor"
-            aria-hidden="true"
-          >
-            <path
-              d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-5.344 9.257c.206.01.413.016.621.016 6.627 0 12-5.373 12-12 0-1.54-.29-3.011-.818-4.364zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728Z"
-            ></path>
-          </svg>
-          <div class="flex-1 min-w-0">
-            <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Extension</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Next to every page</div>
-          </div>
-        </div>
-      </div>
-    </div>
+      <h2
+        class="mt-0 mr-0 mb-3.5 ml-4.5 text-[26px]/[34px] font-normal tracking-[-.044em] text-(--ink-strong) motion-reduce:transition-none!"
+      >How do you want it?</h2>
+      <div class="x-cc-g relative motion-reduce:transition-none!" style="--at:1"><i
+          class="absolute inset-x-0 top-0 h-21 rounded-[26px] bg-(--surface-raised) shadow-(--shadow-pop) transform-[translateY(calc(var(--at)_*_84px))] transition-[transform] duration-550 ease-(--spring) motion-reduce:transition-none!"
+        ></i> <label
+          class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+        ><input class="motion-reduce:transition-none!" type="radio" name="how"><img
+            class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
+            src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp"
+            alt=""
+          ><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+          ><b
+              class="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+          >By bike</b>Tonight before nine</span><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+        >$6</span></label> <label
+          class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+        ><input class="motion-reduce:transition-none!" type="radio" name="how" checked><img
+            class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
+            src="https://okkernoot.dev/lib/media/emoji3d/realistic/delivery-van.webp"
+            alt=""
+          ><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+          ><b
+              class="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+          >By van</b>Tomorrow, between ten and twelve</span><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+        >$3</span></label> <label
+          class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+        ><input class="motion-reduce:transition-none!" type="radio" name="how"><img
+            class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
+            src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp"
+            alt=""
+          ><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+          ><b
+              class="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+          >I come and get it</b>Ready in an hour</span><span
+            class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+        >Free</span></label></div>
+    </fieldset>
   `,
 })
 export class ChoiceCards {
   root = inject(ElementRef).nativeElement;
 
   ngAfterViewInit() {
-    this.stop = mount(this.root, ({ queryAll }) => {
-      queryAll("[data-group]").forEach(function (g) {
-        g.addEventListener("click", function (e) {
-          var c = e.target.closest("[role=radio]");
-          if (!c) return;
-          [].forEach.call(g.children, function (x) {
-            x.setAttribute("aria-checked", x === c);
-          });
-        });
-      });
+    this.stop = mount(this.root, ({ query }) => {
+      (function () { var g = query("#x-cc .x-cc-g"); g.onchange = function (e) { g.style.setProperty("--at", [].indexOf.call(g.querySelectorAll("input"), e.target)); }; })();
     });
   }
 

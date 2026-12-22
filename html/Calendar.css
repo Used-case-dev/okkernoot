@@ -90,4 +90,5 @@
   .cf-mcd__l .cf-ecd, .cf-arq .cf-ecd, .cf-arq__b > div {animation: none !important;}
 }
 [data-theme="dark"] .cf-ecd.is-past {color: color-mix(in srgb, var(--fg) 82%, var(--surface-raised));}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cfEvp { from { opacity: 0; transform: scale(.95) translateY(6px); } }

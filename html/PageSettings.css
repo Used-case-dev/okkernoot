@@ -85,3 +85,4 @@
   .cf-looks button > i > span::before {top: -15px; height: 7px;}
   .cf-savebar {bottom: 84px;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}

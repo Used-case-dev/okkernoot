@@ -53,7 +53,7 @@
       </svg>
       <div class="flex-1 min-w-0"><b class="font-medium text-(--ink-strong)">Your trial has 5 days left.</b> Pick a plan to keep your schedule.</div>
       <button
-        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         type="button"
         data-do="toast:Opens the plans"
       >Pick a plan</button>
@@ -121,7 +121,7 @@
       </svg>
       <div class="flex-1 min-w-0"><b class="font-medium text-(--ink-strong)">Your storage is 90% full.</b> New uploads stop at 10 GB.</div>
       <button
-        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         type="button"
         data-do="toast:Opens your files"
       >Make room</button>
@@ -147,7 +147,7 @@
       </svg>
       <div class="flex-1 min-w-0"><b class="font-medium text-(--ink-strong)">Payment failed.</b> Your card has expired. We try again in 3 days.</div>
       <button
-        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="inline-flex items-center gap-(--space-2) h-7.5 -mt-1 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--surface-chip) font-medium whitespace-nowrap no-underline text-(--ink-strong) text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         type="button"
         data-do="toast:Opens your payment details"
       >Change card</button>

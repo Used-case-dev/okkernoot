@@ -1,13 +1,6 @@
 /* LogoMarquee from Okkernoot, https://okkernoot.dev/lib/#/c/LogoMarquee. Text, data and pictures are samples: put in your own. */
 
-.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
-.cf-sec {max-width: 1120px; margin: 0 auto; padding: 56px 32px;}
-.cf-marquee {position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);}
-.cf-marquee__track {display: flex; width: max-content; gap: 56px; animation: cf-marquee 38s linear infinite;}
-.cf-marquee:hover .cf-marquee__track {animation-play-state: paused;}
-.cf-marquee__track span {display: inline-flex; align-items: center; gap: 10px; font: 500 17px/24px var(--font-sans); letter-spacing: -.01em; color: var(--ink-muted); white-space: nowrap;}
-.cf-marquee__track img {height: 22px; width: auto; opacity: .6;}
-@media (prefers-reduced-motion: reduce) {
-  .cf-marquee__track {animation: none; flex-wrap: wrap; width: auto; justify-content: center;}
-}
-@keyframes cf-marquee { to { transform: translateX(calc(-50% - 28px)); } }
+.x-lm { width: 100%; max-width: 1060px; margin: 0 auto; padding: 52px 28px; box-sizing: border-box; } .x-lm ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; } .x-lm li { position: relative; height: 92px; } .x-lm a { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 11px; font: 500 18px/24px var(--font-sans); letter-spacing: -.03em; color: var(--ink-muted); text-decoration: none; white-space: nowrap; transition: color .3s; } .x-lm a i { width: 25px; height: 25px; background: currentColor; -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; } .x-lm a:hover, .x-lm a:focus-visible { color: var(--ink-strong); outline: 0; }
+/* One name at a time makes way for the next */
+.x-lm .in { animation: x-lm-in .75s var(--ease-out) both; } .x-lm .out { animation: x-lm-out .5s var(--ease-in-out) forwards; } @keyframes x-lm-in { from { opacity: 0; transform: translateY(22px) scale(.94); filter: blur(8px); } } @keyframes x-lm-out { to { opacity: 0; transform: translateY(-20px) scale(.94); filter: blur(8px); } }
+@media (max-width: 760px) { .x-lm { padding: 32px 14px; } .x-lm ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } .x-lm li { height: 72px; } .x-lm a { font-size: 15px; gap: 8px; } .x-lm a i { width: 20px; height: 20px; } }

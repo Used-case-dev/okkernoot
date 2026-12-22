@@ -1,0 +1,7 @@
+/* StatusTiles from Okkernoot, https://okkernoot.dev/lib/#/c/StatusTiles. Text, data and pictures are samples: put in your own. */
+
+.x-st-d [data-s='1']::after { position: absolute; right: -3px; top: -3px; width: 11px; height: 11px; background: var(--ink-strong); box-shadow: 0 0 0 2.5px var(--surface-raised); }
+.x-st-d [data-s='2']::after { position: absolute; right: -3px; top: -3px; width: 11px; height: 11px; background: var(--ink-strong); box-shadow: 0 0 0 2.5px var(--surface-raised); }
+.x-st-d [data-s='2']::after { background: var(--danger); }
+.x-st-d [data-s='0'] img { animation: x-st-work 2.4s ease-in-out infinite; animation-delay: calc(var(--i) * -310ms); }
+@keyframes x-st-work { 50% { translate: 0 -2.500px; rotate: 4deg; } }

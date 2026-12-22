@@ -3,52 +3,19 @@
 <link rel="stylesheet" href="CtaSection.css">
 
 <div class="okk" id="okk-ctasection">
-  <div class="cf-cta">
-    <div class="cf-title">Your schedule online, today</div>
-    <p class="cf-sub">Put your classes in and share the link. Members book and pay themselves.</p>
-    <button class="cf-btn cf-btn--primary cf-btn--lg" type="button" data-do="toast:Opens sign up">Start for free</button>
-    <div class="cf-cta__facts">
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>No credit card needed</span>
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Cancel any month</span>
-      <span><svg
-          viewBox="0 0 24 24"
-          width="15"
-          height="15"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m5 12 4 4 10-10"></path>
-        </svg>Your members stay yours</span>
+  <section class="x-ct" id="x-ct">
+    <h2>Your shop <span class="s"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt=""></span> can be open in four minutes <span class="c"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/alarm-clock.webp" alt=""></span> and the key <span class="k"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/key.webp" alt=""></span> is yours</h2>
+    <div>
+      <button class="cf-b cf-b--main" type="button">Open my shop</button>
+      <span>Free until your tenth order</span>
     </div>
-  </div>
+  </section>
 </div>
 
-<script type="module" src="okkernoot.js"></script>
+<script type="module">
+  import { mount } from "./okkernoot.js";
+
+  mount(document.getElementById("okk-ctasection"), ({ query }) => {
+    (function () { var w = query("#x-ct"), b = w.querySelector("button"); b.onpointerenter = b.onfocus = function () { w.classList.add("go"); }; b.onpointerleave = b.onblur = function () { w.classList.remove("go"); }; })();
+  });
+</script>

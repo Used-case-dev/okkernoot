@@ -1,32 +1,8 @@
 /* Newsletter from Okkernoot, https://okkernoot.dev/lib/#/c/Newsletter. Text, data and pictures are samples: put in your own. */
 
-.cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
-.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
-.cf-sub {font: 400 15px/24px var(--font-sans); color: var(--ink-muted); margin: 0;}
-.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
-.cf-btn:hover {background: var(--surface-hover);}
-.cf-btn:active {transform: scale(.98);}
-.cf-btn--primary {background: var(--action); color: var(--on-action);}
-.cf-btn--primary:hover {background: var(--action); opacity: .86;}
-.cf-btn:disabled {opacity: .4; pointer-events: none;}
-:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-input:focus-visible {outline: 0;}
-.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
-.cf-input::placeholder {color: var(--ink-faint);}
-.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
-.cf-btn {white-space: nowrap; text-decoration: none;}
-.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
-.cf-btn {padding: 0 16px;}
-.cf-btn--primary {background: var(--action); color: var(--on-action);}
-.cf-btn--primary:hover {background: var(--action); opacity: .88;}
-.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
-:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
-:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
-textarea.cf-input {height: auto;}
-.cf-sec {max-width: 1120px; margin: 0 auto; padding: 56px 32px;}
-.cf-news {display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; padding: 32px; border-radius: var(--radius-xl); background: var(--surface-sunk);}
-.cf-news > div:first-child {max-width: 420px;}
-.cf-news form {display: flex; gap: 8px; flex: 1; min-width: 260px; max-width: 420px;}
-.cf-news form .cf-input {background: var(--surface-raised);}
-.cf-news small {display: block; margin-top: 8px; font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted);}
-:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.x-nl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; width: 100%; max-width: 1040px; margin: 0 auto; padding: 48px 36px; box-sizing: border-box; font: 400 16px/26px var(--font-sans); color: var(--ink-muted); } .x-nl h2 { margin: 0; font: 400 clamp(32px, 4.6vw, 50px)/1.08 var(--font-sans); letter-spacing: -.055em; color: var(--ink-strong); text-wrap: balance; } .x-nl__l > p { max-width: 380px; margin: 16px 0 28px; }
+.x-nl form { position: relative; max-width: 380px; height: 54px; } .x-nl input { width: 100%; height: 100%; padding: 0 62px 0 20px; box-sizing: border-box; border: 0; outline: 0; border-radius: 18px; background: var(--surface-chip); font: 400 16px/24px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); } .x-nl input::placeholder { color: var(--ink-muted); } .x-nl form button { position: absolute; right: 7px; top: 7px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 13px; background: var(--action); color: var(--on-action); display: grid; place-items: center; cursor: pointer; opacity: .28; transition: opacity .3s, scale .4s var(--spring); } .x-nl form:has(input:valid) button { opacity: 1; } .x-nl__y { margin: 0; min-height: 54px; display: flex; align-items: center; color: var(--ink-strong); }
+/* The last letter lies next to it, so you know what you say yes to */
+.x-nl__m { position: relative; padding: 24px 26px 0; height: 432px; box-sizing: border-box; overflow: hidden; border-radius: 32px; background: var(--surface-raised); box-shadow: var(--shadow-pop); } .x-nl__m::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: linear-gradient(transparent, var(--surface-raised) 86%); } .x-nl__h { display: flex; align-items: center; gap: 12px; font-size: 14px; line-height: 20px; } .x-nl__h img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; } .x-nl__h b { display: block; font: 500 15px/21px var(--font-sans); letter-spacing: -.012em; color: var(--ink-strong); } .x-nl__h div { margin-left: auto; display: flex; gap: 2px; margin-right: -8px; } .x-nl__h button { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 11px; background: none; color: var(--ink-strong); display: grid; place-items: center; cursor: pointer; transition: background-color .2s, opacity .2s; } .x-nl__h button:hover { background: var(--surface-chip); } .x-nl__h button:disabled { opacity: .25; background: none; cursor: default; }
+.x-nl__c { margin-top: 20px; animation: x-nl-in .55s var(--ease-out); } @keyframes x-nl-in { from { opacity: 0; transform: translateX(calc(var(--d) * 26px)); filter: blur(4px); } } .x-nl__c > img { display: block; width: 100%; height: 170px; object-fit: cover; border-radius: 18px; } .x-nl__c h3 { margin: 18px 0 6px; font: 500 20px/27px var(--font-sans); letter-spacing: -.03em; color: var(--ink-strong); } .x-nl__c p { margin: 0; font-size: 15px; line-height: 24px; color: var(--ink); }
+@media (max-width: 800px) { .x-nl { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 36px 20px; } .x-nl__m { height: 410px; } } @media (prefers-reduced-motion: reduce) { .x-nl * { animation: none !important; } }

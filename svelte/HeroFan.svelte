@@ -52,7 +52,7 @@
     <p class="max-w-95 mb-4.5 text-(--ink-muted)">Makers hang their work, buyers take it home. You keep 90 percent.</p>
     <div>
       <a
-        class="inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) transition-[opacity,transform,background-color] duration-200 ease-[ease] hover:opacity-86 active:transform-[scale(.97)]"
+        class="inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
         href="#hang-your-work"
       >Hang your work</a>
     </div>

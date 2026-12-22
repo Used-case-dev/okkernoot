@@ -4,167 +4,40 @@
 import { useEffect, useRef } from "react";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
+import "./StatusTiles.css";
 
 export function StatusTiles() {
   const root = useRef(null);
-  useEffect(() => mount(root.current, ({ queryAll }) => {
-    queryAll(".cf-gtile").forEach(function (t) {
-      t.addEventListener("pointermove", function (e) {
-        if (e.pointerType !== "mouse") return;
-        var r = t.getBoundingClientRect();
-        t.style.setProperty("--mx", e.clientX - r.left + "px");
-        t.style.setProperty("--my", e.clientY - r.top + "px");
+  useEffect(() => mount(root.current, ({ query, repeat, showAs }) => {
+    var w = query("#x-st"), N = ["Busy right now", "Waiting for your yes", "Stopped today"],
+      A = [["rocket", 0], ["envelope", 0], ["calculator", 0], ["newspaper", 0], ["shopping-cart", 0], ["camera", 0], ["globe", 0], ["pencil", 0], ["receipt", 1, "Pay Bakery Smith $347"], ["megaphone", 1, "Send the mail to 34 people"], ["contract", 1, "Sign the lease for March"], ["database", 2, "The address of the shop was wrong"]],
+      say = ["", "", ""], last = [];
+    w.innerHTML = N.map(function (n) { return '<section class="x-st-c flex flex-col min-w-0 px-6 pt-6 pb-5.5 rounded-[28px] bg-(--surface-raised) shadow-(--shadow-pop) [&_b]:overflow-hidden [&_b]:text-[56px]/[58px] [&_b]:block [&_b]:h-14.5 [&_b]:font-normal [&_b]:tracking-[-.055em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b_span]:block"><span>' + n + '</span><b aria-live="polite"><span></span></b><div class="x-st-d grid grid-cols-[repeat(auto-fill,36px)] gap-[7px] min-h-30.5 mt-5.5 [align-content:start] max-[620px]:min-h-9 [&_button]:p-0 [&_button]:size-9 [&_button]:rounded-[12px] [&_button]:border-0 [&_button]:relative [&_button]:bg-transparent [&_button]:bg-none [&_button]:cursor-pointer [&_button]:[transition:scale_.3s_var(--spring),background-color_.3s] [&_img]:p-px [&_img]:size-full [&_img]:block [&_img]:object-contain [&_button:hover]:scale-110 [&&_button:active]:scale-92"></div><p></p></section>'; }).join("");
+    function draw() {
+      [0, 1, 2].forEach(function (s) {
+        var c = w.children[s], b = c.querySelector("b"), L = A.filter(function (a) { return a[1] === s; }), n = L.length, first = L.find(function (a) { return a[2]; });
+        if (last[s] !== undefined && last[s] !== n) { showAs(b, "", "up dn"); void b.offsetWidth; showAs(b, n > last[s] ? "up" : "dn", "up dn", "[.x-st-c_&.up:is(b)_span]:animate-[x-st-up_.5s_var(--spring)] [.x-st-c_&&.dn:is(b)_span]:animate-[x-st-dn_.5s_var(--spring)]"); } last[s] = n; b.firstElementChild.textContent = n;
+        c.querySelector("p").textContent = say[s] || (s === 0 ? "Everything goes by itself" : first ? first[2] : s === 1 ? "Nothing to decide" : "Nothing went wrong");
       });
-      t.addEventListener("pointerleave", function () {
-        t.style.removeProperty("--mx");
-        t.style.removeProperty("--my");
-      });
-    });
+    }
+    A.forEach(function (a, i) { var b = document.createElement("button"); b.type = "button"; b.style.setProperty("--i", i); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/thumbs/realistic/' + a[0] + '.webp" alt="">'; a.el = b; place(a); w.children[a[1]].querySelector(".x-st-d").append(b);
+      b.onclick = function () { if (a[1] === 0) return; go(a); };
+      b.onpointerenter = b.onfocus = function () { if (a[1] && a[2]) w.children[a[1]].querySelector("p").textContent = a[2]; }; });
+    function place(a) { a.el.dataset.s = a[1]; a.el.setAttribute("aria-label", a[1] === 0 ? a[0].replace("-", " ") + ", busy" : (a[1] === 1 ? "Say yes: " : "Try again: ") + a[2]); }
+    /* A tile really moves: from where it was to its new place, on a spring. */
+    function go(a) {
+      var from = a.el.getBoundingClientRect(); a[1] = 0; place(a); w.children[0].querySelector(".x-st-d").append(a.el); draw();
+      var to = a.el.getBoundingClientRect(), calm = matchMedia("(prefers-reduced-motion: reduce)").matches; if (calm) return;
+      a.el.style.zIndex = 5; a.el.animate([{ transform: "translate(" + (from.left - to.left) + "px," + (from.top - to.top) + "px)" }, { transform: "translate(" + (from.left - to.left) * .4 + "px," + ((from.top - to.top) * .4 - 34) + "px) scale(1.25)", offset: .45 }, { transform: "none" }], { duration: 620, easing: "cubic-bezier(.3,.7,.2,1)" }).onfinish = function () { a.el.style.zIndex = ""; };
+    }
+    draw();
   }), []);
   return (
     <div className="okk" ref={root}>
       <div
-        className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
-        style={{ minHeight: "320px" }}
-      >
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(230px,1fr))] gap-3.5 w-[min(760px,100%)]">
-          <button
-            className="cf-gtile relative flex items-start h-42 m-0 p-4.5 overflow-hidden rounded-[32px] border-0 bg-[#131316] text-[18px]/[23px] text-white text-left font-normal tracking-[-.02em] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] shadow-[inset_0_0_0_1px_rgba(255,255,255,.1),inset_0_1px_1px_rgba(255,255,255,.24)] transition-[translate] duration-300 ease-(--ease-out) [font-feature-settings:normal] before:-m-27.5 before:size-55 before:rounded-full before:absolute before:left-[var(--mx,20%)] before:top-[var(--my,10%)] before:bg-[radial-gradient(closest-side,rgba(255,255,255,.26),transparent)] before:transition-opacity before:duration-300 before:ease-[ease] before:opacity-70 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px] hover:[translate:0_-3px] hover:before:opacity-100"
-            type="button"
-            data-do="toast:Opens 12 active agents"
-          >
-            <span className="relative flex items-center gap-3.5">
-              <i
-                className="flex-none grid items-center justify-items-center size-12.5 rounded-full bg-[rgba(255,255,255,.1)] shadow-[inset_0_1px_1px_rgba(255,255,255,.3)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M4 12h3.5l2.500-6.500 4 13 2.500-6.500H20" />
-                </svg>
-              </i>Active<br />agents
-            </span>
-            <span className="absolute left-5 right-4.5 bottom-4 flex justify-between items-end">
-              <b className="text-[44px]/[44px] font-normal tracking-[-.042em] tabular-nums">12</b>
-              <span
-                className="grid items-center justify-items-center size-9.5 rounded-full bg-[rgba(255,255,255,.1)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M7 17 17 7M9 7h8v8" />
-                </svg>
-              </span>
-            </span>
-          </button>
-          <button
-            className="cf-gtile relative flex items-start h-42 m-0 p-4.5 overflow-hidden rounded-[32px] border-0 bg-[#131316] text-[18px]/[23px] text-white text-left font-normal tracking-[-.02em] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] shadow-[inset_0_0_0_1px_rgba(255,255,255,.1),inset_0_1px_1px_rgba(255,255,255,.24)] transition-[translate] duration-300 ease-(--ease-out) [font-feature-settings:normal] before:-m-27.5 before:size-55 before:rounded-full before:absolute before:left-[var(--mx,20%)] before:top-[var(--my,10%)] before:bg-[radial-gradient(closest-side,rgba(255,255,255,.26),transparent)] before:transition-opacity before:duration-300 before:ease-[ease] before:opacity-70 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px] hover:[translate:0_-3px] hover:before:opacity-100"
-            type="button"
-            data-do="toast:Opens 3 approvals"
-          >
-            <span className="relative flex items-center gap-3.5">
-              <i
-                className="flex-none grid items-center justify-items-center size-12.5 rounded-full bg-[rgba(255,255,255,.1)] shadow-[inset_0_1px_1px_rgba(255,255,255,.3)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M12 3.5 5 6v6c0 4.5 3 7.3 7 8.5 4-1.2 7-4 7-8.500V6z" />
-                </svg>
-              </i>Waiting for<br />approval
-            </span>
-            <span className="absolute left-5 right-4.5 bottom-4 flex justify-between items-end">
-              <b className="text-[44px]/[44px] font-normal tracking-[-.042em] tabular-nums">03</b>
-              <span
-                className="grid items-center justify-items-center size-9.5 rounded-full bg-[rgba(255,255,255,.1)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M7 17 17 7M9 7h8v8" />
-                </svg>
-              </span>
-            </span>
-          </button>
-          <button
-            className="cf-gtile relative flex items-start h-42 m-0 p-4.5 overflow-hidden rounded-[32px] border-0 bg-[#131316] text-[18px]/[23px] text-white text-left font-normal tracking-[-.02em] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] shadow-[inset_0_0_0_1px_rgba(255,255,255,.1),inset_0_1px_1px_rgba(255,255,255,.24)] transition-[translate] duration-300 ease-(--ease-out) [font-feature-settings:normal] before:-m-27.5 before:size-55 before:rounded-full before:absolute before:left-[var(--mx,20%)] before:top-[var(--my,10%)] before:bg-[radial-gradient(closest-side,rgba(255,255,255,.26),transparent)] before:transition-opacity before:duration-300 before:ease-[ease] before:opacity-70 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px] hover:[translate:0_-3px] hover:before:opacity-100"
-            type="button"
-            data-do="toast:Opens 1 failed run"
-          >
-            <span className="relative flex items-center gap-3.5">
-              <i
-                className="flex-none grid items-center justify-items-center size-12.5 rounded-full bg-[rgba(255,255,255,.1)] shadow-[inset_0_1px_1px_rgba(255,255,255,.3)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M6 21V4M6 5h11l-2 3.5 2 3.500H6" />
-                </svg>
-              </i>Failed<br />today
-            </span>
-            <span className="absolute left-5 right-4.5 bottom-4 flex justify-between items-end">
-              <b className="text-[44px]/[44px] font-normal tracking-[-.042em] tabular-nums">01</b>
-              <span
-                className="grid items-center justify-items-center size-9.5 rounded-full bg-[rgba(255,255,255,.1)]"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M7 17 17 7M9 7h8v8" />
-                </svg>
-              </span>
-            </span>
-          </button>
-        </div>
-      </div>
+        className="x-st grid grid-cols-3 gap-3 w-full max-w-190 my-0 mx-auto py-10 px-6 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[620px]:py-6 max-[620px]:px-5 max-[620px]:grid-cols-[minmax(0,1fr)] [&_p]:mx-0 [&_p]:mt-4 [&_p]:mb-0 [&_p]:min-h-11 max-[620px]:[&&_p]:min-h-0 motion-reduce:[&_*]:animate-none!"
+        id="x-st"
+      />
     </div>
   );
 }

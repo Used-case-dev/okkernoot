@@ -1,27 +1,17 @@
 /* EmptyState from Okkernoot, https://okkernoot.dev/lib/#/c/EmptyState. Text, data and pictures are samples: put in your own.
    An element of its own, for any site: WordPress, Webflow, Shopify, Laravel, Rails. Upload the files to one folder. */
-import { styles } from "./okkernoot.js";
+import { mount, styles } from "./okkernoot.js";
 
 const ready = styles(import.meta.url, "okkernoot.css", "EmptyState.css");
 
 const HTML = `
-  <div class="cf-empty">
-    <svg
-      viewBox="0 0 24 24"
-      width="28"
-      height="28"
-      style="color: var(--ink-faint); margin-bottom: 8px"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M4 7h16M4 12h10M4 17h6"></path>
-    </svg>
-    <div class="cf-h2">No classes yet</div>
-    <button class="cf-btn cf-btn--primary" style="margin-top: 12px" data-do="busy:Planned">Plan a class</button>
+  <div class="x-es" id="x-es">
+    <div>
+      <span class="x-es__o"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/yoga-mat.webp" alt=""></span>
+      <h2>The floor is still empty</h2>
+      <p>Plan your first class. People can book it right away.</p>
+      <button class="cf-b cf-b--main" type="button">Plan a class</button>
+    </div>
   </div>
 `;
 
@@ -32,5 +22,18 @@ customElements.define("okk-empty-state", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      var w = query("#x-es"), C = [["photos/yoga.jpg", "Morning flow", "Monday, 7:30", "12 places"], ["photos/meadow.jpg", "Outside by the water", "Wednesday, 18:00", "20 places"], ["photos/living-room.jpg", "Slow Sunday", "Sunday, 10:00", "8 places"]], u;
+      C[0][0] = "photos/gym.jpg";
+      w.querySelector("button").onclick = function () {
+        w.classList.add("is-on"); u = document.createElement("ul");
+        u.innerHTML = C.map(function (c, i) { return '<li style="--i:' + (i + 1) + '"><img src="https://okkernoot.dev/lib/media/' + c[0] + '" alt=""><div><b>' + c[1] + "</b><span>" + c[2] + "</span></div><span>" + c[3] + "</span></li>"; }).join("") + '<button class="cf-b cf-b--text" type="button">Start over</button>';
+        w.append(u); u.querySelector("button").onclick = function () { u.remove(); w.classList.remove("is-on"); w.querySelector("button").focus({ preventScroll: true }); };
+      };
+    });
+  }
+
+  disconnectedCallback() {
+    this.stop?.();
   }
 });

@@ -98,7 +98,7 @@ import { mount } from "./okkernoot.js";
       </div>
       <div class="cf-ctx absolute z-30 [&[hidden]]:hidden" id="cxm" style="left: 330px; top: 150px">
         <div
-          class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
+          class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
         >
           <div
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
@@ -177,7 +177,7 @@ import { mount } from "./okkernoot.js";
               class="absolute left-[calc(100%_+_2px)] -top-1.5 hidden [.cf-ctx.is-left_&]:left-auto [.cf-ctx.is-left_&]:right-[calc(100%_+_2px)] [.cf-ctx.is-narrow_&]:left-6 [.cf-ctx.is-narrow_&]:right-auto [.cf-ctx.is-narrow_&]:top-[calc(100%_-_4px)] [.cf-ctx.is-narrow_&]:z-2 [.cf-menu-item.has-sub:hover>&]:block [.cf-menu-item.has-sub.is-open>&]:block"
             >
               <div
-                class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
+                class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
                 style="width: 200px"
               >
                 <div

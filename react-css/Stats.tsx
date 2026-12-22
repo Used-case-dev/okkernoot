@@ -1,54 +1,34 @@
 // @ts-nocheck
 "use client";
 /* Stats from Okkernoot, https://okkernoot.dev/lib/#/c/Stats. Text, data and pictures are samples: put in your own. */
+import { useEffect, useRef } from "react";
+import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
 import "./Stats.css";
 
 export function Stats() {
+  const root = useRef(null);
+  useEffect(() => mount(root.current, ({ query }) => {
+    var w = query("#x-sn"), M = ["July", "August", "September", "October", "November", "December"],
+      D = [["People", [980, 1120, 1190, 1420, 1580, 1764], "", "", "184 more than in November"], ["Paying", [41, 44, 48, 51, 54, 57], "", "%", "Three in a hundred more"], ["Revenue", [3900, 4310, 4180, 5240, 6020, 6856], "$", "", "Best month so far"], ["Gone again", [3.4, 3.1, 2.9, 2.6, 1.7, 2.1], "", "%", "Nine people, five moved away"]], calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function num(d, v) { return d[2] + (d[1][5] % 1 ? v.toFixed(1) : Math.round(v).toLocaleString("en-US")) + (d[3] ? "<small> " + d[3] + "</small>" : ""); }
+    w.innerHTML = D.map(function (d, i) {
+      var lo = Math.min.apply(0, d[1]), hi = Math.max.apply(0, d[1]), p = d[1].map(function (v, k) { return [k * 40, 50 - ((v - lo) / (hi - lo)) * 44]; }), s = "M" + p[0].join(" ");
+      for (var k = 1; k < 6; k++) { var m = (p[k - 1][0] + p[k][0]) / 2; s += "C" + m + " " + p[k - 1][1] + " " + m + " " + p[k][1] + " " + p[k].join(" "); } d.p = p;
+      return '<button type="button" style="--i:' + i + '" data-i="' + i + '"><span>' + d[0] + "</span><b>" + num(d, d[1][5]) + '</b><span class="t">' + d[4] + '</span><svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + s + '"/></svg></button>';
+    }).join("");
+    /* Point at a line and the number goes back to that month. */
+    [].forEach.call(w.children, function (b, i) {
+      var d = D[i], n = b.querySelector("b"), t = b.querySelector(".t"), raf = 0, at = d[1][5];
+      function to(v) { cancelAnimationFrame(raf); var a = at, t0 = 0; if (calm) { at = v; n.innerHTML = num(d, v); return; } raf = requestAnimationFrame(function go(x) { t0 = t0 || x; var k = Math.min(1, (x - t0) / 420), e = 1 - Math.pow(1 - k, 4); at = a + (v - a) * e; n.innerHTML = num(d, at); if (k < 1) raf = requestAnimationFrame(go); }); }
+      b.addEventListener("pointermove", function (e) { var r = b.querySelector("svg").getBoundingClientRect(), k = Math.max(0, Math.min(5, Math.round(((e.clientX - r.left) / r.width) * 5))); if (e.clientY < r.top - 12) k = 5; if (b.k === k) return; b.k = k; to(d[1][k]); t.innerHTML = k === 5 ? d[4] : "In <em>" + M[k] + "</em>"; });
+      b.addEventListener("pointerleave", function () { b.k = 5; to(d[1][5]); t.textContent = d[4]; });
+      if (!calm) { at = 0; setTimeout(function () { to(d[1][5]); }, 120 + i * 110); }
+    });
+  }), []);
   return (
-    <div className="okk">
-      <div
-        style={{ padding: "28px 24px", width: "100%", maxWidth: "786px", margin: "0 auto", boxSizing: "border-box" }}
-        className="cf-stats cf-stagger"
-      >
-        <div className="cf-stat">
-          <span className="cf-meta">Users</span>
-          <span className="cf-stat__value">1,764</span>
-          <span className="cf-stat__delta">+12% this month</span>
-        </div>
-        <div className="cf-stat">
-          <span className="cf-meta">Paying</span>
-          <span className="cf-stat__value">57<small>%</small></span>
-          <span className="cf-stat__delta">+3%</span>
-        </div>
-        <div className="cf-stat">
-          <span className="cf-meta">Revenue</span>
-          <span className="cf-stat__value">$6,856</span>
-          <div className="cf-spark">
-            <i className="" style={{ height: "30%" }} />
-            <i className="" style={{ height: "42%" }} />
-            <i className="" style={{ height: "38%" }} />
-            <i className="" style={{ height: "50%" }} />
-            <i className="" style={{ height: "46%" }} />
-            <i className="" style={{ height: "58%" }} />
-            <i className="" style={{ height: "40%" }} />
-            <i className="" style={{ height: "52%" }} />
-            <i className="" style={{ height: "61%" }} />
-            <i className="" style={{ height: "48%" }} />
-            <i className="" style={{ height: "55%" }} />
-            <i className="on" style={{ height: "70%" }} />
-            <i className="on" style={{ height: "64%" }} />
-            <i className="on" style={{ height: "80%" }} />
-            <i className="on" style={{ height: "72%" }} />
-            <i className="on" style={{ height: "95%" }} />
-          </div>
-        </div>
-        <div className="cf-stat">
-          <span className="cf-meta">Churn</span>
-          <span className="cf-stat__value">2.1<small>%</small></span>
-          <span className="cf-stat__delta is-down">+0.4%</span>
-        </div>
-      </div>
+    <div className="okk" ref={root}>
+      <div className="x-sn" id="x-sn" />
     </div>
   );
 }

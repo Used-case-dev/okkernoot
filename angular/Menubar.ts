@@ -21,7 +21,7 @@ import { mount } from "./okkernoot.js";
         <div class="relative">
           <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">File</button>
           <div
-            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
+            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
             hidden
           >
             <div
@@ -51,7 +51,7 @@ import { mount } from "./okkernoot.js";
         <div class="relative">
           <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="true">Edit</button>
           <div
-            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
+            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
           >
             <div
               class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
@@ -91,7 +91,7 @@ import { mount } from "./okkernoot.js";
         <div class="relative">
           <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">View</button>
           <div
-            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
+            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
             hidden
           >
             <div
@@ -124,7 +124,7 @@ import { mount } from "./okkernoot.js";
         <div class="relative">
           <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Insert</button>
           <div
-            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
+            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
             hidden
           >
             <div
@@ -144,7 +144,7 @@ import { mount } from "./okkernoot.js";
         <div class="relative">
           <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Help</button>
           <div
-            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
+            class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23"
             hidden
           >
             <div

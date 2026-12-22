@@ -5,25 +5,10 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "RadarChart.css");
 
 const HTML = `
-  <div style="padding: 22px 28px">
-    <div class="cf-chart-head">
-      <div class="cf-meta">Rated by members, scale 1 to 5</div>
-      <div class="cf-chart-legend">
-        <span style="--c: var(--ink-strong)">Light Room</span>
-        <span style="--c: var(--ink-faint)">Average studio</span>
-      </div>
-    </div>
-    <div class="cf-chart" style="display: flex; justify-content: center">
-      <svg
-        id="rd"
-        viewBox="-170 -140 340 280"
-        width="420"
-        height="320"
-        style="max-width: 100%; height: auto"
-        role="img"
-        aria-label="Rating on six points"
-      ></svg>
-    </div>
+  <div class="x-rc" id="x-rc">
+    <div class="x-rc__w" role="group" aria-label="Pick a person"></div>
+    <h3 aria-live="polite"></h3>
+    <svg viewBox="0 0 430 330" role="img"></svg>
   </div>
 `;
 
@@ -35,79 +20,15 @@ customElements.define("okk-radar-chart", class extends HTMLElement {
     await ready;
     this.style.visibility = "";
     if (this.isConnected) this.stop = mount(this, ({ query }) => {
-      var A = ["Teachers", "Schedule", "Price", "Room", "Booking", "Mood"],
-        S = [
-          [4.8, 4.1, 3.6, 4.5, 4.7, 4.9],
-          [4.2, 3.6, 3.9, 3.8, 3.4, 4.1],
-        ],
-        R = 110,
-        s = query("#rd"),
-        h = "";
-      function pt(i, v) {
-        var a = -Math.PI / 2 + (i / A.length) * Math.PI * 2;
-        return [(Math.cos(a) * R * v) / 5, (Math.sin(a) * R * v) / 5];
-      }
-      for (var r = 1; r <= 5; r++)
-        h +=
-          '<polygon points="' +
-          A.map(function (_, i) {
-            return pt(i, r).join(",");
-          }).join(" ") +
-          '" fill="none" stroke="var(--line)"/>';
-      A.forEach(function (a, i) {
-        var p = pt(i, 5),
-          q = pt(i, 5.75);
-        h +=
-          '<line x1="0" y1="0" x2="' +
-          p[0] +
-          '" y2="' +
-          p[1] +
-          '" stroke="var(--line)"/><text x="' +
-          q[0] +
-          '" y="' +
-          (q[1] + 4) +
-          '" text-anchor="' +
-          (Math.abs(q[0]) < 5 ? "middle" : q[0] > 0 ? "start" : "end") +
-          '" style="fill:var(--ink-muted);font-size:12px">' +
-          a +
-          "</text>";
-      });
-      S.slice()
-        .reverse()
-        .forEach(function (v, k) {
-          var me = k === 1;
-          h +=
-            '<polygon points="' +
-            v
-              .map(function (x, i) {
-                return pt(i, x).join(",");
-              })
-              .join(" ") +
-            '" fill="' +
-            (me ? "color-mix(in srgb, var(--ink-strong) 8%, transparent)" : "none") +
-            '" stroke="' +
-            (me ? "var(--ink-strong)" : "var(--ink-faint)") +
-            '" stroke-width="' +
-            (me ? 1.6 : 1.2) +
-            '"' +
-            (me ? "" : ' stroke-dasharray="4 4"') +
-            ' stroke-linejoin="round" style="transform-origin:0 0;animation:cf-radar 700ms var(--ease-out) backwards"/>';
-          if (me)
-            v.forEach(function (x, i) {
-              var p = pt(i, x);
-              h +=
-                '<circle cx="' +
-                p[0] +
-                '" cy="' +
-                p[1] +
-                '" r="3" fill="var(--ink-strong)"><title>' +
-                A[i] +
-                ": " +
-                String(x).replace(".", ",") +
-                "</title></circle>";
-            });
-        });
-      s.innerHTML = "" + h;
+      var w = query("#x-rc"), s = w.querySelector("svg"), h = w.querySelector("h3"), g = w.querySelector(".x-rc__w"), K = ["Baking", "Counter", "Planning", "Buying", "Cleaning", "Teaching"], P = [["emma", "Emma bakes and explains it well", [96, 62, 58, 70, 74, 91]], ["arjun", "Arjun is made for the counter", [38, 97, 66, 52, 80, 71]], ["noa", "Noa keeps the week together", [44, 72, 95, 88, 55, 60]], ["willem", "Willem can do a bit of everything", [71, 74, 68, 77, 72, 79]]], C = [215, 166], R = 122, now = [0, 0, 0, 0, 0, 0], v = [0, 0, 0, 0, 0, 0], to = now, raf, last;
+      function pt(i, r) { var a = -Math.PI / 2 + i * Math.PI / 3; return [C[0] + Math.cos(a) * r, C[1] + Math.sin(a) * r]; } function hex(r) { return K.map(function (_, i) { return pt(i, R * r).join(","); }).join(" "); }
+      s.innerHTML = '<polygon class="g" points="' + hex(1) + '"/><polygon class="g2" points="' + hex(.75) + '"/><polygon class="g" points="' + hex(.5) + '"/><polygon class="g2" points="' + hex(.25) + '"/><polygon class="s"/>' + K.map(function () { return '<circle r="5.500"/>'; }).join("") + K.map(function (k, i) { var q = pt(i, R + 20), a = i === 0 || i === 3 ? "middle" : i < 3 ? "start" : "end"; return '<text x="' + q[0] + '" y="' + (q[1] + (i === 0 ? -2 : i === 3 ? 12 : 5)) + '" text-anchor="' + a + '">' + k + " <tspan></tspan></text>"; }).join("");
+      var poly = s.querySelector(".s"), D = s.querySelectorAll("circle"), T = s.querySelectorAll("tspan");
+      function put() { var q = now.map(function (x, i) { return pt(i, R * Math.max(0, x) / 100); }); poly.setAttribute("points", q.map(function (x) { return x.join(","); }).join(" ")); q.forEach(function (x, i) { D[i].setAttribute("cx", x[0]); D[i].setAttribute("cy", x[1]); T[i].textContent = Math.round(now[i]); }); }
+      /* Six springs, one per corner, each a little later than the one before. */
+      function go(t) { var d = Math.min(32, t - last) / 1000, busy = false; last = t; now.forEach(function (x, i) { v[i] += ((to[i] - x) * (150 - i * 9) - v[i] * 15) * d; now[i] = x + v[i] * d; if (Math.abs(to[i] - now[i]) > .1 || Math.abs(v[i]) > .5) busy = true; }); if (!busy) now = to.slice(); put(); if (busy) raf = requestAnimationFrame(go); }
+      function pick(i) { to = P[i][2]; h.textContent = P[i][1]; s.setAttribute("aria-label", K.map(function (k, n) { return k + " " + to[n]; }).join(", ")); [].forEach.call(g.children, function (b, k) { b.setAttribute("aria-pressed", k === i); }); cancelAnimationFrame(raf); if (matchMedia("(prefers-reduced-motion: reduce)").matches) { now = to.slice(); put(); return; } last = performance.now(); raf = requestAnimationFrame(go); }
+      P.forEach(function (p, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", p[1]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt="">'; b.onclick = function () { pick(i); }; g.append(b); }); pick(0);
     });
   }
 

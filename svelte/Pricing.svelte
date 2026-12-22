@@ -5,280 +5,49 @@
 
   /* Runs when the element is on the page, and stops when it is gone. */
   function start(root) {
-    return { destroy: mount(root, ({ queryAll }) => {
-      var b = queryAll("#pb button"),
-        c = queryAll("#pp strong");
-      function go(y) {
-        b.forEach(function (x, i) {
-          x.setAttribute("aria-checked", i === (y ? 1 : 0));
-        });
-        c.forEach(function (s) {
-          var v = "$" + s.dataset[y ? "y" : "m"],
-            m = +s.dataset.m,
-            n = s.nextElementSibling;
-          s.innerHTML =
-            '<span class="cf-roll inline-flex overflow-hidden [&_span]:inline-block [&_span]:animate-[cfRoll_.6s_var(--spring)_backwards] [&_span]:[animation-delay:calc(var(--i)_*_40ms)]" aria-hidden="true">' +
-            v
-              .split("")
-              .map(function (k, i) {
-                return '<span style="--i:' + i + '">' + k + "</span>";
-              })
-              .join("") +
-            '</span><span style="position:absolute;clip-path:inset(50%)">' +
-            v +
-            "</span>";
-          if (m) n.textContent = y ? "per month, you save $" + (m - s.dataset.y) * 12 + " a year" : "per month";
-        });
+    return { destroy: mount(root, ({ query, onPage }) => {
+      var w = query("#x-pr"), g = w.querySelector(".x-pr-g"), s = w.querySelector(".x-pr-s"), year = true, at = 1,
+        P = [["bicycle", "On your own", "For your first customers", 9, 7, ["20 orders a week", "One address to send from", "Help by mail"], "Start on your own"], ["cargo-bike", "With a few", "When you no longer do it alone", 29, 24, ["400 orders a week", "Three addresses", "Everyone sees the same list", "Help within a day"], "Start with a few"], ["delivery-van", "The whole shop", "For shops with their own stock", 79, 66, ["As many orders as you like", "All your addresses", "Your own labels", "Someone you can call"], "Start with the shop"]];
+      var roll = "<i>" + [0,1,2,3,4,5,6,7,8,9].map(function (n) { return "<u>" + n + "</u>"; }).join("") + "</i>";
+      P.forEach(function (p, i) {
+        var a = document.createElement("article"); a.className = "x-pr-p relative flex flex-col items-start min-w-0 px-7 pt-6.5 pb-7 cursor-pointer max-[800px]:py-5.5 max-[800px]:px-5 max-[800px]:grid max-[800px]:grid-cols-[68px_minmax(0,1fr)] max-[800px]:gap-x-4 [&_img]:size-23 [&_img]:mt-0 [&_img]:mr-0 [&_img]:mb-3.5 [&_img]:-ml-1.5 [&_img]:object-contain [&_img]:transition-[transform] [&_img]:duration-700 [&_img]:ease-(--spring) [&_h3]:m-0 [&_h3]:text-[19px]/[26px] [&_h3]:font-medium [&_h3]:tracking-[-.026em] [&_h3]:text-(--ink-strong) [&_p]:mx-0 [&_p]:mt-[3px] [&_p]:mb-5 [&_p]:min-h-11 [&_small]:mx-0 [&_small]:text-[13.5px]/[20px] [&_small]:block [&_small]:h-5 [&_small]:mt-1 [&_small]:mb-5.5 [&_ul]:p-0 [&_ul]:mx-0 [&_ul]:gap-[9px] [&_ul]:grid [&_ul]:mt-0 [&_ul]:mb-7 [&_ul]:list-none [&_ul]:text-(--ink) max-[800px]:[&&_img]:m-0 max-[800px]:[&&_img]:size-17 max-[800px]:[&_img]:row-[1_/_3] max-[800px]:[&_p]:mx-0 max-[800px]:[&&_p]:min-h-0 max-[800px]:[&&_p]:mt-0.5 max-[800px]:[&&_p]:mb-3 max-[800px]:[&>:not(img,h3,p)]:col-span-full max-[800px]:[&&_small]:mb-0 max-[800px]:[&&_ul]:hidden [&.is-on_img]:transform-[translateY(-4px)_scale(1.1)] max-[800px]:[&.is-on_ul]:mx-0 max-[800px]:[&.is-on_ul]:grid max-[800px]:[&.is-on_ul]:mt-4 max-[800px]:[&.is-on_ul]:mb-5.5"; a.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/realistic/' + p[0] + '.webp" alt=""><h3>' + p[1] + "</h3><p>" + p[2] + '</p><div class="x-pr-m flex items-baseline gap-[7px] h-12.5 [&_b]:text-[46px]/[50px] [&_b]:flex [&_b]:font-normal [&_b]:tracking-[-.05em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b_span]:overflow-hidden [&_b_span]:block [&_b_span]:h-12.5 [&_b_span_i]:block [&_b_span_i]:not-italic [&&_b_span_i]:transition-[transform] [&&_b_span_i]:duration-700 [&&_b_span_i]:ease-(--spring) [&_b_span_i_u]:block [&_b_span_i_u]:h-12.5 [&_b_span_i_u]:no-underline"><b aria-hidden="true">$' + (p[3] > 9 ? "<span>" + roll + "</span>" : "") + "<span>" + roll + "</span></b>a month</div><small></small><ul>" + p[5].map(function (x) { return "<li>" + x + "</li>"; }).join("") + '</ul><button class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [.x-pr-p_&]:py-0 [.x-pr-p_&]:px-[19px] [.x-pr-p_&]:rounded-[14px] [.x-pr-p_&]:h-10.5 [.x-pr-p_&]:text-[14.5px] [.x-pr-p_&]:mt-auto [.x-pr-p_&]:bg-(--surface-chip) [.x-pr-p_&]:[transition:background-color_.35s,color_.35s,scale_.35s_var(--spring)] max-[800px]:[.x-pr-p_&]:hidden [.x-pr-p.is-on_&]:bg-(--action) [.x-pr-p.is-on_&]:text-(--on-action) max-[800px]:[.x-pr-p.is-on_&]:inline-flex max-[800px]:[.x-pr-p.is-on_&]:justify-self-start [&.is-busy]:text-transparent!" type="button">' + p[6] + "</button>";
+        a.onclick = function () { pick(i); }; a.querySelector("button").onfocus = function () { pick(i); }; g.append(a); p.el = a;
+      });
+      function pick(i) { at = i; P.forEach(function (p, k) { p.el.classList.toggle("is-on", k === i); }); g.style.setProperty("--at", i); g.style.setProperty("--y", P[i].el.offsetTop + "px"); g.style.setProperty("--h", P[i].el.offsetHeight + "px"); }
+      function price() {
+        [].forEach.call(s.querySelectorAll("button"), function (b, k) { var on = (k === 1) === year; b.setAttribute("aria-pressed", on); if (on) { s.firstElementChild.style.width = b.offsetWidth + "px"; s.firstElementChild.style.transform = "translateX(" + b.offsetLeft + "px)"; } });
+        P.forEach(function (p) { var v = String(year ? p[4] : p[3]), D = p.el.querySelectorAll("b span i"); [].forEach.call(D, function (d, k) { d.style.transform = "translateY(" + -(+v.padStart(D.length, "0")[k] * 50) + "px)"; }); p.el.querySelector(".x-pr-m").setAttribute("aria-label", "$" + v + " a month"); p.el.querySelector("small").textContent = year ? "$" + (p[3] - p[4]) * 12 + " less over a year" : ""; });
       }
-      b[0].onclick = function () {
-        go(false);
-      };
-      b[1].onclick = function () {
-        go(true);
-      };
-      go(false);
+      s.onclick = function (e) { var b = e.target.closest("button"); if (b) { year = b === s.lastElementChild; price(); } };
+      pick(1); price(); onPage(window, "resize", function () { pick(at); price(); }); if (document.fonts) document.fonts.ready.then(function () { pick(at); price(); });
     }) };
   }
 </script>
 
 <div class="okk" use:start>
   <section
-    class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-    style="padding-top: 48px"
+    class="x-pr w-full max-w-260 my-0 mx-auto py-14 px-6 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-9 max-[800px]:px-4 motion-reduce:[&_*]:transition-none!"
+    id="x-pr"
   >
-    <div style="display: grid; justify-items: center; text-align: center; gap: 22px">
+    <div
+      class="flex flex-wrap items-end justify-between gap-5.5 mx-6.5 mt-0 mb-6.5 max-[800px]:mx-2 max-[800px]:mt-0 max-[800px]:mb-5"
+    >
       <h2
-        class="m-0 text-(--ink-strong) font-normal text-balance tracking-[-.042em] text-[length:clamp(28px,3.8vw,42px)]/[1.08]"
-      >One price for the whole studio</h2>
+        class="m-0 font-normal tracking-[-.045em] text-(--ink-strong) text-[length:clamp(30px,3.8vw,42px)]/[1.12]"
+      >Pay for what you carry</h2>
       <div
-        class="flex gap-0.5 max-w-full p-1 overflow-x-auto rounded-full bg-(--surface-chip) [scrollbar-width:none]"
-        id="pb"
-        role="radiogroup"
-        aria-label="Pay per"
+        class="x-pr-s relative flex [&_button]:py-0 [&_button]:px-4 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:h-9.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:transition-[color] [&_button]:duration-250 [&_button]:ease-[ease] [&_i]:rounded-[19px] [&_i]:absolute [&_i]:left-0 [&_i]:top-0 [&_i]:h-9.5 [&_i]:bg-(--surface-chip) [&_i]:transition-[transform,width] [&_i]:duration-500 [&_i]:ease-(--spring) [&_button[aria-pressed=true]]:text-(--ink-strong)"
       >
-        <button
-          class="flex-none h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none text-[13.5px]/[18px] font-medium text-(--ink-muted) cursor-pointer [transition:color_.2s,background-color_.25s,box-shadow_.25s] hover:text-(--ink-strong) aria-checked:bg-(--surface-raised) aria-checked:text-(--ink-strong) aria-checked:shadow-[0_1px_3px_rgba(10,10,11,.1)] aria-selected:bg-(--surface-raised) aria-selected:text-(--ink-strong) aria-selected:shadow-[0_1px_3px_rgba(10,10,11,.1)]"
-          type="button"
-          role="radio"
-          aria-checked="true"
-        >Monthly</button>
-        <button
-          class="flex-none h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none text-[13.5px]/[18px] font-medium text-(--ink-muted) cursor-pointer [transition:color_.2s,background-color_.25s,box-shadow_.25s] hover:text-(--ink-strong) aria-checked:bg-(--surface-raised) aria-checked:text-(--ink-strong) aria-checked:shadow-[0_1px_3px_rgba(10,10,11,.1)] aria-selected:bg-(--surface-raised) aria-selected:text-(--ink-strong) aria-selected:shadow-[0_1px_3px_rgba(10,10,11,.1)]"
-          type="button"
-          role="radio"
-          aria-checked="false"
-        >Yearly</button>
+        <i></i>
+        <button type="button" aria-pressed="false">Per month</button>
+        <button type="button" aria-pressed="true">Per year</button>
       </div>
     </div>
-    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,260px),1fr))] gap-3 mt-8.5" id="pp">
-      <div class="flex flex-col p-6.5 rounded-[30px] bg-(--surface-sunk)">
-        <h3
-          class="m-0 text-(--ink-strong) text-balance leading-[25px] font-medium tracking-[-.02em] text-[17px]!"
-        >Start</h3>
-        <strong
-          class="block mx-0 mt-5 mb-0.5 text-[52px]/[56px] font-normal tracking-[-.042em] text-(--ink-strong) tabular-nums"
-          data-m="0"
-          data-y="0"
-        ></strong>
-        <span data-s>For as long as you want</span>
-        <ul class="grid flex-1 gap-[11px] mx-0 mt-6 mb-7.5 p-0 list-none [align-content:start]">
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>10 bookings a month</li>
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>One calendar</li>
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Your own page</li>
-        </ul>
-        <button
-          class="inline-flex items-center justify-center justify-self-start self-start gap-2 h-11.5 w-auto py-0 px-6 rounded-full border-0 bg-(--surface-raised) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--ink-strong) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
-          type="button"
-          data-do="toast:Your free studio is ready"
-        >Start for free</button>
-      </div>
-      <div class="flex flex-col p-6.5 rounded-[30px] bg-(--action) text-[rgba(255,255,255,.62)]">
-        <h3
-          class="m-0 text-balance leading-[25px] font-medium tracking-[-.02em] text-(--on-action) text-[17px]!"
-        >Studio</h3>
-        <strong
-          class="block mx-0 mt-5 mb-0.5 text-[52px]/[56px] font-normal tracking-[-.042em] tabular-nums text-(--on-action)"
-          data-m="39"
-          data-y="32"
-        ></strong>
-        <span data-s>per month</span>
-        <ul class="grid flex-1 gap-[11px] mx-0 mt-6 mb-7.5 p-0 list-none [align-content:start]">
-          <li class="flex gap-2.5 text-(--on-action)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Unlimited bookings</li>
-          <li class="flex gap-2.5 text-(--on-action)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Five teachers</li>
-          <li class="flex gap-2.5 text-(--on-action)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Payments and invoices</li>
-          <li class="flex gap-2.5 text-(--on-action)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Your own domain</li>
-        </ul>
-        <button
-          class="inline-flex items-center justify-center justify-self-start self-start gap-2 h-11.5 w-auto py-0 px-6 rounded-full border-0 bg-(--on-action) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--action) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
-          type="button"
-          data-do="toast:14 days for free"
-        >Try 14 days</button>
-      </div>
-      <div class="flex flex-col p-6.5 rounded-[30px] bg-(--surface-sunk)">
-        <h3
-          class="m-0 text-(--ink-strong) text-balance leading-[25px] font-medium tracking-[-.02em] text-[17px]!"
-        >Team</h3>
-        <strong
-          class="block mx-0 mt-5 mb-0.5 text-[52px]/[56px] font-normal tracking-[-.042em] text-(--ink-strong) tabular-nums"
-          data-m="89"
-          data-y="74"
-        ></strong>
-        <span data-s>per month</span>
-        <ul class="grid flex-1 gap-[11px] mx-0 mt-6 mb-7.5 p-0 list-none [align-content:start]">
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Everything in Studio</li>
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>More than one location</li>
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>Roles and permissions</li>
-          <li class="flex gap-2.5 text-(--ink)"><svg
-              class="mt-[3px]"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12.5 4.5 4.500L19 7.5"></path>
-            </svg>We move your data</li>
-        </ul>
-        <button
-          class="inline-flex items-center justify-center justify-self-start self-start gap-2 h-11.5 w-auto py-0 px-6 rounded-full border-0 bg-(--surface-raised) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--ink-strong) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
-          type="button"
-          data-do="toast:Opens the calendar"
-        >Plan a call</button>
-      </div>
+    <div
+      class="x-pr-g relative grid grid-cols-3 max-[800px]:gap-1.5 max-[800px]:grid-cols-[minmax(0,1fr)] [&>i]:rounded-[34px] [&>i]:absolute [&>i]:left-0 [&>i]:top-0 [&>i]:w-[calc(100%_/_3)] [&>i]:h-full [&>i]:bg-(--surface-raised) [&>i]:shadow-(--shadow-pop) [&>i]:transform-[translateX(calc(var(--at)_*_100%))] [&>i]:transition-[transform] [&>i]:duration-650 [&>i]:ease-(--spring) max-[800px]:[&&>i]:w-full max-[800px]:[&&>i]:h-[var(--h,33%)] max-[800px]:[&&>i]:transform-[translateY(var(--y,0px))] max-[800px]:[&&>i]:[transition:transform_.65s_var(--spring),height_.5s_var(--spring)]"
+      style="--at:1"
+    >
+      <i></i>
     </div>
   </section>
 </div>

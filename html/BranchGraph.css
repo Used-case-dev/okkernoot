@@ -28,4 +28,5 @@
 @media (prefers-reduced-motion: reduce) {
   .cf-brg__r, .cf-trw.is-play :is(i, span), .cf-pca__r, .cf-dac s {animation: none;}
 }
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cfBrg { from { opacity: 0; transform: translateX(10px); } }

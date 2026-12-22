@@ -1,0 +1,3 @@
+/* CookieConsent from Okkernoot, https://okkernoot.dev/lib/#/c/CookieConsent. Text, data and pictures are samples: put in your own. */
+
+.okk [data-theme=glass] { --surface: rgba(255,255,255,.05); --surface-sunk: rgba(255,255,255,.1); --surface-hover: rgba(255,255,255,.2); --surface-chip: rgba(255,255,255,.17); --surface-raised: rgba(74,74,79,.78); --ink: #f4f4f5; --ink-strong: #ffffff; --ink-muted: rgba(255,255,255,.76); --ink-faint: rgba(255,255,255,.6); --line: rgba(255,255,255,.2); --control-line: rgba(255,255,255,.6); --action: #ffffff; --on-action: #111113; --accent: #ffffff; --accent-soft: rgba(255,255,255,.28); --accent-ink: #ffffff; --on-accent: #111113; --focus: rgba(255,255,255,.55); --danger: #ff8a80; --success: #7fd3a8; }

@@ -269,14 +269,14 @@ Okkernoot has 605 parts. The other 397 are Pro, one payment of €99 (€149 aft
 
 | Part | Try it | Code |
 | --- | --- | --- |
-| Gradient orbs | [Open](https://okkernoot.dev/lib/#/c/GradientOrbs) | [React](react/GradientOrbs.tsx) · [Vue](vue/GradientOrbs.vue) · [Svelte](svelte/GradientOrbs.svelte) · [Angular](angular/GradientOrbs.ts) · [Astro](astro/GradientOrbs.astro) · [HTML](html/GradientOrbs.html) |
+| Glass marbles | [Open](https://okkernoot.dev/lib/#/c/GradientOrbs) | [React](react/GradientOrbs.tsx) · [Vue](vue/GradientOrbs.vue) · [Svelte](svelte/GradientOrbs.svelte) · [Angular](angular/GradientOrbs.ts) · [Astro](astro/GradientOrbs.astro) · [HTML](html/GradientOrbs.html) |
 
 ### Effects
 
 | Part | Try it | Code |
 | --- | --- | --- |
-| Text shimmer | [Open](https://okkernoot.dev/lib/#/c/TextShimmer) | [React](react/TextShimmer.tsx) · [Vue](vue/TextShimmer.vue) · [Svelte](svelte/TextShimmer.svelte) · [Angular](angular/TextShimmer.ts) · [Astro](astro/TextShimmer.astro) · [HTML](html/TextShimmer.html) |
-| Orbit logos | [Open](https://okkernoot.dev/lib/#/c/OrbitLogos) | [React](react/OrbitLogos.tsx) · [Vue](vue/OrbitLogos.vue) · [Svelte](svelte/OrbitLogos.svelte) · [Angular](angular/OrbitLogos.ts) · [Astro](astro/OrbitLogos.astro) · [HTML](html/OrbitLogos.html) |
+| Words with a photo | [Open](https://okkernoot.dev/lib/#/c/TextShimmer) | [React](react/TextShimmer.tsx) · [Vue](vue/TextShimmer.vue) · [Svelte](svelte/TextShimmer.svelte) · [Angular](angular/TextShimmer.ts) · [Astro](astro/TextShimmer.astro) · [HTML](html/TextShimmer.html) |
+| Logo wheel | [Open](https://okkernoot.dev/lib/#/c/OrbitLogos) | [React](react/OrbitLogos.tsx) · [Vue](vue/OrbitLogos.vue) · [Svelte](svelte/OrbitLogos.svelte) · [Angular](angular/OrbitLogos.ts) · [Astro](astro/OrbitLogos.astro) · [HTML](html/OrbitLogos.html) |
 | Terminal demo | [Open](https://okkernoot.dev/lib/#/c/TerminalDemo) | [React](react/TerminalDemo.tsx) · [Vue](vue/TerminalDemo.vue) · [Svelte](svelte/TerminalDemo.svelte) · [Angular](angular/TerminalDemo.ts) · [Astro](astro/TerminalDemo.astro) · [HTML](html/TerminalDemo.html) |
 | Text effects | [Open](https://okkernoot.dev/lib/#/c/TextEffects) | [React](react/TextEffects.tsx) · [Vue](vue/TextEffects.vue) · [Svelte](svelte/TextEffects.svelte) · [Angular](angular/TextEffects.ts) · [Astro](astro/TextEffects.astro) · [HTML](html/TextEffects.html) |
 | Transitions | [Open](https://okkernoot.dev/lib/#/c/Transitions) | [React](react/Transitions.tsx) · [Vue](vue/Transitions.vue) · [Svelte](svelte/Transitions.svelte) · [Angular](angular/Transitions.ts) · [Astro](astro/Transitions.astro) · [HTML](html/Transitions.html) |
@@ -326,7 +326,7 @@ Okkernoot has 605 parts. The other 397 are Pro, one payment of €99 (€149 aft
 | Part | Try it | Code |
 | --- | --- | --- |
 | Testimonials | [Open](https://okkernoot.dev/lib/#/c/Testimonials) | [React](react/Testimonials.tsx) · [Vue](vue/Testimonials.vue) · [Svelte](svelte/Testimonials.svelte) · [Angular](angular/Testimonials.ts) · [Astro](astro/Testimonials.astro) · [HTML](html/Testimonials.html) |
-| Logo marquee | [Open](https://okkernoot.dev/lib/#/c/LogoMarquee) | [React](react/LogoMarquee.tsx) · [Vue](vue/LogoMarquee.vue) · [Svelte](svelte/LogoMarquee.svelte) · [Angular](angular/LogoMarquee.ts) · [Astro](astro/LogoMarquee.astro) · [HTML](html/LogoMarquee.html) |
+| Logo wall | [Open](https://okkernoot.dev/lib/#/c/LogoMarquee) | [React](react/LogoMarquee.tsx) · [Vue](vue/LogoMarquee.vue) · [Svelte](svelte/LogoMarquee.svelte) · [Angular](angular/LogoMarquee.ts) · [Astro](astro/LogoMarquee.astro) · [HTML](html/LogoMarquee.html) |
 | Stat trio | [Open](https://okkernoot.dev/lib/#/c/StatTrio) | [React](react/StatTrio.tsx) · [Vue](vue/StatTrio.vue) · [Svelte](svelte/StatTrio.svelte) · [Angular](angular/StatTrio.ts) · [Astro](astro/StatTrio.astro) · [HTML](html/StatTrio.html) |
 | Quote cards | [Open](https://okkernoot.dev/lib/#/c/QuoteCards) | [React](react/QuoteCards.tsx) · [Vue](vue/QuoteCards.vue) · [Svelte](svelte/QuoteCards.svelte) · [Angular](angular/QuoteCards.ts) · [Astro](astro/QuoteCards.astro) · [HTML](html/QuoteCards.html) |
 | X post | [Open](https://okkernoot.dev/lib/#/c/XPost) | [React](react/XPost.tsx) · [Vue](vue/XPost.vue) · [Svelte](svelte/XPost.svelte) · [Angular](angular/XPost.ts) · [Astro](astro/XPost.astro) · [HTML](html/XPost.html) |

@@ -1,10 +1,9 @@
 /* Tag from Okkernoot, https://okkernoot.dev/lib/#/c/Tag. Text, data and pictures are samples: put in your own. */
 
-.cf-row {display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-6);}
-.cf-tag {display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 8px; border-radius: var(--radius-sm); font: 500 12.5px/20px var(--font-sans); background: var(--tag-gray-bg); color: var(--tag-gray-ink); white-space: nowrap;}
-.cf-tag--dot {padding: 0 8px;}
-.cf-tag--dot::before {content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--dot, var(--ink-faint));}
-.cf-tag--blue {background: var(--tag-blue-bg); color: var(--tag-gray-ink); --dot: var(--tag-blue-ink);}
-.cf-tag--green {background: var(--tag-green-bg); color: var(--tag-gray-ink); --dot: var(--tag-green-ink);}
-.cf-tag--orange {background: var(--tag-orange-bg); color: var(--tag-gray-ink); --dot: var(--tag-orange-ink);}
-.cf-tag--red {background: var(--tag-red-bg); color: var(--tag-gray-ink); --dot: var(--tag-red-ink);}
+.x-tg { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 26px 24px; align-items: center; width: 100%; max-width: 660px; margin: 0 auto; padding: 40px 28px; box-sizing: border-box; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); } .x-tg > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 34px; }
+.x-tg__t { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 11px; border: 0; border-radius: 9px; background: var(--surface-chip); font: 500 14px/20px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); white-space: nowrap; }
+button.x-tg__t { cursor: pointer; transition: background-color .2s, scale .35s var(--spring); } button.x-tg__t:hover { background: var(--surface-hover); } button.x-tg__t:active { scale: .94; } button.x-tg__t[aria-pressed="true"] { background: var(--action); color: var(--on-action); }
+.x-tg i { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--ink-faint)); transition: background-color .3s; } .x-tg__w { display: grid; overflow: hidden; transition: width .5s var(--spring); } .x-tg__w span { grid-area: 1 / 1; width: max-content; } .x-tg__w .in { animation: x-tg-in .4s var(--ease-out); } @keyframes x-tg-in { from { opacity: 0; transform: translateY(12px); filter: blur(4px); } }
+.x-tg img { width: 20px; height: 20px; margin-left: -4px; border-radius: 6px; object-fit: cover; } .x-tg .x { display: grid; place-items: center; width: 18px; height: 18px; margin-right: -5px; padding: 0; border: 0; border-radius: 5px; background: none; color: var(--ink-faint); cursor: pointer; } .x-tg .x:hover { background: var(--surface-hover); color: var(--ink-strong); }
+.x-tg em { font: 400 13px/18px var(--font-mono); font-style: normal; opacity: .62; } .x-tg .off { animation: x-tg-off .28s var(--ease-in-out) forwards; } @keyframes x-tg-off { to { opacity: 0; transform: scale(.7); margin-right: -40px; } }
+@media (max-width: 520px) { .x-tg { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 28px 20px; } .x-tg > div { margin-bottom: 16px; } }

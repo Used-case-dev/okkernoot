@@ -5,106 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "StatusTiles.css");
 
 const HTML = `
-  <div class="cf-mid" style="min-height: 320px">
-    <div class="cf-gtiles">
-      <button class="cf-gbtn cf-gtile" type="button" data-do="toast:Opens 12 active agents">
-        <span class="cf-gtile__h"><i>
-            <svg
-              viewBox="0 0 24 24"
-              width="22"
-              height="22"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M4 12h3.5l2.500-6.500 4 13 2.500-6.500H20"></path>
-            </svg>
-          </i>Active<br>agents</span>
-        <span class="cf-gtile__f"><b>12</b><span>
-            <svg
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M7 17 17 7M9 7h8v8"></path>
-            </svg>
-          </span></span>
-      </button>
-      <button class="cf-gbtn cf-gtile" type="button" data-do="toast:Opens 3 approvals">
-        <span class="cf-gtile__h"><i>
-            <svg
-              viewBox="0 0 24 24"
-              width="22"
-              height="22"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 3.5 5 6v6c0 4.5 3 7.3 7 8.5 4-1.2 7-4 7-8.500V6z"></path>
-            </svg>
-          </i>Waiting for<br>approval</span>
-        <span class="cf-gtile__f"><b>03</b><span>
-            <svg
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M7 17 17 7M9 7h8v8"></path>
-            </svg>
-          </span></span>
-      </button>
-      <button class="cf-gbtn cf-gtile" type="button" data-do="toast:Opens 1 failed run">
-        <span class="cf-gtile__h"><i>
-            <svg
-              viewBox="0 0 24 24"
-              width="22"
-              height="22"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M6 21V4M6 5h11l-2 3.5 2 3.500H6"></path>
-            </svg>
-          </i>Failed<br>today</span>
-        <span class="cf-gtile__f"><b>01</b><span>
-            <svg
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M7 17 17 7M9 7h8v8"></path>
-            </svg>
-          </span></span>
-      </button>
-    </div>
-  </div>
+  <div class="x-st" id="x-st"></div>
 `;
 
 customElements.define("okk-status-tiles", class extends HTMLElement {
@@ -114,19 +15,29 @@ customElements.define("okk-status-tiles", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
-    if (this.isConnected) this.stop = mount(this, ({ queryAll }) => {
-      queryAll(".cf-gtile").forEach(function (t) {
-        t.addEventListener("pointermove", function (e) {
-          if (e.pointerType !== "mouse") return;
-          var r = t.getBoundingClientRect();
-          t.style.setProperty("--mx", e.clientX - r.left + "px");
-          t.style.setProperty("--my", e.clientY - r.top + "px");
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      var w = query("#x-st"), N = ["Busy right now", "Waiting for your yes", "Stopped today"],
+        A = [["rocket", 0], ["envelope", 0], ["calculator", 0], ["newspaper", 0], ["shopping-cart", 0], ["camera", 0], ["globe", 0], ["pencil", 0], ["receipt", 1, "Pay Bakery Smith $347"], ["megaphone", 1, "Send the mail to 34 people"], ["contract", 1, "Sign the lease for March"], ["database", 2, "The address of the shop was wrong"]],
+        say = ["", "", ""], last = [];
+      w.innerHTML = N.map(function (n) { return '<section class="x-st__c"><span>' + n + '</span><b aria-live="polite"><span></span></b><div class="x-st__d"></div><p></p></section>'; }).join("");
+      function draw() {
+        [0, 1, 2].forEach(function (s) {
+          var c = w.children[s], b = c.querySelector("b"), L = A.filter(function (a) { return a[1] === s; }), n = L.length, first = L.find(function (a) { return a[2]; });
+          if (last[s] !== undefined && last[s] !== n) { b.className = ""; void b.offsetWidth; b.className = n > last[s] ? "up" : "dn"; } last[s] = n; b.firstElementChild.textContent = n;
+          c.querySelector("p").textContent = say[s] || (s === 0 ? "Everything goes by itself" : first ? first[2] : s === 1 ? "Nothing to decide" : "Nothing went wrong");
         });
-        t.addEventListener("pointerleave", function () {
-          t.style.removeProperty("--mx");
-          t.style.removeProperty("--my");
-        });
-      });
+      }
+      A.forEach(function (a, i) { var b = document.createElement("button"); b.type = "button"; b.style.setProperty("--i", i); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/thumbs/realistic/' + a[0] + '.webp" alt="">'; a.el = b; place(a); w.children[a[1]].querySelector(".x-st__d").append(b);
+        b.onclick = function () { if (a[1] === 0) return; go(a); };
+        b.onpointerenter = b.onfocus = function () { if (a[1] && a[2]) w.children[a[1]].querySelector("p").textContent = a[2]; }; });
+      function place(a) { a.el.dataset.s = a[1]; a.el.setAttribute("aria-label", a[1] === 0 ? a[0].replace("-", " ") + ", busy" : (a[1] === 1 ? "Say yes: " : "Try again: ") + a[2]); }
+      /* A tile really moves: from where it was to its new place, on a spring. */
+      function go(a) {
+        var from = a.el.getBoundingClientRect(); a[1] = 0; place(a); w.children[0].querySelector(".x-st__d").append(a.el); draw();
+        var to = a.el.getBoundingClientRect(), calm = matchMedia("(prefers-reduced-motion: reduce)").matches; if (calm) return;
+        a.el.style.zIndex = 5; a.el.animate([{ transform: "translate(" + (from.left - to.left) + "px," + (from.top - to.top) + "px)" }, { transform: "translate(" + (from.left - to.left) * .4 + "px," + ((from.top - to.top) * .4 - 34) + "px) scale(1.25)", offset: .45 }, { transform: "none" }], { duration: 620, easing: "cubic-bezier(.3,.7,.2,1)" }).onfinish = function () { a.el.style.zIndex = ""; };
+      }
+      draw();
     });
   }
 

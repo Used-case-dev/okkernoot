@@ -3,9 +3,8 @@
 <link rel="stylesheet" href="TextShimmer.css">
 
 <div class="okk" id="okk-textshimmer">
-  <div class="cf-txs" id="tx">
-    <h2 data-t="Out of the dark">Out of the dark</h2>
-    <button type="button" data-do="busy:You are on the list"><span>Tell me when it opens</span></button>
+  <div class="x-wp" id="x-wp">
+    <p>A small <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt=""></i>house in the dunes</button> with a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt=""></i>long table</button>, <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt=""></i>bread</button> at eight and a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt=""></i>bike</button> by the door.</p>
   </div>
 </div>
 
@@ -13,36 +12,11 @@
   import { mount } from "./okkernoot.js";
 
   mount(document.getElementById("okk-textshimmer"), ({ query }) => {
-    var w = query("#tx"),
-      h = w.querySelector("h2"),
-      x = -30,
-      to = null,
-      t0 = performance.now(),
-      on = 0;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    w.addEventListener("pointermove", function (e) {
-      var r = h.getBoundingClientRect();
-      to = ((e.clientX - r.left) / r.width) * 100;
-    });
-    w.addEventListener("pointerleave", function () {
-      to = null;
-      t0 = performance.now() - ((x + 30) / 160) * 4200;
-    });
-    function go(t) {
-      if (!on) return;
-      if (to === null) {
-        var p = ((t - t0) % 5400) / 4200;
-        x = -30 + Math.min(p, 1) * 160;
-      } else x += (to - x) * 0.12;
-      w.style.setProperty("--x", x.toFixed(2) + "%");
-      requestAnimationFrame(go);
-    }
-    new IntersectionObserver(function (e) {
-      var v = e[0].isIntersecting;
-      if (v && !on) {
-        on = 1;
-        requestAnimationFrame(go);
-      } else if (!v) on = 0;
-    }).observe(w);
+    /* The photo opens between the words and the sentence makes room for it. */
+    var w = query("#x-wp"), p = w.firstElementChild, B = [].slice.call(w.querySelectorAll("button")), at = -1, t;
+    function open(i) { at = i; p.classList.toggle("is-on", i >= 0); B.forEach(function (b, k) { b.setAttribute("aria-expanded", k === i); }); }
+    function auto(ms) { clearTimeout(t); if (matchMedia("(prefers-reduced-motion: reduce)").matches) return; t = setTimeout(function () { open((at + 1) % B.length); auto(2600); }, ms); }
+    B.forEach(function (b, i) { b.onpointerenter = function (e) { if (e.pointerType === "touch") return; clearTimeout(t); open(i); }; b.onfocus = function () { if (b.matches(":focus-visible")) { clearTimeout(t); open(i); } }; b.onclick = function () { clearTimeout(t); if (matchMedia("(pointer: coarse)").matches) open(at === i ? -1 : i); auto(6000); }; });
+    p.onpointerleave = function (e) { if (e.pointerType !== "touch") auto(1800); }; auto(700);
   });
 </script>

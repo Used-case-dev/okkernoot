@@ -21,10 +21,10 @@ import { mount } from "./okkernoot.js";
   "
     >
       <div
-        class="absolute inset-0 bg-[rgba(10,10,11,.18)] backdrop-blur-[2px] animate-[cf-fade_var(--dur-base)_ease_backwards] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none"
+        class="absolute inset-0 bg-[rgba(10,10,11,.18)] backdrop-blur-[2px] animate-[cf-fade_var(--dur-base)_ease_backwards] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none"
       ></div>
       <div
-        class="cf-shortcuts relative w-[min(640px,100%)] max-h-full p-6 overflow-auto rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [transition:opacity_150ms_ease,translate_150ms_ease,display_150ms_allow-discrete] max-[480px]:w-[calc(100%_-_32px)] [&_mark]:rounded-[3px] [&_mark]:bg-(--accent-soft) [&_mark]:text-(--accent-ink) [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none"
+        class="cf-shortcuts relative w-[min(640px,100%)] max-h-full p-6 overflow-auto rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] max-[480px]:w-[calc(100%_-_32px)] [&_mark]:rounded-[3px] [&_mark]:bg-(--accent-soft) [&_mark]:text-(--accent-ink) [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none"
         role="dialog"
         aria-label="Shortcuts"
       >

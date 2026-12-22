@@ -33,7 +33,7 @@
       <div class="flex justify-between items-center mt-auto pt-6.5">
         <b class="font-light text-[30px] tracking-[-0.03em]">€39<small class="ml-[5px] text-[14px] tracking-normal font-normal opacity-60">per month</small></b>
         <a
-          class="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) transition-[opacity,transform,background-color] duration-200 ease-[ease] hover:opacity-86 active:transform-[scale(.97)]"
+          class="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
           href="#choose"
         >Choose<svg
             class="flex-none size-5 fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round] transition-[transform] duration-250 ease-[ease] [.cf-kbtn:hover_&]:transform-[translateX(3px)]"
@@ -77,7 +77,7 @@
       <div class="flex justify-between items-center mt-auto pt-6.5">
         <b class="font-light text-[30px] tracking-[-0.03em]">€59<small class="ml-[5px] text-[14px] tracking-normal font-normal opacity-60">per month</small></b>
         <a
-          class="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-white font-medium text-[14.5px] whitespace-nowrap text-[#111113] transition-[opacity,transform,background-color] duration-200 ease-[ease] hover:opacity-86 active:transform-[scale(.97)]"
+          class="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-white font-medium text-[14.5px] whitespace-nowrap text-[#111113] [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
           href="#choose"
         >Choose<svg
             class="flex-none size-5 fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round] transition-[transform] duration-250 ease-[ease] [.cf-kbtn:hover_&]:transform-[translateX(3px)]"

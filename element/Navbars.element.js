@@ -1,105 +1,72 @@
 /* Navbars from Okkernoot, https://okkernoot.dev/lib/#/c/Navbars. Text, data and pictures are samples: put in your own.
    An element of its own, for any site: WordPress, Webflow, Shopify, Laravel, Rails. Upload the files to one folder. */
-import { styles } from "./okkernoot.js";
+import { mount, styles } from "./okkernoot.js";
 
 const ready = styles(import.meta.url, "okkernoot.css", "Navbars.css");
 
 const HTML = `
-  <div class="cf-nvs">
-    <div>
-      <b>Studio North</b>
-      <a href="#" aria-current="page" data-do="toast:Work">Work</a>
-      <a href="#" data-do="toast:Prices">Prices</a>
-      <a href="#" data-do="toast:About">About</a>
-      <span class="g"></span>
-      <button class="cf-b cf-b--text" type="button" data-do="toast:Opens sign in">Sign in</button>
-      <button class="cf-b cf-b--main" type="button" data-do="toast:Your free studio is ready">Start for free</button>
-    </div>
-    <div class="mid">
-      <span><a href="#" data-do="toast:Lamps">Lamps</a><a href="#" data-do="toast:Chairs">Chairs</a><a href="#" data-do="toast:Journal">Journal</a></span>
-      <b>GLOBE</b>
-      <span>
-        <button class="cf-b cf-b--i" type="button" aria-label="Search" data-do="toast:Opens search">
-          <svg
-            viewBox="0 0 24 24"
-            width="19"
-            height="19"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="11" cy="11" r="6.5"></circle>
-            <path d="m20 20-4-4"></path>
-          </svg>
-        </button>
-        <button
-          class="cf-b cf-b--soft cf-b--i"
-          type="button"
-          aria-label="Bag"
-          data-do="toast:Your bag is empty"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="19"
-            height="19"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M6 8h12l1 12H5z"></path>
-            <path d="M9 10V7a3 3 0 0 1 6 0v3"></path>
-          </svg>
-        </button>
-      </span>
-    </div>
-    <div>
-      <b>Harbor</b>
-      <label class="srch"><svg
-          viewBox="0 0 24 24"
-          width="18"
-          height="18"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <circle cx="11" cy="11" r="6.5"></circle>
-          <path d="m20 20-4-4"></path>
-        </svg><input type="search" placeholder="Bikes, parts and repairs" aria-label="Search"></label>
-      <button class="cf-b cf-b--i" type="button" aria-label="Messages" data-do="toast:Nothing new">
-        <svg
-          viewBox="0 0 24 24"
-          width="19"
-          height="19"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"></path>
-          <path d="M10 20.500h4"></path>
-        </svg>
-      </button>
-      <span class="cf-face"><img src="https://okkernoot.dev/lib/media/photos/head-joris.jpg" alt="Joris"></span>
-    </div>
-    <div class="k">
-      <b>north</b>
-      <a href="#" data-do="toast:Trips">Trips</a>
-      <a href="#" data-do="toast:Boats">Boats</a>
-      <a href="#" data-do="toast:Stories">Stories</a>
-      <span class="g"></span>
-      <button class="cf-b cf-b--main" type="button" data-do="toast:Opens the calendar">Book</button>
-    </div>
+  <div class="x-nb" id="x-nb">
+    <header>
+      <nav>
+        <b>Studio North</b>
+        <div class="x-nb__l"><i></i><a href="#">Work</a><a href="#">Prices</a><a href="#">People</a><a href="#">Journal</a></div>
+        <div>
+          <button class="g" type="button">Plan a call</button>
+          <button class="k x-nb__m" type="button" aria-label="Menu">
+            <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <header class="photo">
+      <img src="https://okkernoot.dev/lib/media/photos/fjord.jpg" alt="">
+      <nav>
+        <div class="x-nb__l"><i></i><a href="#">Cabins</a><a href="#">Getting there</a></div>
+        <b class="mid">Norr</b>
+        <div>
+          <button class="g" type="button">See the dates</button>
+          <button class="k x-nb__m" type="button" aria-label="Menu">
+            <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <header>
+      <nav>
+        <b>Harbor</b>
+        <div class="x-nb__l"><i></i><a href="#">Bikes</a><a href="#">Parts</a><a href="#">Repairs</a></div>
+        <div>
+          <div class="x-nb__q">
+            <input aria-label="Search" placeholder="Bell, tire, light" tabindex="-1">
+            <button class="k" type="button" aria-label="Search" title="Search">
+              <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="6"></circle>
+                <path d="m16 16 4 4"></path>
+              </svg>
+            </button>
+          </div>
+          <button class="k" type="button" aria-label="Bag" title="Bag">
+            <svg viewBox="0 0 24 24">
+              <path d="M6 8.500h12l-.8 10a2 2 0 0 1-2 1.800H8.800a2 2 0 0 1-2-1.800Z"></path>
+              <path d="M9 11V7.500a3 3 0 0 1 6 0V11"></path>
+            </svg>
+          </button>
+          <img class="x-nb__f" src="https://okkernoot.dev/lib/media/photos/head-arjun.jpg" alt="Your account">
+        </div>
+      </nav>
+    </header>
+    <header class="dark">
+      <nav>
+        <b>Half Light</b>
+        <div class="x-nb__l"><i></i><a href="#">Tonight</a><a href="#">Program</a><a href="#">Bar</a></div>
+        <div>
+          <button class="g" type="button">Tickets</button>
+          <button class="k x-nb__m" type="button" aria-label="Menu">
+            <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
   </div>
 `;
 
@@ -110,5 +77,14 @@ customElements.define("okk-navbars", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
+    if (this.isConnected) this.stop = mount(this, ({ query }) => {
+      var w = query("#x-nb"); /* One mark per bar slides along under the words. */
+      [].forEach.call(w.querySelectorAll(".x-nb__l"), function (l) { var i = l.firstElementChild, first = true; [].forEach.call(l.querySelectorAll("a"), function (a) { a.onclick = function (e) { e.preventDefault(); }; a.onpointerenter = function () { if (first) { i.style.transition = "opacity .2s"; } i.style.width = a.offsetWidth + "px"; i.style.transform = "translateX(" + a.offsetLeft + "px)"; if (first) { void i.offsetWidth; i.style.transition = ""; first = false; } }; }); l.onpointerleave = function () { first = true; }; });
+      var q = w.querySelector(".x-nb__q"), n = q.querySelector("input"); q.querySelector("button").onclick = function () { var o = q.classList.toggle("on"); n.tabIndex = o ? 0 : -1; if (o) n.focus({ preventScroll: true }); }; n.onkeydown = function (e) { if (e.key === "Escape") { q.classList.remove("on"); q.querySelector("button").focus(); } }; n.onblur = function () { setTimeout(function () { if (!n.value && !q.contains(document.activeElement)) { q.classList.remove("on"); n.tabIndex = -1; } }, 120); };
+    });
+  }
+
+  disconnectedCallback() {
+    this.stop?.();
   }
 });

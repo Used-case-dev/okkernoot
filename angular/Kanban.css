@@ -1,0 +1,3 @@
+/* Kanban from Okkernoot, https://okkernoot.dev/lib/#/c/Kanban. Text, data and pictures are samples: put in your own. */
+
+.x-kb li.gap > * { visibility: hidden; }

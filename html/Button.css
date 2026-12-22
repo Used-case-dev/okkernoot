@@ -25,4 +25,5 @@
 .cf-b[disabled] {opacity: .35; cursor: not-allowed;}
 .cf-b.is-busy {color: transparent !important; pointer-events: none;}
 .cf-b.is-busy .cf-spin {position: absolute; color: var(--on-action);}
+:is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
 @keyframes cf-spin { to { transform: rotate(360deg); } }

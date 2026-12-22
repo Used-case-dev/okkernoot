@@ -9,45 +9,82 @@ import "./Newsletter.css";
 export function Newsletter() {
   const root = useRef(null);
   useEffect(() => mount(root.current, ({ query }) => {
-    var w = query("#nw");
-    w.querySelector("form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      var v = w.querySelector("input").value.trim();
-      if (!/^\S+@\S+\.\S+$/.test(v)) {
-        w.querySelector("small").textContent = "Enter a mail address, like name@example.com.";
-        return;
-      }
-      w.innerHTML =
-        '<div class="cf-h2" style="font-size:16px">Check your mail</div><small style="font-size:13.5px;line-height:20px">We sent a link to ' +
-        v.replace(/</g, "") +
-        ". Click it to confirm your sign-up.</small>";
-    });
+    var w = query("#x-nl"), f = w.querySelector("form"), b = w.querySelector(".x-nl__b"), t = w.querySelector(".t"), B = w.querySelectorAll(".x-nl__h button"), at = 0, P = [["December", "dune-house", "The black house in the dunes", "We painted it twice. The first black turned green in the salt air, so after one winter Tom stood on the ladder again. This is the tin that did work, and what a second round costs you."], ["November", "canal-house", "Glass down to the water", "Eleven meters of window sounds like a dream until the sun is low in March. The curtain cost more than the glass. Here is the drawing we should have made first."], ["October", "brick-house", "A front door from 1931", "It had seven layers of paint and a mouse. We kept the door and moved the mouse. The hinge is the part nobody makes anymore, so this is who does."]];
+    function put(d) { var p = P[at]; t.textContent = p[0]; b.innerHTML = '<div class="x-nl__c" style="--d:' + d + '"><img src="https://okkernoot.dev/lib/media/photos/' + p[1] + '.jpg" alt=""><h3>' + p[2] + "</h3><p>" + p[3] + "</p></div>"; B[0].disabled = at === P.length - 1; B[1].disabled = at === 0; }
+    B[0].onclick = function () { at++; put(-1); }; B[1].onclick = function () { at--; put(1); }; put(0);
+    f.onsubmit = function (e) { e.preventDefault(); var p = document.createElement("p"); p.className = "x-nl__y"; p.setAttribute("role", "status"); p.textContent = "The next one comes on the first of January."; f.replaceWith(p); };
   }), []);
   return (
     <div className="okk" ref={root}>
-      <div className="cf-sec" style={{ paddingTop: "32px", paddingBottom: "32px" }}>
-        <div className="cf-news">
-          <div>
-            <div className="cf-h1">One mail a month</div>
-            <p className="cf-sub" style={{ fontSize: "14.5px", marginTop: "6px" }}>
-              The new schedule, workshops and an exercise for at home.
-            </p>
-          </div>
-          <div id="nw">
-            <form>
-              <input
-                className="cf-input"
-                type="email"
-                placeholder="you@example.com"
-                aria-label="Mail address"
-                autoComplete="email"
-              />
-              <button className="cf-btn cf-btn--primary" type="submit">Sign up</button>
-            </form>
-            <small>You can sign off below every mail.</small>
-          </div>
+      <section className="x-nl" id="x-nl">
+        <div className="x-nl__l">
+          <h2>One letter a month, about one house</h2>
+          <p>What it cost, what went wrong and what we would do again.</p>
+          <form>
+            <input
+              type="email"
+              autoComplete="email"
+              placeholder="Your mail address"
+              aria-label="Your mail address"
+              required
+            />
+            <button type="submit" aria-label="Send me the letter">
+              <svg
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </form>
         </div>
-      </div>
+        <article className="x-nl__m">
+          <div className="x-nl__h">
+            <img src="https://okkernoot.dev/lib/media/photos/head-lina.jpg" alt="" />
+            <span>
+              <b>Lina de Wit</b>
+              <span className="t" />
+            </span>
+            <div>
+              <button type="button" aria-label="Older letter">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="m14.500 6-6 6 6 6" />
+                </svg>
+              </button>
+              <button type="button" aria-label="Newer letter">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="m9.500 6 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div className="x-nl__b" aria-live="polite" />
+        </article>
+      </section>
     </div>
   );
 }

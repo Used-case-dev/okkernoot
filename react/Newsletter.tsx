@@ -4,64 +4,110 @@
 import { useEffect, useRef } from "react";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
-import "./Newsletter.css";
 
 export function Newsletter() {
   const root = useRef(null);
   useEffect(() => mount(root.current, ({ query }) => {
-    var w = query("#nw");
-    w.querySelector("form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      var v = w.querySelector("input").value.trim();
-      if (!/^\S+@\S+\.\S+$/.test(v)) {
-        w.querySelector("small").textContent = "Enter a mail address, like name@example.com.";
-        return;
-      }
-      w.innerHTML =
-        '<div class="cf-h2 m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]" style="font-size:16px">Check your mail</div><small style="font-size:13.5px;line-height:20px">We sent a link to ' +
-        v.replace(/</g, "") +
-        ". Click it to confirm your sign-up.</small>";
-    });
+    var w = query("#x-nl"), f = w.querySelector("form"), b = w.querySelector(".x-nl-b"), t = w.querySelector(".t"), B = w.querySelectorAll(".x-nl-h button"), at = 0, P = [["December", "dune-house", "The black house in the dunes", "We painted it twice. The first black turned green in the salt air, so after one winter Tom stood on the ladder again. This is the tin that did work, and what a second round costs you."], ["November", "canal-house", "Glass down to the water", "Eleven meters of window sounds like a dream until the sun is low in March. The curtain cost more than the glass. Here is the drawing we should have made first."], ["October", "brick-house", "A front door from 1931", "It had seven layers of paint and a mouse. We kept the door and moved the mouse. The hinge is the part nobody makes anymore, so this is who does."]];
+    function put(d) { var p = P[at]; t.textContent = p[0]; b.innerHTML = '<div class="x-nl-c mt-5 animate-[x-nl-in_.55s_var(--ease-out)] [&>img]:rounded-[18px] [&>img]:block [&>img]:w-full [&>img]:h-42.5 [&>img]:object-cover [&_h3]:mx-0 [&_h3]:text-[20px]/[27px] [&_h3]:mt-4.5 [&_h3]:mb-1.5 [&_h3]:font-medium [&_h3]:tracking-[-.03em] [&_h3]:text-(--ink-strong) [&&_p]:m-0 [&_p]:text-[15px]/[24px] [&_p]:text-(--ink)" style="--d:' + d + '"><img src="https://okkernoot.dev/lib/media/photos/' + p[1] + '.jpg" alt=""><h3>' + p[2] + "</h3><p>" + p[3] + "</p></div>"; B[0].disabled = at === P.length - 1; B[1].disabled = at === 0; }
+    B[0].onclick = function () { at++; put(-1); }; B[1].onclick = function () { at--; put(1); }; put(0);
+    f.onsubmit = function (e) { e.preventDefault(); var p = document.createElement("p"); p.className = "x-nl-y flex items-center min-h-13.5 m-0 text-(--ink-strong)"; p.setAttribute("role", "status"); p.textContent = "The next one comes on the first of January."; f.replaceWith(p); };
   }), []);
   return (
     <div className="okk" ref={root}>
-      <div className="max-w-280 my-0 mx-auto py-14 px-8" style={{ paddingTop: "32px", paddingBottom: "32px" }}>
-        <div
-          className="flex flex-wrap items-center justify-between gap-7 p-8 rounded-(--radius-xl) bg-(--surface-sunk) [&_form]:gap-2 [&_form]:flex [&_form]:flex-1 [&_form]:min-w-65 [&_form]:max-w-105 [&_small]:text-[12.5px]/[16px] [&_small]:block [&_small]:mt-2 [&_small]:font-normal [&_small]:text-(--ink-muted) [&_small]:[font-feature-settings:normal] [&>div:first-child]:max-w-105"
-        >
-          <div>
-            <div
-              className="m-0 text-[28px]/[34px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+      <section
+        className="x-nl grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-center gap-16 w-full max-w-260 my-0 mx-auto py-12 px-9 text-[16px]/[26px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-9 max-[800px]:px-5 max-[800px]:gap-9 max-[800px]:grid-cols-[minmax(0,1fr)] [&_form]:relative [&_form]:max-w-95 [&_form]:h-13.5 motion-reduce:[&_*]:animate-none!"
+        id="x-nl"
+      >
+        <div className="[&>p]:mx-0 [&>p]:max-w-95 [&>p]:mt-4 [&>p]:mb-7">
+          <h2
+            className="m-0 font-normal tracking-[-.055em] text-(--ink-strong) text-balance text-[length:clamp(32px,4.6vw,50px)]/[1.08]"
+          >
+            One letter a month, about one house
+          </h2>
+          <p>What it cost, what went wrong and what we would do again.</p>
+          <form>
+            <input
+              className="size-full py-0 pr-15.5 pl-5 rounded-[18px] border-0 bg-(--surface-chip) text-[16px]/[24px] font-normal tracking-[-.01em] text-(--ink-strong) outline-none placeholder:text-(--ink-muted)"
+              type="email"
+              autoComplete="email"
+              placeholder="Your mail address"
+              aria-label="Your mail address"
+              required
+            />
+            <button
+              className="absolute right-[7px] top-[7px] grid items-center justify-items-center size-10 p-0 rounded-[13px] border-0 bg-(--action) text-(--on-action) cursor-pointer opacity-28 [transition:opacity_.3s,scale_.4s_var(--spring)] [form:has(input:valid)_&]:opacity-100"
+              type="submit"
+              aria-label="Send me the letter"
             >
-              One mail a month
-            </div>
-            <p
-              className="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-              style={{ fontSize: "14.5px", marginTop: "6px" }}
-            >
-              The new schedule, workshops and an exercise for at home.
-            </p>
-          </div>
-          <div id="nw">
-            <form>
-              <input
-                className="cf-input w-full h-(--control-height) py-0 px-(--space-3) rounded-(--radius-md) border-0 bg-(--surface-raised) text-[14px]/[20px] font-normal text-(--ink) outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
-                type="email"
-                placeholder="you@example.com"
-                aria-label="Mail address"
-                autoComplete="email"
-              />
-              <button
-                className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
-                type="submit"
+              <svg
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               >
-                Sign up
-              </button>
-            </form>
-            <small>You can sign off below every mail.</small>
-          </div>
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </form>
         </div>
-      </div>
+        <article
+          className="relative h-108 px-6.5 pt-6 pb-0 overflow-hidden rounded-[32px] bg-(--surface-raised) shadow-(--shadow-pop) max-[800px]:h-102.5 after:inset-x-0 after:absolute after:bottom-0 after:h-22.5 after:bg-[linear-gradient(transparent,var(--surface-raised)_86%)]"
+        >
+          <div
+            className="x-nl-h flex items-center gap-3 text-[14px]/[20px] [&_img]:size-10 [&_img]:rounded-full [&_img]:object-cover [&_div]:gap-0.5 [&_div]:ml-auto [&_div]:flex [&_div]:-mr-2"
+          >
+            <img src="https://okkernoot.dev/lib/media/photos/head-lina.jpg" alt="" />
+            <span>
+              <b className="block text-[15px]/[21px] font-medium tracking-[-.012em] text-(--ink-strong)">Lina de Wit</b>
+              <span className="t" />
+            </span>
+            <div>
+              <button
+                className="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+                type="button"
+                aria-label="Older letter"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="m14.500 6-6 6 6 6" />
+                </svg>
+              </button>
+              <button
+                className="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+                type="button"
+                aria-label="Newer letter"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="m9.500 6 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div className="x-nl-b" aria-live="polite" />
+        </article>
+      </section>
     </div>
   );
 }
