@@ -1,3 +1,0 @@
-/* LogoMarquee from Okkernoot, https://okkernoot.dev/lib/#/c/LogoMarquee. Text, data and pictures are samples: put in your own. */
-
-@keyframes cf-marquee { to { transform: translateX(calc(-50% - 28px)); } }
