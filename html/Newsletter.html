@@ -1,0 +1,47 @@
+<!-- Newsletter from Okkernoot, https://okkernoot.dev/lib/#/c/Newsletter. Text, data and pictures are samples: put in your own. -->
+<link rel="stylesheet" href="okkernoot.css">
+<link rel="stylesheet" href="Newsletter.css">
+
+<div class="okk" id="okk-newsletter">
+  <div class="cf-sec" style="padding-top: 32px; padding-bottom: 32px">
+    <div class="cf-news">
+      <div>
+        <div class="cf-h1">One mail a month</div>
+        <p class="cf-sub" style="font-size: 14.5px; margin-top: 6px">The new schedule, workshops and an exercise for at home.</p>
+      </div>
+      <div id="nw">
+        <form>
+          <input
+            class="cf-input"
+            type="email"
+            placeholder="you@example.com"
+            aria-label="Mail address"
+            autocomplete="email"
+          >
+          <button class="cf-btn cf-btn--primary" type="submit">Sign up</button>
+        </form>
+        <small>You can sign off below every mail.</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+  import { mount } from "./okkernoot.js";
+
+  mount(document.getElementById("okk-newsletter"), ({ query }) => {
+    var w = query("#nw");
+    w.querySelector("form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var v = w.querySelector("input").value.trim();
+      if (!/^\S+@\S+\.\S+$/.test(v)) {
+        w.querySelector("small").textContent = "Enter a mail address, like name@example.com.";
+        return;
+      }
+      w.innerHTML =
+        '<div class="cf-h2" style="font-size:16px">Check your mail</div><small style="font-size:13.5px;line-height:20px">We sent a link to ' +
+        v.replace(/</g, "") +
+        ". Click it to confirm your sign-up.</small>";
+    });
+  });
+</script>

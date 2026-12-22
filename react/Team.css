@@ -1,0 +1,4 @@
+/* Team from Okkernoot, https://okkernoot.dev/lib/#/c/Team. Text, data and pictures are samples: put in your own. */
+
+.cf-item > .cf-logo { color: var(--ink-strong); }
+textarea.cf-input { height: auto; }

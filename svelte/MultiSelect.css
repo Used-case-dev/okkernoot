@@ -1,0 +1,4 @@
+/* MultiSelect from Okkernoot, https://okkernoot.dev/lib/#/c/MultiSelect. Text, data and pictures are samples: put in your own. */
+
+.cf-listbox__o .box { width: 16px; height: 16px; box-shadow: inset 0 0 0 1px var(--ink-strong); display: grid; color: var(--on-action); transition: background-color var(--dur-fast); flex: none; }
+.cf-listbox__o[aria-selected=true] .box { background: var(--action); box-shadow: inset 0 0 0 1px var(--action); }

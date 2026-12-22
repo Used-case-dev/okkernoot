@@ -1,0 +1,17 @@
+/* TerminalDemo from Okkernoot, https://okkernoot.dev/lib/#/c/TerminalDemo. Text, data and pictures are samples: put in your own. */
+
+.cf-trm {width: 100%; max-width: 660px; margin: 0 auto; padding: 0 12px; box-sizing: border-box;}
+.cf-trm > div {border-radius: 30px; background: #101012; color: #a3a3ad; overflow: hidden; box-shadow: 0 40px 70px -46px rgba(10,10,11,.7);}
+.cf-trm header {display: flex; align-items: center; gap: 2px; padding: 10px 10px 0 16px;}
+.cf-trm header button {height: 36px; padding: 0 14px; border: 0; border-radius: 18px; background: none; font: 500 14px/20px var(--font-sans); color: #8d8d97; cursor: pointer; transition: background-color .2s, color .2s;}
+.cf-trm header button[aria-selected="true"] {background: #26262b; color: #fff;}
+.cf-trm header button:last-child {margin-left: auto; width: 40px; padding: 0; display: grid; place-items: center;}
+.cf-trm pre {margin: 0; padding: 18px 26px 26px; height: 226px; box-sizing: border-box; font: 400 14.500px/25px var(--font-mono); white-space: pre-wrap;}
+.cf-trm pre b {font-weight: 400; color: #fff;}
+.cf-trm pre i {display: inline-block; width: 9px; height: 19px; vertical-align: -4px; background: #fff; animation: cfCur 1s steps(2) infinite;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-crt__c.bump, .cf-trm pre i, .cf-fbm form, .cf-fbm section {animation: none;}
+}
+[data-theme="dark"] :is(.cf-cmv__c, .cf-trm > div) {background: #1d1d21;}
+[data-theme="dark"] .cf-trm header button[aria-selected="true"] {background: #34343a;}
+@keyframes cfCur { 50% { opacity: 0; } }

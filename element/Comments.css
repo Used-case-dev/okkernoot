@@ -1,0 +1,15 @@
+/* Comments from Okkernoot, https://okkernoot.dev/lib/#/c/Comments. Text, data and pictures are samples: put in your own. */
+
+.cf-col {display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); max-width: 380px;}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-av--sm {width: 24px; height: 24px;}
+.cf-comment {display: flex; gap: 12px; padding: 10px 0;}
+.cf-comment > div {flex: 1; min-width: 0;}
+.cf-comment__who {font: 500 13.5px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-comment__who time {font-weight: 400; color: var(--ink-faint); margin-left: 6px; font-size: 12.5px;}
+.cf-comment p {margin: 2px 0 0; font: 400 14px/22px var(--font-sans); color: var(--ink);}
+.cf-reply {display: flex; align-items: center; gap: 12px; padding-top: 8px;}
+.cf-reply input {flex: 1; height: 36px; border: 0; outline: 0; background: none; font: 400 14px/20px var(--font-sans); color: var(--ink);}
+.cf-reply input::placeholder {color: var(--ink-faint);}
+.cf-av img {border-radius: 50%;}

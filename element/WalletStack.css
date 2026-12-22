@@ -1,0 +1,21 @@
+/* WalletStack from Okkernoot, https://okkernoot.dev/lib/#/c/WalletStack. Text, data and pictures are samples: put in your own. */
+
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-wst {width: min(360px, 100%); font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-wst__c {position: relative; height: 372px;}
+.cf-wst__c button {position: absolute; inset: 0 0 auto; height: 224px; padding: 20px 22px; border: 0; border-radius: 24px; overflow: hidden; box-sizing: border-box; color: #fff; cursor: pointer; text-align: left; display: flex; flex-direction: column; justify-content: space-between; font: 500 16px/20px var(--font-sans); box-shadow: 0 -12px 30px -18px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.1); transition: transform .75s var(--spring); transform: translateY(calc(var(--y) * 1px)) scale(var(--k, 1)); isolation: isolate;}
+.cf-wst__c button:not([aria-pressed="true"]):hover {transform: translateY(calc(var(--y) * 1px - 12px)) scale(var(--k, 1));}
+.cf-wst__c img {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1;}
+.cf-wst__c span {display: flex; justify-content: space-between; align-items: center;}
+.cf-wst__c svg {flex: none;}
+.cf-wst__c .d {color: #0a0a0b;}
+.cf-wst__c small {font: 400 14px/20px var(--font-mono); letter-spacing: .06em;}
+.cf-wst__b {display: flex; align-items: baseline; justify-content: space-between; padding: 22px 4px 8px;}
+.cf-wst__b strong {font: 400 36px/40px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-wst__l {display: grid;}
+.cf-wst__l > div {display: flex; align-items: center; gap: 12px; padding: 11px 4px; border-top: 1px solid var(--line); color: var(--ink-strong); animation: cfUp2 .5s var(--ease-out) backwards; animation-delay: calc(var(--i) * 45ms);}
+.cf-wst__l > div span {margin-left: auto; font-variant-numeric: tabular-nums;}
+.cf-wst__l small {color: var(--ink-muted); font: inherit;}
+.cf-wst__c img {scale: 1.45;}
+.cf-wst__c button:not(.d):last-child img {filter: invert(1) brightness(.9);}
+@keyframes cfUp2 { from { opacity: 0; transform: translateY(10px); } }

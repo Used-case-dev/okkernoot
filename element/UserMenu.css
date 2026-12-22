@@ -1,0 +1,17 @@
+/* UserMenu from Okkernoot, https://okkernoot.dev/lib/#/c/UserMenu. Text, data and pictures are samples: put in your own. */
+
+.cf-umenu {display: flex; justify-content: center; align-items: flex-end;}
+.cf-umenu > div {position: relative; width: 300px;}
+.cf-umenu__t {width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px; border: 0; border-radius: 22px; background: var(--surface-sunk); font: 400 14px/19px var(--font-sans); color: var(--ink-muted); text-align: left; cursor: pointer; transition: background-color .2s;}
+.cf-umenu__t:hover, .cf-umenu__t[aria-expanded="true"] {background: var(--surface-hover);}
+.cf-umenu__t img, .cf-umenu__p img {width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none;}
+.cf-umenu__t b {display: block; font: 500 15px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-umenu__t svg {margin-left: auto; margin-right: 6px;}
+.cf-umenu__p {position: absolute; left: 0; right: 0; bottom: calc(100% + 8px); padding: 8px; border-radius: 26px; background: var(--surface-raised); box-shadow: var(--shadow-pop); box-sizing: border-box; transform-origin: 50% 100%; transition: opacity .2s, scale .45s var(--spring), visibility .2s;}
+.cf-umenu__p[hidden] {display: block; opacity: 0; scale: .94; visibility: hidden;}
+.cf-umenu__p button {width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 0; border-radius: 16px; background: none; font: 400 15px/20px var(--font-sans); color: var(--ink-strong); text-align: left; cursor: pointer;}
+.cf-umenu__p button:hover, .cf-umenu__p button:focus-visible {background: var(--surface-sunk); outline: 0;}
+.cf-umenu__p button img {width: 28px; height: 28px; border-radius: 9px; margin: -4px; margin-right: 0;}
+.cf-umenu__p kbd, .cf-umenu__p button > svg:last-child:not(:first-child) {margin-left: auto; font: 400 13px/18px var(--font-sans); color: var(--ink-faint);}
+.cf-umenu__p small {display: block; padding: 8px 12px 4px; font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-umenu__p hr {border: 0; height: 1px; margin: 8px 12px; background: var(--line);}

@@ -1,0 +1,31 @@
+/* Menubar from Okkernoot, https://okkernoot.dev/lib/#/c/Menubar. Text, data and pictures are samples: put in your own. */
+
+.cf-kbd {font: 500 11px/18px var(--font-mono); color: var(--ink-faint);}
+.cf-menu {width: 240px; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
+.cf-menu__item {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 10px; height: 32px; padding: 0 10px; border-radius: var(--radius-md); font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast);}
+.cf-menu__item svg {color: var(--ink-muted);}
+.cf-menu__item:hover, .cf-menu__item.on {background: var(--surface-hover);}
+.cf-menu__item .cf-kbd {margin-left: auto; padding-left: 16px;}
+.cf-menu__item.is-danger, .cf-menu__item.is-danger svg {color: var(--danger);}
+.cf-menu hr {height: 1px; border: 0; background: var(--line); margin: 6px 4px;}
+.cf-menu__item.has-sub {position: relative; width: 100%;}
+.cf-menu__item.has-sub::after {content: ""; margin-left: auto; width: 6px; height: 6px; border-right: 1.5px solid var(--ink-faint); border-top: 1.5px solid var(--ink-faint); transform: rotate(45deg);}
+.cf-menu__item .ck {margin-left: auto; color: var(--ink-strong);}
+.cf-menubar {position: relative; display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: var(--radius-md);}
+.cf-menubar > div {position: relative;}
+.cf-menubar > div > button {height: 28px; padding: 0 10px; border: 0; border-radius: 6px; background: none; font: 500 13.5px/20px var(--font-sans); color: var(--ink); cursor: default; transition: background-color var(--dur-fast);}
+.cf-menubar > div > button:hover, .cf-menubar > div > button[aria-expanded="true"] {background: var(--surface-hover);}
+.cf-menubar .cf-menu {position: absolute; left: 0; top: calc(100% + 6px); z-index: 20;}
+.cf-menubar .cf-menu[hidden] {display: none;}
+.cf-menubar .cf-menu__item {width: 100%;}
+.cf-menubar .cf-menu__item .cf-kbd {margin-left: auto;}
+.cf-menu__item[aria-disabled="true"] {color: var(--ink-faint); pointer-events: none;}
+.cf-menu__item .tick {width: 16px; display: inline-grid; place-items: center; color: var(--ink-strong);}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+@media (max-width: 480px) {
+  .cf-menubar > div:last-child .cf-menu, .cf-bc > .cf-dd:last-child:not(:first-child) .cf-pop {left: auto; right: 0;}
+  .cf-menubar > div:nth-last-child(2) .cf-menu {left: -92px;}
+}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

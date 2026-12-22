@@ -1,0 +1,37 @@
+/* ShortcutSheet from Okkernoot, https://okkernoot.dev/lib/#/c/ShortcutSheet. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-input:focus-visible {outline: 0;}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-search {position: relative; display: block; cursor: pointer;}
+.cf-search svg {position: absolute; z-index: 1; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-muted); pointer-events: none; transition: transform var(--dur-base) var(--ease-out), color var(--dur-fast);}
+.cf-search .cf-input {padding-left: 34px; clip-path: inset(0 0 0 0 round var(--radius-md)); transition: clip-path var(--dur-base) var(--ease-out), background-color var(--dur-base), box-shadow var(--dur-base);}
+.cf-search .cf-input::placeholder {transition: opacity var(--dur-fast);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input {background: transparent; cursor: pointer;}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input::placeholder {color: var(--ink-muted);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown):hover svg {color: var(--ink-strong);}
+.cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-scrim {position: absolute; inset: 0; background: rgba(10,10,11,.18); backdrop-filter: blur(2px); animation: cf-fade var(--dur-base) ease backwards;}
+.cf-dialog {position: relative; width: min(420px, 100%); padding: 24px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-dialog .cf-h2 {margin-bottom: 6px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+textarea.cf-input {height: auto;}
+.cf-keys {display: inline-flex; align-items: center; gap: 4px;}
+.cf-key-c {min-width: 26px; height: 26px; padding: 0 7px; display: inline-grid; place-items: center; border-radius: 6px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 1px 0 var(--line); font: 500 12.5px/1 var(--font-mono); color: var(--ink-strong); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-shortcuts {width: min(640px, 100%); max-height: 100%; overflow: auto;}
+.cf-shortcuts__cols {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 32px; margin-top: 16px;}
+.cf-shortcuts__row {display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 36px; font: 400 13.5px/20px var(--font-sans); color: var(--ink);}
+.cf-shortcuts__row .cf-keys .cf-key-c {min-width: 22px; height: 22px; padding: 0 6px; font-size: 11.5px;}
+.cf-shortcuts .cf-meta {margin: 8px 0 4px;}
+.cf-shortcuts mark {background: var(--accent-soft); color: var(--accent-ink); border-radius: 3px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+@media (max-width: 480px) {
+  .cf-dialog {width: calc(100% - 32px); box-sizing: border-box;}
+}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }
+@keyframes cf-fade { from { opacity: 0; } }

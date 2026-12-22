@@ -1,0 +1,161 @@
+/* DirectoryFooter from Okkernoot, https://okkernoot.dev/lib/#/c/DirectoryFooter. Text, data and pictures are samples: put in your own. */
+
+.x-df {
+  padding: 22px 24px 26px;
+  background: var(--surface-chip);
+  font-family: var(--font-sans);
+  color: var(--ink-muted);
+}
+.x-df > div {
+  max-width: 1000px;
+  margin: auto;
+}
+.x-df__n {
+  margin: 0 0 24px;
+  padding: 0 0 0 16px;
+  font: 400 12.5px/19px var(--font-sans);
+}
+.x-df__n li {
+  padding: 2px 0;
+}
+.x-df__c {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font: 400 13px/20px var(--font-sans);
+  color: var(--ink-strong);
+}
+.x-df__c b {
+  font: 600 17px/1 var(--font-sans);
+  letter-spacing: -0.04em;
+}
+.x-df__c svg {
+  width: 13px;
+  height: 13px;
+}
+.x-df svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.x-df__g {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px 20px;
+}
+.x-df h3 {
+  margin: 0;
+  font: 500 13px/20px var(--font-sans);
+  color: var(--ink-strong);
+}
+.x-df h3 button {
+  display: none;
+}
+.x-df ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.x-df a {
+  display: block;
+  width: fit-content;
+  padding: 4px 0;
+  color: inherit;
+  font: 400 13px/20px var(--font-sans);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.x-df a:hover {
+  color: var(--ink-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.x-df__e {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+  margin-top: 34px;
+  font: 400 13px/20px var(--font-sans);
+}
+.x-df__e nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+}
+.x-df__e button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 8px;
+  margin-right: -8px;
+  border: 0;
+  border-radius: 16px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.x-df__e button:hover {
+  background: var(--surface-hover);
+  color: var(--ink-strong);
+}
+.x-df__e button svg {
+  width: 14px;
+  height: 14px;
+}
+@media (max-width: 720px) {
+  .x-df__g {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .x-df h3 {
+    font-size: 0;
+  }
+  .x-df h3 button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 13px 0;
+    border: 0;
+    background: none;
+    color: var(--ink-strong);
+    font: 500 15px/22px var(--font-sans);
+    cursor: pointer;
+  }
+  .x-df h3 svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.4s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .x-df .on h3 svg {
+    transform: rotate(180deg);
+  }
+  .x-df__l {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.42s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .x-df .on .x-df__l {
+    grid-template-rows: 1fr;
+  }
+  .x-df__l ul {
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+  .x-df__l li:last-child {
+    padding-bottom: 12px;
+  }
+  .x-df a {
+    padding: 7px 0;
+    font-size: 14.5px;
+  }
+}

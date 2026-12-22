@@ -1,0 +1,31 @@
+/* Dialog from Okkernoot, https://okkernoot.dev/lib/#/c/Dialog. Text, data and pictures are samples: put in your own. */
+
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-sub {font: 400 15px/24px var(--font-sans); color: var(--ink-muted); margin: 0;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-scrim {position: absolute; inset: 0; background: rgba(10,10,11,.18); backdrop-filter: blur(2px); animation: cf-fade var(--dur-base) ease backwards;}
+.cf-dialog {position: relative; width: min(420px, 100%); padding: 24px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-dialog .cf-h2 {margin-bottom: 6px;}
+.cf-dialog__actions {display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px;}
+.cf-btn--danger {background: #c4332d; color: #fff;}
+.cf-btn--danger:hover {background: #c4332d; opacity: .88;}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+@media (max-width: 480px) {
+  .cf-dialog {width: calc(100% - 32px); box-sizing: border-box;}
+}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }
+@keyframes cf-fade { from { opacity: 0; } }

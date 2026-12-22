@@ -1,0 +1,129 @@
+/* HeroFan from Okkernoot, https://okkernoot.dev/lib/#/c/HeroFan. Text, data and pictures are samples: put in your own. */
+
+.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
+:where(.cf-k) ul, :where(.cf-k) ol {list-style: none;}
+:where(.cf-k) img {display: block; max-width: 100%;}
+:where(.cf-k) a {color: inherit; text-decoration: none;}
+:where(.cf-k) button {font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit;}
+.cf-k :is(button, a, [tabindex]):focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+:where(.cf-k) input:focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+.cf-k form:has(input:focus-visible):not(:has(input ~ input, label ~ label)) {outline: 1px solid color-mix(in srgb, currentColor 40%, transparent); outline-offset: 2px;}
+.cf-k form:not(:has(input ~ input, label ~ label)) input:focus-visible {outline: none;}
+.cf-kbtn, .cf-k .cf-kbtn {display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; background: var(--secondary); color: var(--on-secondary); font-weight: 500; font-size: 14.5px; white-space: nowrap; transition: opacity .2s, transform .2s, background-color .2s;}
+.cf-kbtn:hover {opacity: .86;}
+.cf-kbtn:active {transform: scale(.97);}
+.cf-k .cf-kbtn--ink {background: var(--action); color: var(--on-action);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-k *, .cf-k *::before, .cf-k *::after {animation: none !important; transition-duration: .01s !important;}
+}
+
+.x-waai {
+  height: 640px;
+  overflow: hidden;
+  background: linear-gradient(120deg, #f6f6f4, #e9e8e3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 22px;
+  color: var(--ink-strong);
+}
+.x-waai nav {
+  width: min(1040px, 100%);
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  align-items: center;
+}
+.x-waai nav b {
+  margin-right: auto;
+  font-weight: 500;
+}
+.x-waai h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  font-weight: 500;
+  margin-top: 48px;
+}
+.x-waai__w {
+  position: relative;
+  height: 230px;
+  width: 100%;
+  margin-top: 50px;
+}
+.x-waai__w figure {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 164px;
+  height: 164px;
+  margin-left: -82px;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 5px #fff,
+    0 14px 30px -12px #0005;
+  transform: translate(calc(var(--n) * var(--g, 118px)), calc(var(--n) * var(--n) * 7px))
+    rotate(calc(var(--n) * 5deg));
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: x-waai 0.9s calc(0.12s * var(--k)) cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.x-waai__w figure:hover {
+  transform: translate(calc(var(--n) * var(--g, 118px)), calc(var(--n) * var(--n) * 7px - 22px)) rotate(0) scale(1.06);
+  z-index: 2;
+}
+@keyframes x-waai {
+  from {
+    transform: translate(0, 60px) rotate(0) scale(0.8);
+    opacity: 0;
+  }
+}
+.x-waai__w img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.x-waai__t {
+  position: absolute;
+  left: 50%;
+  top: -28px;
+  padding: 5px 12px;
+  border-radius: 99px 99px 99px 4px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  z-index: 3;
+  animation: x-waait 0.5s 1.1s backwards;
+}
+@keyframes x-waait {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+.x-waai p {
+  max-width: 380px;
+  color: var(--ink-muted);
+  margin-bottom: 18px;
+}
+@media (max-width: 700px) {
+  .x-waai nav a {
+    display: none;
+  }
+  .x-waai__w {
+    --g: 46px;
+  }
+  .x-waai__w figure {
+    width: 130px;
+    height: 130px;
+    margin-left: -65px;
+  }
+  .x-waai__t {
+    display: none;
+  }
+}

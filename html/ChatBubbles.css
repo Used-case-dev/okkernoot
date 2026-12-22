@@ -1,0 +1,32 @@
+/* ChatBubbles from Okkernoot, https://okkernoot.dev/lib/#/c/ChatBubbles. Text, data and pictures are samples: put in your own. */
+
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-thread {display: flex; flex-direction: column; gap: 6px;}
+.cf-umsg {align-self: flex-end; display: flex; flex-direction: column; align-items: flex-end; gap: 4px;}
+.cf-umsg__b {max-width: 380px; padding: 10px 16px; border-radius: 20px; background: var(--surface-chip); font: 400 15px/22px var(--font-sans); color: var(--ink-strong);}
+.cf-amsg {display: flex; flex-direction: column; gap: 6px; margin: 10px 0 8px;}
+.cf-amsg p {margin: 0; font: 400 15px/25px var(--font-sans); color: var(--ink);}
+.cf-acts2 {display: flex; gap: 2px; opacity: 0; transform: translateY(-2px); transition: opacity var(--dur-fast), transform var(--dur-fast);}
+.cf-umsg:hover .cf-acts2, .cf-amsg:hover .cf-acts2, .cf-amsg.is-last .cf-acts2 {opacity: 1; transform: none;}
+.cf-acts2 .cf-ib {width: 28px; height: 28px;}
+.cf-acts2 .cf-ib[aria-pressed="true"] {color: var(--ink-strong);}
+.cf-clean {width: 100%; border-collapse: collapse; font: 400 15px/22px var(--font-sans); color: var(--ink);}
+.cf-clean th {text-align: left; font-weight: 500; color: var(--ink-strong); padding: 0 12px 12px 0; box-shadow: inset 0 -1px 0 var(--line);}
+.cf-clean td {padding: 12px 12px 12px 0; box-shadow: inset 0 -1px 0 var(--line); font-variant-numeric: tabular-nums;}
+.cf-clean .r {text-align: right; padding-right: 28px;}
+.cf-clean :is(th, td):last-child {padding-right: 0;}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}

@@ -1,0 +1,19 @@
+/* TextEffects from Okkernoot, https://okkernoot.dev/lib/#/c/TextEffects. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-shimmer {background: linear-gradient(90deg, var(--ink-faint) 0%, var(--ink-faint) 35%, var(--ink-strong) 50%, var(--ink-faint) 65%, var(--ink-faint) 100%) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: cf-shimmer-text 2.2s linear infinite;}
+.cf-morphtext {display: inline-grid; vertical-align: bottom;}
+.cf-morphtext > span {grid-area: 1 / 1; transition: opacity 400ms var(--ease-out), filter 400ms var(--ease-out), transform 400ms var(--ease-out);}
+.cf-morphtext > span:not(.on) {opacity: 0; filter: blur(6px); transform: translateY(8px);}
+.cf-wavetext span {display: inline-block; animation: cf-wavetext 1.6s var(--ease-in-out) infinite;}
+.cf-typed::after {content: ""; display: inline-block; width: 1.5px; height: 1em; margin-left: 2px; vertical-align: -2px; background: var(--ink-strong); animation: cf-caret 1s steps(1) infinite;}
+.cf-fxrow {display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 16px; min-height: 64px;}
+.cf-fxrow + .cf-fxrow {box-shadow: 0 -1px 0 var(--line);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-shimmer, .cf-wavetext span, .cf-typed::after {animation: none;}
+  .cf-shimmer {color: var(--ink-muted); background: none;}
+  .cf-odo__d > span, .cf-morphtext > span {transition: none;}
+}
+@keyframes cf-caret { 50% { opacity: 0; } }
+@keyframes cf-shimmer-text { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes cf-wavetext { 0%, 40%, 100% { transform: none; } 20% { transform: translateY(-3px); } }

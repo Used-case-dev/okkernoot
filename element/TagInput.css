@@ -1,0 +1,19 @@
+/* TagInput from Okkernoot, https://okkernoot.dev/lib/#/c/TagInput. Text, data and pictures are samples: put in your own. */
+
+.cf-field {display: flex; flex-direction: column; gap: 6px;}
+.cf-field > label {font: 500 13px/18px var(--font-sans); color: var(--ink-strong);}
+.cf-field > small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted);}
+.cf-filter {height: 28px; padding: 0 10px; border: 0; border-radius: var(--radius-sm); background: var(--surface-chip); font: 400 13px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-filter[aria-pressed="true"] {background: var(--ink-strong); color: var(--surface);}
+.cf-chipx {display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 4px 0 8px; border-radius: var(--radius-sm); background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.06); font: 400 13px/18px var(--font-sans); color: var(--ink-strong); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-chipx button {width: 18px; height: 18px; display: grid; place-items: center; border: 0; border-radius: 4px; background: none; color: var(--ink-muted); cursor: pointer; padding: 0;}
+.cf-chipx button:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-taginput {display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-height: var(--control-height); padding: 4px; border-radius: var(--radius-md); background: var(--surface-chip); cursor: text; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-taginput:focus-within {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-taginput input {flex: 1; min-width: 90px; height: 28px; border: 0; outline: 0; background: none; padding: 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink);}
+.cf-taginput input::placeholder {color: var(--ink-faint);}
+.cf-taginput:focus-within .cf-chipx {background: var(--surface-chip); box-shadow: none;}
+.cf-taginput .cf-chipx.is-mark {background: var(--surface-hover);}
+.cf-suggest {display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font: 400 13px/18px var(--font-sans); color: var(--ink-faint);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

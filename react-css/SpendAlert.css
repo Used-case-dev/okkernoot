@@ -1,0 +1,48 @@
+/* SpendAlert from Okkernoot, https://okkernoot.dev/lib/#/c/SpendAlert. Text, data and pictures are samples: put in your own. */
+
+@property --pil-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --pil-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-seg {position: relative; display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-chip);}
+.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 7px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
+.cf-seg button {position: relative; z-index: 1; font: 500 13px/20px var(--font-sans); height: 30px; padding: 0 14px; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base);}
+.cf-seg button[aria-pressed="true"] {color: var(--ink-strong);}
+.cf-filter {height: 28px; padding: 0 10px; border: 0; border-radius: var(--radius-sm); background: var(--surface-chip); font: 400 13px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-filter[aria-pressed="true"] {background: var(--ink-strong); color: var(--surface);}
+.cf-chips {display: flex; gap: 6px; flex-wrap: wrap;}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-seg {border-radius: var(--radius-pill); width: fit-content; justify-self: start;}
+.cf-seg__pill {border-radius: var(--radius-pill); background: var(--surface-raised); box-shadow: none;}
+[data-theme="dark"] .cf-seg__pill {background: #3a3a41;}
+.cf-seg button {border-radius: var(--radius-pill);}
+.cf-seg button[aria-pressed="true"] {color: var(--accent-ink);}
+.cf-affix {display: flex; min-width: 0; align-items: center; height: var(--control-height); border-radius: var(--radius-md); background: var(--surface-chip); transition: background-color var(--dur-fast), box-shadow var(--dur-fast); overflow: hidden;}
+.cf-affix:focus-within {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-affix > span {padding: 0 0 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); white-space: nowrap;}
+.cf-affix > span:last-child {padding: 0 12px 0 0;}
+.cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-affix > span + input {padding-left: 4px;}
+.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-setrow {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 56px; padding: 6px 0;}
+.cf-setrow + .cf-setrow {box-shadow: 0 -1px 0 var(--line);}
+.cf-setrow > div {flex: 1; min-width: 200px;}
+.cf-setrow b {display: block; font: 400 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-setrow small {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-spend__now {display: flex; align-items: baseline; gap: 10px; margin: 4px 0 10px;}
+.cf-spend__now b {font: 300 40px/44px var(--font-sans); letter-spacing: -.03em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-spend__now span {font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-spend__track {position: relative; height: 8px; border-radius: 4px; background: var(--surface-chip); margin: 6px 0 26px;}
+.cf-spend__track > i {position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--ink-strong);}
+.cf-spend__mark {position: absolute; top: -4px; bottom: -4px; width: 2px; border-radius: 1px; background: var(--ink-faint);}
+.cf-spend__mark span {position: absolute; top: 18px; left: 50%; transform: translateX(-50%); font: 400 11.5px/14px var(--font-sans); color: var(--ink-faint); white-space: nowrap;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+@media (max-width: 720px) {
+  .cf-seg {max-width: 100%; overflow-x: auto; scrollbar-width: none;}
+  .cf-seg button {white-space: nowrap; flex: none;}
+}
+.cf-seg__pill--k {left: 0; right: 0; box-shadow: none; clip-path: inset(0 var(--pil-r) 0 var(--pil-l) round var(--radius-pill)); transition: --pil-l 320ms var(--ease-out), --pil-r 240ms var(--ease-out);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-seg__pill--k, .cf-tabline__bar--k, .cf-toaster .cf-toast {transition: none !important;}
+}

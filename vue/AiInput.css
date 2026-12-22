@@ -1,0 +1,4 @@
+/* AiInput from Okkernoot, https://okkernoot.dev/lib/#/c/AiInput. Text, data and pictures are samples: put in your own. */
+
+.okk [data-when]:not([hidden]) { transition: opacity 260ms var(--ease-out), translate 260ms var(--ease-out), filter 260ms var(--ease-out); }
+.okk [data-em-row]:not([hidden]) { transition: opacity 260ms var(--ease-out), translate 260ms var(--ease-out), filter 260ms var(--ease-out); }

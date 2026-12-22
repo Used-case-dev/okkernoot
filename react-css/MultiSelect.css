@@ -1,0 +1,33 @@
+/* MultiSelect from Okkernoot, https://okkernoot.dev/lib/#/c/MultiSelect. Text, data and pictures are samples: put in your own. */
+
+.cf-field {display: flex; flex-direction: column; gap: 6px;}
+.cf-field > label {font: 500 13px/18px var(--font-sans); color: var(--ink-strong);}
+.cf-field > small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted);}
+.cf-dd {position: relative; width: 100%; max-width: 300px;}
+.cf-pop {position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); min-width: 100%; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
+.cf-pop[hidden] {display: none;}
+.cf-pop__scroll {max-height: 216px; overflow: auto; scrollbar-width: thin;}
+.cf-listbox__o {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 8px; height: 32px; padding: 0 12px 0 8px; border: 0; border-radius: var(--radius-md); background: none; font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; text-align: left; transition: background-color var(--dur-fast);}
+.cf-listbox__o:hover, .cf-listbox__o.is-active {background: var(--surface-hover);}
+.cf-listbox__o .ck {width: 16px; height: 16px; color: var(--ink-strong); opacity: 0; transition: opacity var(--dur-fast);}
+.cf-listbox__o[aria-selected="true"] {color: var(--ink-strong);}
+.cf-listbox__o[aria-selected="true"] .ck {opacity: 1;}
+.cf-listbox__o small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-faint);}
+.cf-listbox__o img {width: 20px; height: 20px; border-radius: 50%; object-fit: cover;}
+.cf-listbox__none {padding: 8px 10px; font: 400 13.5px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-ms {display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-height: var(--control-height); padding: 4px 34px 4px 4px; border-radius: var(--radius-md); background: var(--surface-chip); cursor: text; position: relative; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-ms:focus-within {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-ms > svg {position: absolute; right: 11px; top: 10px; color: var(--ink-muted);}
+.cf-ms input {flex: 1; min-width: 60px; height: 28px; border: 0; outline: 0; background: none; padding: 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink);}
+.cf-ms input::placeholder {color: var(--ink-faint);}
+.cf-chipx {display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 4px 0 8px; border-radius: var(--radius-sm); background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.06); font: 400 13px/18px var(--font-sans); color: var(--ink-strong); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-ms:focus-within .cf-chipx {background: var(--surface-chip); box-shadow: none;}
+.cf-chipx button {width: 18px; height: 18px; display: grid; place-items: center; border: 0; border-radius: 4px; background: none; color: var(--ink-muted); cursor: pointer; padding: 0;}
+.cf-chipx button:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-listbox__o .box {width: 16px; height: 16px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--ink-strong); display: grid; place-items: center; color: var(--on-action); transition: background-color var(--dur-fast); flex: none;}
+.cf-listbox__o[aria-selected="true"] .box {background: var(--action); box-shadow: inset 0 0 0 1px var(--action);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

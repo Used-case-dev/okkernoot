@@ -1,0 +1,16 @@
+/* Input from Okkernoot, https://okkernoot.dev/lib/#/c/Input. Text, data and pictures are samples: put in your own. */
+
+.cf-col {display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); max-width: 380px;}
+.cf-input:focus-visible {outline: 0;}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-search {position: relative; display: block; cursor: pointer;}
+.cf-search svg {position: absolute; z-index: 1; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-muted); pointer-events: none; transition: transform var(--dur-base) var(--ease-out), color var(--dur-fast);}
+.cf-search .cf-input {padding-left: 34px; clip-path: inset(0 0 0 0 round var(--radius-md)); transition: clip-path var(--dur-base) var(--ease-out), background-color var(--dur-base), box-shadow var(--dur-base);}
+.cf-search .cf-input::placeholder {transition: opacity var(--dur-fast);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input {background: transparent; cursor: pointer;}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input::placeholder {color: var(--ink-muted);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown):hover svg {color: var(--ink-strong);}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+textarea.cf-input {height: auto;}

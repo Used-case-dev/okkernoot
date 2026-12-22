@@ -1,0 +1,4 @@
+/* DeployList from Okkernoot, https://okkernoot.dev/lib/#/c/DeployList. Text, data and pictures are samples: put in your own. */
+
+@property --pil-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --pil-r { syntax: "<length>"; inherits: false; initial-value: 0px; }

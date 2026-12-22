@@ -1,0 +1,30 @@
+/* ComparisonTable from Okkernoot, https://okkernoot.dev/lib/#/c/ComparisonTable. Text, data and pictures are samples: put in your own. */
+
+.cf-versus {width: min(1080px, 100%); margin: 0 auto;}
+.cf-versus h2 {margin: 0; text-align: center; font: 400 clamp(28px, 5vw, 40px)/1.1 var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong);}
+.cf-versus__p {margin: 12px auto 0; max-width: 520px; text-align: center; font: 400 16px/24px var(--font-sans); color: var(--ink-muted);}
+.cf-versus__w {margin-top: 36px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; outline: none;}
+.cf-versus__w::-webkit-scrollbar {display: none;}
+.cf-versus table {width: 100%; min-width: 900px; border-collapse: separate; border-spacing: 0; table-layout: fixed; font: 400 14px/21px var(--font-sans); color: var(--ink-muted);}
+.cf-versus :is(th, td) {padding: 14px; text-align: left; vertical-align: top; font-weight: 400;}
+.cf-versus thead th {padding: 20px 14px 18px; font: 500 15px/20px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong);}
+.cf-versus tr > :first-child {width: 160px; color: var(--ink-muted); font-size: 13.5px;}
+.cf-versus tbody tr:nth-child(even) > * {background: color-mix(in srgb, var(--ink) 2.6%, transparent);}
+.cf-versus tbody tr:nth-child(even) > :first-child {border-radius: 12px 0 0 12px;}
+.cf-versus tbody tr:nth-child(even) > :last-child {border-radius: 0 12px 12px 0;}
+.cf-versus .me, .cf-versus tbody tr:nth-child(even) > .me {background: var(--surface-raised); color: var(--ink);}
+.cf-versus thead .me {border-radius: 20px 20px 0 0;}
+.cf-versus tbody tr:last-child .me {border-radius: 0 0 20px 20px;}
+.cf-versus thead span {display: flex; align-items: center; gap: 9px;}
+.cf-versus thead i {width: 22px; height: 22px; border-radius: 7px; display: grid; place-items: center; background: var(--surface-chip); font: 500 12px/1 var(--font-sans);}
+.cf-versus thead .me i {background: var(--action); color: var(--on-action);}
+.cf-versus td {position: relative;}
+.cf-versus .y {color: var(--ink-strong);}
+.cf-versus .n {color: var(--ink-faint);}
+.cf-versus__f {margin: 22px auto 0; max-width: 560px; text-align: center; font: 400 12.5px/19px var(--font-sans); color: var(--ink-muted);}
+.cf-vh {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);}
+@media (max-width: 760px) {
+  .cf-versus tr > :first-child {position: sticky; left: 0; z-index: 1; width: 112px; background: var(--surface);}
+  .cf-versus tbody tr:nth-child(even) > :first-child {background: color-mix(in srgb, var(--ink) 2.6%, var(--surface));}
+  .cf-versus table {min-width: 820px;}
+}

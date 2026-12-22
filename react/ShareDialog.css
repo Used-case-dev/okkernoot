@@ -1,0 +1,4 @@
+/* ShareDialog from Okkernoot, https://okkernoot.dev/lib/#/c/ShareDialog. Text, data and pictures are samples: put in your own. */
+
+.cf-affix > .cf-btn { margin-right: 3px; flex: none; }
+.cf-affix > .cf-btn { height: 30px; }

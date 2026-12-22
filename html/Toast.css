@@ -1,0 +1,7 @@
+/* Toast from Okkernoot, https://okkernoot.dev/lib/#/c/Toast. Text, data and pictures are samples: put in your own. */
+
+.cf-toast {display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 40px; padding: 0 16px; border-radius: var(--radius-md); background: var(--action); color: var(--on-action); font: 400 13.5px/20px var(--font-sans); box-shadow: var(--shadow-pop); animation: cf-toast-in var(--dur-slow) var(--ease-out) backwards;}
+.cf-toast:has(button) {padding-right: 6px;}
+.cf-toast button {font: 500 13px/20px var(--font-sans); height: 28px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: var(--on-action); opacity: .7; cursor: pointer;}
+.cf-toast button:hover {opacity: 1; background: rgba(127,127,127,.18);}
+@keyframes cf-toast-in { from { opacity: 0; transform: translateY(12px) scale(.98); filter: blur(4px); } }

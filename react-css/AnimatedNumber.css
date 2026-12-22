@@ -1,0 +1,27 @@
+/* AnimatedNumber from Okkernoot, https://okkernoot.dev/lib/#/c/AnimatedNumber. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-stat__delta {font: 500 12.5px/16px var(--font-sans); color: var(--success);}
+.cf-stat__delta.is-down {color: var(--danger);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-odo {display: inline-flex; font: 300 52px/1 var(--font-sans); letter-spacing: -.035em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-odo__d {display: inline-block; height: 1em; overflow: hidden;}
+.cf-odo__d > span {display: flex; flex-direction: column; transition: transform 900ms var(--ease-out);}
+.cf-odo__d > span > span {height: 1em; line-height: 1em;}
+.cf-odo__s {display: inline-block;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-odo__d > span, .cf-morphtext > span {transition: none;}
+}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

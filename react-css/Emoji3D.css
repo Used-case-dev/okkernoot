@@ -1,0 +1,6 @@
+/* Emoji3D from Okkernoot, https://okkernoot.dev/lib/#/c/Emoji3D. Text, data and pictures are samples: put in your own. */
+
+.cf-em {display: block; flex: none; object-fit: contain; user-select: none; pointer-events: none; transition: transform .5s var(--ease-out), opacity .2s, filter .5s;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-em, .cf-ec, .cf-ec *, .cf-ecat * {animation: none !important; transition: none !important;}
+}

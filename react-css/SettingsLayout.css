@@ -1,0 +1,61 @@
+/* SettingsLayout from Okkernoot, https://okkernoot.dev/lib/#/c/SettingsLayout. Text, data and pictures are samples: put in your own. */
+
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-input:focus-visible {outline: 0;}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-toggle {position: relative; width: 34px; height: 20px; flex: none; border: 0; border-radius: var(--radius-pill); background: var(--surface-chip); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; transition: background-color var(--dur-base) var(--ease-out);}
+.cf-toggle::after {content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-raised); background: var(--ink-faint); box-shadow: 0 1px 3px rgba(10,10,11,.2); transition: transform var(--dur-base) var(--ease-spring), background-color var(--dur-base);}
+.cf-toggle[aria-checked="true"]::after {background: var(--on-action);}
+.cf-toggle[aria-checked="true"] {background: var(--action); box-shadow: none;}
+.cf-toggle[aria-checked="true"]::after {transform: translateX(14px);}
+.cf-select {display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; height: var(--control-height); padding: 0 10px 0 12px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 14px/20px var(--font-sans); color: var(--ink); cursor: pointer;}
+.cf-select svg {color: var(--ink-muted);}
+.cf-toggle::after {transition: transform var(--dur-base) var(--ease-spring), width var(--dur-fast) var(--ease-out), background-color var(--dur-fast);}
+.cf-toggle:active::after {width: 21px;}
+.cf-toggle[aria-checked="true"]:active::after {transform: translateX(9px);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+.cf-toggle {box-shadow: none;}
+.cf-toggle[aria-checked="true"] {background: var(--action);}
+.cf-toggle[aria-checked="true"]::after {background: var(--on-accent);}
+textarea.cf-input {height: auto;}
+.cf-select[aria-expanded="true"] {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-select > span {overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.cf-select > span.is-empty {color: var(--ink-faint);}
+.cf-select svg:last-child {transition: transform var(--dur-base) var(--ease-out);}
+.cf-select[aria-expanded="true"] svg:last-child {transform: rotate(180deg);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-gbtn {appearance: none; border: 0; background: none; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
+.cf-gbtn:focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 3px;}
+.cf-sets {display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 46px; width: min(880px, 100%); font: 400 14px/20px var(--font-sans); color: var(--ink);}
+.cf-sets nav {display: grid; align-content: start; gap: 2px;}
+.cf-sets nav button {display: flex; align-items: center; gap: 11px; padding: 8px 12px; border-radius: 12px; text-align: left; color: var(--ink-muted);}
+.cf-sets nav button:hover {background: var(--surface-sunk);}
+.cf-sets nav button[aria-current] {background: var(--surface-sunk); color: var(--ink-strong);}
+.cf-sets h2 {margin: 0 0 18px; font: 400 26px/32px var(--font-sans); letter-spacing: -.04em; color: var(--ink-strong);}
+.cf-sets__r {display: flex; align-items: center; gap: 18px; min-height: 62px;}
+.cf-sets__r > div:first-child {margin-right: auto;}
+.cf-sets__r b {display: block; font-weight: 500; color: var(--ink-strong);}
+.cf-sets__r small {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-sets__r .cf-input {width: 220px;}
+@media (max-width: 720px) {
+  .cf-sets {grid-template-columns: 1fr; gap: 20px;}
+  .cf-sets nav {display: flex; overflow-x: auto; scrollbar-width: none;}
+  .cf-sets nav button {flex: none;}
+  .cf-sets__r {flex-wrap: wrap; padding: 6px 0;}
+  .cf-sets__r .cf-input {width: 100%;}
+}

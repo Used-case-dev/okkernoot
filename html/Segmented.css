@@ -1,0 +1,28 @@
+/* Segmented from Okkernoot, https://okkernoot.dev/lib/#/c/Segmented. Text, data and pictures are samples: put in your own. */
+
+@property --pil-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --pil-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.cf-col {display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); max-width: 380px;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-seg {position: relative; display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-chip);}
+.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 7px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
+.cf-seg button {position: relative; z-index: 1; font: 500 13px/20px var(--font-sans); height: 30px; padding: 0 14px; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base);}
+.cf-seg button[aria-pressed="true"] {color: var(--ink-strong);}
+.cf-tabs {display: flex; gap: var(--space-6);}
+.cf-tabs button {font: 500 13px/18px var(--font-sans); border: 0; background: none; padding: 0; color: var(--ink-faint); cursor: pointer; transition: color var(--dur-fast);}
+.cf-tabs button[aria-pressed="true"], .cf-tabs button:hover {color: var(--ink-strong);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-seg {border-radius: var(--radius-pill); width: fit-content; justify-self: start;}
+.cf-seg__pill {border-radius: var(--radius-pill); background: var(--surface-raised); box-shadow: none;}
+[data-theme="dark"] .cf-seg__pill {background: #3a3a41;}
+.cf-seg button {border-radius: var(--radius-pill);}
+.cf-seg button[aria-pressed="true"] {color: var(--accent-ink);}
+.cf-tabs button[aria-pressed="true"] {color: var(--accent-ink);}
+@media (max-width: 720px) {
+  .cf-seg {max-width: 100%; overflow-x: auto; scrollbar-width: none;}
+  .cf-seg button {white-space: nowrap; flex: none;}
+}
+.cf-seg__pill--k {left: 0; right: 0; box-shadow: none; clip-path: inset(0 var(--pil-r) 0 var(--pil-l) round var(--radius-pill)); transition: --pil-l 320ms var(--ease-out), --pil-r 240ms var(--ease-out);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-seg__pill--k, .cf-tabline__bar--k, .cf-toaster .cf-toast {transition: none !important;}
+}

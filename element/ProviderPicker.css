@@ -1,0 +1,27 @@
+/* ProviderPicker from Okkernoot, https://okkernoot.dev/lib/#/c/ProviderPicker. Text, data and pictures are samples: put in your own. */
+
+.cf-pg {width: 100%; max-width: 1120px; margin: 0 auto; padding: clamp(20px, 4vw, 40px); box-sizing: border-box; font: 400 15px/23px var(--font-sans); color: var(--ink-muted);}
+.cf-pg h1, .cf-pg h2, .cf-pg h3 {margin: 0; color: var(--ink-strong); font-weight: 400; text-wrap: balance;}
+.cf-pg h1 {font-size: clamp(36px, 5.600vw, 60px); line-height: 1.03; letter-spacing: -.042em;}
+.cf-pg h2 {font-size: clamp(28px, 3.800vw, 42px); line-height: 1.08; letter-spacing: -.042em;}
+.cf-pg h3 {font-size: 19px; line-height: 25px; font-weight: 500; letter-spacing: -.02em;}
+.cf-pg p {margin: 0; text-wrap: pretty;}
+.cf-pg img {display: block;}
+.cf-row2 {display: flex; flex-wrap: wrap; align-items: center; gap: 10px;}
+.cf-lbtn {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; background: var(--action); color: var(--on-action); font: 500 15px/20px var(--font-sans); text-decoration: none; cursor: pointer; transition: opacity .2s, background-color .2s, scale .4s var(--spring); white-space: nowrap;}
+.cf-lbtn:hover {opacity: .88;}
+.cf-lbtn:active {scale: .97;}
+.cf-prov {display: grid; gap: 30px;}
+.cf-prov h3 {margin: 0 0 12px !important;}
+.cf-prov__g {display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px;}
+.cf-prov button {position: relative; height: 116px; padding: 0; border: 0; border-radius: 24px; background: var(--surface-sunk); display: grid; place-items: center; align-content: center; gap: 12px; font: 500 14px/18px var(--font-sans); color: var(--ink-strong); cursor: pointer; transition: background-color .25s, box-shadow .25s, scale .4s var(--spring);}
+.cf-prov button:hover {background: var(--surface-hover);}
+.cf-prov button:active {scale: .96;}
+.cf-prov button > i {position: absolute; right: 10px; top: 10px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--action); color: var(--on-action); scale: 0; transition: scale .45s var(--spring-bounce);}
+.cf-prov button[aria-checked="true"] {background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--ink-strong);}
+.cf-prov button[aria-checked="true"] > i {scale: 1;}
+.cf-prov img {width: 28px; height: 28px; display: block; object-fit: contain;}
+@media (max-width: 480px) {
+  .cf-prov__g {grid-template-columns: repeat(3, 1fr);}
+  .cf-prov button {height: 104px; font-size: 13px;}
+}

@@ -1,0 +1,71 @@
+/* Sidebar from Okkernoot, https://okkernoot.dev/lib/#/c/Sidebar. Text, data and pictures are samples: put in your own. */
+
+.cf-logo {display: block;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-input:focus-visible {outline: 0;}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-search {position: relative; display: block; cursor: pointer;}
+.cf-search svg {position: absolute; z-index: 1; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-muted); pointer-events: none; transition: transform var(--dur-base) var(--ease-out), color var(--dur-fast);}
+.cf-search .cf-input {padding-left: 34px; clip-path: inset(0 0 0 0 round var(--radius-md)); transition: clip-path var(--dur-base) var(--ease-out), background-color var(--dur-base), box-shadow var(--dur-base);}
+.cf-search .cf-input::placeholder {transition: opacity var(--dur-fast);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input {background: transparent; cursor: pointer;}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input::placeholder {color: var(--ink-muted);}
+.cf-search:not(:focus-within):has(.cf-input:placeholder-shown):hover svg {color: var(--ink-strong);}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-profile {display: flex; align-items: center; gap: var(--space-3); padding: 8px; border-radius: var(--radius-md); cursor: pointer; transition: background-color var(--dur-fast);}
+.cf-profile:hover {background: var(--surface-hover);}
+.cf-profile__name {font: 500 13.5px/18px var(--font-sans); color: var(--ink-strong);}
+.cf-profile__mail {font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
+.cf-profile > div {min-width: 0; flex: 1;}
+.cf-sidebar {width: var(--sidebar-width); height: 100%; padding: 14px 10px; background: transparent; display: flex; flex-direction: column; gap: 2px;}
+.cf-sidebar__top {display: flex; align-items: center; gap: 10px; padding: 4px 8px 14px; color: var(--ink-strong); font: 500 15px/20px var(--font-sans); letter-spacing: -.01em;}
+.cf-sidebar__top .cf-ib {margin-left: auto;}
+.cf-sidebar__label {font: 500 12.5px/16px var(--font-sans); color: var(--ink-faint); padding: 18px 10px 6px;}
+.cf-sidebar__foot {margin-top: auto;}
+.cf-nav {position: relative; display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 10px; height: var(--row-height); padding: 0 10px; border-radius: var(--radius-md); font: 400 13.5px/20px var(--font-sans); color: var(--ink-muted); text-decoration: none; cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-nav:hover {background: var(--surface-hover); color: var(--ink);}
+.cf-nav[aria-current="page"] {color: var(--ink-strong); background: var(--surface-hover);}
+.cf-nav svg {color: currentColor; opacity: .85;}
+.cf-nav__n {margin-left: 2px; font: 400 12px/16px var(--font-sans); font-variant-numeric: tabular-nums; color: var(--ink-faint);}
+.cf-av img {border-radius: 50%;}
+.cf-sidebar {overflow-y: auto; overscroll-behavior: contain;}
+@media (orientation: landscape) and (max-height: 520px) {
+  .cf-sidebar {width: 64px; padding: 10px 6px;}
+}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+textarea.cf-input {height: auto;}
+.cf-nav {border-radius: var(--radius-pill);}
+.cf-nav[aria-current="page"] {color: var(--accent-ink); background: var(--accent-soft);}
+.cf-login__brand a, .cf-sitebar > a:first-child, .cf-sidebar__top a {color: var(--ink-strong); text-decoration: none;}
+.cf-nav[aria-current="page"] {color: var(--ink-strong); background: var(--surface-hover);}
+.cf-sidebar {transition: width .28s var(--ease-out);}
+.cf-sidebar.is-folded {width: 60px !important; min-width: 60px;}
+.cf-sidebar {overflow-x: hidden; white-space: nowrap;}
+.cf-sidebar :is(.cf-search, .cf-sidebar__label, .cf-nav__n, .cf-profile > :not(.cf-av), .cf-sidebar__top > svg) {transition: opacity .2s ease;}
+.cf-sidebar.is-folded :is(.cf-search, .cf-sidebar__label, .cf-nav__n, .cf-profile > :not(.cf-av), .cf-sidebar__top > svg) {opacity: 0; pointer-events: none;}
+.cf-sidebar :is(.cf-nav, .cf-sidebar__top) {transition: color .2s ease, background-color var(--dur-fast) ease;}
+.cf-sidebar.is-folded :is(.cf-nav, .cf-sidebar__top) {color: transparent;}
+.cf-sidebar.is-folded :is(.cf-nav, .cf-sidebar__top) :is(svg, .cf-ib) {color: var(--ink);}
+.cf-sidebar__top {position: relative;}
+.cf-sidebar.is-folded .cf-sidebar__top .cf-ib {position: absolute; right: 8px;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-sidebar, .is-leaving, .cf-toaster .cf-toast {transition: none;}
+}

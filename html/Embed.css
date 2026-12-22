@@ -1,0 +1,10 @@
+/* Embed from Okkernoot, https://okkernoot.dev/lib/#/c/Embed. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-logo {display: block;}
+.cf-list > * + * {box-shadow: 0 -1px 0 var(--line);}
+.cf-item {display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: 10px 0;}
+.cf-item > div {flex: 1; min-width: 0;}
+.cf-item__t {font: 500 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-item > .cf-logo, .cf-item > svg {color: var(--ink-strong);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

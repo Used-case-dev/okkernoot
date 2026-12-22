@@ -1,0 +1,18 @@
+/* HoldToConfirm from Okkernoot, https://okkernoot.dev/lib/#/c/HoldToConfirm. Text, data and pictures are samples: put in your own. */
+
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-holdc {position: relative; height: 56px; display: inline-flex; gap: 0; font: 500 16px/22px var(--font-sans); letter-spacing: -.01em;}
+.cf-holdc__b {font: inherit; position: relative; height: 100%; padding: 0 24px; border: 0; border-radius: 999px; background: var(--surface-chip); color: var(--ink-strong); display: inline-flex; align-items: center; gap: 10px; cursor: pointer; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; transition: scale .5s var(--spring); white-space: nowrap;}
+.cf-holdc__b:active {scale: .97;}
+.cf-holdc__b i {position: absolute; inset: 0; display: inline-flex; align-items: center; gap: 10px; padding: 0 24px; background: var(--c, #e5484d); color: #fff; font-style: normal; clip-path: inset(0 calc(100% - var(--p, 0) * 100%) 0 0 round 999px);}
+.cf-holdc.is-done .cf-holdc__b {padding: 0 20px; background: color-mix(in srgb, var(--c, #e5484d) 13%, var(--surface-raised)); color: var(--c, #e5484d); cursor: default; animation: cfHoldA .7s var(--spring-bounce);}
+.cf-holdc__u {height: 100%; padding: 0 20px 0 16px; margin-left: 6px; border: 0; border-radius: 999px; background: var(--action); color: var(--on-action); font: inherit; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; animation: cfHoldB .7s var(--spring-bounce); white-space: nowrap;}
+.cf-holdc__u:hover {opacity: .88;}
+.cf-holdc__u circle {fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round;}
+.cf-holdc__u circle:first-child {opacity: .25;}
+.cf-holdc__u circle:last-child {stroke-dasharray: 1; animation: cfHoldR 4s linear forwards; transform: rotate(-90deg); transform-origin: 50% 50%;}
+.cf-holdc.is-in .cf-holdc__b {animation: cfHoldIn .6s var(--spring);}
+@keyframes cfHoldR { to { stroke-dashoffset: 1; } }
+@keyframes cfHoldA { from { transform: translateX(46px) scaleX(1.18); } }
+@keyframes cfHoldB { from { transform: translateX(-90px) scaleX(.5); opacity: 0; } }
+@keyframes cfHoldIn { from { scale: .92; opacity: 0; filter: blur(4px); } }

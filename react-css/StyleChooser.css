@@ -1,0 +1,28 @@
+/* StyleChooser from Okkernoot, https://okkernoot.dev/lib/#/c/StyleChooser. Text, data and pictures are samples: put in your own. */
+
+.cf-pg {width: 100%; max-width: 1120px; margin: 0 auto; padding: clamp(20px, 4vw, 40px); box-sizing: border-box; font: 400 15px/23px var(--font-sans); color: var(--ink-muted);}
+.cf-pg h1, .cf-pg h2, .cf-pg h3 {margin: 0; color: var(--ink-strong); font-weight: 400; text-wrap: balance;}
+.cf-pg h1 {font-size: clamp(36px, 5.600vw, 60px); line-height: 1.03; letter-spacing: -.042em;}
+.cf-pg h2 {font-size: clamp(28px, 3.800vw, 42px); line-height: 1.08; letter-spacing: -.042em;}
+.cf-pg h3 {font-size: 19px; line-height: 25px; font-weight: 500; letter-spacing: -.02em;}
+.cf-pg p {margin: 0; text-wrap: pretty;}
+.cf-pg img {display: block;}
+.cf-look {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;}
+.cf-look button {padding: 0; border: 0; background: none; cursor: pointer; font: 500 15px/20px var(--font-sans); color: var(--ink-muted); transition: color .2s;}
+.cf-look button[aria-checked="true"] {color: var(--ink-strong);}
+.cf-look span {display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; height: 190px; margin-bottom: 12px; padding: 20px; border-radius: 28px; box-sizing: border-box; background: var(--b); color: var(--f); text-align: left; box-shadow: inset 0 0 0 1px rgba(10,10,11,.06); transition: scale .5s var(--spring), box-shadow .25s;}
+.cf-look button:hover span {scale: 1.015;}
+.cf-look button[aria-checked="true"] span {box-shadow: 0 0 0 3px var(--surface), 0 0 0 4px var(--ink-strong);}
+.cf-look em {font: var(--t); letter-spacing: var(--l); font-style: normal;}
+.cf-look i {padding: 9px 16px; border-radius: var(--r); background: var(--p); color: var(--q); font: 500 13px/17px var(--font-sans); font-style: normal;}
+.cf-lookp {margin-top: 26px; padding: clamp(26px, 5vw, 52px); border-radius: var(--rr); background: var(--b); color: var(--f); box-shadow: inset 0 0 0 1px rgba(10,10,11,.06); transition: background-color .45s, color .45s, border-radius .6s var(--spring);}
+.cf-lookp h2 {margin: 0 0 10px !important; font: var(--t2) !important; letter-spacing: var(--l) !important; color: inherit !important; max-width: 520px;}
+.cf-lookp p {opacity: .7; margin-bottom: 24px;}
+.cf-lookp button {padding: 13px 22px; border: 0; border-radius: var(--r); background: var(--p); color: var(--q); font: 500 15px/20px var(--font-sans); cursor: pointer; transition: border-radius .5s var(--spring), background-color .3s;}
+@media (max-width: 700px) {
+  .cf-look {grid-template-columns: 1fr 1fr;}
+  .cf-look span {height: 150px;}
+}
+@media (max-width: 700px) {
+  .cf-look span {height: 176px;}
+}

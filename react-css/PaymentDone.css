@@ -1,0 +1,60 @@
+/* PaymentDone from Okkernoot, https://okkernoot.dev/lib/#/c/PaymentDone. Text, data and pictures are samples: put in your own. */
+
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .86;}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-mono {font: 400 12.5px/18px var(--font-mono); color: var(--ink-muted);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .88;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-gbtn {appearance: none; border: 0; background: none; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
+.cf-gbtn:focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 3px;}
+.cf-ph {position: relative; width: 352px; height: 716px; box-sizing: border-box; padding: 11px; border-radius: 54px; background: #0a0a0b; box-shadow: 0 30px 70px rgba(10,10,11,.24);}
+.cf-ph__s {position: relative; height: 100%; box-sizing: border-box; padding: 50px 20px 22px; border-radius: 43px; overflow: hidden; background: var(--surface); font: 400 14px/20px var(--font-sans); color: var(--ink-muted); display: flex; flex-direction: column;}
+.cf-ph__s::before {content: ""; position: absolute; z-index: 9; left: 50%; top: 10px; width: 92px; height: 27px; margin-left: -46px; border-radius: 20px; background: #0a0a0b;}
+@media (max-width: 480px) {
+  .cf-mid:has(> .cf-ph) {padding: 0;}
+  .cf-ph {width: 100%; height: max(100vh, 700px); padding: 0; border-radius: 0; box-shadow: none;}
+  .cf-ph__s {border-radius: 0; padding: 26px 20px 24px;}
+  .cf-ph__s::before {display: none;}
+}
+.cf-ph h2 {margin: 0; font: 400 28px/33px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong);}
+.cf-ph .amt {font: 400 48px/54px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-ph .cf-btn {height: 48px; justify-content: center;}
+.cf-okc {width: 92px; height: 92px; border-radius: 50%; background: var(--action); color: var(--on-action); display: grid; place-items: center; animation: cf-okpop .6s cubic-bezier(.3,1.6,.5,1) backwards;}
+.cf-okc path {stroke-dasharray: 1; animation: cf-drawl .5s .3s var(--ease-out) both;}
+.cf-receipt {width: 100%; box-sizing: border-box; padding: 18px; border-radius: 24px; background: var(--surface-sunk);}
+.cf-receipt dl {margin: 0; display: grid; grid-template-columns: 1fr auto; gap: 10px;}
+.cf-receipt dd {margin: 0; color: var(--ink-strong);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-okc, .cf-okc path {animation: none;}
+}
+.cf-ph__s::before {display: none;}
+.cf-ph__s > .cf-phn__s {height: 48px; padding: 6px 24px 0 28px;}
+.cf-ph__s > .cf-phn__s::before {top: 10px;}
+@media (max-width: 480px) {
+  .cf-ph .cf-phn__s, .cf-ph .cf-phn__h {display: none;}
+}
+.cf-phn__s {position: absolute; inset: 0 0 auto; z-index: 20; height: 52px; display: flex; justify-content: space-between; align-items: center; padding: 6px 26px 0 32px; font: 600 15px/20px var(--font-sans); color: var(--ink-strong); pointer-events: none;}
+.cf-phn__s::before {content: ""; position: absolute; left: 50%; top: 11px; width: 92px; height: 27px; translate: -50% 0; border-radius: 20px; background: #000;}
+.cf-phn__s svg {height: 12px; width: auto;}
+.cf-phn__h {position: absolute; left: 50%; bottom: 7px; z-index: 20; width: 124px; height: 5px; translate: -50% 0; border-radius: 5px; background: currentColor; color: var(--ink-strong); pointer-events: none;}
+:is(.cf-paysh, .cf-ph__s > div) > .cf-btn {justify-self: center; padding-inline: 34px !important;}
+@media (max-width: 480px) {
+  .cf-phn__s, .cf-phn__h {display: none;}
+}
+@keyframes cf-drawl { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes cf-okpop { from { scale: 0; } }

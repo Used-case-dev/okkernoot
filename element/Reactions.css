@@ -1,0 +1,35 @@
+/* Reactions from Okkernoot, https://okkernoot.dev/lib/#/c/Reactions. Text, data and pictures are samples: put in your own. */
+
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip {position: relative;}
+.cf-tip[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; max-width: min(280px, 80vw); overflow: hidden; text-overflow: ellipsis; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); z-index: 30;}
+.cf-tip[data-tip]:hover::after, .cf-tip[data-tip]:focus-visible::after, .cf-tip.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-av img {border-radius: 50%;}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-react {display: flex; flex-wrap: wrap; align-items: center; gap: 6px;}
+.cf-react > button {position: relative; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px 0 8px; border: 0; border-radius: var(--radius-pill); background: var(--surface-chip); font: 500 12.5px/1 var(--font-sans); color: var(--ink-muted); cursor: pointer; font-variant-numeric: tabular-nums; transition: background-color var(--dur-fast), color var(--dur-fast), transform var(--dur-base) var(--ease-spring);}
+.cf-react > button:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-react > button[aria-pressed="true"] {background: var(--surface-raised); color: var(--ink-strong); box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-react > button.pop {animation: cf-react-pop 360ms var(--ease-spring);}
+.cf-react > button.cf-ib {width: 28px; height: 28px; padding: 0; justify-content: center; background: none;}
+.cf-react__pick {position: absolute; z-index: 20; left: 0; bottom: calc(100% + 6px); display: flex; gap: 2px; padding: 4px; border-radius: var(--radius-pill); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: bottom left;}
+.cf-react__pick[hidden] {display: none;}
+.cf-react__pick .cf-ib {border-radius: 50%;}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }
+@keyframes cf-react-pop { 40% { transform: scale(1.14); } }

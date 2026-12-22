@@ -1,0 +1,70 @@
+/* DataTable from Okkernoot, https://okkernoot.dev/lib/#/c/DataTable. Text, data and pictures are samples: put in your own. */
+
+.cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-av--lg {width: 56px; height: 56px;}
+.cf-av--sm {width: 24px; height: 24px;}
+.cf-av--g1 {background: radial-gradient(90% 90% at 28% 22%, #fdfdfe, #d9d9df 58%, #b3b3bd);}
+.cf-av--g2 {background: radial-gradient(90% 90% at 70% 24%, #fdfdfe, #d9d9df 58%, #b3b3bd);}
+.cf-av--g3 {background: radial-gradient(90% 90% at 30% 78%, #fdfdfe, #d9d9df 58%, #b3b3bd);}
+.cf-av--g4 {background: radial-gradient(90% 90% at 72% 72%, #fdfdfe, #d9d9df 58%, #b3b3bd);}
+.cf-av--chrome {background: var(--surface-chip);}
+.cf-av--chrome::before {content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: #a9a9b3; opacity: .8;}
+.cf-av--chrome::after {content: ""; position: absolute; left: 50%; bottom: -18%; width: 72%; height: 52%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: #a9a9b3; opacity: .8;}
+.cf-check {display: flex; align-items: center; gap: 10px; font: 400 14px/20px var(--font-sans); color: var(--ink); cursor: pointer;}
+.cf-check input {appearance: none; -webkit-appearance: none; flex: none; width: 16px; height: 16px; margin: 0; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--ink-strong); cursor: pointer; transition: background-color var(--dur-fast);}
+.cf-check input:checked {background: var(--ink-strong) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/10px no-repeat;}
+.cf-check input[type=radio] {border-radius: 50%;}
+.cf-check input[type=radio]:checked {background: var(--surface); box-shadow: inset 0 0 0 5px var(--ink-strong);}
+.cf-filters {display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 6px;}
+.cf-filter {height: 28px; padding: 0 10px; border: 0; border-radius: var(--radius-sm); background: var(--surface-chip); font: 400 13px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-filter[aria-pressed="true"] {background: var(--ink-strong); color: var(--surface);}
+.cf-av img {border-radius: 50%;}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-check input:checked {background-color: var(--action); box-shadow: inset 0 0 0 1px var(--action);}
+.cf-check input[type=radio]:checked {background: var(--surface); box-shadow: inset 0 0 0 5px var(--action);}
+.cf-check input:indeterminate {background: var(--action) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M6 12h12'/%3E%3C/svg%3E") center/10px no-repeat; box-shadow: inset 0 0 0 1px var(--action);}
+.cf-check input:focus-visible {outline: 0; box-shadow: inset 0 0 0 1px var(--ink-strong), 0 0 0 1px var(--ink-strong);}
+.cf-pager {display: flex; align-items: center; gap: 4px; font: 400 13.5px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-pager__info {margin-right: auto; font-variant-numeric: tabular-nums;}
+.cf-pager__info b {font-weight: 400; color: var(--ink-strong);}
+.cf-status {display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 8px; border-radius: var(--radius-sm); background: var(--tag-gray-bg); color: var(--ink); font: 500 12.5px/20px var(--font-sans); white-space: nowrap;}
+.cf-status::before {content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c, var(--ink-faint));}
+.cf-status--green {--c: var(--success);}
+.cf-status--orange {--c: var(--chart-mark);}
+.cf-status--red {--c: var(--danger);}
+.cf-status--blue {--c: var(--accent);}
+.cf-dtable {width: 100%; border-collapse: collapse; font: 400 13.5px/20px var(--font-sans); color: var(--ink); font-variant-numeric: tabular-nums;}
+.cf-dtable th {padding: 0 12px 10px; text-align: left; font: 500 12.5px/16px var(--font-sans); color: var(--ink-muted); white-space: nowrap;}
+.cf-dtable th button {display: inline-flex; align-items: center; gap: 4px; height: 26px; margin: 0 -8px; padding: 0 8px; border: 0; border-radius: 6px; background: none; font: inherit; color: inherit; cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-dtable th button:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-dtable th button svg {opacity: 0; transition: opacity var(--dur-fast), transform var(--dur-base) var(--ease-out);}
+.cf-dtable th[aria-sort] button {color: var(--ink-strong);}
+.cf-dtable th[aria-sort] button svg {opacity: 1;}
+.cf-dtable th[aria-sort="descending"] button svg {transform: rotate(180deg);}
+.cf-dtable td {padding: 0 12px; height: 48px; box-shadow: inset 0 1px 0 var(--line); white-space: nowrap;}
+.cf-dtable td:first-child, .cf-dtable th:first-child {padding-left: 4px; width: 28px;}
+.cf-dtable .r {text-align: right;}
+.cf-dtable .r button {flex-direction: row-reverse;}
+.cf-dtable tbody tr {transition: background-color var(--dur-fast);}
+.cf-dtable tbody tr:hover {background: var(--surface-hover);}
+.cf-dtable tbody tr.is-sel {background: var(--surface-sunk);}
+.cf-dtable .who {display: flex; align-items: center; gap: 10px; color: var(--ink-strong);}
+.cf-dtable .muted {color: var(--ink-muted);}
+.cf-dtable-wrap {overflow-x: auto; margin: 0 -4px; padding: 0 4px;}

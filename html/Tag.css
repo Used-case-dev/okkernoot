@@ -1,0 +1,10 @@
+/* Tag from Okkernoot, https://okkernoot.dev/lib/#/c/Tag. Text, data and pictures are samples: put in your own. */
+
+.cf-row {display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-6);}
+.cf-tag {display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 8px; border-radius: var(--radius-sm); font: 500 12.5px/20px var(--font-sans); background: var(--tag-gray-bg); color: var(--tag-gray-ink); white-space: nowrap;}
+.cf-tag--dot {padding: 0 8px;}
+.cf-tag--dot::before {content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--dot, var(--ink-faint));}
+.cf-tag--blue {background: var(--tag-blue-bg); color: var(--tag-gray-ink); --dot: var(--tag-blue-ink);}
+.cf-tag--green {background: var(--tag-green-bg); color: var(--tag-gray-ink); --dot: var(--tag-green-ink);}
+.cf-tag--orange {background: var(--tag-orange-bg); color: var(--tag-gray-ink); --dot: var(--tag-orange-ink);}
+.cf-tag--red {background: var(--tag-red-bg); color: var(--tag-gray-ink); --dot: var(--tag-red-ink);}

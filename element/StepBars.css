@@ -1,0 +1,20 @@
+/* StepBars from Okkernoot, https://okkernoot.dev/lib/#/c/StepBars. Text, data and pictures are samples: put in your own. */
+
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-gbtn {appearance: none; border: 0; background: none; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
+.cf-gbtn:focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 3px;}
+.cf-steps3 {width: min(760px, 100%); font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-steps3__b {display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; height: 280px; margin-top: 18px;}
+.cf-steps3__b button {position: relative; height: 100%; text-align: left;}
+.cf-steps3__b i {position: absolute; left: 0; right: 0; bottom: 0; height: var(--h); border-radius: 12px 12px 0 0; background: linear-gradient(180deg, var(--c), color-mix(in srgb, var(--c) 40%, var(--surface))); transition: height .6s var(--ease-out);}
+.cf-steps3__b s {position: absolute; left: 100%; bottom: 0; width: 100%; height: var(--h); background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), transparent); clip-path: polygon(0 0, 100% calc(100% - var(--n) / var(--hh) * 100%), 100% 100%, 0 100%);}
+.cf-steps3__b button:last-child s {display: none;}
+.cf-steps3__b span {position: absolute; z-index: 1; left: 12px; bottom: calc(var(--ph) + 10px); white-space: nowrap; font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-steps3__b b {display: block; font: 400 22px/28px var(--font-sans); letter-spacing: -.035em; color: var(--ink-strong);}
+.cf-steps3 p {margin: 14px 0 0; min-height: 20px; font: 400 14px/20px var(--font-sans); color: var(--ink);}
+@media (max-width: 560px) {
+  .cf-steps3__b span {left: 2px; font-size: 11px; line-height: 14px; white-space: normal;}
+  .cf-steps3__b b {font-size: 16px; line-height: 20px;}
+  .cf-steps3__b i {border-radius: 8px 8px 0 0;}
+}

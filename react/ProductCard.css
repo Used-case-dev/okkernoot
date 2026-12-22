@@ -1,0 +1,4 @@
+/* ProductCard from Okkernoot, https://okkernoot.dev/lib/#/c/ProductCard. Text, data and pictures are samples: put in your own. */
+
+.cf-pcs2-i button.is-in svg:first-child { opacity: 0; scale: .3; }
+.cf-pcs2-i button.is-in svg:last-child { opacity: 1; scale: 1; }

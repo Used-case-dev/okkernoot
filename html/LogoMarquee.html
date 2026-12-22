@@ -1,0 +1,33 @@
+<!-- LogoMarquee from Okkernoot, https://okkernoot.dev/lib/#/c/LogoMarquee. Text, data and pictures are samples: put in your own. -->
+<link rel="stylesheet" href="okkernoot.css">
+<link rel="stylesheet" href="LogoMarquee.css">
+
+<div class="okk" id="okk-logomarquee">
+  <div class="cf-sec" style="padding-top: 40px; padding-bottom: 40px">
+    <div class="cf-meta" style="text-align: center; margin-bottom: 18px">Works with</div>
+    <div class="cf-marquee"><div class="cf-marquee__track" id="lm"></div></div>
+  </div>
+</div>
+
+<script type="module">
+  import { mount } from "./okkernoot.js";
+
+  mount(document.getElementById("okk-logomarquee"), ({ query }) => {
+    var B = [
+        ["stripe", "Stripe"],
+        ["mollie", "Mollie"],
+        ["supabase", "Supabase"],
+        ["googlecalendar", "Google Calendar"],
+        ["gmail", "Gmail"],
+        ["slack", "Slack"],
+        ["notion", "Notion"],
+        ["netlify", "Netlify"],
+        ["resend", "Resend"],
+        ["figma", "Figma"],
+      ],
+      h = B.map(function (b) {
+        return '<span><img src="https://okkernoot.dev/lib/media/brands/' + b[0] + '.svg" alt="">' + b[1] + "</span>";
+      }).join("");
+    query("#lm").innerHTML = h + h.replace(/<span>/g, '<span aria-hidden="true">');
+  });
+</script>

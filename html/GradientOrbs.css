@@ -1,0 +1,118 @@
+/* GradientOrbs from Okkernoot, https://okkernoot.dev/lib/#/c/GradientOrbs. Text, data and pictures are samples: put in your own. */
+
+.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
+:where(.cf-k) ul, :where(.cf-k) ol {list-style: none;}
+:where(.cf-k) img {display: block; max-width: 100%;}
+:where(.cf-k) a {color: inherit; text-decoration: none;}
+:where(.cf-k) button {font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit;}
+.cf-k :is(button, a, [tabindex]):focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+:where(.cf-k) input:focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+.cf-k form:has(input:focus-visible):not(:has(input ~ input, label ~ label)) {outline: 1px solid color-mix(in srgb, currentColor 40%, transparent); outline-offset: 2px;}
+.cf-k form:not(:has(input ~ input, label ~ label)) input:focus-visible {outline: none;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-k *, .cf-k *::before, .cf-k *::after {animation: none !important; transition-duration: .01s !important;}
+}
+
+.x-orb {
+  background: var(--surface);
+  padding: 36px 18px;
+  display: grid;
+  place-items: center;
+}
+.x-orb__g {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: min(860px, 100%);
+}
+.x-orb button {
+  position: relative;
+  aspect-ratio: 1/0.98;
+  background: var(--surface-sunk);
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--ink-strong);
+  font-size: 14px;
+}
+.x-orb button > span {
+  position: absolute;
+  left: 18px;
+  top: 15px;
+}
+.x-orb button > small {
+  position: absolute;
+  right: 18px;
+  bottom: 14px;
+  font: 400 13px var(--font-mono);
+  color: var(--ink-muted);
+}
+.x-orb i {
+  position: relative;
+  width: 54%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transition: transform 0.7s cubic-bezier(0.2, 1.1, 0.3, 1);
+}
+.x-orb button:hover i {
+  transform: scale(1.07);
+}
+.x-orb i::before,
+.x-orb i u {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--g);
+  background-size: 160% 160%;
+  animation: x-orb 11s ease-in-out infinite alternate;
+}
+.x-orb i::before {
+  inset: -3%;
+  filter: blur(20px);
+  opacity: 0.75;
+}
+.x-orb i u {
+  filter: blur(3.5px);
+  overflow: hidden;
+}
+@keyframes x-orb {
+  0% {
+    background-position: 0 0;
+    transform: rotate(0);
+  }
+  100% {
+    background-position: 100% 100%;
+    transform: rotate(50deg);
+  }
+}
+.x-orb button u,
+.x-orb button i::before {
+  transition: filter 0.5s;
+}
+.x-orb button:hover i::before {
+  filter: saturate(1.2) brightness(1.06);
+}
+.x-orb i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 22%, #ffffff73, #fff0 36%),
+    radial-gradient(circle at 50% 50%, #0000 62%, #ffffff4d 82%, #fff0);
+  filter: blur(2px);
+}
+@media (max-width: 640px) {
+  .x-orb {
+    padding: 14px 12px;
+  }
+  .x-orb__g {
+    grid-template-columns: 1fr 1fr;
+  }
+}

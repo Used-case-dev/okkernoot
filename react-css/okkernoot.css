@@ -1,0 +1,219 @@
+/* Okkernoot: the colors, sizes and type behind the parts. Change them here, or per part: <div class="okk" style="--accent: #c2410c">.
+   Dark when a parent has class="dark" or data-theme="dark". Geist is under the SIL Open Font License. */
+@font-face { font-family: Geist; src: url("./fonts/Geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("./fonts/GeistMono.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:where(.okk, .cf-toaster, .cf-domenu) {
+  --surface: #fafafa;
+  --surface-sunk: #f4f4f5;
+  --surface-hover: #ececee;
+  --surface-chip: #ebebed;
+  --surface-raised: #ffffff;
+  --ink: #1d1d20;
+  --ink-strong: #0a0a0b;
+  --ink-muted: #66666e;
+  --ink-faint: #8b8b94;
+  --line: #e6e6e9;
+  --control-line: #8c8c94;
+  --action: #111113;
+  --on-action: #ffffff;
+  --accent: #111113;
+  --accent-soft: #ececee;
+  --accent-ink: #0a0a0b;
+  --on-accent: #ffffff;
+  --focus: rgba(10,10,11,.2);
+  --danger: #c4332d;
+  --success: #2f7d55;
+  --grad-sky: #dedee3;
+  --grad-mist: #ebebee;
+  --grad-blush: #f6f6f7;
+  --grad-deep: #b9b9c2;
+  --chart-green: #8c8c95;
+  --chart-amber: #bdbdc5;
+  --chart-rose: #d9544b;
+  --chart-mark: #111113;
+  --tag-gray-bg: #efeff1;
+  --tag-gray-ink: #4b4b52;
+  --tag-blue-bg: #efeff1;
+  --tag-blue-ink: #2d5fd6;
+  --tag-green-bg: #efeff1;
+  --tag-green-ink: #23834f;
+  --tag-orange-bg: #efeff1;
+  --tag-orange-ink: #c2610c;
+  --tag-red-bg: #efeff1;
+  --tag-red-ink: #c4332d;
+  --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-24: 96px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --content-width: 720px;
+  --wide-width: 1120px;
+  --sidebar-width: 232px;
+  --row-height: 32px;
+  --control-height: 36px;
+  --font-sans: Geist, ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-body: Geist, ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-display: Geist, ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-heading: Geist, ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .15, 1);
+  --ease-spring: cubic-bezier(.3, 1.22, .5, 1);
+  --spring: linear(0,0.021,0.074,0.147,0.232,0.321,0.411,0.496,0.576,0.649,0.714,0.77,0.819,0.86,0.895,0.923,0.946,0.964,0.978,0.989,0.997,1.003,1.007,1.009,1.01,1.011,1.011,1.011,1.01,1.009,1.008,1.007,1.006,1.005,1.004,1.003,1.003,1.002,1.002,1.001,1.001,1.001,1,1,1);
+  --spring-bounce: linear(0,0.029,0.104,0.211,0.337,0.47,0.602,0.725,0.835,0.929,1.006,1.064,1.106,1.132,1.145,1.147,1.141,1.128,1.111,1.092,1.073,1.053,1.036,1.02,1.007,0.996,0.988,0.983,0.98,0.978,0.978,0.98,0.982,0.984,0.987,0.99,0.993,0.995,0.998,0.999,1.001,1.002,1.003,1.003,1);
+  --dur-fast: 140ms; --dur-base: 240ms; --dur-slow: 560ms;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --secondary: #ececee; --on-secondary: #1d1d20;
+  interpolate-size: allow-keywords;
+}
+:is(.dark, [data-theme="dark"]) :where(.okk, .cf-toaster, .cf-domenu), .okk:is(.dark, [data-theme="dark"]) {
+  --surface: #111113;
+  --surface-sunk: #17171a;
+  --surface-hover: #222226;
+  --surface-chip: #242428;
+  --surface-raised: #1c1c20;
+  --ink: #ececee;
+  --ink-strong: #ffffff;
+  --ink-muted: #9b9ba4;
+  --ink-faint: #777781;
+  --line: #27272c;
+  --control-line: #6c6c75;
+  --action: #f4f4f5;
+  --on-action: #111113;
+  --accent: #f4f4f5;
+  --accent-soft: #2a2a2f;
+  --accent-ink: #ffffff;
+  --on-accent: #111113;
+  --focus: rgba(255,255,255,.3);
+  --danger: #ff7b72;
+  --success: #5fc28e;
+  --grad-sky: #2b2b31;
+  --grad-mist: #232328;
+  --grad-blush: #1b1b1f;
+  --grad-deep: #4a4a53;
+  --chart-green: #8c8c95;
+  --chart-amber: #5d5d66;
+  --chart-rose: #ff7b72;
+  --chart-mark: #f4f4f5;
+  --tag-gray-bg: #2a2a2f;
+  --tag-gray-ink: #b5b5bd;
+  --tag-blue-bg: #2a2a2f;
+  --tag-blue-ink: #8db4ff;
+  --tag-green-bg: #2a2a2f;
+  --tag-green-ink: #7ccf9f;
+  --tag-orange-bg: #2a2a2f;
+  --tag-orange-ink: #f2ad6f;
+  --tag-red-bg: #2a2a2f;
+  --tag-red-ink: #ff8f86;
+  --shadow-pop: 0 0 0 1px rgba(255,255,255,0.07), 0 4px 10px rgba(0,0,0,0.4), 0 16px 36px rgba(0,0,0,0.5);
+  --secondary: #242428; --on-secondary: #ececee;
+  --night: #26262b;
+}
+
+.okk { display: contents; }
+:where(.okk, .cf-toaster, .cf-domenu) { font: 400 15px/25px var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; font-feature-settings: "ss01", "cv11"; text-wrap: pretty; text-align: start; }
+:where(.okk, .cf-toaster, .cf-domenu) *, :where(.okk, .cf-toaster, .cf-domenu) *::before, :where(.okk, .cf-toaster, .cf-domenu) *::after { box-sizing: border-box; }
+/* A project that resets every element (Tailwind) gets the browser's own values back inside a part; the part's CSS builds on those. */
+:where(.okk) :is(h1, h2, h3, h4, h5, h6, p, ul, ol, dl, dd, figure, blockquote, pre, menu, fieldset, legend, hr, button, input, select, textarea, dialog) { margin: revert; padding: revert; }
+:where(.okk) :is(h1, h2, h3, h4, h5, h6, small, button, input, select, textarea) { font-size: revert; font-weight: revert; }
+:where(.okk) :is(button, input, select, textarea) { font-family: revert; line-height: revert; letter-spacing: revert; }
+:where(.okk) button { appearance: revert; }
+:where(.okk) textarea { resize: revert; }
+:where(.okk) ::placeholder { color: revert; opacity: revert; }
+:where(.okk) table { border-collapse: revert; }
+:where(.okk) :is(td, th) { padding: 1px; }
+:where(.okk) :is(pre, code, kbd, samp) { font-family: revert; font-size: revert; }
+:where(.okk) :is(sub, sup) { font-size: revert; line-height: revert; position: revert; vertical-align: revert; }
+:where(.okk) :is(button, input, select, textarea, fieldset, hr, dialog) { border: revert; border-radius: revert; background-color: revert; color: revert; }
+:where(.okk) :is(ul, ol, menu) { list-style: revert; }
+:where(.okk) a { color: revert; text-decoration: revert; }
+:where(.okk) :is(img, svg, video, canvas, audio, iframe) { display: revert; vertical-align: revert; max-width: none; }
+:where(.okk) :is(h1, h2, h3, h4) { text-wrap: balance; }
+:where(.okk) svg { flex: none; }
+:where(.okk) :where(button, a, summary, [role="button"], [role="tab"], [role="option"]) { transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease, opacity var(--dur-fast) ease; }
+:where(.okk) details::details-content { block-size: 0; opacity: 0; overflow-y: clip; transition: block-size 280ms var(--ease-out), opacity 240ms ease, content-visibility 280ms allow-discrete; }
+:where(.okk) details[open]::details-content { block-size: auto; opacity: 1; }
+:where(.okk) :where(a, button, summary, [tabindex], [role]):focus { outline: 0; }
+:where(.okk) :where(a, button, summary, [tabindex], [role]):focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 2px; }
+:where(.okk) svg :is([tabindex], a, [role]):focus { outline: 0; }
+:where(.okk) svg :is([tabindex], a, [role]):focus-visible { filter: drop-shadow(0 0 1px var(--ink-strong)) drop-shadow(0 0 1px var(--ink-strong)); }
+:where(.okk) :where(button, summary, label, [role="button"], [role="tab"], [role="option"], [role="menuitem"]) { -webkit-user-select: none; user-select: none; }
+:where(.okk) ::selection { background: color-mix(in srgb, var(--ink-strong) 16%, transparent); }
+:where(.okk) [contenteditable]:focus, :where(.okk) [contenteditable]:focus-visible { outline: 0; }
+/* The focus ring is for the keyboard: okkernoot.js sees a click or a tap and then there is none. */
+[data-pointer] :where(.okk, .cf-toaster, .cf-domenu) { --focus: transparent; }
+[data-pointer] :is(.okk, .cf-domenu, .cf-toaster) :is(a, button, summary, [tabindex], [role]):focus-visible { outline: 0 !important; filter: none !important; }
+@media (prefers-reduced-motion: reduce) { :where(.okk) *, :where(.okk) *::before, :where(.okk) *::after { animation: none !important; transition-duration: 0s !important; } }
+
+/* Menus and messages */
+.cf-toast {display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 40px; padding: 0 16px; border-radius: var(--radius-md); background: var(--action); color: var(--on-action); font: 400 13.5px/20px var(--font-sans); box-shadow: var(--shadow-pop); animation: cf-toast-in var(--dur-slow) var(--ease-out) backwards;}
+.cf-toast:has(button) {padding-right: 6px;}
+.cf-toast button {font: 500 13px/20px var(--font-sans); height: 28px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: var(--on-action); opacity: .7; cursor: pointer;}
+.cf-toast button:hover {opacity: 1; background: rgba(127,127,127,.18);}
+.cf-style {display: flex; flex-direction: column; gap: 8px; cursor: pointer;}
+.cf-spin {width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid currentColor; border-right-color: transparent; animation: cf-spin .7s linear infinite;}
+.cf-pop {position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); min-width: 100%; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
+.cf-pop[hidden] {display: none;}
+.cf-listbox__o {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 8px; height: 32px; padding: 0 12px 0 8px; border: 0; border-radius: var(--radius-md); background: none; font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; text-align: left; transition: background-color var(--dur-fast);}
+.cf-listbox__o:hover, .cf-listbox__o.is-active {background: var(--surface-hover);}
+.cf-listbox__o .ck {width: 16px; height: 16px; color: var(--ink-strong); opacity: 0; transition: opacity var(--dur-fast);}
+.cf-listbox__o[aria-selected="true"] {color: var(--ink-strong);}
+.cf-listbox__o[aria-selected="true"] .ck {opacity: 1;}
+.cf-listbox__o small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-faint);}
+.cf-listbox__o img {width: 20px; height: 20px; border-radius: 50%; object-fit: cover;}
+.cf-listbox__o .box {width: 16px; height: 16px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--ink-strong); display: grid; place-items: center; color: var(--on-action); transition: background-color var(--dur-fast); flex: none;}
+.cf-listbox__o[aria-selected="true"] .box {background: var(--action); box-shadow: inset 0 0 0 1px var(--action);}
+.cf-toaster {position: fixed; left: 50%; bottom: 24px; z-index: 90; display: grid; justify-items: center; gap: 8px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); pointer-events: none;}
+.cf-toaster .cf-toast {pointer-events: auto; transition: opacity .2s ease, transform .2s ease;}
+.cf-toaster .cf-toast.is-out {opacity: 0; transform: translateY(6px);}
+.cf-domenu {position: absolute; z-index: 80; width: max-content; right: auto; bottom: auto; padding: 6px;}
+.cf-domenu .cf-listbox__o {width: 100%;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-sidebar, .is-leaving, .cf-toaster .cf-toast {transition: none;}
+}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+.cf-domenu {transition: opacity 140ms ease, translate 140ms ease;}
+.cf-domenu.is-out {opacity: 0; translate: 0 -4px; pointer-events: none;}
+.cf-toaster .cf-toast {grid-area: 1 / 1; transition: opacity .2s ease, transform .2s ease, translate .32s var(--ease-out);}
+.cf-toaster .cf-toast:not(:last-child) {translate: 0 -48px;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-seg__pill--k, .cf-tabline__bar--k, .cf-toaster .cf-toast {transition: none !important;}
+}
+.cf-flw {position: relative;}
+.cf-flw > svg {position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;}
+.cf-flw > svg path {fill: none; stroke: var(--surface-chip); stroke-width: 2.500; transition: stroke .3s;}
+.cf-flw > svg path.go {stroke: var(--ink-strong); stroke-width: 3; stroke-linecap: round;}
+.cf-flw__n {position: absolute; z-index: 1; translate: -50% -50%; display: grid; justify-items: center; min-width: 116px; padding: 15px 18px; box-sizing: border-box; border: 0; border-radius: 26px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 18px 34px -26px rgba(10,10,11,.4); font: 400 13.500px/19px var(--font-sans); color: var(--ink-muted); text-align: center; white-space: nowrap; transition: background-color .3s, color .3s, scale .45s var(--spring), opacity .3s;}
+button.cf-flw__n {cursor: pointer;}
+.cf-flw__n b {font: 500 15.500px/21px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); transition: color .3s;}
+.cf-flw__n small {font: inherit;}
+.cf-flw__n small:empty {display: none;}
+.cf-flw__n i {display: grid; place-items: center; height: 26px; margin-bottom: 5px; color: var(--ink-strong); transition: color .3s;}
+.cf-flw__n.on {background: var(--action); color: color-mix(in srgb, var(--on-action) 68%, transparent); scale: 1.05;}
+.cf-flw__n.on :is(b, i) {color: var(--on-action);}
+.cf-flw__n.off {background: var(--surface); box-shadow: 0 0 0 1px var(--line); color: var(--ink-faint);}
+.cf-flw__n.off :is(b, i) {color: var(--ink-faint);}
+.cf-flw__n.bad {background: var(--danger); color: rgba(255,255,255,.8);}
+.cf-flw__n.bad :is(b, i) {color: #fff;}
+.cf-flw__p {position: absolute; left: 0; top: 0; z-index: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--ink-strong); offset-rotate: 0deg; box-shadow: 0 0 0 5px var(--surface); pointer-events: none;}
+.cf-flw__p.is-t {z-index: 2; width: auto; height: auto; padding: 5px 12px; border-radius: 14px; background: var(--action); color: var(--on-action); font: 500 13px/18px var(--font-sans); white-space: nowrap; box-shadow: none;}
+@media (max-width: 620px) {
+  .cf-flw__n {min-width: 96px; padding: 12px 13px; border-radius: 22px;}
+  .cf-flw__n b {font-size: 14.500px;}
+}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }
+@keyframes cf-toast-in { from { opacity: 0; transform: translateY(12px) scale(.98); filter: blur(4px); } }
+@keyframes cf-spin { to { transform: rotate(360deg); } }

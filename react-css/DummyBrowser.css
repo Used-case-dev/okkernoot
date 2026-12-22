@@ -1,0 +1,61 @@
+/* DummyBrowser from Okkernoot, https://okkernoot.dev/lib/#/c/DummyBrowser. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .86;}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn--white {background: #fff; color: #111; height: 40px; padding: 0 18px; font-size: 15px;}
+.cf-btn--white:hover {background: #fff; opacity: .9;}
+.cf-stage2 {position: relative; overflow: hidden; border-radius: 20px; padding: 36px 36px 0; display: flex; align-items: flex-end; justify-content: center;}
+.cf-stage2--sky {background: #e9e9ec;}
+.cf-stage2--ink {background: #0d0e10;}
+.cf-stage2--photo {background-size: cover; background-position: center;}
+.cf-win {width: 100%; border-radius: 12px 12px 0 0; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px rgba(10,10,11,.06), 0 30px 70px -30px rgba(10,10,11,.35); color: #0a0a0b;}
+.cf-win__bar {display: grid; grid-template-columns: 80px 1fr 80px; align-items: center; height: 40px; padding: 0 14px; background: #f6f6f7; box-shadow: inset 0 -1px 0 rgba(10,10,11,.06);}
+.cf-win__dots {display: flex; gap: 7px;}
+.cf-win__dots i {width: 11px; height: 11px; border-radius: 50%; background: #dcdcdf;}
+.cf-win__url {justify-self: center; display: flex; align-items: center; gap: 6px; height: 26px; padding: 0 14px; min-width: 46%; justify-content: center; border-radius: 8px; background: #ececee; font: 400 12px/16px var(--font-sans); color: #55575c;}
+.cf-win__tools {justify-self: end; display: flex; gap: 12px; color: #8a8c91;}
+.cf-win--dark {background: #16171a; color: #f4f4f5; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 30px 80px -30px rgba(0,0,0,.8);}
+.cf-win--dark .cf-win__bar {background: #1e1f23; box-shadow: inset 0 -1px 0 rgba(255,255,255,.06);}
+.cf-win--dark .cf-win__dots i {background: #3a3b40;}
+.cf-win--dark .cf-win__url {background: #2a2b30; color: #a3a5ab;}
+.cf-win--glass {background: rgba(255,255,255,.72); -webkit-backdrop-filter: blur(24px) saturate(1.5); backdrop-filter: blur(24px) saturate(1.5); box-shadow: inset 0 0 0 1px rgba(255,255,255,.6), 0 30px 70px -30px rgba(10,20,40,.45);}
+.cf-win--glass .cf-win__bar {background: rgba(255,255,255,.35);}
+.cf-win--glass .cf-win__url {background: rgba(255,255,255,.6);}
+.cf-tilt {perspective: 1400px;}
+.cf-tilt .cf-win {border-radius: 12px; transform: rotateX(14deg) rotateY(-16deg) rotateZ(3deg); transform-origin: 60% 40%; box-shadow: 0 0 0 1px rgba(10,10,11,.06), 40px 50px 80px -30px rgba(10,10,11,.35); transition: transform .8s var(--ease-out);}
+.cf-tilt:hover .cf-win {transform: rotateX(6deg) rotateY(-7deg) rotateZ(1deg);}
+.cf-site {font-family: var(--font-sans);}
+.cf-site__nav {display: flex; align-items: center; gap: 18px; height: 48px; padding: 0 22px; font: 400 12px/16px var(--font-sans); color: inherit;}
+.cf-site__nav b {font: 600 15px/18px var(--font-sans); letter-spacing: -.02em; margin-right: 8px;}
+.cf-site__nav span {opacity: .6;}
+.cf-site__nav .cf-btn {margin-left: auto; height: 28px; padding: 0 12px; font-size: 12px;}
+.cf-site__hero {display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; align-items: center; padding: 22px 22px 0;}
+.cf-site__hero h4 {margin: 0 0 8px; font: 500 30px/32px var(--font-sans); letter-spacing: -.035em;}
+.cf-site__hero p {margin: 0 0 14px; font: 400 12.5px/18px var(--font-sans); opacity: .65;}
+.cf-site__hero .cf-btn {height: 30px; padding: 0 12px; font-size: 12px;}
+.cf-site__img {height: 200px; border-radius: 10px 10px 0 0; background-size: cover; background-position: 60% 30%;}
+.cf-site__grid {display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; padding: 6px 22px 22px;}
+.cf-site__grid > div > div {aspect-ratio: 1; border-radius: 8px; background: #efeeec center/cover;}
+.cf-site__grid small {display: flex; justify-content: space-between; margin-top: 6px; font: 400 11px/14px var(--font-sans);}
+.cf-phone3 {width: 230px; height: 470px; border-radius: 42px; padding: 9px; background: #0d0d0f; box-shadow: 0 0 0 1px #2a2a2e, 0 40px 80px -30px rgba(10,10,11,.5); flex: none;}
+.cf-phone3__s {position: relative; height: 100%; border-radius: 34px; overflow: hidden; background: #fff; color: #0a0a0b;}
+.cf-phone3__s::before {content: ""; position: absolute; top: 9px; left: 50%; width: 76px; height: 22px; margin-left: -38px; border-radius: 12px; background: #0d0d0f; z-index: 3;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .88;}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-two2 {display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 24px;}
+@media (max-width: 480px) {
+  .cf-stage2 {height: auto !important; min-height: 0; align-items: flex-start; padding: 20px 16px 0;}
+  .cf-win .cf-site__nav > span {display: none;}
+}

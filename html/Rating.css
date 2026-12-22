@@ -1,0 +1,15 @@
+/* Rating from Okkernoot, https://okkernoot.dev/lib/#/c/Rating. Text, data and pictures are samples: put in your own. */
+
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-stars {display: inline-flex; gap: 2px;}
+.cf-stars button {width: 30px; height: 30px; display: grid; place-items: center; border: 0; background: none; padding: 0; color: var(--ink-faint); cursor: pointer; transition: transform var(--dur-base) var(--ease-spring), color var(--dur-fast);}
+.cf-stars button svg {fill: transparent; transition: fill var(--dur-fast);}
+.cf-stars button.on {color: var(--ink-strong);}
+.cf-stars button.on svg {fill: currentColor;}
+.cf-stars button:active {transform: scale(.88);}
+.cf-nps {display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px;}
+.cf-nps button {height: 36px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 13.5px/1 var(--font-sans); color: var(--ink); cursor: pointer; font-variant-numeric: tabular-nums; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-nps button:hover {background: var(--surface-hover);}
+.cf-nps button[aria-checked="true"] {background: var(--action); color: var(--on-action);}
+.cf-nps__ends {display: flex; justify-content: space-between; margin-top: 8px; font: 400 12.5px/16px var(--font-sans); color: var(--ink-faint);}

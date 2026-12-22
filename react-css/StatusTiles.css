@@ -1,0 +1,15 @@
+/* StatusTiles from Okkernoot, https://okkernoot.dev/lib/#/c/StatusTiles. Text, data and pictures are samples: put in your own. */
+
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-gbtn {appearance: none; border: 0; background: none; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
+.cf-gbtn:focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 3px;}
+.cf-gtiles {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; width: min(760px, 100%);}
+.cf-gtile {position: relative; display: flex; align-items: flex-start; overflow: hidden; height: 168px; padding: 18px; box-sizing: border-box; border-radius: 32px; background: #131316; color: #fff; text-align: left; box-shadow: inset 0 0 0 1px rgba(255,255,255,.1), inset 0 1px 1px rgba(255,255,255,.24); font: 400 18px/23px var(--font-sans); letter-spacing: -.02em; transition: translate .3s var(--ease-out);}
+.cf-gtile:hover {translate: 0 -3px;}
+.cf-gtile::before {content: ""; position: absolute; left: var(--mx, 20%); top: var(--my, 10%); width: 220px; height: 220px; margin: -110px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.26), transparent); transition: opacity .3s; opacity: .7;}
+.cf-gtile:hover::before {opacity: 1;}
+.cf-gtile__h {position: relative; display: flex; align-items: center; gap: 14px;}
+.cf-gtile__h i {width: 50px; height: 50px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.1); box-shadow: inset 0 1px 1px rgba(255,255,255,.3);}
+.cf-gtile__f {position: absolute; left: 20px; right: 18px; bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end;}
+.cf-gtile__f b {font: 400 44px/44px var(--font-sans); letter-spacing: -.042em; font-variant-numeric: tabular-nums;}
+.cf-gtile__f span {width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.1);}

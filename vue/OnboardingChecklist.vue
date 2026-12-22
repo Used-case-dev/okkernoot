@@ -1,0 +1,225 @@
+<!-- OnboardingChecklist from Okkernoot, https://okkernoot.dev/lib/#/c/OnboardingChecklist. Text, data and pictures are samples: put in your own. -->
+<script setup>
+import { onBeforeUnmount, onMounted, ref } from "vue";
+import { mount } from "./okkernoot.js";
+import "./okkernoot.css";
+
+const root = ref(null);
+let stop;
+onMounted(() => {
+  stop = mount(root.value, ({ query }) => {
+    var w = query("#ob"),
+      its = w.querySelectorAll(".cf-checklist-item"),
+      ring = w.querySelectorAll("circle")[1],
+      s = w.querySelector(".cf-checklist-head small");
+    function draw() {
+      var n = w.querySelectorAll(".cf-checklist-item.is-done").length;
+      ring.style.strokeDashoffset = 94.2 * (1 - n / its.length);
+      s.textContent = n === its.length ? "Done. You can close this list." : n + " of " + its.length + " done";
+    }
+    w.addEventListener("click", function (e) {
+      var it = e.target.closest(".cf-checklist-item");
+      if (it && e.target.closest(".dot,.cf-btn")) {
+        it.classList.toggle("is-done", e.target.closest(".cf-btn") ? true : !it.classList.contains("is-done"));
+        draw();
+      }
+      if (e.target.closest(".cf-checklist-head .cf-ib")) ContentFirst.remove(w, "Checklist hidden");
+    });
+    requestAnimationFrame(draw);
+  });
+});
+onBeforeUnmount(() => stop?.());
+</script>
+
+<template>
+  <div class="okk" ref="root">
+    <div style="padding: 28px; width: 100%; max-width: 436px; margin: 0 auto; box-sizing: border-box">
+      <div class="w-[min(380px,100%)] p-4.5 rounded-(--radius-xl) bg-(--surface-sunk)" id="ob">
+        <div class="cf-checklist-head flex items-center gap-3 mb-3">
+          <svg
+            class="flex-none size-8.5 [&_circle]:fill-none [&_circle]:stroke-3 [&_circle+circle]:stroke-(--ink-strong) [&_circle+circle]:[stroke-linecap:round] [&_circle+circle]:transform-[rotate(-90deg)] [&_circle+circle]:origin-[center] [&_circle+circle]:transition-[stroke-dashoffset] [&_circle+circle]:duration-600 [&_circle+circle]:ease-(--ease-out)"
+            viewBox="0 0 36 36"
+            aria-hidden="true"
+          >
+            <circle cx="18" cy="18" r="15" stroke="var(--surface-hover)"></circle>
+            <circle cx="18" cy="18" r="15" stroke-dasharray="94.2" stroke-dashoffset="94.2"></circle>
+          </svg>
+          <div class="flex-1"><b class="block text-[15px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Get started</b><small
+              class="text-[12.5px]/[16px] font-normal text-(--ink-muted) tabular-nums [font-feature-settings:normal]"
+            ></small></div>
+          <button
+            class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
+            type="button"
+            data-tip="Hide"
+            data-tip-align="end"
+            aria-label="Hide"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M6 6l12 12M18 6 6 18"></path>
+            </svg>
+          </button>
+        </div>
+        <div
+          class="cf-checklist-item is-done flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
+        >
+          <button
+            class="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
+            type="button"
+            aria-label="Ready"
+          >
+            <svg
+              class="opacity-0 transform-[scale(.5)] [transition:opacity_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] [.cf-checklist-item.is-done_&]:opacity-100 [.cf-checklist-item.is-done_&]:transform-none"
+              viewBox="0 0 24 24"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 12 5 5 9-10"></path>
+            </svg>
+          </button>
+          <span
+            class="flex-1 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [.cf-checklist-item.is-done>&]:text-(--ink-faint) [.cf-checklist-item.is-done>&]:[text-decoration:line-through] [.cf-checklist-item.is-done>&&]:[text-decoration-color:var(--ink-faint)]"
+          >Make an account</span>
+        </div>
+        <div
+          class="cf-checklist-item is-done flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
+        >
+          <button
+            class="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
+            type="button"
+            aria-label="Ready"
+          >
+            <svg
+              class="opacity-0 transform-[scale(.5)] [transition:opacity_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] [.cf-checklist-item.is-done_&]:opacity-100 [.cf-checklist-item.is-done_&]:transform-none"
+              viewBox="0 0 24 24"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 12 5 5 9-10"></path>
+            </svg>
+          </button>
+          <span
+            class="flex-1 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [.cf-checklist-item.is-done>&]:text-(--ink-faint) [.cf-checklist-item.is-done>&]:[text-decoration:line-through] [.cf-checklist-item.is-done>&&]:[text-decoration-color:var(--ink-faint)]"
+          >Add your first class</span>
+          <button
+            class="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
+            type="button"
+          >Add</button>
+        </div>
+        <div
+          class="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
+        >
+          <button
+            class="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
+            type="button"
+            aria-label="Ready"
+          >
+            <svg
+              class="opacity-0 transform-[scale(.5)] [transition:opacity_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] [.cf-checklist-item.is-done_&]:opacity-100 [.cf-checklist-item.is-done_&]:transform-none"
+              viewBox="0 0 24 24"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 12 5 5 9-10"></path>
+            </svg>
+          </button>
+          <span
+            class="flex-1 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [.cf-checklist-item.is-done>&]:text-(--ink-faint) [.cf-checklist-item.is-done>&]:[text-decoration:line-through] [.cf-checklist-item.is-done>&&]:[text-decoration-color:var(--ink-faint)]"
+          >Fill in the schedule</span>
+          <button
+            class="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
+            type="button"
+          >Fill in</button>
+        </div>
+        <div
+          class="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
+        >
+          <button
+            class="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
+            type="button"
+            aria-label="Ready"
+          >
+            <svg
+              class="opacity-0 transform-[scale(.5)] [transition:opacity_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] [.cf-checklist-item.is-done_&]:opacity-100 [.cf-checklist-item.is-done_&]:transform-none"
+              viewBox="0 0 24 24"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 12 5 5 9-10"></path>
+            </svg>
+          </button>
+          <span
+            class="flex-1 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [.cf-checklist-item.is-done>&]:text-(--ink-faint) [.cf-checklist-item.is-done>&]:[text-decoration:line-through] [.cf-checklist-item.is-done>&&]:[text-decoration-color:var(--ink-faint)]"
+          >Turn on payments</span>
+          <button
+            class="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
+            type="button"
+          >Turn on</button>
+        </div>
+        <div
+          class="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
+        >
+          <button
+            class="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
+            type="button"
+            aria-label="Ready"
+          >
+            <svg
+              class="opacity-0 transform-[scale(.5)] [transition:opacity_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] [.cf-checklist-item.is-done_&]:opacity-100 [.cf-checklist-item.is-done_&]:transform-none"
+              viewBox="0 0 24 24"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 12 5 5 9-10"></path>
+            </svg>
+          </button>
+          <span
+            class="flex-1 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [.cf-checklist-item.is-done>&]:text-(--ink-faint) [.cf-checklist-item.is-done>&]:[text-decoration:line-through] [.cf-checklist-item.is-done>&&]:[text-decoration-color:var(--ink-faint)]"
+          >Invite a colleague</span>
+          <button
+            class="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_var(--dur-fast)_ease,opacity_var(--dur-fast)_ease,transform_var(--dur-fast)_ease] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
+            type="button"
+          >Invite</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

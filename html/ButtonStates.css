@@ -1,0 +1,20 @@
+/* ButtonStates from Okkernoot, https://okkernoot.dev/lib/#/c/ButtonStates. Text, data and pictures are samples: put in your own. */
+
+.x-bs { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 36px 20px; }
+.x-bs button { position: relative; display: inline-flex; align-items: center; justify-content: center; height: 52px; min-width: 52px; padding: 0 26px; border: 0; border-radius: 26px; background: var(--action); font: 500 16px/20px var(--font-sans); letter-spacing: -.012em; color: var(--on-action); white-space: nowrap; overflow: hidden; cursor: pointer; transition: width .5s cubic-bezier(.3,1.2,.4,1), background-color .3s, transform .16s; }
+.x-bs button:active { transform: scale(.965); } .x-bs button:focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 3px; }
+.x-bs span { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; transition: opacity .2s, translate .35s var(--ease-out), filter .2s; } .x-bs span.out { opacity: 0; translate: 0 -10px; filter: blur(3px); } .x-bs span.in { opacity: 0; translate: 0 10px; filter: blur(3px); transition: none; }
+.x-bs svg { flex: none; } .x-bs .spin { animation: xbs .8s linear infinite; } @keyframes xbs { to { rotate: 360deg; } }
+.x-bs .bar { background: var(--surface-chip); color: var(--ink-strong); } .x-bs .bar::before { content: ""; position: absolute; inset: 0; background: var(--ink-strong); opacity: .13; transform-origin: 0 50%; scale: var(--p, 0) 1; } .x-bs .bar b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.x-bs .no { background: var(--danger); color: #fff; animation: xno .42s var(--ease-out); } @keyframes xno { 20% { translate: -7px 0; } 45% { translate: 6px 0; } 70% { translate: -3px 0; } }
+.x-bs .done path { stroke-dasharray: 1; animation: xdr .4s .05s var(--ease-out) both; } @keyframes xdr { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+/* the icons move when you point at the button */
+.x-bs .ok-bell *{transform-origin:12px 12px}
+.x-bs :is(a, button):hover .ok-bell .w{animation:ok-w 0.7s cubic-bezier(.4,0,.2,1) both}
+@keyframes ok-w{15%{rotate:-14deg}35%{rotate:11deg}55%{rotate:-7deg}75%{rotate:4deg}}
+.x-bs .ok-download *{transform-origin:12px 12px}
+.x-bs :is(a, button):hover .ok-download .o{animation:ok-o 0.6s cubic-bezier(.4,0,.2,1) both}
+@keyframes ok-o{40%{translate:var(--m)}75%{translate:calc(var(--m)*-.15)}}
+.x-bs .ok-send *{transform-origin:12px 12px}
+.x-bs :is(a, button):hover .ok-send .o{animation:ok-o 0.6s cubic-bezier(.4,0,.2,1) both}
+@media (prefers-reduced-motion: reduce) { .x-bs svg * { animation: none !important; } }

@@ -1,0 +1,6 @@
+/* AgentMenu from Okkernoot, https://okkernoot.dev/lib/#/c/AgentMenu. Text, data and pictures are samples: put in your own. */
+
+@keyframes x-am { from {
+      transform: scale(0.85);
+      opacity: 0;
+    } }

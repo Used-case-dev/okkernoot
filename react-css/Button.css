@@ -1,0 +1,28 @@
+/* Button from Okkernoot, https://okkernoot.dev/lib/#/c/Button. Text, data and pictures are samples: put in your own. */
+
+.cf-spin {width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid currentColor; border-right-color: transparent; animation: cf-spin .7s linear infinite;}
+.cf-shw {width: min(860px, 100%); margin: 0 auto; padding: 36px 24px; box-sizing: border-box; display: grid; gap: 34px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-shw__r {display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 14px 24px; align-items: center;}
+.cf-shw__r > div {display: flex; flex-wrap: wrap; align-items: center; gap: 12px;}
+@media (max-width: 560px) {
+  .cf-shw__r {grid-template-columns: 1fr;}
+}
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b--soft {background: var(--surface-chip);}
+.cf-b--soft:hover {background: var(--surface-hover);}
+.cf-b--line {box-shadow: inset 0 0 0 1px var(--line);}
+.cf-b--line:hover {box-shadow: inset 0 0 0 1px var(--ink-strong);}
+.cf-b--text {padding: 0 8px;}
+.cf-b--text:hover {color: var(--ink-muted);}
+.cf-b--red {background: var(--danger); color: #fff;}
+.cf-b--red:hover {opacity: .86;}
+.cf-b--s {height: 34px; padding: 0 15px; font-size: 13.500px; gap: 7px;}
+.cf-b--l {height: 56px; padding: 0 30px; font-size: 17px;}
+.cf-b--i {width: 46px; padding: 0;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-b.is-busy .cf-spin {position: absolute; color: var(--on-action);}
+@keyframes cf-spin { to { transform: rotate(360deg); } }

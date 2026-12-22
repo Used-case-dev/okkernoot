@@ -1,0 +1,4 @@
+/* Sidebar from Okkernoot, https://okkernoot.dev/lib/#/c/Sidebar. Text, data and pictures are samples: put in your own. */
+
+textarea.cf-input { height: auto; }
+.cf-sidebar.is-folded .cf-nav .cf-ib { color: var(--ink); }

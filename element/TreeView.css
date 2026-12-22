@@ -1,0 +1,15 @@
+/* TreeView from Okkernoot, https://okkernoot.dev/lib/#/c/TreeView. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-tree {font: 400 13.5px/20px var(--font-sans); color: var(--ink); user-select: none;}
+.cf-tree ul {list-style: none; margin: 0; padding: 0;}
+.cf-tree ul ul {padding-left: 18px; overflow: hidden;}
+.cf-tree li[aria-expanded="false"] > ul {display: none;}
+.cf-tree__r {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 6px; height: 30px; padding: 0 8px 0 4px; border-radius: 6px; cursor: pointer; transition: background-color var(--dur-fast);}
+.cf-tree__r:hover {background: var(--surface-hover);}
+.cf-tree__r.is-sel {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-tree__r:focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-tree__c {width: 16px; height: 16px; display: grid; place-items: center; color: var(--ink-faint); transition: transform var(--dur-base) var(--ease-out); flex: none;}
+li[aria-expanded="true"] > .cf-tree__r .cf-tree__c {transform: rotate(90deg);}
+.cf-tree__r > svg {color: var(--ink-muted);}
+.cf-tree__r small {margin-left: 8px; font-size: 12px; color: var(--ink-faint);}

@@ -1,0 +1,19 @@
+/* Gauge from Okkernoot, https://okkernoot.dev/lib/#/c/Gauge. Text, data and pictures are samples: put in your own. */
+
+.cf-slider {-webkit-appearance: none; appearance: none; display: block; width: 100%; height: 32px; margin: 0; background: none; cursor: grab; outline: 0; touch-action: pan-y;}
+.cf-slider:active {cursor: grabbing;}
+.cf-slider::-webkit-slider-runnable-track {height: 6px; border-radius: 3px; background: linear-gradient(var(--ink-strong), var(--ink-strong)) 0 0 / calc(16px + (100% - 32px) * var(--v, 50) / 100) 100% no-repeat, color-mix(in srgb, var(--ink-strong) 11%, transparent);}
+.cf-slider::-moz-range-track {height: 6px; border-radius: 3px; background: linear-gradient(var(--ink-strong), var(--ink-strong)) 0 0 / calc(16px + (100% - 32px) * var(--v, 50) / 100) 100% no-repeat, color-mix(in srgb, var(--ink-strong) 11%, transparent);}
+.cf-slider::-webkit-slider-thumb {-webkit-appearance: none; width: 32px; height: 22px; margin-top: -8px; border-radius: 11px; background: #fff; box-shadow: 0 0 0 .5px rgba(10,10,11,.1), 0 1px 2px rgba(10,10,11,.1), 0 4px 12px rgba(10,10,11,.16); transition: transform .35s var(--ease-spring), box-shadow .2s;}
+.cf-slider::-moz-range-thumb {width: 32px; height: 22px; border: 0; border-radius: 11px; background: #fff; box-shadow: 0 0 0 .5px rgba(10,10,11,.1), 0 1px 2px rgba(10,10,11,.1), 0 4px 12px rgba(10,10,11,.16); transition: transform .35s var(--ease-spring), box-shadow .2s;}
+.cf-slider:active::-webkit-slider-thumb {transform: scale(1.16); box-shadow: 0 0 0 .5px rgba(10,10,11,.08), 0 6px 18px rgba(10,10,11,.2);}
+.cf-slider:active::-moz-range-thumb {transform: scale(1.16); box-shadow: 0 0 0 .5px rgba(10,10,11,.08), 0 6px 18px rgba(10,10,11,.2);}
+.cf-slider:focus-visible::-webkit-slider-thumb {box-shadow: 0 0 0 1px var(--ink-strong), 0 4px 12px rgba(10,10,11,.16);}
+.cf-slider:focus-visible::-moz-range-thumb {box-shadow: 0 0 0 1px var(--ink-strong), 0 4px 12px rgba(10,10,11,.16);}
+.cf-slider:disabled {opacity: .4; cursor: default;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-dial {width: min(420px, 100%); text-align: center; font: 400 15px/22px var(--font-sans); color: var(--ink-muted);}
+.cf-dial svg {display: block; width: 100%; height: auto; overflow: visible;}
+.cf-dial line {stroke-linecap: round; transition: stroke .25s;}
+.cf-dial strong {display: block; margin-top: -86px; font: 400 76px/80px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-dial .cf-slider {margin-top: 14px;}

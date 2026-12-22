@@ -1,0 +1,51 @@
+/* Drawer from Okkernoot, https://okkernoot.dev/lib/#/c/Drawer. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .86;}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-item {display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: 10px 0;}
+.cf-item > div {flex: 1; min-width: 0;}
+.cf-item__t {font: 500 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-item > .cf-logo, .cf-item > svg {color: var(--ink-strong);}
+.cf-scrim {position: absolute; inset: 0; background: rgba(10,10,11,.18); backdrop-filter: blur(2px); animation: cf-fade var(--dur-base) ease backwards;}
+.cf-filter {height: 28px; padding: 0 10px; border: 0; border-radius: var(--radius-sm); background: var(--surface-chip); font: 400 13px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-filter[aria-pressed="true"] {background: var(--ink-strong); color: var(--surface);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-chips {display: flex; gap: 6px; flex-wrap: wrap;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .88;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn--text {height: auto; padding: 2px 0; background: none; color: var(--ink-strong);}
+.cf-btn--text:hover {background: none; text-decoration: underline; text-underline-offset: 3px;}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-drawer {position: relative; overflow: hidden; height: 100%; border-radius: var(--radius-xl); background: var(--surface);}
+.cf-drawer .cf-scrim {transition: opacity var(--dur-base) ease;}
+.cf-drawer:not(.is-open) .cf-scrim {opacity: 0; pointer-events: none;}
+.cf-drawer__sheet {position: absolute; left: 0; right: 0; bottom: 0; max-height: 86%; display: flex; flex-direction: column; padding: 8px 20px 20px; border-radius: 22px 22px 0 0; background: var(--surface-raised); box-shadow: 0 -10px 40px rgba(10,10,11,.12); transform: translateY(105%); transition: transform 420ms var(--ease-out); touch-action: none;}
+.cf-drawer.is-open .cf-drawer__sheet {transform: translateY(0);}
+.cf-drawer__sheet.is-drag {transition: none;}
+.cf-drawer__handle {width: 36px; height: 4px; flex: none; margin: 0 auto 14px; border-radius: 2px; background: var(--surface-hover); cursor: grab;}
+.cf-drawer__body {overflow: auto;}
+.cf-drawer__foot {display: flex; align-items: center; gap: 12px; padding-top: 16px;}
+.cf-rows > * + * {box-shadow: 0 -1px 0 var(--line);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+@media (max-width: 480px) {
+  .cf-screenbox {padding: 0 !important; place-items: stretch !important;}
+  .cf-screenbox > * {width: 100% !important; height: 640px !important; border-radius: 0;}
+}
+@keyframes cf-fade { from { opacity: 0; } }

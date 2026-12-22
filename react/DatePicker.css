@@ -1,0 +1,5 @@
+/* DatePicker from Okkernoot, https://okkernoot.dev/lib/#/c/DatePicker. Text, data and pictures are samples: put in your own. */
+
+.cf-datecal .today button { box-shadow: inset 0 0 0 1px var(--line); }
+.cf-datecal .start button { background: var(--ink-strong); color: var(--surface); }
+.cf-datecal .end button { background: var(--ink-strong); color: var(--surface); }

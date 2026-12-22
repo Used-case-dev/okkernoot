@@ -1,0 +1,38 @@
+/* DatePicker from Okkernoot, https://okkernoot.dev/lib/#/c/DatePicker. Text, data and pictures are samples: put in your own. */
+
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-datecal {display: grid; grid-template-columns: repeat(7, 34px); row-gap: 2px; font: 400 13px/34px var(--font-sans); text-align: center; font-variant-numeric: tabular-nums;}
+.cf-datecal span {position: relative; color: var(--ink);}
+.cf-datecal button {width: 34px; height: 34px; padding: 0; border: 0; border-radius: var(--radius-md); background: none; font: inherit; color: inherit; cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast); position: relative; z-index: 1;}
+.cf-datecal button:hover {background: var(--surface-hover);}
+.cf-datecal .wd {color: var(--ink-faint); font-size: 12px;}
+.cf-datecal .out {color: var(--ink-faint);}
+.cf-datecal .today button {box-shadow: inset 0 0 0 1px var(--line);}
+.cf-datecal .in::before {content: ""; position: absolute; inset: 0; background: var(--surface-hover);}
+.cf-datecal .start::before {content: ""; position: absolute; inset: 0 0 0 50%; background: var(--surface-hover);}
+.cf-datecal .end::before {content: ""; position: absolute; inset: 0 50% 0 0; background: var(--surface-hover);}
+.cf-datecal .start.end::before {display: none;}
+.cf-datecal .start button, .cf-datecal .end button {background: var(--ink-strong); color: var(--surface);}
+.cf-datecal__sum {margin-top: 10px; padding: 10px 6px 2px; box-shadow: inset 0 1px 0 var(--line); font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-datecal__sum b {font-weight: 500; color: var(--ink-strong);}
+.cf-menu {width: 240px; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
+.cf-menu hr {height: 1px; border: 0; background: var(--line); margin: 6px 4px;}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

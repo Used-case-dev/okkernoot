@@ -1,0 +1,187 @@
+// @ts-nocheck
+"use client";
+/* SidePanel from Okkernoot, https://okkernoot.dev/lib/#/c/SidePanel. Text, data and pictures are samples: put in your own. */
+import { useEffect, useRef } from "react";
+import { mount } from "./okkernoot.js";
+import "./okkernoot.css";
+import "./SidePanel.css";
+
+export function SidePanel() {
+  const root = useRef(null);
+  useEffect(() => mount(root.current, ({ query, onPage }) => {
+    var D = [
+        [
+          "Light Room",
+          "Utrecht",
+          "head-sanne.jpg",
+          "Active",
+          "green",
+          "$4,820",
+          "March 2024",
+          "148",
+          "December invoice paid",
+          "January schedule shared",
+        ],
+        [
+          "Garden Works Hoorn",
+          "Hoorn",
+          "head-joris.jpg",
+          "Active",
+          "green",
+          "$2,310",
+          "June 2025",
+          "61",
+          "Offer for spring accepted",
+          "New photos delivered",
+        ],
+        [
+          "Smith Bakery",
+          "Leiden",
+          "head-david.jpg",
+          "Waiting for payment",
+          "orange",
+          "$960",
+          "October 2025",
+          "22",
+          "Reminder sent for November invoice",
+          "Second reminder planned",
+        ],
+        [
+          "Clay Atelier",
+          "Haarlem",
+          "head-lina.jpg",
+          "Trial",
+          "blue",
+          "$0",
+          "December 2026",
+          "3",
+          "Trial started",
+          "First class booked",
+        ],
+        [
+          "Jansen Bikes",
+          "Zwolle",
+          "head-emma.jpg",
+          "Cancelled",
+          "red",
+          "$1,140",
+          "January 2025",
+          "40",
+          "Subscription cancelled",
+          "Last invoice paid",
+        ],
+      ],
+      cur = 0;
+    var L = query("#spl"),
+      P = query("#spi"),
+      S = query("#sp"),
+      M = "https://okkernoot.dev/lib/media/photos/";
+    var I = function (d) {
+      return (
+        '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        d +
+        "</svg>"
+      );
+    };
+    L.innerHTML = D.map(function (c, i) {
+      return (
+        '<button class="cf-rowbtn" type="button" data-i="' +
+        i +
+        '"><span class="cf-av"><img src="' +
+        M +
+        c[2] +
+        '" alt=""></span><div><b>' +
+        c[0] +
+        "</b><small>" +
+        c[1] +
+        '</small></div><span class="cf-status cf-status--' +
+        c[4] +
+        '">' +
+        c[3] +
+        '</span><span class="cf-num" style="width:76px;text-align:right">' +
+        c[5] +
+        "</span></button>"
+      );
+    }).join("");
+    function show(i) {
+      cur = (i + D.length) % D.length;
+      var c = D[cur];
+      L.querySelectorAll(".cf-rowbtn").forEach(function (r, k) {
+        r.setAttribute("aria-current", k === cur);
+      });
+      S.classList.add("is-open");
+      P.innerHTML =
+        '<div class="cf-sidepanel__bar"><span class="cf-meta">' +
+        (cur + 1) +
+        " of " +
+        D.length +
+        '</span><button class="cf-ib" type="button" data-tip="Previous" data-tip-side="bottom" aria-label="Previous" data-m="-1">' +
+        I('<path d="m6 15 6-6 6 6"/>') +
+        '</button><button class="cf-ib" type="button" data-tip="Next" data-tip-side="bottom" aria-label="Next" data-m="1">' +
+        I('<path d="m6 9 6 6 6-6"/>') +
+        '</button><button class="cf-ib" type="button" data-tip="Close" data-tip-side="bottom" data-tip-align="end" aria-label="Close" data-x>' +
+        I('<path d="M6 6l12 12M18 6 6 18"/>') +
+        "</button></div>" +
+        '<div style="display:flex;align-items:center;gap:14px"><span class="cf-av cf-av--lg"><img src="' +
+        M +
+        c[2] +
+        '" alt=""></span><div><div class="cf-h2">' +
+        c[0] +
+        '</div><span class="cf-status cf-status--' +
+        c[4] +
+        '" style="margin-top:4px">' +
+        c[3] +
+        "</span></div></div>" +
+        '<dl class="cf-kv"><dt>City</dt><dd>' +
+        c[1] +
+        "</dd><dt>Customer since</dt><dd>" +
+        c[6] +
+        "</dd><dt>Revenue</dt><dd>" +
+        c[5] +
+        "</dd><dt>Classes</dt><dd>" +
+        c[7] +
+        "</dd></dl>" +
+        '<div class="cf-meta" style="margin-bottom:6px">Latest</div><div class="cf-tl" style="margin-bottom:22px"><div class="cf-tl__item">' +
+        c[8] +
+        '<time>yesterday</time></div><div class="cf-tl__item">' +
+        c[9] +
+        "<time>3 days</time></div></div>" +
+        '<div style="display:flex;gap:8px"><button class="cf-btn cf-btn--soft" type="button" data-do="busy:Draft ready">Make invoice</button><button class="cf-btn" type="button" data-do="toast:Opens a new mail">Send mail</button></div>';
+    }
+    L.addEventListener("click", function (e) {
+      var r = e.target.closest(".cf-rowbtn");
+      if (r) show(+r.dataset.i);
+    });
+    P.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.m) show(cur + +b.dataset.m);
+      if (b.hasAttribute("data-x")) {
+        S.classList.remove("is-open");
+        L.querySelectorAll(".cf-rowbtn").forEach(function (r) {
+          r.setAttribute("aria-current", false);
+        });
+      }
+    });
+    onPage(document, "keydown", function (e) {
+      if (e.key === "Escape") S.classList.remove("is-open");
+    });
+    show(0);
+  }), []);
+  return (
+    <div className="okk" ref={root}>
+      <div className="cf-sidepanel is-open" id="sp" style={{ minHeight: "max(560px, 100vh)" }}>
+        <div className="cf-sidepanel__main">
+          <div style={{ display: "flex", alignItems: "center", marginBottom: "16px" }}>
+            <div className="cf-h1" style={{ marginRight: "auto" }}>Customers</div>
+            <button className="cf-btn cf-btn--primary" type="button" data-do="toast:Opens a new customer">Add customer</button>
+          </div>
+          <div className="cf-rows" id="spl" />
+        </div>
+        <div className="cf-sidepanel__panel" role="region" aria-label="Details">
+          <div className="cf-sidepanel__in" id="spi" />
+        </div>
+      </div>
+    </div>
+  );
+}

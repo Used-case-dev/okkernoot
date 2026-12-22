@@ -1,0 +1,22 @@
+/* Progress from Okkernoot, https://okkernoot.dev/lib/#/c/Progress. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-rows > * + * {box-shadow: 0 -1px 0 var(--line);}
+.cf-pbar {display: flex; flex-direction: column; gap: 8px;}
+.cf-pbar__top {display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font: 400 13.5px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-pbar__top span {color: var(--ink-muted); font-variant-numeric: tabular-nums;}
+.cf-pbar__track {height: 6px; border-radius: 3px; background: var(--surface-chip); overflow: hidden; display: flex; gap: 2px;}
+.cf-pbar__track i {display: block; height: 100%; border-radius: 3px; background: var(--ink-strong); transition: width 600ms var(--ease-out);}
+.cf-pbar__track i.b {background: var(--ink-muted);}
+.cf-pbar__track i.c {background: var(--ink-faint);}
+.cf-pbar__legend {display: flex; flex-wrap: wrap; gap: 4px 16px; font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted);}
+.cf-pbar__legend span {display: inline-flex; align-items: center; gap: 6px;}
+.cf-pbar__legend span::before {content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c);}
+.cf-pbar--warn .cf-pbar__track i {background: var(--chart-mark);}
+.cf-upfile {display: flex; align-items: center; gap: 12px; min-height: 52px;}
+.cf-upfile > div {flex: 1; min-width: 0;}
+.cf-upfile b {display: flex; justify-content: space-between; font: 400 13.5px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-upfile b small {font-size: 12.5px; color: var(--ink-faint); font-variant-numeric: tabular-nums;}
+.cf-upfile .cf-pbar__track {height: 3px; margin-top: 6px;}
+.cf-upfile > svg {color: var(--ink-muted);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

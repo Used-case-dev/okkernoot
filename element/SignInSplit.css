@@ -1,0 +1,45 @@
+/* SignInSplit from Okkernoot, https://okkernoot.dev/lib/#/c/SignInSplit. Text, data and pictures are samples: put in your own. */
+
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .86;}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-input:focus-visible {outline: 0;}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .88;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+textarea.cf-input {height: auto;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-auth2 {display: grid; grid-template-columns: 1fr 1fr; min-height: 640px; background: var(--surface);}
+.cf-auth2__i {position: relative; margin: 14px 0 14px 14px; border-radius: 26px; overflow: hidden; background: #0a0a0b center/cover; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 28px;}
+.cf-auth2__i::before {content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, rgba(10,10,11,.7));}
+.cf-auth2__i > * {position: relative;}
+.cf-auth2__i p {margin: 0; max-width: 380px; font: 400 28px/34px var(--font-sans); letter-spacing: -.035em;}
+.cf-auth2__f {display: grid; place-content: center; padding: 40px 24px;}
+.cf-auth2__f form {width: 320px; max-width: calc(100vw - 48px); display: grid; gap: 10px;}
+.cf-auth2 h1 {margin: 0 0 6px; font: 400 32px/38px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong);}
+.cf-auth2 .cf-btn {height: 44px; justify-content: center;}
+.cf-auth2 .cf-btn img {margin-right: 4px;}
+.cf-auth2 .cf-input {height: 44px;}
+.cf-auth2__o {text-align: center; padding: 6px 0; font: 400 13px/18px var(--font-sans); color: var(--ink-faint);}
+.cf-auth2__s {margin: 10px 0 0; font: 400 13.5px/20px var(--font-sans); color: var(--ink-muted);}
+@media (max-width: 760px) {
+  .cf-auth2 {grid-template-columns: 1fr;}
+  .cf-auth2__i {margin: 12px 12px 0; min-height: 190px; padding: 20px;}
+  .cf-auth2__i p {font-size: 22px; line-height: 27px;}
+}
+:is(.cf-trip, .cf-auth2__f form) > .cf-btn--primary {justify-self: start; padding-inline: 24px !important;}

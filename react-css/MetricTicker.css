@@ -1,0 +1,8 @@
+/* MetricTicker from Okkernoot, https://okkernoot.dev/lib/#/c/MetricTicker. Text, data and pictures are samples: put in your own. */
+
+.cf-tick2 {display: grid; justify-items: center; gap: 12px; text-align: center; font: 400 16px/24px var(--font-sans); color: var(--ink-muted);}
+.cf-tick2__n {display: flex; font: 400 clamp(56px, 12vw, 128px)/1 var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-tick2__n > span {display: block; height: 1em; overflow: hidden; margin: 0 -.03em;}
+.cf-tick2__n > span > i {display: grid; font-style: normal; transition: translate .9s cubic-bezier(.2, .9, .2, 1); transition-delay: calc(var(--i) * 26ms);}
+.cf-tick2__n > span > i b {font-weight: 400; height: 1em; line-height: 1;}
+.cf-tick2 .up {display: inline-block; font-weight: 500; color: var(--ink-strong);}

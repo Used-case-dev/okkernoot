@@ -1,0 +1,14 @@
+/* ShortcutRecorder from Okkernoot, https://okkernoot.dev/lib/#/c/ShortcutRecorder. Text, data and pictures are samples: put in your own. */
+
+.cf-list > * + * {box-shadow: 0 -1px 0 var(--line);}
+.cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-keys {display: inline-flex; align-items: center; gap: 4px;}
+.cf-key-c {min-width: 26px; height: 26px; padding: 0 7px; display: inline-grid; place-items: center; border-radius: 6px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 1px 0 var(--line); font: 500 12.5px/1 var(--font-mono); color: var(--ink-strong); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards;}
+.cf-shortcut {display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px;}
+.cf-shortcut__t {font: 400 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-shortcut__rec {display: inline-flex; align-items: center; gap: 8px; height: 34px; min-width: 132px; padding: 0 8px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); cursor: pointer; font: 400 13px/18px var(--font-sans); color: var(--ink-muted); transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-shortcut__rec:hover {background: var(--surface-hover);}
+.cf-shortcut__rec.is-rec {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line); color: var(--ink-strong);}
+.cf-shortcut__rec.is-rec::before {content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--danger); animation: cf-caret 1s steps(1) infinite;}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }
+@keyframes cf-caret { 50% { opacity: 0; } }

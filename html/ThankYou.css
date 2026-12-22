@@ -1,0 +1,29 @@
+/* ThankYou from Okkernoot, https://okkernoot.dev/lib/#/c/ThankYou. Text, data and pictures are samples: put in your own. */
+
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b--text {padding: 0 8px;}
+.cf-b--text:hover {color: var(--ink-muted);}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-thx {width: min(420px, 100%); padding: 34px 30px 26px; border-radius: 38px; background: var(--surface-raised); box-shadow: var(--shadow-pop); box-sizing: border-box; text-align: center; font: 400 15px/22px var(--font-sans); color: var(--ink-muted);}
+.cf-thx > svg {width: 86px; height: 86px;}
+.cf-thx > svg circle {fill: var(--action); transform-origin: center; animation: cfThA .7s var(--spring-bounce) backwards;}
+.cf-thx > svg path {stroke-dasharray: 1; animation: cfThB .5s var(--ease-out) .35s backwards;}
+.cf-thx h1 {margin: 20px 0 6px; font: 400 34px/38px var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong);}
+.cf-thx p {margin: 0 0 22px;}
+.cf-thx dl {display: grid; grid-template-columns: auto 1fr; gap: 9px 20px; margin: 0 0 22px; padding: 18px 20px; border-radius: 22px; background: var(--surface-sunk); text-align: left;}
+.cf-thx dd {margin: 0; text-align: right; color: var(--ink-strong);}
+.cf-thx .cf-b {width: 100%;}
+.cf-thx .cf-b--main {display: inline-flex; width: auto; padding-inline: 28px;}
+@media (max-width: 480px) {
+  .cf-mid:has(> .cf-thx) {padding: 0; min-height: 0 !important; place-items: stretch;}
+  .cf-mphn, .cf-unfold, .cf-mbox, .cf-thx, .cf-onb, .cf-planpick {width: 100%; border-radius: 0; box-shadow: none;}
+  .cf-thx {min-height: 640px; padding: 40px 24px 28px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: none;}
+  .cf-thx dl {width: 100%; box-sizing: border-box;}
+}
+@keyframes cfThA { from { transform: scale(0); } }
+@keyframes cfThB { from { stroke-dashoffset: 1; } }

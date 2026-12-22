@@ -1,0 +1,11 @@
+/* Rings from Okkernoot, https://okkernoot.dev/lib/#/c/Rings. Text, data and pictures are samples: put in your own. */
+
+.cf-row {display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-6);}
+.cf-sub {font: 400 15px/24px var(--font-sans); color: var(--ink-muted); margin: 0;}
+.cf-ring {position: relative; width: 96px; height: 96px;}
+.cf-ring svg {transform: rotate(-90deg);}
+.cf-ring circle {fill: none; stroke-width: 3;}
+.cf-ring .bg {stroke: var(--surface-chip);}
+.cf-ring .fg {stroke: var(--ink-strong); stroke-linecap: round; stroke-dasharray: 276; animation: cf-ring 1.4s var(--ease-out) backwards;}
+.cf-ring b {position: absolute; inset: 0; display: grid; place-items: center; font: 300 22px/1 var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong);}
+@keyframes cf-ring { from { stroke-dashoffset: 276; } }

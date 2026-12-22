@@ -1,0 +1,31 @@
+/* Breadcrumb from Okkernoot, https://okkernoot.dev/lib/#/c/Breadcrumb. Text, data and pictures are samples: put in your own. */
+
+.cf-dd {position: relative; width: 100%; max-width: 300px;}
+.cf-pop {position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); min-width: 100%; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
+.cf-pop[hidden] {display: none;}
+.cf-listbox__o {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 8px; height: 32px; padding: 0 12px 0 8px; border: 0; border-radius: var(--radius-md); background: none; font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; text-align: left; transition: background-color var(--dur-fast);}
+.cf-listbox__o:hover, .cf-listbox__o.is-active {background: var(--surface-hover);}
+.cf-listbox__o .ck {width: 16px; height: 16px; color: var(--ink-strong); opacity: 0; transition: opacity var(--dur-fast);}
+.cf-listbox__o[aria-selected="true"] {color: var(--ink-strong);}
+.cf-listbox__o[aria-selected="true"] .ck {opacity: 1;}
+.cf-listbox__o small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-faint);}
+.cf-listbox__o img {width: 20px; height: 20px; border-radius: 50%; object-fit: cover;}
+.cf-listbox__o .box {width: 16px; height: 16px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--ink-strong); display: grid; place-items: center; color: var(--on-action); transition: background-color var(--dur-fast); flex: none;}
+.cf-listbox__o[aria-selected="true"] .box {background: var(--action); box-shadow: inset 0 0 0 1px var(--action);}
+:is(.cf-wsdot, .cf-bc__ws) img {display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit;}
+.cf-bc {display: flex; flex-wrap: wrap; align-items: center; gap: 2px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-bc a, .cf-bc button {display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 6px; border: 0; border-radius: 6px; background: none; color: inherit; font: inherit; text-decoration: none; cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-bc a:hover, .cf-bc button:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-bc [aria-current="page"] {color: var(--ink-strong); cursor: default;}
+.cf-bc [aria-current="page"]:hover {background: none;}
+.cf-bc__sep {color: var(--ink-faint); padding: 0 1px;}
+.cf-bc__ws {width: 18px; height: 18px; border-radius: 5px; flex: none;}
+.cf-bc .cf-dd {width: auto; max-width: none; display: inline-block;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity 150ms ease, translate 150ms ease, display 150ms allow-discrete;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
+:is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+@media (max-width: 480px) {
+  .cf-menubar > div:last-child .cf-menu, .cf-bc > .cf-dd:last-child:not(:first-child) .cf-pop {left: auto; right: 0;}
+}
+@keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

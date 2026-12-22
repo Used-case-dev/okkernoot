@@ -1,0 +1,17 @@
+/* Skeleton from Okkernoot, https://okkernoot.dev/lib/#/c/Skeleton. Text, data and pictures are samples: put in your own. */
+
+.cf-skel {display: block; height: 12px; width: 100%; border-radius: var(--radius-sm); background-color: var(--surface-hover);
+  background-image: linear-gradient(100deg, transparent 40%, rgba(255,255,255,.7) 50%, transparent 60%);
+  background-size: 200vw 100%; background-attachment: fixed; background-repeat: no-repeat; animation: cf-shimmer 1.6s var(--ease-in-out) infinite;}
+.cf-skel--title {height: 22px; width: 38%; border-radius: var(--radius-md);}
+.cf-skel--stat {height: 40px; width: 88px; border-radius: var(--radius-md);}
+.cf-skel--circle {width: 28px; height: 28px; border-radius: 50%; flex: none;}
+.cf-skel--pill {height: 28px; width: 72px; border-radius: var(--radius-pill);}
+.cf-skel-row {display: flex; align-items: center; gap: 14px; padding: 10px 0;}
+.cf-skel-row > .cf-skel:not(.cf-skel--circle):not(.cf-skel--pill) {flex: 1;}
+.cf-skel-stack {display: grid; gap: 8px;}
+[data-theme="dark"] .cf-skel {background-image: linear-gradient(100deg, transparent 40%, rgba(255,255,255,.06) 50%, transparent 60%);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-skel {animation: none; background-image: none;}
+}
+@keyframes cf-shimmer { from { background-position: 100vw 0; } to { background-position: -100vw 0; } }

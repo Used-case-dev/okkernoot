@@ -1,0 +1,97 @@
+<!-- StackPicker from Okkernoot, https://okkernoot.dev/lib/#/c/StackPicker. Text, data and pictures are samples: put in your own. -->
+<script>
+  import "./okkernoot.js";
+  import "./okkernoot.css";
+</script>
+
+<div class="okk">
+  <section class="grid justify-items-center gap-11 py-14 px-5 text-center">
+    <h2
+      class="m-0 font-normal tracking-[-.042em] text-(--ink-strong) [font-feature-settings:normal] text-[length:clamp(34px,5vw,54px)]/[1.04]"
+    >Design partner for<span class="block text-(--ink-faint)">people who build</span></h2>
+    <div
+      class="flex flex-wrap justify-center gap-3.5 max-[560px]:gap-2.5 max-[560px]:grid max-[560px]:grid-cols-[1fr_1fr]"
+    >
+      <a
+        class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        href="#"
+        data-do="toast:Opens the work"
+      ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/work/wallet.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/work/schedule.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/work/pass.jpg"
+          alt=""
+        >Work</a>
+      <a
+        class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        href="#"
+        data-do="toast:Opens the prints"
+      ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/art/moire.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/art/field.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/art/halftone.jpg"
+          alt=""
+        >Prints</a>
+      <a
+        class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        href="#"
+        data-do="toast:Opens about us"
+      ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/head-arjun.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/head-lina.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg"
+          alt=""
+        >People</a>
+      <a
+        class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        href="#"
+        data-do="toast:Opens the clients"
+      ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/bread.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/barber.jpg"
+          alt=""
+        ><img
+          class="absolute left-1/2 top-11 w-23 h-29 -ml-11.5 rounded-[16px] object-cover shadow-[0_0_0_3px_#fff,0_12px_24px_-10px_rgba(10,10,11,.4)] transition-[transform] duration-700 ease-(--spring) [&:nth-child(1)]:transform-[rotate(-9deg)_translateX(-18px)] [&:nth-child(2)]:transform-[rotate(7deg)_translateX(18px)] [a:hover_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:focus-visible_&:nth-child(1)]:transform-[rotate(-17deg)_translate(-36px,2px)] [a:hover_&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:focus-visible_&&:nth-child(2)]:transform-[rotate(16deg)_translate(36px,2px)] [a:hover_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)] [a:focus-visible_&&:nth-child(3)]:transform-[translateY(-12px)_scale(1.04)]"
+          src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg"
+          alt=""
+        >Clients</a>
+    </div>
+    <div class="flex flex-wrap items-center gap-2.5">
+      <button
+        class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] hover:opacity-88 active:scale-97"
+        type="button"
+        data-do="toast:Opens the calendar"
+      >Plan a call</button>
+      <button
+        class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--ink-strong) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:opacity-100 hover:bg-(--surface-hover)"
+        type="button"
+        data-do="copy:hello@studionorth.com"
+      >Copy mail address</button>
+    </div>
+  </section>
+</div>

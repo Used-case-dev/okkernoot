@@ -1,0 +1,17 @@
+/* TeamSwitcher from Okkernoot, https://okkernoot.dev/lib/#/c/TeamSwitcher. Text, data and pictures are samples: put in your own. */
+
+.cf-tsw {position: relative; width: 300px; height: 440px; margin: 0 auto; font: 400 14px/19px var(--font-sans); color: var(--ink-muted);}
+.cf-tsw > button {display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; align-items: center; width: 100%; padding: 8px 14px 8px 8px; border: 0; border-radius: 22px; background: var(--surface-sunk); font: inherit; color: inherit; text-align: left; cursor: pointer; transition: background-color .2s;}
+.cf-tsw > button:hover {background: var(--surface-chip);}
+.cf-tsw b {display: block; font: 500 15.500px/21px var(--font-sans); color: var(--ink-strong);}
+.cf-tsw img {display: block; width: 40px; height: 40px; border-radius: 14px; object-fit: cover;}
+.cf-tsw__p {position: absolute; top: 66px; left: 0; right: 0; padding: 8px; border-radius: 28px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 34px 60px -30px rgba(10,10,11,.45); transform-origin: 50% 0; animation: cfMplP .26s var(--ease-out) both;}
+.cf-tsw__p button {display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; align-items: center; width: 100%; padding: 8px 12px 8px 8px; border: 0; border-radius: 20px; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer;}
+.cf-tsw__p button:is(:hover, .at) {background: var(--surface-sunk);}
+.cf-tsw__p button > span:first-child:not(.n) {width: 40px; height: 40px; border-radius: 14px; background: var(--surface-chip); color: var(--ink-strong); display: grid; place-items: center;}
+.cf-tsw kbd {font: 500 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-tsw svg {color: var(--ink-strong);}
+@media (prefers-reduced-motion: reduce) {
+  .cf-drd__p::after, .cf-drd li, .cf-act__i.is-new, .cf-lvv__p i, .cf-srv__q, .cf-lds__w i, .cf-lkp__k > u, .cf-tsw__p {animation: none;}
+}
+@keyframes cfMplP { from { opacity: 0; transform: translateY(8px) scale(.97); } }

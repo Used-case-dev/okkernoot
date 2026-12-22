@@ -1,0 +1,35 @@
+/* ReferralCard from Okkernoot, https://okkernoot.dev/lib/#/c/ReferralCard. Text, data and pictures are samples: put in your own. */
+
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-face {position: relative; display: inline-grid; place-items: center; width: var(--s, 48px); height: var(--s, 48px); flex: none; border-radius: 50%; background: var(--surface-chip); color: var(--ink-strong); font: 500 calc(var(--s, 48px) * .36)/1 var(--font-sans); letter-spacing: -.02em;}
+.cf-face img {width: 100%; height: 100%; border-radius: inherit; object-fit: cover; display: block;}
+.cf-face i {position: absolute; right: 2%; bottom: 2%; width: 26%; height: 26%; border-radius: 50%; background: var(--dot, #1f9d61); box-shadow: 0 0 0 2.500px var(--surface);}
+.cf-face i.b {width: 38%; height: 38%; right: -8%; bottom: -8%; background: var(--surface-raised); display: grid; place-items: center;}
+.cf-face i.b img {width: 74%; height: 74%; border-radius: 0; object-fit: contain;}
+.cf-face img {position: absolute; inset: 0;}
+.cf-face i img {position: static;}
+.cf-sbx {width: 100%; max-width: 560px; margin: 0 auto; padding: 28px; border-radius: 34px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 30px 60px -44px rgba(10,10,11,.35); box-sizing: border-box; font: 400 15px/22px var(--font-sans); color: var(--ink-muted);}
+.cf-sbx h2 {margin: 0 0 6px; font: 400 28px/34px var(--font-sans); letter-spacing: -.05em; color: var(--ink-strong); text-wrap: balance;}
+.cf-sbx p {margin: 0;}
+.cf-sbx .row {display: flex; align-items: center; gap: 10px; margin-top: 24px;}
+.cf-sbx.is-w {max-width: 860px;}
+@media (max-width: 560px) {
+  .cf-sbx {width: calc(100% - 16px); padding: 22px 18px; border-radius: 28px;}
+}
+.cf-sbx .bigp {display: flex; align-items: flex-end; justify-content: space-between; gap: 20px;}
+.cf-sbx .bigp strong {display: block; font: 400 46px/48px var(--font-sans); letter-spacing: -.065em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-refc {position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; overflow: hidden;}
+.cf-refc > div:last-child {display: flex;}
+.cf-refc .cf-face {--s: 66px; margin-left: -16px; box-shadow: 0 0 0 5px var(--surface-raised); transition: translate .45s var(--spring);}
+.cf-refc .cf-face.on {translate: 0 -8px;}
+.cf-refl {display: flex; gap: 8px; margin-top: 20px;}
+.cf-refl input {flex: 1; min-width: 0; height: 46px; padding: 0 18px; border: 0; outline: 0; border-radius: 23px; background: var(--surface-sunk); font: 400 15.500px/22px var(--font-sans); color: var(--ink-strong);}
+@media (max-width: 560px) {
+  .cf-refc {grid-template-columns: minmax(0, 1fr);}
+  .cf-refc > div:last-child {order: -1; padding-left: 16px;}
+}

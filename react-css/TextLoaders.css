@@ -1,0 +1,14 @@
+/* TextLoaders from Okkernoot, https://okkernoot.dev/lib/#/c/TextLoaders. Text, data and pictures are samples: put in your own. */
+
+.cf-segs {display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: var(--surface-chip); max-width: 100%; overflow-x: auto; scrollbar-width: none;}
+.cf-segs button {flex: none; height: 34px; padding: 0 15px; border: 0; border-radius: 999px; background: none; font: 500 13.500px/18px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: color .2s, background-color .25s, box-shadow .25s;}
+.cf-segs button:hover {color: var(--ink-strong);}
+.cf-segs button[aria-checked="true"], .cf-segs button[aria-selected="true"] {background: var(--surface-raised); color: var(--ink-strong); box-shadow: 0 1px 3px rgba(10,10,11,.1);}
+.cf-spins {width: 100%; max-width: 860px; margin: 0 auto; padding: 24px; box-sizing: border-box;}
+.cf-spins__f {display: flex; justify-content: center; margin-bottom: 22px;}
+.cf-spins__g {display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px;}
+.cf-spins__g button {height: 104px; border: 0; border-radius: 20px; background: var(--surface-sunk); display: grid; place-items: center; align-content: center; gap: 12px; color: var(--ink-strong); cursor: pointer; font: 400 12.500px/16px var(--font-sans); transition: background-color .2s, scale .4s var(--spring);}
+.cf-spins__g button:hover {background: var(--surface-hover);}
+.cf-spins__g button:active {scale: .96;}
+.cf-spins__g pre {margin: 0; height: 24px; font: 400 20px/24px var(--font-mono); white-space: pre;}
+.cf-spins__g span {color: var(--ink-muted);}

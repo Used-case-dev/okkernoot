@@ -1,0 +1,132 @@
+<!-- SiteTree from Okkernoot, https://okkernoot.dev/lib/#/c/SiteTree. Text, data and pictures are samples: put in your own. -->
+<script setup>
+import { onBeforeUnmount, onMounted, ref } from "vue";
+import { mount } from "./okkernoot.js";
+import "./okkernoot.css";
+
+const root = ref(null);
+let stop;
+onMounted(() => {
+  stop = mount(root.value, ({ query }) => {
+    var T = [
+        "Home",
+        [
+          ["Classes", ["Schedule", "Class page", "Teachers"]],
+          ["Prices", ["Single class", "Ten classes", "Membership"]],
+          ["Account", ["Bookings", "Invoices", "Settings"]],
+          ["About", ["Studio", "Contact"]],
+        ],
+      ],
+      w = query("#sx"),
+      s = w.querySelector("svg"),
+      shut = {},
+      E = [];
+    function node(t, k) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "cf-stree-n absolute inline-flex items-center gap-2 h-8.5 m-0 py-0 px-3.5 rounded-full border-0 bg-(--surface-raised) text-[13.5px]/[18px] font-normal text-(--ink) whitespace-nowrap appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] shadow-[0_0_0_1px_var(--line)] [transition:top_.4s_var(--ease-out),opacity_.25s,box-shadow_.2s] [font-feature-settings:normal] [&.cf-stree-n--root]:bg-(--action) [&.cf-stree-n--root]:text-(--on-action) [&.cf-stree-n--root]:shadow-none [&_small]:[font:inherit] [&_small]:text-(--ink-faint) focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px] [&&]:hover:shadow-[0_0_0_1px_var(--ink-strong)] [&.on]:shadow-[0_0_0_1px_var(--ink-strong)]" + (k === 0 ? " cf-stree-n--root" : "");
+      b.innerHTML = t;
+      w.appendChild(b);
+      return b;
+    }
+    var root = node(T[0], 0),
+      M = T[1].map(function (m, i) {
+        var o = {
+          b: node(m[0] + " <small>" + m[1].length + "</small>", 1),
+          k: m[1].map(function (c) {
+            return node(c, 2);
+          }),
+        };
+        o.b.setAttribute("aria-expanded", "true");
+        o.b.onclick = function () {
+          shut[i] = !shut[i];
+          o.b.setAttribute("aria-expanded", !shut[i]);
+          ContentFirst.smooth(lay, ".cf-stree-n, .cf-stree svg");
+        };
+        return o;
+      });
+    function lay() {
+      var y = 0;
+      E = [];
+      M.forEach(function (m, i) {
+        var n = shut[i] ? 1 : m.k.length,
+          h = n * 46,
+          c = y + h / 2 - 17;
+        m.b.style.left = "230px";
+        m.b.style.top = c + "px";
+        m.k.forEach(function (k, j) {
+          k.style.left = "500px";
+          k.style.top = (shut[i] ? c : y + j * 46 + 6) + "px";
+          k.style.opacity = shut[i] ? 0 : 1;
+          k.inert = !!shut[i];
+          if (!shut[i]) E.push([230, c, 500, y + j * 46 + 6, m.b, k]);
+        });
+        m.c = c;
+        y += h + 12;
+      });
+      var rc = (M[0].c + M[3].c) / 2;
+      root.style.left = 0;
+      root.style.top = rc + "px";
+      M.forEach(function (m) {
+        E.push([0, rc, 230, m.c, root, m.b]);
+      });
+      w.style.height = y + "px";
+      s.innerHTML = E.map(function (e) {
+        var a = e[0] + e[4].offsetWidth,
+          m = (a + e[2]) / 2;
+        return (
+          '<path d="M' +
+          a +
+          " " +
+          (e[1] + 17) +
+          "C" +
+          m +
+          " " +
+          (e[1] + 17) +
+          " " +
+          m +
+          " " +
+          (e[3] + 17) +
+          " " +
+          e[2] +
+          " " +
+          (e[3] + 17) +
+          '"/>'
+        );
+      }).join("");
+    }
+    w.addEventListener("pointerover", function (e) {
+      var b = e.target.closest(".cf-stree-n"),
+        P = s.querySelectorAll("path");
+      w.querySelectorAll(".on").forEach(function (q) {
+        q.classList.remove("on");
+      });
+      var c = b;
+      while (c) {
+        var f = null;
+        E.forEach(function (x, i) {
+          if (x[5] === c) {
+            P[i].classList.add("on");
+            f = x[4];
+          }
+        });
+        if (f) f.classList.add("on");
+        c = f;
+      }
+    });
+    lay();
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(lay);
+  });
+});
+onBeforeUnmount(() => stop?.());
+</script>
+
+<template>
+  <div class="okk" ref="root">
+    <div
+      class="cf-stree py-8 px-7 overflow-x-auto [&_svg]:inset-0 [&_svg]:size-full [&_svg]:absolute [&_svg]:pointer-events-none [&_svg_path]:fill-none [&_svg_path]:stroke-(--line) [&_svg_path]:[stroke-width:1.5] [&_svg_path]:transition-[stroke] [&_svg_path]:duration-200 [&_svg_path]:ease-[ease] [&_svg_path.on]:stroke-(--ink-strong)"
+    >
+      <div class="relative w-215 my-0 mx-auto" id="sx"><svg></svg></div>
+    </div>
+  </div>
+</template>

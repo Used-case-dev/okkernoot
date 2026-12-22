@@ -1,0 +1,29 @@
+/* LinkPreview from Okkernoot, https://okkernoot.dev/lib/#/c/LinkPreview. Text, data and pictures are samples: put in your own. */
+
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b--soft {background: var(--surface-chip);}
+.cf-b--soft:hover {background: var(--surface-hover);}
+.cf-b--s {height: 34px; padding: 0 15px; font-size: 13.500px; gap: 7px;}
+.cf-b--i {width: 46px; padding: 0;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-lkp {width: 100%; max-width: 480px; margin: 0 auto; padding: 0 14px; box-sizing: border-box; font: 400 14.500px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-lkp__b {padding: 10px; border-radius: 32px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 26px 50px -36px rgba(10,10,11,.4);}
+.cf-lkp__b textarea {display: block; width: 100%; height: 76px; padding: 12px 14px 0; border: 0; outline: 0; resize: none; background: none; box-sizing: border-box; font: 400 17px/25px var(--font-sans); letter-spacing: -.015em; color: var(--ink-strong);}
+.cf-lkp__c {display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .55s var(--ease-out), opacity .35s;}
+.cf-lkp__c.on {grid-template-rows: 1fr; opacity: 1;}
+.cf-lkp__c > div {min-height: 0; overflow: hidden;}
+.cf-lkp__k {position: relative; border-radius: 24px; background: var(--surface-sunk); overflow: hidden;}
+.cf-lkp__k > img, .cf-lkp__k > u {display: block; width: 100%; height: 196px; object-fit: cover;}
+.cf-lkp__k > u {background: linear-gradient(100deg, var(--surface-chip) 30%, var(--surface-hover) 50%, var(--surface-chip) 70%) 0 0 / 240% 100%; animation: cfSk 1.100s linear infinite;}
+.cf-lkp__k > div {padding: 14px 18px 16px;}
+.cf-lkp__k b {display: block; font: 500 17px/23px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong);}
+.cf-lkp__k > button {position: absolute; right: 10px; top: 10px; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); color: #101012; display: grid; place-items: center; cursor: pointer;}
+.cf-lkp__f {display: flex; align-items: center; justify-content: flex-end; margin-top: 10px;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-drd__p::after, .cf-drd li, .cf-act__i.is-new, .cf-lvv__p i, .cf-srv__q, .cf-lds__w i, .cf-lkp__k > u, .cf-tsw__p {animation: none;}
+}
+@keyframes cfSk { from { background-position: 120% 0; } to { background-position: -120% 0; } }

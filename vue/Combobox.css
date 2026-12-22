@@ -1,0 +1,5 @@
+/* Combobox from Okkernoot, https://okkernoot.dev/lib/#/c/Combobox. Text, data and pictures are samples: put in your own. */
+
+textarea.cf-input { height: auto; }
+.cf-listbox__o .ck { width: 16px; height: 16px; color: var(--ink-strong); opacity: 0; transition: opacity var(--dur-fast); }
+.cf-listbox__o[aria-selected=true] .ck { opacity: 1; }

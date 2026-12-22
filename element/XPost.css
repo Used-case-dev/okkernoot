@@ -1,0 +1,257 @@
+/* XPost from Okkernoot, https://okkernoot.dev/lib/#/c/XPost. Text, data and pictures are samples: put in your own. */
+
+.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
+:where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
+:where(.cf-k) ul, :where(.cf-k) ol {list-style: none;}
+:where(.cf-k) img {display: block; max-width: 100%;}
+:where(.cf-k) a {color: inherit; text-decoration: none;}
+:where(.cf-k) button {font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit;}
+.cf-k :is(button, a, [tabindex]):focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+:where(.cf-k) input:focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
+.cf-k form:has(input:focus-visible):not(:has(input ~ input, label ~ label)) {outline: 1px solid color-mix(in srgb, currentColor 40%, transparent); outline-offset: 2px;}
+.cf-k form:not(:has(input ~ input, label ~ label)) input:focus-visible {outline: none;}
+@media (prefers-reduced-motion: reduce) {
+  .cf-k *, .cf-k *::before, .cf-k *::after {animation: none !important; transition-duration: .01s !important;}
+}
+
+.x-xp {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding: 28px 16px;
+}
+.x-xp__c {
+  box-sizing: border-box;
+  width: min(500px, 100%);
+  padding: 20px 20px 12px;
+  border-radius: 28px;
+  background: var(--surface-raised);
+  box-shadow:
+    0 1px 2px #0a0a0b0a,
+    0 24px 60px -28px #0a0a0b38;
+  font: 400 16px/23px var(--font-sans);
+  color: var(--ink-strong);
+}
+.x-xp__h {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.x-xp__h > img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.x-xp__n {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 20px;
+}
+.x-xp__n b {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.x-xp__n small {
+  display: flex;
+  gap: 5px;
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+.x-xp__n small span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.x-xp__f {
+  font-weight: 500 !important;
+  color: #1277c4 !important;
+}
+.x-xp__f[aria-pressed="true"] {
+  color: var(--ink-muted) !important;
+}
+.x-xp__logo {
+  width: 22px;
+  height: 22px;
+  margin: 0 4px auto 0;
+  color: var(--ink-strong);
+}
+.x-xp__t {
+  margin: 14px 0 0;
+  text-wrap: pretty;
+}
+.x-xp__t a,
+.x-xp__r a {
+  color: #1277c4;
+}
+.x-xp__m {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin-top: 14px;
+  border-radius: 18px;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+.x-xp__d {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  margin: 14px 0 6px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--ink-muted);
+}
+.x-xp__d b {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+.x-xp__a {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 -9px;
+}
+.x-xp__a button {
+  --c: 29 155 240;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 40px;
+  padding: 0 10px 0 9px;
+  border-radius: 99px;
+  font-size: 13.5px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+.x-xp__a button:hover {
+  background: rgb(var(--c) / 0.1);
+  color: rgb(var(--c));
+}
+.x-xp__a button[aria-pressed="true"] {
+  color: rgb(var(--c));
+}
+.x-xp__a [data-a="repost"] {
+  --c: 0 150 100;
+}
+.x-xp__a [data-a="like"] {
+  --c: 224 36 94;
+}
+.x-xp__a svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+.x-xp__a [aria-pressed="true"]:is([data-a="like"], [data-a="save"]) path {
+  fill: currentColor;
+}
+.x-xp__a i {
+  position: absolute;
+  left: 19px;
+  top: 20px;
+  width: 4px;
+  height: 4px;
+  margin: -2px;
+  border-radius: 50%;
+  background: rgb(var(--c));
+  pointer-events: none;
+}
+.x-xp__a span {
+  display: inline-block;
+  overflow: hidden;
+  height: 18px;
+}
+.x-xp__a span em {
+  display: block;
+  font-style: normal;
+}
+.x-xp__r {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.36s var(--ease-out);
+}
+.x-xp__r.is-open {
+  grid-template-rows: 1fr;
+}
+.x-xp__r > div {
+  min-height: 0;
+  margin: 0 -4px;
+  padding: 0 4px;
+  overflow: hidden;
+}
+.x-xp__r form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 8px;
+  padding: 5px 5px 5px 16px;
+  border-radius: 99px;
+  background: var(--surface-sunk);
+}
+.x-xp__r input {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  border: 0;
+  background: none;
+  font: 400 15px/20px var(--font-sans);
+  color: var(--ink-strong);
+  outline: 0;
+}
+.x-xp__r input::placeholder {
+  color: var(--ink-muted);
+}
+.x-xp__r form button {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 99px;
+  background: var(--action);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--on-action);
+  transition: opacity 0.2s;
+}
+.x-xp__r form button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.x-xp__o {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0 8px;
+  font-size: 15px;
+  line-height: 21px;
+}
+.x-xp__o img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.x-xp__o b {
+  font-weight: 600;
+}
+.x-xp__o small {
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+:is(.dark, [data-theme="dark"]) .x-xp :is(.x-xp__f, a) {
+  color: #5cb8f7 !important;
+}

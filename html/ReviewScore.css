@@ -1,0 +1,26 @@
+/* ReviewScore from Okkernoot, https://okkernoot.dev/lib/#/c/ReviewScore. Text, data and pictures are samples: put in your own. */
+
+.cf-score3 {width: 100%; max-width: 760px; margin: 0 auto; padding: 34px 28px 38px; box-sizing: border-box;}
+.cf-score3__b {display: flex; align-items: center; justify-content: center; gap: 4px;}
+.cf-score3__b img {width: 92px; height: 92px; object-fit: contain;}
+.cf-score3__b b {font: 300 84px/92px var(--font-sans); letter-spacing: -.042em; font-variant-numeric: tabular-nums; color: var(--ink-strong);}
+.cf-score3 > p {margin: 6px auto 0; max-width: 360px; text-align: center; font: 400 15px/22px var(--font-sans); color: var(--ink-muted);}
+.cf-score3__r {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 34px; margin: 34px 0 36px;}
+.cf-score3__r > div {display: grid; grid-template-columns: 1fr auto; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--ink);}
+.cf-score3__r b {font-weight: 500; font-variant-numeric: tabular-nums; color: var(--ink-strong);}
+.cf-score3__r i {grid-column: 1 / -1; height: 4px; border-radius: 4px; background: var(--surface-chip); overflow: hidden;}
+.cf-score3__r i::after {content: ""; display: block; width: calc(var(--v) * 1%); height: 100%; border-radius: 4px; background: var(--ink-strong); transform-origin: left; animation: cf-fill3 1s var(--ease-out) backwards; animation-delay: calc(var(--i) * 60ms + .1s);}
+.cf-score3__q {display: grid; grid-template-columns: 1fr 1fr; gap: 28px 34px;}
+.cf-score3__q figure {margin: 0;}
+.cf-score3__q blockquote {margin: 0 0 12px; font: 400 15px/23px var(--font-sans); color: var(--ink);}
+.cf-score3__q figcaption {display: flex; align-items: center; gap: 10px; font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-score3__q figcaption img {width: 36px; height: 36px; border-radius: 50%; object-fit: cover;}
+.cf-score3__q figcaption b {display: block; font: 500 14px/19px var(--font-sans); color: var(--ink-strong);}
+@media (max-width: 760px) {
+  .cf-score3__r {grid-template-columns: 1fr 1fr; gap: 16px 22px;}
+  .cf-score3__q {grid-template-columns: 1fr;}
+}
+@media (prefers-reduced-motion: reduce) {
+  .cf-find3__pop, .cf-shelf article, .cf-kinds3 > button.pop img, .cf-score3__r i::after, .cf-rmenu__in > div {animation: none;}
+}
+@keyframes cf-fill3 { from { transform: scaleX(0); } }

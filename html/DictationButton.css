@@ -1,0 +1,17 @@
+/* DictationButton from Okkernoot, https://okkernoot.dev/lib/#/c/DictationButton. Text, data and pictures are samples: put in your own. */
+
+.cf-dct {width: 100%; max-width: 620px; margin: 0 auto; padding: 0 14px; box-sizing: border-box; display: grid; justify-items: center; gap: 30px; font: 400 15px/21px var(--font-sans); color: var(--ink-muted);}
+.cf-dct p {margin: 0; min-height: 140px; width: 100%; font: 400 clamp(22px, 3.400vw, 30px)/1.340 var(--font-sans); letter-spacing: -.042em; color: var(--ink-strong); text-align: center; text-wrap: balance; display: grid; align-content: end;}
+.cf-dct p > span {display: block;}
+.cf-dct p s {text-decoration: none; color: var(--ink-faint); transition: opacity .3s;}
+.cf-dct p b {font-weight: 400; animation: cfTone .3s both;}
+.cf-dct p .um {transition: opacity .4s, font-size .5s var(--ease-out);}
+.cf-dct.is-clean .um {opacity: 0; font-size: 0;}
+.cf-dct__b {display: flex; align-items: center; height: 68px; border-radius: 34px; background: var(--surface-chip); overflow: hidden;}
+.cf-dct__b canvas {width: 0; height: 40px; transition: width .5s var(--spring), margin .5s var(--spring);}
+.cf-dct.is-on .cf-dct__b canvas {width: 170px; margin: 0 8px 0 26px;}
+.cf-dct__b time {width: 0; overflow: hidden; transition: width .5s var(--spring); font: 500 15px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-dct.is-on .cf-dct__b time {width: 48px;}
+.cf-dct__b button {width: 68px; height: 68px; padding: 0; border: 0; border-radius: 50%; background: var(--action); color: var(--on-action); display: grid; place-items: center; cursor: pointer;}
+.cf-dct__b button i {width: 20px; height: 20px; border-radius: 6px; background: currentColor;}
+@keyframes cfTone { from { opacity: 0; filter: blur(5px); } }

@@ -1,0 +1,20 @@
+/* NumberField from Okkernoot, https://okkernoot.dev/lib/#/c/NumberField. Text, data and pictures are samples: put in your own. */
+
+.cf-stepper {display: inline-flex; align-items: center; gap: 2px; border-radius: var(--radius-md); background: var(--surface-chip); padding: 3px;}
+.cf-stepper span {min-width: 44px; text-align: center; font: 400 15px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-numrow {display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 16px; min-height: 48px;}
+.cf-numrow > label {font: 500 13px/18px var(--font-sans); color: var(--ink-strong);}
+.cf-affix {display: flex; min-width: 0; align-items: center; height: var(--control-height); border-radius: var(--radius-md); background: var(--surface-chip); transition: background-color var(--dur-fast), box-shadow var(--dur-fast); overflow: hidden;}
+.cf-affix:focus-within {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-affix > span {padding: 0 0 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); white-space: nowrap;}
+.cf-affix > span:last-child {padding: 0 12px 0 0;}
+.cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-affix > span + input {padding-left: 4px;}
+.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-stepper button:not(.cf-ib) {width: 30px; height: 30px; display: grid; place-items: center; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-stepper button:not(.cf-ib):hover {background: var(--surface-raised); color: var(--ink-strong);}
+.cf-stepper button:not(.cf-ib):disabled {opacity: .35; pointer-events: none;}
+.cf-scrubv {display: inline-flex; align-items: center; gap: 10px; height: var(--control-height); padding: 0 12px; border-radius: var(--radius-md); background: var(--surface-chip); cursor: ew-resize; user-select: none; touch-action: none; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-scrubv svg {color: var(--ink-faint);}
+.cf-scrubv.is-drag {background: var(--surface-hover);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

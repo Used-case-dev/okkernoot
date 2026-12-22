@@ -1,0 +1,17 @@
+/* SocialButtons from Okkernoot, https://okkernoot.dev/lib/#/c/SocialButtons. Text, data and pictures are samples: put in your own. */
+
+.x-so { display: grid; grid-template-columns: 300px auto; justify-content: center; gap: 26px 64px; align-items: center; padding: 34px 20px; }
+.x-so button { display: flex; align-items: center; justify-content: center; gap: 11px; height: 50px; padding: 0 20px; border: 0; border-radius: 16px; background: var(--surface-chip); font: 500 15.5px/20px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); cursor: pointer; transition: background-color .2s, transform .16s; }
+.x-so button:hover { background: var(--surface-hover); } .x-so button:active { transform: scale(.97); } .x-so button:focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 2px; }
+.x-so img { width: 19px; height: 19px; object-fit: contain; } .x-so .d { background: #0a0a0b; color: #fff; } .x-so .d:hover { background: #2c2c31; } .x-so .d img { filter: invert(1); }
+.x-so > div { display: grid; gap: 8px; } .x-so .r { grid-template-columns: repeat(3, 58px); } .x-so .r button { width: 58px; height: 58px; padding: 0; border-radius: 20px; } .x-so .r img { width: 22px; height: 22px; }
+[data-theme="dark"] .x-so .m img { filter: invert(1); }
+@media (max-width: 700px) { .x-so { grid-template-columns: minmax(0, 320px); } .x-so .r { grid-template-columns: repeat(3, 1fr); } .x-so .r button { width: 100%; } }
+/* the icons move when you point at the button */
+.x-so .ok-key *{transform-origin:12px 12px}
+.x-so :is(a, button):hover .ok-key .w{animation:ok-w 0.7s cubic-bezier(.4,0,.2,1) both}
+@keyframes ok-w{15%{rotate:-14deg}35%{rotate:11deg}55%{rotate:-7deg}75%{rotate:4deg}}
+.x-so .ok-mail *{transform-origin:12px 12px}
+.x-so :is(a, button):hover .ok-mail .o{animation:ok-o 0.6s cubic-bezier(.4,0,.2,1) both}
+@keyframes ok-o{40%{translate:var(--m)}75%{translate:calc(var(--m)*-.15)}}
+@media (prefers-reduced-motion: reduce) { .x-so svg * { animation: none !important; } }

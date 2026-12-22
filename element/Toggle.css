@@ -1,0 +1,16 @@
+/* Toggle from Okkernoot, https://okkernoot.dev/lib/#/c/Toggle. Text, data and pictures are samples: put in your own. */
+
+.cf-row {display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-6);}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-toggle {position: relative; width: 34px; height: 20px; flex: none; border: 0; border-radius: var(--radius-pill); background: var(--surface-chip); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; transition: background-color var(--dur-base) var(--ease-out);}
+.cf-toggle::after {content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-raised); background: var(--ink-faint); box-shadow: 0 1px 3px rgba(10,10,11,.2); transition: transform var(--dur-base) var(--ease-spring), background-color var(--dur-base);}
+.cf-toggle[aria-checked="true"]::after {background: var(--on-action);}
+.cf-toggle[aria-checked="true"] {background: var(--action); box-shadow: none;}
+.cf-toggle[aria-checked="true"]::after {transform: translateX(14px);}
+.cf-toggle::after {transition: transform var(--dur-base) var(--ease-spring), width var(--dur-fast) var(--ease-out), background-color var(--dur-fast);}
+.cf-toggle:active::after {width: 21px;}
+.cf-toggle[aria-checked="true"]:active::after {transform: translateX(9px);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-toggle {box-shadow: none;}
+.cf-toggle[aria-checked="true"] {background: var(--action);}
+.cf-toggle[aria-checked="true"]::after {background: var(--on-accent);}

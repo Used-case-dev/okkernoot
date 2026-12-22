@@ -1,0 +1,27 @@
+/* TickProgress from Okkernoot, https://okkernoot.dev/lib/#/c/TickProgress. Text, data and pictures are samples: put in your own. */
+
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-tprog {width: min(500px, 100%); box-sizing: border-box; display: grid; grid-template-columns: 180px 1fr; gap: 26px; align-items: center; padding: 22px; border-radius: 26px; background: var(--action); color: var(--on-action); font: 400 13.5px/20px var(--font-sans);}
+.cf-tprog__d {position: relative;}
+.cf-tprog__d svg {display: block; width: 100%;}
+.cf-tprog__d b {position: absolute; inset: 0; display: grid; place-items: center; font: 400 30px/1 var(--font-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums;}
+.cf-tprog h3 {margin: 0; font: 500 16px/22px var(--font-sans);}
+.cf-tprog dl {margin: 14px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 18px;}
+.cf-tprog dt {opacity: .6;}
+.cf-tprog dd {margin: 0;}
+@media (max-width: 520px) {
+  .cf-tprog {grid-template-columns: 1fr; justify-items: center;}
+  .cf-tprog__d {width: 190px;}
+  .cf-tprog > div:last-child {width: 100%;}
+}

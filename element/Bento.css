@@ -1,0 +1,37 @@
+/* Bento from Okkernoot, https://okkernoot.dev/lib/#/c/Bento. Text, data and pictures are samples: put in your own. */
+
+.cf-pg {width: 100%; max-width: 1120px; margin: 0 auto; padding: clamp(20px, 4vw, 40px); box-sizing: border-box; font: 400 15px/23px var(--font-sans); color: var(--ink-muted);}
+.cf-pg h1, .cf-pg h2, .cf-pg h3 {margin: 0; color: var(--ink-strong); font-weight: 400; text-wrap: balance;}
+.cf-pg h1 {font-size: clamp(36px, 5.600vw, 60px); line-height: 1.03; letter-spacing: -.042em;}
+.cf-pg h2 {font-size: clamp(28px, 3.800vw, 42px); line-height: 1.08; letter-spacing: -.042em;}
+.cf-pg h3 {font-size: 19px; line-height: 25px; font-weight: 500; letter-spacing: -.02em;}
+.cf-pg p {margin: 0; text-wrap: pretty;}
+.cf-pg img {display: block;}
+.cf-bnt {display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: 210px; gap: 14px; margin-top: 34px;}
+.cf-bnt > div {position: relative; grid-column: span 2; border-radius: 30px; overflow: hidden; background: var(--surface-sunk); padding: 24px; box-sizing: border-box; display: flex; flex-direction: column;}
+.cf-bnt h3 {font-size: 18px !important; line-height: 24px !important;}
+.cf-bnt h3 + p {font-size: 15px; line-height: 22px;}
+.cf-bnt .a {grid-column: span 4; grid-row: span 2;}
+.cf-bnt .b {grid-row: span 2;}
+.cf-bnt .c {grid-column: span 3;}
+.cf-bnt .k {background: var(--night, #111113); color: rgba(255,255,255,.6);}
+.cf-bnt .k h3 {color: #fff;}
+.cf-bnt__i {position: absolute; left: 24px; top: 108px; right: -60px; bottom: 0; border-radius: 18px 0 0 0; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 20px 50px -20px rgba(10,10,11,.3);}
+.cf-bnt__i img {width: 100%; height: 100%; object-fit: cover; object-position: 18% 40%; transition: scale 1.400s var(--ease-out);}
+.cf-bnt .a:hover .cf-bnt__i img {scale: 1.03;}
+.cf-bnt__l {margin-top: auto; display: grid; gap: 8px;}
+.cf-bnt__l span {display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 8px; background: var(--surface-raised); color: var(--ink-strong); font: 500 14px/20px var(--font-sans); box-shadow: 0 1px 2px rgba(10,10,11,.05);}
+.cf-bnt__l span img {width: 26px; height: 26px; border-radius: 50%;}
+.cf-bnt__l span em {margin-left: auto; font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-bnt__n {margin-top: auto; font: 400 76px/70px var(--font-sans); letter-spacing: -.042em; color: #fff;}
+.cf-bnt__g {margin: auto -24px -24px; display: flex; gap: 10px; padding: 0 24px 24px;}
+.cf-bnt__g i {width: 52px; height: 52px; border-radius: 8px; background: var(--surface-raised); display: grid; place-items: center; box-shadow: 0 1px 2px rgba(10,10,11,.06);}
+@media (max-width: 800px) {
+  .cf-bnt {grid-template-columns: 1fr; grid-auto-rows: auto;}
+  .cf-bnt > div {grid-column: auto !important; min-height: 220px;}
+  .cf-bnt .a {min-height: 400px;}
+  .cf-bnt .b {min-height: 330px;}
+}
+@media (max-width: 480px) {
+  .cf-bnt__i img {width: auto; max-width: none; height: 320px; object-fit: cover; object-position: 0 0;}
+}

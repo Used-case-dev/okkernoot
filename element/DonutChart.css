@@ -1,0 +1,12 @@
+/* DonutChart from Okkernoot, https://okkernoot.dev/lib/#/c/DonutChart. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-donut {display: flex; align-items: center; gap: 32px; flex-wrap: wrap;}
+.cf-donut svg path {transition: opacity var(--dur-fast), transform var(--dur-base) var(--ease-out); transform-origin: 100px 100px; cursor: pointer;}
+.cf-donut svg:hover path:not(:hover) {opacity: .35;}
+.cf-donut__c {font: 300 30px/1 var(--font-sans); letter-spacing: -.03em; fill: var(--ink-strong);}
+.cf-donut__l {display: flex; flex-direction: column; gap: 10px; min-width: 200px;}
+.cf-donut__l div {display: flex; align-items: center; gap: 10px; font: 400 13.5px/20px var(--font-sans); color: var(--ink);}
+.cf-donut__l i {width: 10px; height: 10px; border-radius: 3px; flex: none; background: var(--c);}
+.cf-donut__l span {margin-left: auto; padding-left: 16px; color: var(--ink-muted); font-variant-numeric: tabular-nums;}
+@keyframes cf-draw { to { stroke-dashoffset: 0; } }

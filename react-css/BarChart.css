@@ -1,0 +1,13 @@
+/* BarChart from Okkernoot, https://okkernoot.dev/lib/#/c/BarChart. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-stat__value {font: 300 44px/48px var(--font-sans); letter-spacing: -.035em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-stat__value small {font-size: .5em; letter-spacing: 0; color: var(--ink-muted); margin-left: 2px;}
+.cf-bars {position: relative; height: 150px; display: flex; align-items: flex-end; justify-content: space-between;}
+.cf-bars i {flex: none; width: 2px; height: 44px; background: var(--ink-faint); opacity: .5; transform-origin: bottom; animation: cf-grow var(--dur-slow) var(--ease-out) backwards;}
+.cf-bars i.hi {background: var(--ink-strong); opacity: 1;}
+.cf-bars i.warm {background: var(--chart-amber); opacity: .9;}
+.cf-bars .cf-mark {position: absolute; bottom: 0; width: 1px; background: var(--ink-strong);}
+.cf-bars .cf-mark span {position: absolute; left: 6px; top: -2px; white-space: nowrap; font: 400 12px/16px var(--font-sans); color: var(--ink-muted);}
+.cf-bars .cf-mark b {display: block; font: 400 15px/20px var(--font-sans); color: var(--ink-strong);}
+@keyframes cf-grow { from { transform: scaleY(0); } }

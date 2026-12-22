@@ -1,0 +1,26 @@
+<!-- Slider from Okkernoot, https://okkernoot.dev/lib/#/c/Slider. Text, data and pictures are samples: put in your own. -->
+<link rel="stylesheet" href="okkernoot.css">
+<link rel="stylesheet" href="Slider.css">
+
+<div class="okk" id="okk-slider">
+  <div class="cf-col" style="width: 100%; max-width: 420px; margin: 0 auto; box-sizing: border-box">
+    <div style="display: flex; justify-content: space-between" class="cf-sub">
+      <span style="font-size: 13.5px">Original</span>
+      <span style="font-size: 13.5px; color: var(--ink-strong)" id="sv">40%</span>
+    </div>
+    <input class="cf-slider" id="sl" type="range" min="0" max="100" value="40" style="--v: 40">
+  </div>
+</div>
+
+<script type="module">
+  import { mount } from "./okkernoot.js";
+
+  mount(document.getElementById("okk-slider"), ({ query }) => {
+    var s = query("#sl"),
+      v = query("#sv");
+    s.addEventListener("input", function () {
+      s.style.setProperty("--v", s.value);
+      v.textContent = s.value;
+    });
+  });
+</script>

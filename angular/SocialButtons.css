@@ -1,0 +1,6 @@
+/* SocialButtons from Okkernoot, https://okkernoot.dev/lib/#/c/SocialButtons. Text, data and pictures are samples: put in your own. */
+
+.x-so a:hover .ok-key .w { animation: ok-w 0.7s cubic-bezier(.4,0,.2,1) both; }
+.x-so a:hover .ok-mail .o { animation: ok-o 0.6s cubic-bezier(.4,0,.2,1) both; }
+@keyframes ok-w { 15%{rotate:-14deg}35%{rotate:11deg}55%{rotate:-7deg}75%{rotate:4deg} }
+@keyframes ok-o { 40%{translate:var(--m)}75%{translate:calc(var(--m)*-.15)} }

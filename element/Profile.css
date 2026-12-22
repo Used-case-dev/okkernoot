@@ -1,0 +1,15 @@
+/* Profile from Okkernoot, https://okkernoot.dev/lib/#/c/Profile. Text, data and pictures are samples: put in your own. */
+
+.cf-col {display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); max-width: 380px;}
+.cf-tag {display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 8px; border-radius: var(--radius-sm); font: 500 12.5px/20px var(--font-sans); background: var(--tag-gray-bg); color: var(--tag-gray-ink); white-space: nowrap;}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-av--chrome {background: var(--surface-chip);}
+.cf-av--chrome::before {content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: #a9a9b3; opacity: .8;}
+.cf-av--chrome::after {content: ""; position: absolute; left: 50%; bottom: -18%; width: 72%; height: 52%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: #a9a9b3; opacity: .8;}
+.cf-profile {display: flex; align-items: center; gap: var(--space-3); padding: 8px; border-radius: var(--radius-md); cursor: pointer; transition: background-color var(--dur-fast);}
+.cf-profile:hover {background: var(--surface-hover);}
+.cf-profile__name {font: 500 13.5px/18px var(--font-sans); color: var(--ink-strong);}
+.cf-profile__mail {font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
+.cf-profile > div {min-width: 0; flex: 1;}
+.cf-av img {border-radius: 50%;}

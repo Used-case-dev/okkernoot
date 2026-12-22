@@ -1,0 +1,36 @@
+/* FeedPost from Okkernoot, https://okkernoot.dev/lib/#/c/FeedPost. Text, data and pictures are samples: put in your own. */
+
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-mid {overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; align-content: center; gap: 24px; padding: 40px 20px; box-sizing: border-box;}
+.cf-pst {width: min(480px, 100%); font: 400 15px/23px var(--font-sans); color: var(--ink);}
+.cf-pst__h {display: flex; align-items: center; gap: 11px; margin-bottom: 12px;}
+.cf-pst__h img {width: 42px; height: 42px; border-radius: 50%; object-fit: cover;}
+.cf-pst__h b {display: block; font: 500 15px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-pst__h small {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-pst p {margin: 0 0 14px;}
+.cf-pst__g {display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 6px; height: 330px; border-radius: 24px; overflow: hidden;}
+.cf-pst__g img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-pst__g img:first-child {grid-row: 1 / 3;}
+.cf-pst__a {display: flex; gap: 4px; margin: 10px -10px 0;}
+.cf-pst__a button {height: 38px; padding: 0 12px; border: 0; border-radius: 999px; background: none; display: inline-flex; align-items: center; gap: 7px; font: 500 14px/20px var(--font-sans); font-variant-numeric: tabular-nums; color: var(--ink-muted); cursor: pointer; transition: background-color .2s, color .2s;}
+.cf-pst__a button:hover {background: var(--surface-sunk); color: var(--ink-strong);}
+.cf-pst__a button svg {transition: scale .6s var(--spring-bounce);}
+.cf-pst__a button[aria-pressed="true"] {color: #e5484d;}
+.cf-pst__a button[aria-pressed="true"] svg {fill: currentColor; scale: 1.15;}
+.cf-pst__a button:last-child {margin-left: auto;}
+.cf-pst__a button:last-child[aria-pressed="true"] {color: var(--ink-strong);}

@@ -1,0 +1,46 @@
+/* Team from Okkernoot, https://okkernoot.dev/lib/#/c/Team. Text, data and pictures are samples: put in your own. */
+
+.cf-logo {display: block;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .86;}
+.cf-btn--soft {background: var(--surface-chip);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-input:focus-visible {outline: 0;}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-av {width: 32px; height: 32px; flex: none; border-radius: 50%; overflow: hidden; display: block; position: relative; background: var(--surface-chip);}
+.cf-av img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.cf-av--chrome {background: var(--surface-chip);}
+.cf-av--chrome::before {content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: #a9a9b3; opacity: .8;}
+.cf-av--chrome::after {content: ""; position: absolute; left: 50%; bottom: -18%; width: 72%; height: 52%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: #a9a9b3; opacity: .8;}
+.cf-list > * + * {box-shadow: 0 -1px 0 var(--line);}
+.cf-item {display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: 10px 0;}
+.cf-item > div {flex: 1; min-width: 0;}
+.cf-item__t {font: 500 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
+.cf-item > .cf-logo, .cf-item > svg {color: var(--ink-strong);}
+.cf-select {display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; height: var(--control-height); padding: 0 10px 0 12px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 14px/20px var(--font-sans); color: var(--ink); cursor: pointer;}
+.cf-select svg {color: var(--ink-muted);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-av img {border-radius: 50%;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--primary {background: var(--action); color: var(--on-action);}
+.cf-btn--primary:hover {background: var(--action); opacity: .88;}
+.cf-btn--soft {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-btn--soft:hover {background: var(--surface-hover);}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+textarea.cf-input {height: auto;}
+.cf-select[aria-expanded="true"] {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+.cf-select > span {overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.cf-select > span.is-empty {color: var(--ink-faint);}
+.cf-select svg:last-child {transition: transform var(--dur-base) var(--ease-out);}
+.cf-select[aria-expanded="true"] svg:last-child {transform: rotate(180deg);}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

@@ -1,0 +1,93 @@
+/* Calendar from Okkernoot, https://okkernoot.dev/lib/#/c/Calendar. Text, data and pictures are samples: put in your own. */
+
+.cf-tl {position: relative; padding-left: 28px;}
+.cf-tl::before {content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 1px; background: var(--line);}
+.cf-tx {display: grid; gap: 2px; margin: 8px -8px 0; overflow: auto; min-height: 0; flex: 1; align-content: start; padding-bottom: 12px;}
+.cf-tx > button {display: flex; align-items: center; gap: 12px; padding: 9px 8px; border-radius: 16px; text-align: left; font: 500 14px/19px var(--font-sans); color: var(--ink-strong);}
+.cf-tx > button:hover {background: var(--surface-sunk);}
+.cf-tx small {display: block; font: 400 12.5px/17px var(--font-sans); color: var(--ink-muted);}
+.cf-tx i {flex: none; width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; background: var(--surface-sunk);}
+.cf-tx > button > span:last-child {margin-left: auto; font-weight: 400; font-variant-numeric: tabular-nums;}
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--text {padding: 0 8px;}
+.cf-b--text:hover {color: var(--ink-muted);}
+.cf-b--s {height: 34px; padding: 0 15px; font-size: 13.500px; gap: 7px;}
+.cf-b--i {width: 46px; padding: 0;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-tb {--bg: #dfe9ff; --fg: #1c4796; --sd: #2a64dc;}
+.cf-tg {--bg: #d8f1e0; --fg: #175c38; --sd: #1f8a55;}
+.cf-to {--bg: #ffe5cc; --fg: #8a4211; --sd: #c9560f;}
+.cf-tp {--bg: #fcdfea; --fg: #96285c; --sd: #cf3f82;}
+.cf-tv {--bg: #e6e0fc; --fg: #4c369c; --sd: #6b52d6;}
+.cf-ty {--bg: #ffefb8; --fg: #6b5104; --sd: #9c7300;}
+.cf-tn {--bg: #ebebee; --fg: #3a3a41; --sd: #17171a;}
+[data-theme="dark"] .cf-tb {--bg: #1b2b49; --fg: #b9d0ff; --sd: #3b74ea;}
+[data-theme="dark"] .cf-tg {--bg: #17352a; --fg: #a9e3c3; --sd: #24935c;}
+[data-theme="dark"] .cf-to {--bg: #41291a; --fg: #ffcda3; --sd: #d96f25;}
+[data-theme="dark"] .cf-tp {--bg: #431f31; --fg: #ffbdd8; --sd: #cb4886;}
+[data-theme="dark"] .cf-tv {--bg: #2c2550; --fg: #cfc4ff; --sd: #725ade;}
+[data-theme="dark"] .cf-ty {--bg: #3a3114; --fg: #ffe08a; --sd: #a97e05;}
+[data-theme="dark"] .cf-tn {--bg: #2b2b30; --fg: #dcdce2; --sd: #55555d;}
+:where(.cf-ecd) {position: relative;}
+.cf-ecd {display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 9px 10px 9px 12px; box-sizing: border-box; border: 0; border-radius: 14px; background: var(--bg); color: var(--fg); font: 400 12.500px/17px var(--font-sans); text-align: left; overflow: hidden;}
+.cf-ecd b {flex: none; font: 500 13.500px/18px var(--font-sans); letter-spacing: -.006em; color: inherit; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;}
+.cf-ecd span {display: flex; align-items: center; gap: 5px; min-width: 0; font-variant-numeric: tabular-nums; opacity: .82; white-space: nowrap;}
+.cf-ecd span svg {flex: none;}
+.cf-ecd span em {font-style: normal; overflow: hidden; text-overflow: ellipsis;}
+.cf-ecd footer {display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: auto; padding-top: 5px;}
+.cf-ecd__w {display: flex; opacity: 1 !important; gap: 0 !important;}
+.cf-ecd__w img {width: 23px; height: 23px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--bg);}
+.cf-ecd__w img + img {margin-left: -6px;}
+.cf-ecd__l {width: 21px; height: 21px; border-radius: 7px; object-fit: contain;}
+.cf-ecd.is-row {flex-direction: row; align-items: center; gap: 7px; padding: 0 9px 0 11px; border-radius: 10px;}
+.cf-ecd.is-row b {flex: 1; display: block; white-space: nowrap; text-overflow: ellipsis;}
+.cf-ecd.is-now {background: var(--sd); color: #fff;}
+.cf-ecd.is-now .cf-ecd__w img {box-shadow: 0 0 0 1px var(--sd);}
+.cf-ecd.is-now span {opacity: .9;}
+.cf-ecd b.one {-webkit-line-clamp: 1;}
+.cf-ecd.is-past {background: color-mix(in srgb, var(--bg) 46%, var(--surface-raised)); color: color-mix(in srgb, var(--fg) 82%, var(--surface-raised));}
+.cf-ecd.is-past :is(img) {opacity: .62;}
+.cf-ecd.is-past .cf-ecd__w img {box-shadow: none;}
+.cf-ecd.is-maybe {background: repeating-linear-gradient(125deg, var(--bg) 0 7px, color-mix(in srgb, var(--bg) 58%, var(--surface-raised)) 7px 14px);}
+.cf-mcd {width: 100%; max-width: 1160px; margin: 0 auto; padding: 22px 24px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 316px; gap: 30px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-mcd > div > header {display: flex; align-items: center; gap: 4px; margin-bottom: 14px;}
+.cf-mcd h2 {margin: 0 auto 0 4px; font: 400 clamp(26px, 3.200vw, 34px)/1.150 var(--font-sans); letter-spacing: -.045em; color: var(--ink-strong);}
+.cf-mcd__g {display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px;}
+.cf-mcd__g > span {padding: 0 0 6px 10px; font-size: 13px;}
+.cf-mcd__g > button {display: grid; align-content: start; gap: 3px; height: 92px; padding: 7px 6px; border: 0; border-radius: 18px; background: var(--surface-sunk); font: 400 13px/18px var(--font-sans); color: var(--ink-strong); text-align: left; cursor: pointer; overflow: hidden; transition: background-color .2s;}
+.cf-mcd__g > button:hover {background: var(--surface-chip);}
+.cf-mcd__g > button.is-out {background: none; color: var(--ink-faint);}
+.cf-mcd__g > button.is-at {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-mcd__g > button > strong {display: grid; place-items: center; justify-self: start; min-width: 26px; height: 26px; font: 500 14.500px/20px var(--font-sans); font-variant-numeric: tabular-nums; border-radius: 50%;}
+.cf-mcd__g > button.is-now > strong {background: var(--action); color: var(--on-action);}
+.cf-mcd__g .cf-ecd {height: 22px; padding: 0 7px; border-radius: 8px;}
+.cf-mcd__g .cf-ecd b {font-size: 12px; line-height: 17px; letter-spacing: -.015em;}
+.cf-mcd__g small {padding-left: 7px; font: inherit; font-size: 12.500px; color: var(--ink-muted);}
+.cf-mcd__l h3 {margin: 8px 0 16px; font: 400 24px/30px var(--font-sans); letter-spacing: -.04em; color: var(--ink-strong);}
+.cf-mcd__l > div {display: grid; gap: 8px;}
+.cf-mcd__l .cf-ecd {min-height: 92px; padding: 14px 15px; border-radius: 22px; font-size: 14px; line-height: 20px; animation: cfEvp .34s var(--ease-out) backwards; animation-delay: calc(var(--i) * 45ms);}
+.cf-mcd__l .cf-ecd b {font-size: 16.500px; line-height: 22px; letter-spacing: -.015em;}
+.cf-mcd__l .cf-ecd__w img {width: 28px; height: 28px;}
+.cf-mcd__l .cf-ecd__l {width: 26px; height: 26px; border-radius: 9px;}
+.cf-mcd__l > div > p {margin: 0; padding: 30px 18px; border-radius: 22px; background: var(--surface-sunk); text-align: center;}
+.cf-mcd__v {height: 118px; margin: -14px -15px 10px; object-fit: cover; width: calc(100% + 30px); display: block;}
+@media (max-width: 860px) {
+  .cf-mcd {grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 14px 12px;}
+  .cf-mcd__g {gap: 2px;}
+  .cf-mcd__g > button {height: 54px; justify-items: center; padding: 4px 0; border-radius: 16px; background: none;}
+  .cf-mcd__g > button > strong {justify-self: center; min-width: 30px; height: 30px; font-size: 16px;}
+  .cf-mcd__g > span {padding: 0 0 4px; text-align: center;}
+  .cf-mcd__g > button .dots {display: flex; gap: 3px;}
+  .cf-mcd__g > button .dots i {width: 5px; height: 5px; border-radius: 50%; background: var(--sd);}
+  .cf-mcd__g .cf-ecd, .cf-mcd__g small {display: none;}
+}
+@media (min-width: 861px) {
+  .cf-mcd__g .dots {display: none;}
+}
+@media (prefers-reduced-motion: reduce) {
+  .cf-mcd__l .cf-ecd, .cf-arq .cf-ecd, .cf-arq__b > div {animation: none !important;}
+}
+[data-theme="dark"] .cf-ecd.is-past {color: color-mix(in srgb, var(--fg) 82%, var(--surface-raised));}
+@keyframes cfEvp { from { opacity: 0; transform: scale(.95) translateY(6px); } }

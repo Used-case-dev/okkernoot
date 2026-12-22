@@ -1,0 +1,87 @@
+/* PageSettings from Okkernoot, https://okkernoot.dev/lib/#/c/PageSettings. Text, data and pictures are samples: put in your own. */
+
+.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b:active {scale: .97;}
+.cf-b--main {background: var(--action); color: var(--on-action);}
+.cf-b--main:hover {opacity: .86;}
+.cf-b--soft {background: var(--surface-chip);}
+.cf-b--soft:hover {background: var(--surface-hover);}
+.cf-b--s {height: 34px; padding: 0 15px; font-size: 13.500px; gap: 7px;}
+.cf-b[disabled] {opacity: .35; cursor: not-allowed;}
+.cf-b.is-busy {color: transparent !important; pointer-events: none;}
+.cf-face {position: relative; display: inline-grid; place-items: center; width: var(--s, 48px); height: var(--s, 48px); flex: none; border-radius: 50%; background: var(--surface-chip); color: var(--ink-strong); font: 500 calc(var(--s, 48px) * .36)/1 var(--font-sans); letter-spacing: -.02em;}
+.cf-face img {width: 100%; height: 100%; border-radius: inherit; object-fit: cover; display: block;}
+.cf-face i {position: absolute; right: 2%; bottom: 2%; width: 26%; height: 26%; border-radius: 50%; background: var(--dot, #1f9d61); box-shadow: 0 0 0 2.500px var(--surface);}
+.cf-face i.b {width: 38%; height: 38%; right: -8%; bottom: -8%; background: var(--surface-raised); display: grid; place-items: center;}
+.cf-face i.b img {width: 74%; height: 74%; border-radius: 0; object-fit: contain;}
+.cf-face img {position: absolute; inset: 0;}
+.cf-face i img {position: static;}
+.cf-desk {display: grid; grid-template-columns: 76px minmax(0, 1fr); min-height: 100vh; background: var(--surface); font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-desk__r {position: sticky; top: 0; height: 100vh; max-height: 1000px; padding: 18px 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px;}
+.cf-desk__r > b {width: 40px; height: 40px; margin-bottom: 14px; border-radius: 13px; background: var(--action); color: var(--on-action); display: grid; place-items: center; font: 600 17px/20px var(--font-sans); letter-spacing: -.04em;}
+.cf-desk__r button {position: relative; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 15px; background: none; color: var(--ink-muted); display: grid; place-items: center; cursor: pointer; transition: background-color .2s, color .2s;}
+.cf-desk__r button:hover {background: var(--surface-sunk); color: var(--ink-strong);}
+.cf-desk__r button[aria-current] {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-desk__r button::after {content: attr(aria-label); position: absolute; left: calc(100% + 10px); top: 50%; z-index: 30; padding: 6px 11px; border-radius: 11px; background: var(--action); color: var(--on-action); font: 500 13px/18px var(--font-sans); white-space: nowrap; opacity: 0; translate: -6px -50%; pointer-events: none; transition: opacity .15s, translate .3s var(--ease-out);}
+.cf-desk__r button:hover::after, .cf-desk__r button:focus-visible::after {opacity: 1; translate: 0 -50%;}
+.cf-desk__r .cf-face {margin-top: auto; --s: 38px;}
+.cf-desk__m {min-width: 0; padding: 22px 30px 34px 18px; box-sizing: border-box;}
+@media (max-width: 760px) {
+  .cf-desk {grid-template-columns: minmax(0, 1fr); padding-bottom: 74px;}
+  .cf-desk__r {position: fixed; z-index: 20; top: auto; left: 12px; right: 12px; bottom: 12px; height: 60px; padding: 0 10px; flex-direction: row; justify-content: space-between; border-radius: 24px; background: var(--surface-raised); box-shadow: var(--shadow-pop);}
+  .cf-desk__r > b, .cf-desk__r .cf-face, .cf-desk__r button::after {display: none;}
+  .cf-desk__m {padding: 18px 16px 24px;}
+}
+.cf-pset {display: grid; grid-template-columns: 220px minmax(0, 640px); justify-content: center; gap: 56px; padding: 10px 0 110px;}
+.cf-pset__n {position: sticky; top: 24px; align-self: start; display: grid; gap: 2px;}
+.cf-pset__n input {height: 42px; margin-bottom: 14px; padding: 0 16px; border: 0; outline: 0; border-radius: 15px; background: var(--surface-chip); font: 400 14.500px/20px var(--font-sans); color: var(--ink-strong); width: 100%; box-sizing: border-box;}
+.cf-pset__n input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-pset__n input::placeholder {color: var(--ink-muted);}
+.cf-pset__n a {padding: 8px 14px; border-radius: 13px; font: 400 15px/20px var(--font-sans); color: var(--ink-muted); text-decoration: none; transition: background-color .2s, color .2s;}
+.cf-pset__n a:hover {color: var(--ink-strong);}
+.cf-pset__n a.on {background: var(--surface-chip); color: var(--ink-strong);}
+.cf-pset section {padding: 0 0 46px; scroll-margin-top: 20px;}
+.cf-pset section[hidden] {display: none;}
+.cf-pset section > h2 {margin: 0 0 8px; font: 400 26px/32px var(--font-sans); letter-spacing: -.045em; color: var(--ink-strong);}
+.cf-srow {display: flex; align-items: center; gap: 16px; min-height: 52px; padding: 14px 0; box-shadow: 0 1px 0 var(--line); font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-srow:last-child {box-shadow: none;}
+.cf-srow > span:not(.cf-face) {flex: 1; min-width: 0;}
+.cf-srow b {display: block; font: 500 15.500px/21px var(--font-sans); color: var(--ink-strong);}
+.cf-srow > input {width: 260px; height: 44px; padding: 0 16px; border: 0; outline: 0; border-radius: 15px; background: var(--surface-chip); font: 400 15px/20px var(--font-sans); color: var(--ink-strong); box-sizing: border-box;}
+.cf-srow > input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-srow > img {width: 28px; height: 28px; flex: none;}
+.cf-srow mark {background: var(--surface-hover); color: inherit; border-radius: 4px; box-shadow: 0 0 0 2px var(--surface-hover);}
+.cf-sw2 {position: relative; flex: none; width: 50px; height: 30px; padding: 0; border: 0; border-radius: 30px; background: var(--surface-hover); cursor: pointer; transition: background-color .25s;}
+.cf-sw2::after {content: ""; position: absolute; left: 3px; top: 3px; width: 24px; height: 24px; border-radius: 24px; background: #fff; box-shadow: 0 1px 3px rgba(10,10,11,.25); transition: translate .4s var(--spring), width .2s;}
+.cf-sw2:active::after {width: 29px;}
+.cf-sw2[aria-checked="true"] {background: var(--action);}
+.cf-sw2[aria-checked="true"]::after {translate: 20px 0; background: var(--on-action);}
+.cf-sw2[aria-checked="true"]:active::after {translate: 15px 0;}
+.cf-looks {display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0 6px;}
+.cf-looks button {padding: 0; border: 0; background: none; font: 400 14.500px/20px var(--font-sans); color: var(--ink-muted); cursor: pointer; text-align: left;}
+.cf-looks button > i {display: grid; grid-template-columns: 30% 1fr; height: 112px; margin-bottom: 10px; border-radius: 20px; overflow: hidden; background: var(--a); box-shadow: 0 0 0 1px var(--line); transition: box-shadow .2s;}
+.cf-looks button > i::before {content: ""; background: var(--b);}
+.cf-looks button > i > span {position: relative; margin: 38px 14px 14px; border-radius: 9px; background: var(--b);}
+.cf-looks button > i > span::before {content: ""; position: absolute; left: 0; top: -20px; width: 60%; height: 9px; border-radius: 9px; background: var(--c);}
+.cf-looks button[aria-checked="true"] {color: var(--ink-strong); font-weight: 500;}
+.cf-looks button[aria-checked="true"] > i {box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--ink-strong);}
+.cf-savebar {position: fixed; z-index: 30; left: 50%; bottom: 22px; display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 22px; border-radius: 999px; background: var(--action); color: var(--on-action); font: 400 15px/20px var(--font-sans); white-space: nowrap; box-shadow: 0 24px 50px -16px rgba(10,10,11,.5); translate: -50% 240px; transition: translate .55s var(--spring);}
+.cf-savebar.is-on {translate: -50% 0;}
+.cf-savebar span {margin-right: 12px;}
+.cf-savebar .cf-b {height: 40px; color: inherit;}
+.cf-savebar .cf-b:last-child {background: var(--on-action); color: var(--action);}
+@media (max-width: 900px) {
+  .cf-pset {grid-template-columns: minmax(0, 1fr); gap: 20px;}
+  .cf-pset__n {position: static; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px;}
+  .cf-pset__n input {display: none;}
+  .cf-pset__n a {white-space: nowrap;}
+}
+@media (max-width: 760px) {
+  .cf-srow.is-field {flex-wrap: wrap;}
+  .cf-srow.is-field > input {width: 100%;}
+  .cf-looks {gap: 8px;}
+  .cf-looks button > i {height: 88px; border-radius: 16px;}
+  .cf-looks button > i > span {margin: 30px 9px 9px;}
+  .cf-looks button > i > span::before {top: -15px; height: 7px;}
+  .cf-savebar {bottom: 84px;}
+}

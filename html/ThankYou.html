@@ -1,0 +1,40 @@
+<!-- ThankYou from Okkernoot, https://okkernoot.dev/lib/#/c/ThankYou. Text, data and pictures are samples: put in your own. -->
+<link rel="stylesheet" href="okkernoot.css">
+<link rel="stylesheet" href="ThankYou.css">
+
+<div class="okk" id="okk-thankyou">
+  <div class="cf-mid" style="min-height: 640px">
+    <div class="cf-thx">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="23"></circle>
+        <path
+          pathLength="1"
+          d="m15.500 24.500 6 6L33 18.500"
+          stroke="var(--on-action)"
+          stroke-width="2.800"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </svg>
+      <h1>You are in</h1>
+      <p>We sent the receipt to sanne@studionorth.com.</p>
+      <dl>
+        <dt>Studio, one year</dt>
+        <dd>$384.00</dd>
+        <dt>Order</dt>
+        <dd>20481</dd>
+        <dt>Renews on</dt>
+        <dd>December 22, 2027</dd>
+      </dl>
+      <button class="cf-b cf-b--main" type="button" data-do="toast:Opens your studio">Open your studio</button>
+      <button
+        class="cf-b cf-b--text"
+        type="button"
+        style="margin-top: 4px"
+        data-do="toast:receipt-20481.pdf is saved"
+      >Download receipt</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="okkernoot.js"></script>

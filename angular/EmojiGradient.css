@@ -1,0 +1,5 @@
+/* EmojiGradient from Okkernoot, https://okkernoot.dev/lib/#/c/EmojiGradient. Text, data and pictures are samples: put in your own. */
+
+.cf-ec--mid > [data-when] > .cf-em { margin: -6px 0 auto -6px; }
+.cf-ec--mid > div > .cf-em:first-child { margin: -6px 0 auto -6px; }
+@keyframes cf-spin { to { transform: rotate(360deg); } }

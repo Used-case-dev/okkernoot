@@ -1,0 +1,15 @@
+/* FunnelChart from Okkernoot, https://okkernoot.dev/lib/#/c/FunnelChart. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-funnel {display: flex; flex-direction: column; gap: 0; max-width: 640px;}
+.cf-funnel__s {display: grid; grid-template-columns: 160px minmax(0, 1fr) 90px; align-items: center; gap: 16px; height: 44px;}
+.cf-funnel__s > span {font: 400 13.5px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-funnel__s > b {text-align: right; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-funnel__bar {height: 28px; display: flex; justify-content: center;}
+.cf-funnel__bar i {display: block; height: 100%; border-radius: 6px; background: var(--ink-strong); transform-origin: center; animation: cf-grow-x 700ms var(--ease-out) backwards;}
+.cf-funnel__drop {display: grid; grid-template-columns: 160px minmax(0, 1fr) 90px; gap: 16px; height: 22px; align-items: center; font: 400 12px/16px var(--font-sans); color: var(--ink-faint);}
+.cf-funnel__drop span {text-align: center;}
+@media (max-width: 520px) {
+  .cf-funnel__s, .cf-funnel__drop {grid-template-columns: 90px minmax(0, 1fr) 54px; gap: 10px;}
+}
+@keyframes cf-grow-x { from { transform: scaleX(0); } }

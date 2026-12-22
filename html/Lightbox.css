@@ -1,0 +1,25 @@
+/* Lightbox from Okkernoot, https://okkernoot.dev/lib/#/c/Lightbox. Text, data and pictures are samples: put in your own. */
+
+.cf-rbn {width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--surface-sunk); color: var(--ink-strong); cursor: pointer; transition: background-color .2s, color .2s, scale .4s var(--spring);}
+.cf-rbn:hover {background: var(--surface-hover);}
+.cf-rbn:active {scale: .92;}
+.cf-rbn.is-on {background: var(--action); color: var(--on-action);}
+.cf-lbx {position: relative; width: 100%; height: 640px; background: #0b0b0c; color: #fff; overflow: hidden; display: flex; flex-direction: column; font: 400 14px/20px var(--font-sans);}
+.cf-lbx__s {position: relative; flex: 1; min-height: 0; touch-action: pan-y;}
+.cf-lbx__s figure {position: absolute; inset: 28px; margin: 0; display: grid; place-items: center; transition: transform .8s var(--spring), opacity .45s, filter .45s;}
+.cf-lbx__s img {max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; user-select: none; -webkit-user-drag: none; min-height: 0;}
+.cf-lbx__s figure[data-p="-1"] {transform: translateX(-62%) scale(.8);}
+.cf-lbx__s figure[data-p="1"] {transform: translateX(62%) scale(.8);}
+.cf-lbx__s figure:not([data-p="0"]) {opacity: .25; filter: blur(3px); cursor: pointer;}
+.cf-lbx__s figure[data-p="x"] {opacity: 0; transform: scale(.7); pointer-events: none;}
+.cf-lbx__b {display: flex; align-items: center; gap: 14px; padding: 0 28px 22px;}
+.cf-lbx__b div {flex: 1;}
+.cf-lbx__b b {display: block; font: 500 16px/22px var(--font-sans);}
+.cf-lbx__b span {color: rgba(255,255,255,.55); font-variant-numeric: tabular-nums;}
+.cf-lbx__b button, .cf-lbx__t button {padding: 0; border: 0; cursor: pointer;}
+.cf-lbx__b .cf-rbn {background: rgba(255,255,255,.1); color: #fff;}
+.cf-lbx__b .cf-rbn:hover {background: rgba(255,255,255,.2);}
+.cf-lbx__t {display: flex; justify-content: center; gap: 8px; padding-bottom: 22px;}
+.cf-lbx__t button {width: 40px; height: 40px; border-radius: 8px; overflow: hidden; opacity: .4; background: none; transition: opacity .3s, width .6s var(--spring);}
+.cf-lbx__t button[aria-current] {opacity: 1; width: 64px;}
+.cf-lbx__t img {width: 100%; height: 100%; object-fit: cover; display: block;}

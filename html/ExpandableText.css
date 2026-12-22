@@ -1,0 +1,22 @@
+/* ExpandableText from Okkernoot, https://okkernoot.dev/lib/#/c/ExpandableText. Text, data and pictures are samples: put in your own. */
+
+.cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
+.cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease, transform var(--dur-fast) ease;}
+.cf-btn:hover {background: var(--surface-hover);}
+.cf-btn:active {transform: scale(.98);}
+.cf-btn:disabled {opacity: .4; pointer-events: none;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-btn {white-space: nowrap; text-decoration: none;}
+.cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}
+.cf-btn {padding: 0 16px;}
+.cf-btn--text {height: auto; padding: 2px 0; background: none; color: var(--ink-strong);}
+.cf-btn--text:hover {background: none; text-decoration: underline; text-underline-offset: 3px;}
+.cf-btn.is-done {background: var(--accent-soft); color: var(--accent-ink);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-more {max-width: 560px;}
+.cf-more__text {position: relative; overflow: hidden; transition: height 380ms var(--ease-out); font: 400 15px/25px var(--font-sans); color: var(--ink);}
+.cf-more__text p {margin: 0 0 12px;}
+.cf-more__text::after {content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 50px; background: linear-gradient(to bottom, transparent, var(--surface)); transition: opacity var(--dur-base); pointer-events: none;}
+.cf-more.is-open .cf-more__text::after {opacity: 0;}
+.cf-more > button {margin-top: 4px;}
+:is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}

@@ -1,0 +1,128 @@
+// @ts-nocheck
+"use client";
+/* SiteTree from Okkernoot, https://okkernoot.dev/lib/#/c/SiteTree. Text, data and pictures are samples: put in your own. */
+import { useEffect, useRef } from "react";
+import { mount } from "./okkernoot.js";
+import "./okkernoot.css";
+import "./SiteTree.css";
+
+export function SiteTree() {
+  const root = useRef(null);
+  useEffect(() => mount(root.current, ({ query }) => {
+    var T = [
+        "Home",
+        [
+          ["Classes", ["Schedule", "Class page", "Teachers"]],
+          ["Prices", ["Single class", "Ten classes", "Membership"]],
+          ["Account", ["Bookings", "Invoices", "Settings"]],
+          ["About", ["Studio", "Contact"]],
+        ],
+      ],
+      w = query("#sx"),
+      s = w.querySelector("svg"),
+      shut = {},
+      E = [];
+    function node(t, k) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "cf-gbtn cf-stree__n" + (k === 0 ? " cf-stree__n--root" : "");
+      b.innerHTML = t;
+      w.appendChild(b);
+      return b;
+    }
+    var root = node(T[0], 0),
+      M = T[1].map(function (m, i) {
+        var o = {
+          b: node(m[0] + " <small>" + m[1].length + "</small>", 1),
+          k: m[1].map(function (c) {
+            return node(c, 2);
+          }),
+        };
+        o.b.setAttribute("aria-expanded", "true");
+        o.b.onclick = function () {
+          shut[i] = !shut[i];
+          o.b.setAttribute("aria-expanded", !shut[i]);
+          ContentFirst.smooth(lay, ".cf-stree__n, .cf-stree svg");
+        };
+        return o;
+      });
+    function lay() {
+      var y = 0;
+      E = [];
+      M.forEach(function (m, i) {
+        var n = shut[i] ? 1 : m.k.length,
+          h = n * 46,
+          c = y + h / 2 - 17;
+        m.b.style.left = "230px";
+        m.b.style.top = c + "px";
+        m.k.forEach(function (k, j) {
+          k.style.left = "500px";
+          k.style.top = (shut[i] ? c : y + j * 46 + 6) + "px";
+          k.style.opacity = shut[i] ? 0 : 1;
+          k.inert = !!shut[i];
+          if (!shut[i]) E.push([230, c, 500, y + j * 46 + 6, m.b, k]);
+        });
+        m.c = c;
+        y += h + 12;
+      });
+      var rc = (M[0].c + M[3].c) / 2;
+      root.style.left = 0;
+      root.style.top = rc + "px";
+      M.forEach(function (m) {
+        E.push([0, rc, 230, m.c, root, m.b]);
+      });
+      w.style.height = y + "px";
+      s.innerHTML = E.map(function (e) {
+        var a = e[0] + e[4].offsetWidth,
+          m = (a + e[2]) / 2;
+        return (
+          '<path d="M' +
+          a +
+          " " +
+          (e[1] + 17) +
+          "C" +
+          m +
+          " " +
+          (e[1] + 17) +
+          " " +
+          m +
+          " " +
+          (e[3] + 17) +
+          " " +
+          e[2] +
+          " " +
+          (e[3] + 17) +
+          '"/>'
+        );
+      }).join("");
+    }
+    w.addEventListener("pointerover", function (e) {
+      var b = e.target.closest(".cf-stree__n"),
+        P = s.querySelectorAll("path");
+      w.querySelectorAll(".on").forEach(function (q) {
+        q.classList.remove("on");
+      });
+      var c = b;
+      while (c) {
+        var f = null;
+        E.forEach(function (x, i) {
+          if (x[5] === c) {
+            P[i].classList.add("on");
+            f = x[4];
+          }
+        });
+        if (f) f.classList.add("on");
+        c = f;
+      }
+    });
+    lay();
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(lay);
+  }), []);
+  return (
+    <div className="okk" ref={root}>
+      <div className="cf-stree">
+        <div className="cf-stree__w" id="sx"><svg /></div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,38 @@
+/* EditableField from Okkernoot, https://okkernoot.dev/lib/#/c/EditableField. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-input:focus-visible {outline: 0;}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+.cf-input {font: 400 14px/20px var(--font-sans); width: 100%; height: var(--control-height); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--surface-chip); color: var(--ink); outline: 0; transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
+.cf-input::placeholder {color: var(--ink-faint);}
+.cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+:is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
+.cf-edits {display: flex; flex-direction: column; gap: 20px; max-width: 560px;}
+.cf-edit {display: flex; flex-direction: column; gap: 2px; min-width: 0;}
+.cf-edit__row {display: flex; align-items: center; gap: 6px; min-height: 40px; min-width: 0;}
+.cf-edit__value {min-width: 0; font: 400 15px/22px var(--font-sans); color: var(--ink-strong); overflow-wrap: anywhere;}
+.cf-edit__value:empty::before {content: attr(data-empty); color: var(--ink-faint);}
+.cf-edit__field {display: none; flex: 1; min-width: 0;}
+.cf-edit__field.cf-textarea, textarea.cf-edit__field {min-height: 88px; padding: 10px 12px; resize: vertical;}
+.cf-edit.is-editing :is(.cf-edit__value, .cf-edit__pen) {display: none;}
+.cf-edit.is-editing .cf-edit__field {display: block; animation: cf-edit-in var(--dur-base) var(--ease-out) backwards;}
+.cf-edit__ok {display: inline-grid; place-items: center; color: var(--accent); opacity: 0; transform: scale(.6); transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-spring);}
+.cf-edit.is-saved .cf-edit__ok {opacity: 1; transform: none;}
+textarea.cf-input {height: auto;}
+:is([data-when], [data-em-row], .cf-aimenu):not([hidden]), .cf-edit.is-editing .cf-edit__field, .cf-edit:not(.is-editing) .cf-edit__value {transition: opacity 260ms var(--ease-out), translate 260ms var(--ease-out), filter 260ms var(--ease-out);}
+@keyframes cf-edit-in { from { opacity: 0; transform: translateY(4px); filter: blur(4px); } }

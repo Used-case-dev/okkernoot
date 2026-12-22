@@ -1,0 +1,25 @@
+/* UptimeStatus from Okkernoot, https://okkernoot.dev/lib/#/c/UptimeStatus. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+.cf-tl {position: relative; padding-left: 28px;}
+.cf-tl::before {content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 1px; background: var(--line);}
+.cf-tl__day {position: relative; font: 500 15px/24px var(--font-sans); color: var(--ink-strong); padding: 14px 0 6px;}
+.cf-tl__day::before {content: ""; position: absolute; left: -24px; top: 23px; width: 7px; height: 7px; border-radius: 50%; background: var(--ink-faint);}
+.cf-tl__item {position: relative; display: flex; width: fit-content; max-width: calc(100% + 10px); align-items: center; gap: 12px; margin-left: -10px; padding: 9px 10px; border-radius: var(--radius-md); font: 400 14.5px/22px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-tl__item::before {content: ""; position: absolute; left: -15px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: var(--ink-faint); transition: background-color var(--dur-fast), transform var(--dur-base) var(--ease-spring);}
+.cf-tl__item:hover {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-tl__item:hover::before, .cf-tl__item.on::before {background: var(--ink-strong); transform: scale(1.5);}
+.cf-tl__item time {margin-left: 4px; font: 400 12px/16px var(--font-sans); color: var(--ink-faint); font-variant-numeric: tabular-nums;}
+.cf-uptime__top {display: flex; align-items: center; gap: 12px; padding: 18px 20px; border-radius: var(--radius-xl); background: var(--surface-sunk); margin-bottom: 22px; font: 400 17px/24px var(--font-sans); color: var(--ink-strong);}
+.cf-uptime__top i {width: 10px; height: 10px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 1px color-mix(in srgb, var(--success) 20%, transparent);}
+.cf-uptime__top small {margin-left: auto; font-size: 12.5px; color: var(--ink-muted);}
+.cf-svc {padding: 12px 0;}
+.cf-svc + .cf-svc {box-shadow: 0 -1px 0 var(--line);}
+.cf-svc__h {display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-svc__h span {font-size: 12.5px; color: var(--ink-muted); font-variant-numeric: tabular-nums;}
+.cf-bars90 {display: block; width: 100%; height: 28px; overflow: visible;}
+.cf-bars90 rect {fill: var(--chart-green); transition: opacity var(--dur-fast);}
+.cf-bars90 rect.w {fill: var(--chart-amber);}
+.cf-bars90 rect.e {fill: var(--chart-rose);}
+.cf-bars90:hover rect:not(:hover) {opacity: .6;}
+.cf-bars90__l {display: flex; justify-content: space-between; margin-top: 6px; font: 400 12px/16px var(--font-sans); color: var(--ink-faint);}

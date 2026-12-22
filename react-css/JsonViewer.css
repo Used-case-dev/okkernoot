@@ -1,0 +1,32 @@
+/* JsonViewer from Okkernoot, https://okkernoot.dev/lib/#/c/JsonViewer. Text, data and pictures are samples: put in your own. */
+
+.cf-meta {font: 400 13px/18px var(--font-sans); letter-spacing: 0; color: var(--ink-muted);}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+@media (hover: none) {
+  .cf-tip[data-tip]:active::after, .cf-ib[data-tip]:active::after {opacity: 1; transition-delay: 400ms;}
+}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-json {padding: 14px 16px; border-radius: var(--radius-lg); background: var(--surface-sunk); font: 400 12.5px/21px var(--font-mono); color: var(--ink); overflow: auto; position: relative;}
+.cf-json ul {list-style: none; margin: 0; padding-left: 18px;}
+.cf-json > ul {padding-left: 0;}
+.cf-json .dots {display: none; color: var(--ink-faint);}
+.cf-json .tg {display: inline-block; margin-right: 4px; color: var(--ink-faint); cursor: pointer; border: 0; background: none; padding: 0; font: inherit; transition: transform var(--dur-fast);}
+.cf-json .tg[aria-expanded="false"] {transform: rotate(-90deg);}
+.cf-json .tg:hover {color: var(--ink-strong);}
+.cf-json .k {color: var(--ink-strong);}
+.cf-json .s {color: var(--tag-green-ink);}
+.cf-json .n {color: var(--tag-orange-ink);}
+.cf-json .b {color: var(--tag-blue-ink);}
+.cf-json .z {color: var(--ink-faint);}
+.cf-json .cf-ib {position: absolute; right: 8px; top: 8px;}
