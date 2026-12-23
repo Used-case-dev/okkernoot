@@ -17,7 +17,7 @@ import { mount } from "./okkernoot.js";
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     place-items: center;
-    padding: 20px;
+    padding: clamp(12px, 5vw, 20px);
   "
     >
       <div
@@ -68,7 +68,7 @@ import { mount } from "./okkernoot.js";
         </div>
         <div class="mx-0 mt-2.5 mb-1" id="shp">
           <div
-            class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+            class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
           >
             <span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
               <img
@@ -84,7 +84,7 @@ import { mount } from "./okkernoot.js";
             >Owner</span>
           </div>
           <div
-            class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+            class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
           >
             <span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
               <img
@@ -113,7 +113,7 @@ import { mount } from "./okkernoot.js";
               </svg></button>
           </div>
           <div
-            class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+            class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
           >
             <span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
               <img
@@ -142,7 +142,7 @@ import { mount } from "./okkernoot.js";
               </svg></button>
           </div>
           <div
-            class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+            class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
           >
             <span
               class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80"
@@ -157,7 +157,9 @@ import { mount } from "./okkernoot.js";
             >Send again</button>
           </div>
         </div>
-        <div class="flex items-center gap-3 mt-2 pt-3.5 shadow-[0_-1px_0_var(--line)]">
+        <div
+          class="flex items-center gap-3 mt-2 pt-3.5 shadow-[0_-1px_0_var(--line)] [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&>:last-child]:flex-none"
+        >
           <i class="flex-none grid items-center justify-items-center size-8 text-(--ink-muted)">
             <svg
               viewBox="0 0 24 24"
@@ -297,7 +299,7 @@ export class ShareDialog {
           .getElementById("shp")
           .insertAdjacentHTML(
             "beforeend",
-            '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
+            '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
               i.value.replace(/</g, "&lt;") +
               '</b><span>Invited, just now</span></div><button class="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button">Send again</button></div>',
           );

@@ -9,7 +9,7 @@ export function Rings() {
     <div className="okk">
       <div
         className="cf-row"
-        style={{ gap: "36px", padding: "32px", width: "100%", maxWidth: "424px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ gap: "clamp(12px, 3vw, 36px)", padding: "32px clamp(16px, 5vw, 32px)", width: "100%", maxWidth: "424px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="cf-ring">

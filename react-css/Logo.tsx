@@ -7,9 +7,16 @@ import "./Logo.css";
 export function Logo() {
   return (
     <div className="okk">
-      <div style={{ padding: "28px", display: "grid", gap: "28px" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "40px", flexWrap: "wrap" }}>
-          <span className="cf-wordmark" style={{ fontSize: "46px", color: "var(--ink-strong)" }}>
+      <div
+        style={{ padding: "clamp(20px, 6vw, 28px)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "28px" }}
+      >
+        <div
+          style={{ display: "flex", alignItems: "center", gap: "clamp(20px, 6vw, 40px)", flexWrap: "wrap" }}
+        >
+          <span
+            className="cf-wordmark"
+            style={{ fontSize: "clamp(36px, 10.5vw, 46px)", color: "var(--ink-strong)" }}
+          >
             <b>northlight</b>
             <i />
           </span>{" "}
@@ -23,9 +30,9 @@ export function Logo() {
           </span>
         </div>
         <div
-          style={{ display: "flex", alignItems: "center", gap: "40px", flexWrap: "wrap", padding: "28px", borderRadius: "16px", background: "#0b0b0c" }}
+          style={{ display: "flex", alignItems: "center", gap: "clamp(20px, 6vw, 40px)", flexWrap: "wrap", padding: "28px", borderRadius: "16px", background: "#0b0b0c" }}
         >
-          <span className="cf-wordmark" style={{ fontSize: "46px", color: "#fff" }}>
+          <span className="cf-wordmark" style={{ fontSize: "clamp(36px, 10.5vw, 46px)", color: "#fff" }}>
             <b>northlight</b>
             <i />
           </span>{" "}

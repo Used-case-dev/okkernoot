@@ -12,7 +12,7 @@
 .cf-fan__r {display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;}
 .cf-fan__r a {width: 196px; height: 236px; border-radius: 32px; background: var(--surface-sunk); display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 20px; box-sizing: border-box; position: relative; font: 500 16px/22px var(--font-sans); color: var(--ink-strong); text-decoration: none; transition: background-color .3s, scale .5s var(--spring);}
 @media (max-width: 560px) {
-  .cf-fan__r {display: grid; grid-template-columns: 1fr 1fr; gap: 10px;}
+  .cf-fan__r {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; max-width: 360px; margin-inline: auto;}
   .cf-fan__r a {width: auto !important;}
 }
 .cf-fan__r a:hover {background: var(--surface-hover);}
@@ -23,3 +23,6 @@
 .cf-fan__r a:hover img:nth-child(1), .cf-fan__r a:focus-visible img:nth-child(1) {transform: rotate(-17deg) translate(-36px, 2px);}
 .cf-fan__r a:hover img:nth-child(2), .cf-fan__r a:focus-visible img:nth-child(2) {transform: rotate(16deg) translate(36px, 2px);}
 .cf-fan__r a:hover img:nth-child(3), .cf-fan__r a:focus-visible img:nth-child(3) {transform: translateY(-12px) scale(1.04);}
+@media (max-width: 560px) {
+  .cf-fan__r img {width: 78px; height: 100px; margin-left: -39px; top: 50px;}
+}

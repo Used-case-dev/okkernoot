@@ -127,7 +127,7 @@ export function DataTable() {
     });
     P.addEventListener("click", function (e) {
       var b = e.target.closest("[data-m]");
-      if (b) {
+      if (b && !b.disabled) {
         pg += +b.dataset.m;
         ContentFirst.smooth(draw, "#dt tbody tr, #dt thead, #dtp");
       }

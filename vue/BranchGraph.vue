@@ -90,7 +90,7 @@ onMounted(() => {
             c[1] +
             "</b><span>" +
             c[3] +
-            '</span><span class="cf-face relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none [&_img]:size-full [&_img]:[border-radius:inherit] [&_img]:object-cover [&_img]:block [&_i]:size-[26%] [&_i]:rounded-full [&_i]:absolute [&_i]:right-[2%] [&_i]:bottom-[2%] [&_i]:[background:var(--dot,#1f9d61)] [&_i]:shadow-[0_0_0_2.5px_var(--surface)] [&_img]:inset-0 [&_img]:absolute [&_i_img]:static [.cf-brg-r_&]:[--s:30px] [&_i.b]:size-[38%] [&_i.b]:right-[-8%] [&_i.b]:bottom-[-8%] [&_i.b]:bg-(--surface-raised) [&_i.b]:grid [&_i.b]:items-center [&_i.b]:justify-items-center"><img src="https://okkernoot.dev/lib/media/photos/head-' +
+            '</span><span class="cf-face relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none [&_img]:[border-radius:inherit] [&_img]:object-cover [&_img]:block [&_i]:size-[26%] [&_i]:rounded-full [&_i]:absolute [&_i]:right-[2%] [&_i]:bottom-[2%] [&_i]:[background:var(--dot,#1f9d61)] [&_i]:shadow-[0_0_0_2.5px_var(--surface)] [&_img]:inset-0 [&_img]:size-full [&_img]:absolute [&_i_img]:static [.cf-brg-r_&]:[--s:30px] [&_i.b]:size-[38%] [&_i.b]:right-[-8%] [&_i.b]:bottom-[-8%] [&_i.b]:bg-(--surface-raised) [&_i.b]:grid [&_i.b]:items-center [&_i.b]:justify-items-center"><img src="https://okkernoot.dev/lib/media/photos/head-' +
             c[2] +
             '.jpg" alt="' +
             c[2] +

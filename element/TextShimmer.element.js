@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "TextShimmer.css");
 
 const HTML = `
   <div class="x-wp" id="x-wp">
-    <p>A small <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt=""></i>house in the dunes</button> with a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt=""></i>long table</button>, <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt=""></i>bread</button> at eight and a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt=""></i>bike</button> by the door.</p>
+    <p>A small <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt=""></i>house in the dunes</button> with a <span style="white-space: nowrap"><button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt=""></i>long table</button>,</span> <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt=""></i>bread</button> at eight and a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt=""></i>bike</button> by the door.</p>
   </div>
 `;
 

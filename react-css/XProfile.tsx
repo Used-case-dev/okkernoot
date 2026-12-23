@@ -62,7 +62,9 @@ export function XProfile() {
     <div className="okk" ref={root}>
       <section className="cf-k cf-kd x-xf">
         <div className="x-xf__p">
-          The clay comes from{" "}<button className="x-xf__l" type="button" aria-expanded="true" aria-controls="x-xf">@noordklei</button>, twenty minutes by bike from the studio.{" "}<div className="x-xf__c is-open" id="x-xf" role="group" aria-label="Noordklei on X">
+          The clay comes from{" "}<span style={{ whiteSpace: "nowrap" }}>
+            <button className="x-xf__l" type="button" aria-expanded="true" aria-controls="x-xf">@noordklei</button>,
+          </span>{" "}twenty minutes by bike from the studio.{" "}<div className="x-xf__c is-open" id="x-xf" role="group" aria-label="Noordklei on X">
             <img className="x-xf__b" src="https://okkernoot.dev/lib/media/photos/ceramics.jpg" alt="" />
             <div className="x-xf__i">
               <div className="x-xf__h">

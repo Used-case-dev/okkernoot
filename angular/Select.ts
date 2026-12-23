@@ -8,7 +8,7 @@ import { mount } from "./okkernoot.js";
   standalone: true,
   encapsulation: ViewEncapsulation.None,
   host: { class: "okk" },
-  styleUrls: ["./okkernoot.css"],
+  styleUrls: ["./okkernoot.css", "./Select.css"],
   template: `
     <div
       style="

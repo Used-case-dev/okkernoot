@@ -27,5 +27,6 @@
 @media (max-width: 480px) {
   .cf-menubar > div:last-child .cf-menu, .cf-bc > .cf-dd:last-child:not(:first-child) .cf-pop {left: auto; right: 0;}
   .cf-menubar > div:nth-last-child(2) .cf-menu {left: -92px;}
+  .cf-menubar > div:nth-last-child(3) .cf-menu {left: -48px;}
 }
 @keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

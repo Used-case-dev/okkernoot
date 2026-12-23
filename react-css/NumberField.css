@@ -4,13 +4,16 @@
 .cf-stepper span {min-width: 44px; text-align: center; font: 400 15px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-numrow {display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 16px; min-height: 48px;}
 .cf-numrow > label {font: 500 13px/18px var(--font-sans); color: var(--ink-strong);}
+@media (max-width: 480px) {
+  .cf-numrow {grid-template-columns: 100px minmax(0, 1fr); gap: 12px;}
+}
 .cf-affix {display: flex; min-width: 0; align-items: center; height: var(--control-height); border-radius: var(--radius-md); background: var(--surface-chip); transition: background-color var(--dur-fast), box-shadow var(--dur-fast); overflow: hidden;}
 .cf-affix:focus-within {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
 .cf-affix > span {padding: 0 0 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); white-space: nowrap;}
 .cf-affix > span:last-child {padding: 0 12px 0 0;}
 .cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-affix > span + input {padding-left: 4px;}
-.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 18px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 .cf-stepper button:not(.cf-ib) {width: 30px; height: 30px; display: grid; place-items: center; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
 .cf-stepper button:not(.cf-ib):hover {background: var(--surface-raised); color: var(--ink-strong);}
 .cf-stepper button:not(.cf-ib):disabled {opacity: .35; pointer-events: none;}

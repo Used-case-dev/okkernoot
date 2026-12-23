@@ -34,17 +34,20 @@ export function TextShimmer() {
                 alt=""
               />
             </i>house in the dunes
-          </button>{" "}with a{" "}<button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
-            <i
-              className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
-            >
-              <img
-                className="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
-                src="https://okkernoot.dev/lib/media/photos/table.jpg"
-                alt=""
-              />
-            </i>long table
-          </button>,{" "}<button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+          </button>{" "}with a{" "}<span className="motion-reduce:transition-none!" style={{ whiteSpace: "nowrap" }}>
+            <button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+              <i
+                className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
+              >
+                <img
+                  className="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+                  src="https://okkernoot.dev/lib/media/photos/table.jpg"
+                  alt=""
+                />
+              </i>long table
+            </button>,
+          </span>{" "}
+          <button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
             <i
               className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
             >

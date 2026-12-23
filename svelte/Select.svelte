@@ -2,6 +2,7 @@
 <script>
   import { mount } from "./okkernoot.js";
   import "./okkernoot.css";
+  import "./Select.css";
 
   /* Runs when the element is on the page, and stops when it is gone. */
   function start(root) {

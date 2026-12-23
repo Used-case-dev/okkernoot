@@ -4,6 +4,7 @@
 import { useEffect, useRef } from "react";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
+import "./ColorPicker.css";
 
 export function ColorPicker() {
   const root = useRef(null);

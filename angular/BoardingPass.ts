@@ -19,7 +19,7 @@ import { mount } from "./okkernoot.js";
         id="bw"
       >
         <div
-          class="cf-bpw-st relative w-75 h-82.5 transition-[translate] duration-800 ease-(--spring) max-[720px]:h-85 [.cf-bpw.has-one_&]:[translate:-170px_0] max-[720px]:[.cf-bpw.has-one_&&]:[translate:0_-40px]"
+          class="cf-bpw-st relative w-75 h-82.5 transition-[translate] duration-800 ease-(--spring) max-[720px]:h-85 max-[720px]:w-[min(300px,100%)] [.cf-bpw.has-one_&]:[translate:-170px_0] max-[720px]:[.cf-bpw.has-one_&&]:[translate:0_-40px]"
         ></div>
       </div>
     </div>
@@ -171,7 +171,7 @@ export class BoardingPass {
         if (i < 0) return;
         var d = D[i];
         c = document.createElement("article");
-        c.className = "cf-bpc absolute left-[calc(100%_+_40px)] bottom-0 w-75 overflow-hidden rounded-[26px] bg-(--surface-raised) shadow-(--shadow-pop) animate-[cfBpc_.8s_var(--spring)_backwards] max-[720px]:left-0 max-[720px]:-bottom-10 max-[720px]:z-9 [&_dl]:px-4.5 [&_dl]:m-0 [&_dl]:gap-3 [&_dl]:pt-0 [&_dl]:pb-4 [&_dl]:grid [&_dl]:grid-cols-[repeat(3,1fr)] [&_dt]:text-[12px]/[16px] [&_dt]:font-normal [&_dt]:[font-feature-settings:normal] [&_dd]:m-0 [&_dd]:text-[15px]/[20px] [&_dd]:font-medium [&_dd]:text-(--ink-strong) [&_dd]:[font-feature-settings:normal]";
+        c.className = "cf-bpc absolute left-[calc(100%_+_40px)] bottom-0 w-75 overflow-hidden rounded-[26px] bg-(--surface-raised) shadow-(--shadow-pop) animate-[cfBpc_.8s_var(--spring)_backwards] max-[720px]:left-0 max-[720px]:-bottom-10 max-[720px]:z-9 max-[720px]:w-full [&_dl]:px-4.5 [&_dl]:m-0 [&_dl]:gap-3 [&_dl]:pt-0 [&_dl]:pb-4 [&_dl]:grid [&_dl]:grid-cols-[repeat(3,1fr)] [&_dt]:text-[12px]/[16px] [&_dt]:font-normal [&_dt]:[font-feature-settings:normal] [&_dd]:m-0 [&_dd]:text-[15px]/[20px] [&_dd]:font-medium [&_dd]:text-(--ink-strong) [&_dd]:[font-feature-settings:normal]";
         c.style.cssText = "--c:" + d[9] + ";--t:" + d[10];
         c.innerHTML =
           '<div class="cf-bpc-h flex items-center justify-between h-13.5 py-0 px-4.5 text-[14px]/[20px] text-(--t) font-medium [background:var(--c)] [font-feature-settings:normal]"><span>' +

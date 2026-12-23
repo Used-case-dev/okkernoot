@@ -20,7 +20,7 @@
 .cf-affix > span:last-child {padding: 0 12px 0 0;}
 .cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-affix > span + input {padding-left: 4px;}
-.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 18px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 .cf-cpick {width: 248px;}
 .cf-cpick__sv {position: relative; height: 150px; border-radius: var(--radius-md); cursor: crosshair; touch-action: none; background: linear-gradient(to top, #000, transparent), linear-gradient(to right, #fff, transparent), linear-gradient(var(--hue, #2f5fe0), var(--hue, #2f5fe0));}
 .cf-cpick__hue {position: relative; height: 12px; margin-top: 12px; border-radius: 6px; cursor: pointer; touch-action: none; background: linear-gradient(to right, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);}
@@ -36,4 +36,5 @@
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity .18s var(--ease-out), translate .42s var(--spring), display .18s allow-discrete;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
+select.cf-select {-webkit-appearance: none; appearance: none; padding-right: 30px; background: var(--surface-chip) no-repeat right 10px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");}
 @keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

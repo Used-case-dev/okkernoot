@@ -9,6 +9,12 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
       if (r.top < 40 && !el.getAttribute("data-tip-side")) el.setAttribute("data-tip-side", "bottom");
     });
   };
+  /* The tooltip for a finger. It lies on top of the page, so the edge of a menu or of the screen never cuts it off. */
+  function fingerTip(el) {
+    var t = document.createElement("span"), r = el.getBoundingClientRect(), w, h, up; t.className = "cf-tipf"; t.textContent = el.getAttribute("data-tip"); t.setAttribute("aria-hidden", "true"); document.body.appendChild(t);
+    w = t.offsetWidth; h = t.offsetHeight; up = el.getAttribute("data-tip-side") !== "bottom" && r.top - h - 8 > 4;
+    t.style.left = Math.max(6, Math.min(innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px"; t.style.top = (up ? r.top - h - 8 : r.bottom + 8) + "px"; return t;
+  }
   /* WebGL on one canvas. frag gets: uniform vec2 r (size), float t (seconds), vec2 m (pointer, -1 to 1) and every key of opts.u.
      Draws only while visible, one still frame with reduced motion. Returns { set(name, value), draw() }. */
   api.shader = function (cv, frag, opts) {
@@ -151,6 +157,44 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
     /* The focus ring is for the keyboard: after a click or a tap there is none, also when a script moves the focus. */
     addEventListener("pointerdown", function () { document.documentElement.setAttribute("data-pointer", ""); }, true);
     addEventListener("keydown", function (e) { if (!e.metaKey && !e.ctrlKey && !e.altKey && /^(Tab|Arrow|Home|End|Enter| )/.test(e.key)) document.documentElement.removeAttribute("data-pointer"); }, true);
+    /* A touch screen has no pointer that can rest on a button. There a tap shows the tooltip for a moment, and a long press for as long as you hold.
+       Not on a button that opens something: what opens is the answer. */
+    var tip = null, tipT = 0, held = false, finger = false, bubble = null,
+      hide = function () { clearTimeout(tipT); if (tip) tip.classList.remove("is-tip"); if (bubble) bubble.remove(); tip = bubble = null; held = false; },
+      show = function (el, ms) { hide(); if (!el.isConnected || !el.getAttribute("data-tip")) return; tip = el; bubble = fingerTip(el); el.classList.add("is-tip"); if (ms) tipT = setTimeout(hide, ms); };
+    document.addEventListener("pointerdown", function (e) {
+      finger = e.pointerType !== "mouse"; if (!finger) return;
+      root.setAttribute("data-touch", ""); hide(); var el = e.target.closest && e.target.closest("[data-tip]"); if (el) tipT = setTimeout(function () { show(el); held = true; }, 380);
+    }, true);
+    addEventListener("scroll", function () { if (tip) hide(); }, { capture: true, passive: true });
+    document.addEventListener("pointerover", function (e) { if (e.pointerType === "mouse") root.removeAttribute("data-touch"); }, true);
+    ["pointerup", "pointercancel"].forEach(function (n) { document.addEventListener(n, function () { if (held) { held = false; tipT = setTimeout(hide, 1200); } else if (!tip) clearTimeout(tipT); }, true); });
+    /* A finger cannot hover either. What a rule shows on :hover shows after a tap on that thing, until you tap somewhere else: the first touch
+       gives every :hover rule a second one with .is-touch, and a tap puts that class on what you tapped and everything around it. */
+    var copied = false, chain = [], from = null,
+      copy = function (box) {
+        for (var i = box.cssRules.length - 1; i >= 0; i--) {
+          var r = box.cssRules[i];
+          if (r.selectorText && r.selectorText.indexOf(":hover") >= 0) { try { box.insertRule(r.selectorText.replace(/:hover/g, ".is-touch") + "{" + r.style.cssText + "}", i + 1); } catch (x) { /* a selector this browser does not know */ } }
+          else if (r.cssRules && r.cssRules.length && r.insertRule) copy(r);
+        }
+      };
+    document.addEventListener("pointerdown", function (e) {
+      from = e.pointerType === "mouse" ? null : [e.clientX, e.clientY]; if (!from || copied) return; copied = true;
+      [].forEach.call(document.styleSheets, function (x) { try { copy(x); } catch (y) { /* from another site */ } });
+    }, true);
+    document.addEventListener("pointerup", function (e) {
+      if (!from || Math.abs(e.clientX - from[0]) + Math.abs(e.clientY - from[1]) > 12) return;
+      var at = e.target, x, rest = function (n, el, b) { el.dispatchEvent(new PointerEvent(n, { bubbles: b, pointerType: "mouse", clientX: e.clientX, clientY: e.clientY })); };
+      chain.forEach(function (y) { y.classList.remove("is-touch"); if (!y.contains(at)) rest("pointerleave", y, false); }); chain = [];
+      for (x = at; x && x !== document.body && x.classList; x = x.parentElement) { x.classList.add("is-touch"); chain.push(x); }
+      /* A chart that follows the pointer shows what you tapped and keeps showing it, as if a mouse rests there. */
+      setTimeout(function () { if (!at.isConnected || at.closest("button, a, input, textarea, select, [contenteditable]")) return; if (at.closest("svg")) rest("pointerover", at, true); rest("pointermove", at, true); }, 0);
+    }, true);
+    document.addEventListener("click", function (e) {
+      var el = finger && e.target.closest && e.target.closest("[data-tip]"); if (!el || tip === el) return;
+      setTimeout(function () { if (el.getAttribute("aria-expanded") !== "true" && !el.hasAttribute("aria-haspopup")) show(el, 1500); }, 30);
+    }, true);
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
   }
   // Things that travel between boxes. nodes: {id:{t:title,s:second line,i:icon,x,y and mx,my for a phone, all 0 to 1}}, links: [[from,to,bend]]

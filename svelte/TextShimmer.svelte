@@ -31,15 +31,15 @@
             src="https://okkernoot.dev/lib/media/photos/dune-house.jpg"
             alt=""
           >
-      </i>house in the dunes</button> with a <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
-          class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
-        >
-          <img
-            class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
-            src="https://okkernoot.dev/lib/media/photos/table.jpg"
-            alt=""
+      </i>house in the dunes</button> with a <span class="motion-reduce:transition-none!" style="white-space: nowrap"><button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
           >
-      </i>long table</button>, <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+            <img
+              class="absolute left-1/2 top-0 w-[1.72em] h-full ml-[-.86em] object-cover scale-135 transition-[scale] duration-900 ease-(--ease-out) [button[aria-expanded=true]_&]:scale-100 motion-reduce:transition-none!"
+              src="https://okkernoot.dev/lib/media/photos/table.jpg"
+              alt=""
+            >
+      </i>long table</button>,</span> <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
           class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
         >
           <img

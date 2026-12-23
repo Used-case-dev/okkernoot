@@ -3,6 +3,7 @@
 import { onBeforeUnmount, onMounted, ref } from "vue";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
+import "./ColorPicker.css";
 
 const root = ref(null);
 let stop;

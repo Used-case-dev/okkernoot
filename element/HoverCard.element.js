@@ -45,7 +45,7 @@ customElements.define("okk-hover-card", class extends HTMLElement {
     this.style.visibility = "hidden";
     await ready;
     this.style.visibility = "";
-    if (this.isConnected) this.stop = mount(this, ({ queryAll }) => {
+    if (this.isConnected) this.stop = mount(this, ({ query, queryAll, onPage }) => {
       function fit(h) {
         var c = h.querySelector(".cf-hc__card");
         c.style.left = "-12px";
@@ -55,6 +55,12 @@ customElements.define("okk-hover-card", class extends HTMLElement {
         r = c.getBoundingClientRect();
         if (r.left < 12) c.style.left = parseFloat(c.style.left) + 12 - r.left + "px";
       }
+      onPage(window, "resize", function () {
+        queryAll(".cf-hc").forEach(fit);
+      });
+      new ResizeObserver(function () {
+        queryAll(".cf-hc").forEach(fit);
+      }).observe(query(".cf-hc").parentNode);
       queryAll(".cf-hc").forEach(function (h) {
         fit(h);
         h.addEventListener("mouseenter", function () {

@@ -49,7 +49,7 @@ export function ShareDialog() {
         .getElementById("shp")
         .insertAdjacentHTML(
           "beforeend",
-          '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
+          '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
             i.value.replace(/</g, "&lt;") +
             '</b><span>Invited, just now</span></div><button class="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button">Send again</button></div>',
         );
@@ -71,7 +71,7 @@ export function ShareDialog() {
   return (
     <div className="okk" ref={root}>
       <div
-        style={{ position: "relative", minHeight: "max(540px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "20px" }}
+        style={{ position: "relative", minHeight: "max(540px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "clamp(12px, 5vw, 20px)" }}
       >
         <div
           className="absolute inset-0 bg-[rgba(10,10,11,.18)] backdrop-blur-[2px] animate-[cf-fade_var(--dur-base)_ease_backwards] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none"
@@ -127,7 +127,7 @@ export function ShareDialog() {
           </div>
           <div className="mx-0 mt-2.5 mb-1" id="shp">
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -150,7 +150,7 @@ export function ShareDialog() {
               </span>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -186,7 +186,7 @@ export function ShareDialog() {
               </button>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -222,7 +222,7 @@ export function ShareDialog() {
               </button>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80"
@@ -239,7 +239,9 @@ export function ShareDialog() {
               </button>
             </div>
           </div>
-          <div className="flex items-center gap-3 mt-2 pt-3.5 shadow-[0_-1px_0_var(--line)]">
+          <div
+            className="flex items-center gap-3 mt-2 pt-3.5 shadow-[0_-1px_0_var(--line)] [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&>:last-child]:flex-none"
+          >
             <i className="flex-none grid items-center justify-items-center size-8 text-(--ink-muted)">
               <svg
                 viewBox="0 0 24 24"

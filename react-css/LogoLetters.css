@@ -26,13 +26,13 @@
   display: grid;
   justify-items: center;
   gap: 34px;
-  padding: 84px 24px 72px;
+  padding: clamp(40px, 9vw, 84px) clamp(0px, 3vw, 24px) clamp(36px, 8vw, 72px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --pop: cubic-bezier(0.3, 1.45, 0.5, 1);
 }
 .x-ll h2 {
   margin: 0;
-  font: 500 clamp(38px, 8.4vw, 84px)/1.06 var(--font-sans);
+  font: 500 clamp(29px, 8.4vw, 84px)/1.1 var(--font-sans);
   letter-spacing: -0.042em;
   text-align: center;
   color: var(--ink-strong);

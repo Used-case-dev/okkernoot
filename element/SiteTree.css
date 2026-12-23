@@ -9,5 +9,10 @@
 .cf-stree svg path.on {stroke: var(--ink-strong);}
 .cf-stree__n {position: absolute; height: 34px; padding: 0 14px; border-radius: 999px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line); display: inline-flex; align-items: center; gap: 8px; font: 400 13.5px/18px var(--font-sans); color: var(--ink); white-space: nowrap; transition: top .4s var(--ease-out), opacity .25s, box-shadow .2s;}
 .cf-stree__n:hover, .cf-stree__n.on {box-shadow: 0 0 0 1px var(--ink-strong);}
+@media (max-width: 600px) {
+  .cf-stree {padding: 24px 0;}
+  .cf-stree__w {width: 100%;}
+  .cf-stree__n {padding: 0 11px; font-size: 13px;}
+}
 .cf-stree__n--root {background: var(--action); color: var(--on-action); box-shadow: none;}
 .cf-stree__n small {color: var(--ink-faint); font: inherit;}

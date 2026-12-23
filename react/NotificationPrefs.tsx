@@ -75,12 +75,12 @@ export function NotificationPrefs() {
             </tr>
             <tr>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 A class gets booked
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -93,7 +93,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -107,7 +107,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -123,12 +123,12 @@ export function NotificationPrefs() {
             </tr>
             <tr>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 Someone cancels
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -142,7 +142,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -156,7 +156,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -172,12 +172,12 @@ export function NotificationPrefs() {
             </tr>
             <tr>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 A payment fails
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -191,7 +191,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -204,7 +204,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -220,12 +220,12 @@ export function NotificationPrefs() {
             </tr>
             <tr>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 Someone mentions you
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -238,7 +238,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"
@@ -252,7 +252,7 @@ export function NotificationPrefs() {
                 </span>
               </td>
               <td
-                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:text-left first:text-(--ink-strong)"
+                className="h-11.5 text-center shadow-[inset_0_1px_0_var(--line)] first:py-[11px] first:pr-2 first:pl-0 first:text-left first:text-(--ink-strong)"
               >
                 <span
                   className="cf-check flex items-center justify-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer"

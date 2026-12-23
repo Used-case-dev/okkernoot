@@ -4,6 +4,7 @@
 import { useEffect, useRef } from "react";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
+import "./NumberField.css";
 
 export function NumberField() {
   const root = useRef(null);
@@ -74,7 +75,9 @@ export function NumberField() {
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12">
+        <div
+          className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        >
           <label className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Places per class</label>
           <div
             className="inline-flex items-center gap-0.5 p-[3px] rounded-(--radius-md) bg-(--surface-chip) [&_span]:text-[15px]/[20px] [&_span]:min-w-11 [&_span]:text-center [&_span]:font-normal [&_span]:text-(--ink-strong) [&_span]:tabular-nums [&_span]:[font-feature-settings:normal] [&_button:not(.cf-ib)]:size-7.5 [&_button:not(.cf-ib)]:rounded-[7px] [&_button:not(.cf-ib)]:border-0 [&_button:not(.cf-ib)]:grid [&_button:not(.cf-ib)]:items-center [&_button:not(.cf-ib)]:justify-items-center [&_button:not(.cf-ib)]:bg-transparent [&_button:not(.cf-ib)]:bg-none [&_button:not(.cf-ib)]:text-(--ink-muted) [&_button:not(.cf-ib)]:cursor-pointer [&_button:not(.cf-ib)]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button:not(.cf-ib):hover]:bg-(--surface-raised) [&_button:not(.cf-ib):hover]:text-(--ink-strong) [&_button:not(.cf-ib):disabled]:opacity-35 [&_button:not(.cf-ib):disabled]:pointer-events-none"
@@ -111,7 +114,9 @@ export function NumberField() {
             </button>
           </div>
         </div>
-        <div className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12">
+        <div
+          className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        >
           <label
             className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
             htmlFor="nmo"
@@ -119,7 +124,7 @@ export function NumberField() {
             Price per class
           </label>
           <div
-            className="flex items-center min-w-0 h-(--control-height) overflow-hidden rounded-(--radius-md) bg-(--surface-chip) [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>span]:py-0 [&>span]:text-[14px]/[20px] [&>span]:pr-0 [&>span]:pl-3 [&>span]:font-normal [&>span]:text-(--ink-muted) [&>span]:whitespace-nowrap [&>span]:[font-feature-settings:normal] [&_input]:py-0 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pr-3 [&_input]:pl-1.5 [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:tabular-nums [&_input]:[font-feature-settings:normal] [&>span+input]:pl-1 focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)] [&[hidden]]:hidden [&>span:last-child]:py-0 [&>span:last-child]:pr-3 [&>span:last-child]:pl-0"
+            className="cf-affix flex items-center min-w-0 h-(--control-height) overflow-hidden rounded-(--radius-md) bg-(--surface-chip) [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>span]:py-0 [&>span]:text-[14px]/[20px] [&>span]:pr-0 [&>span]:pl-3 [&>span]:font-normal [&>span]:text-(--ink-muted) [&>span]:whitespace-nowrap [&>span]:[font-feature-settings:normal] [&_input]:py-0 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pr-3 [&_input]:pl-1.5 [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:tabular-nums [&_input]:[font-feature-settings:normal] [&>span+input]:pl-1 focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)] [&[hidden]]:hidden [&>span:last-child]:py-0 [&>span:last-child]:pr-3 [&>span:last-child]:pl-0"
             style={{ maxWidth: "220px" }}
           >
             <span>$</span>
@@ -127,7 +132,9 @@ export function NumberField() {
             <span>incl. VAT</span>
           </div>
         </div>
-        <div className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12">
+        <div
+          className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        >
           <label
             className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
             htmlFor="ntel"
@@ -135,11 +142,11 @@ export function NumberField() {
             Phone
           </label>
           <div
-            className="flex items-center min-w-0 h-(--control-height) overflow-hidden rounded-(--radius-md) bg-(--surface-chip) [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>span]:py-0 [&>span]:text-[14px]/[20px] [&>span]:pr-0 [&>span]:pl-3 [&>span]:font-normal [&>span]:text-(--ink-muted) [&>span]:whitespace-nowrap [&>span]:[font-feature-settings:normal] [&_input]:py-0 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pr-3 [&_input]:pl-1.5 [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:tabular-nums [&_input]:[font-feature-settings:normal] [&>span+input]:pl-1 focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)] [&[hidden]]:hidden [&>span:last-child]:py-0 [&>span:last-child]:pr-3 [&>span:last-child]:pl-0"
+            className="cf-affix flex items-center min-w-0 h-(--control-height) overflow-hidden rounded-(--radius-md) bg-(--surface-chip) [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>span]:py-0 [&>span]:text-[14px]/[20px] [&>span]:pr-0 [&>span]:pl-3 [&>span]:font-normal [&>span]:text-(--ink-muted) [&>span]:whitespace-nowrap [&>span]:[font-feature-settings:normal] [&_input]:py-0 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pr-3 [&_input]:pl-1.5 [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:tabular-nums [&_input]:[font-feature-settings:normal] [&>span+input]:pl-1 focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)] [&[hidden]]:hidden [&>span:last-child]:py-0 [&>span:last-child]:pr-3 [&>span:last-child]:pl-0"
             style={{ maxWidth: "260px" }}
           >
             <select
-              className="h-full py-0 pr-1 pl-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-strong) outline-none cursor-pointer [font-feature-settings:normal]"
+              className="flex-none h-full py-0 pr-4.5 pl-3 rounded-none border-0 text-[14px]/[20px] font-normal text-(--ink-strong) appearance-none outline-none cursor-pointer [font-feature-settings:normal]"
               aria-label="Country code"
             >
               <option>+31</option>
@@ -150,7 +157,9 @@ export function NumberField() {
             <input id="ntel" type="tel" inputMode="tel" defaultValue="6 12 34 56 78" />
           </div>
         </div>
-        <div className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12">
+        <div
+          className="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        >
           <label className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
           <div
             className="inline-flex items-center gap-2.5 h-(--control-height) py-0 px-3 rounded-(--radius-md) bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink-strong) tabular-nums cursor-ew-resize select-none touch-none [font-feature-settings:normal] [&.is-drag]:bg-(--surface-hover)"

@@ -71,7 +71,7 @@ export function ShareDialog() {
   return (
     <div className="okk" ref={root}>
       <div
-        style={{ position: "relative", minHeight: "max(540px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "20px" }}
+        style={{ position: "relative", minHeight: "max(540px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "clamp(12px, 5vw, 20px)" }}
       >
         <div className="cf-scrim" />
         <div className="cf-dialog cf-share" role="dialog" aria-label="Share">

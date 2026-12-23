@@ -71,6 +71,7 @@ onBeforeUnmount(() => stop?.());
         <span
           class="text-[12.5px]/[16px] font-medium text-(--success) [font-feature-settings:normal] [&.is-down]:text-(--danger)"
           id="odd"
+          style="white-space: nowrap"
         ></span>
       </div>
       <div style="display: flex; gap: 8px; margin-top: 20px">

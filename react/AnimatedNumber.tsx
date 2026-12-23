@@ -71,6 +71,7 @@ export function AnimatedNumber() {
           <span
             className="text-[12.5px]/[16px] font-medium text-(--success) [font-feature-settings:normal] [&.is-down]:text-(--danger)"
             id="odd"
+            style={{ whiteSpace: "nowrap" }}
           />
         </div>
         <div style={{ display: "flex", gap: "8px", marginTop: "20px" }}>

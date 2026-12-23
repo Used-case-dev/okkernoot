@@ -47,20 +47,21 @@ export function SiteTree() {
         return o;
       });
     function lay() {
-      var y = 0;
+      var y = 0,
+        X = w.clientWidth < 600 ? [92, 200] : [230, 500]; // closer together on a phone, so all three levels fit
       E = [];
       M.forEach(function (m, i) {
         var n = shut[i] ? 1 : m.k.length,
           h = n * 46,
           c = y + h / 2 - 17;
-        m.b.style.left = "230px";
+        m.b.style.left = X[0] + "px";
         m.b.style.top = c + "px";
         m.k.forEach(function (k, j) {
-          k.style.left = "500px";
+          k.style.left = X[1] + "px";
           k.style.top = (shut[i] ? c : y + j * 46 + 6) + "px";
           k.style.opacity = shut[i] ? 0 : 1;
           k.inert = !!shut[i];
-          if (!shut[i]) E.push([230, c, 500, y + j * 46 + 6, m.b, k]);
+          if (!shut[i]) E.push([X[0], c, X[1], y + j * 46 + 6, m.b, k]);
         });
         m.c = c;
         y += h + 12;
@@ -69,7 +70,7 @@ export function SiteTree() {
       root.style.left = 0;
       root.style.top = rc + "px";
       M.forEach(function (m) {
-        E.push([0, rc, 230, m.c, root, m.b]);
+        E.push([0, rc, X[0], m.c, root, m.b]);
       });
       w.style.height = y + "px";
       s.innerHTML = E.map(function (e) {

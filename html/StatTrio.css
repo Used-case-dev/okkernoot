@@ -7,7 +7,7 @@
 [data-theme="dark"] .cf-tg {--bg: #17352a; --fg: #a9e3c3; --sd: #24935c;}
 [data-theme="dark"] .cf-to {--bg: #41291a; --fg: #ffcda3; --sd: #d96f25;}
 .cf-s3 {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 1080px; margin: 0 auto; padding: 20px; box-sizing: border-box; font: 400 15px/21px var(--font-sans); color: var(--ink-muted);}
-.cf-s3 article {display: flex; flex-direction: column; min-width: 0; height: 404px; padding: 24px 24px 22px; box-sizing: border-box; border-radius: 30px; background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line);}
+.cf-s3 article {display: flex; flex-direction: column; min-width: 0; height: 404px; padding: 24px 24px 22px; box-sizing: border-box; border-radius: 30px; background: var(--surface-sunk);}
 .cf-s3 h3 {margin: 0; font: 400 15px/21px var(--font-sans);}
 .cf-s3 b {font: 400 46px/54px var(--font-sans); letter-spacing: -.06em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-s3 p {margin: 2px 0 0; color: var(--ink-strong); text-wrap: balance;}

@@ -42,7 +42,7 @@
       function draw() {
         var e = new Date(d);
         e.setDate(e.getDate() + 6);
-        w.textContent = d.getDate() + " " + M[d.getMonth()] + " to " + e.getDate() + " " + M[e.getMonth()];
+        w.textContent = M[d.getMonth()] + " " + d.getDate() + " to " + (d.getMonth() === e.getMonth() ? "" : M[e.getMonth()] + " ") + e.getDate();
       }
       bg.addEventListener("click", function (e) {
         var b = e.target.closest("[data-d]");
@@ -80,10 +80,10 @@
     box-sizing: border-box;
   "
   >
-    <div style="display: flex; align-items: center; gap: 16px">
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span
         class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="width: 90px"
+        style="width: clamp(60px, 18vw, 90px)"
       >Split</span>
       <div
         class="relative inline-flex items-stretch h-(--control-height) rounded-(--radius-pill) bg-(--action) text-(--on-action) [&>button]:gap-2 [&>button]:rounded-(--radius-pill) [&>button]:border-0 [&>button]:text-[13.5px]/[20px] [&>button]:inline-flex [&>button]:items-center [&>button]:bg-transparent [&>button]:text-inherit [&>button]:font-medium [&>button]:cursor-pointer [&>button]:[transition:background-color_var(--dur-fast)] [&>button]:[font-feature-settings:normal] [&>button:first-child]:py-0 [&>button:first-child]:pr-3 [&>button:first-child]:pl-4 [&>button:last-of-type]:py-0 [&>button:last-of-type]:relative [&>button:last-of-type]:pr-3 [&>button:last-of-type]:pl-2.5 [&>button:hover]:bg-[color-mix(in_srgb,var(--on-action)_12%,transparent)] [&>button:last-of-type]:before:inset-y-[9px] [&>button:last-of-type]:before:absolute [&>button:last-of-type]:before:left-0 [&>button:last-of-type]:before:w-px [&>button:last-of-type]:before:bg-[color-mix(in_srgb,var(--on-action)_28%,transparent)]"
@@ -166,17 +166,17 @@
         </div>
       </div>
     </div>
-    <div style="display: flex; align-items: center; gap: 16px">
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span
         class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="width: 90px"
+        style="width: clamp(60px, 18vw, 90px)"
       >Together</span>
       <div
         class="inline-flex items-center gap-0.5 p-[3px] rounded-(--radius-pill) bg-(--surface-chip) [&>button]:py-0 [&>button]:px-3 [&>button]:rounded-(--radius-pill) [&>button]:border-0 [&>button]:text-[13px]/none [&>button]:h-7.5 [&>button]:min-w-7.5 [&>button]:inline-grid [&>button]:items-center [&>button]:justify-items-center [&>button]:bg-transparent [&>button]:bg-none [&>button]:font-medium [&>button]:text-(--ink) [&>button]:cursor-pointer [&>button]:[transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>button]:[font-feature-settings:normal] [&>button:hover]:bg-(--surface-raised) [&>button:hover]:shadow-[0_1px_2px_rgba(10,10,11,.08)]"
         id="bg"
       >
         <button
-          class="relative inline-grid items-center justify-items-center h-8 w-7.5 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] [&&]:p-0 hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
+          class="relative inline-grid items-center justify-items-center h-8 w-7.5 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] [&&]:p-0 hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
           type="button"
           aria-label="Previous week"
           data-d="-7"
@@ -197,7 +197,7 @@
         </button>
         <button type="button" data-d="0">Today</button>
         <button
-          class="relative inline-grid items-center justify-items-center h-8 w-7.5 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] [&&]:p-0 hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [@media(hover:none)]:active:data-tip:after:opacity-100 [&&&]:[@media(hover:none)]:active:data-tip:after:[transition-delay:400ms]"
+          class="relative inline-grid items-center justify-items-center h-8 w-7.5 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] [&&]:p-0 hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
           type="button"
           aria-label="Next week"
           data-d="7"
@@ -217,12 +217,16 @@
           </svg>
         </button>
       </div>
-      <span class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]" id="bgw"></span>
+      <span
+        class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+        id="bgw"
+        style="white-space: nowrap"
+      ></span>
     </div>
-    <div style="display: flex; align-items: center; gap: 16px">
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span
         class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
-        style="width: 90px"
+        style="width: clamp(60px, 18vw, 90px)"
       >Copy</span>
       <button
         class="cf-copybtn relative inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 overflow-hidden rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"

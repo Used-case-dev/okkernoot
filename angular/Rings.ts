@@ -11,7 +11,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   template: `
     <div
       class="flex flex-wrap items-center gap-(--space-2) p-(--space-6)"
-      style="gap: 36px; padding: 32px; width: 100%; max-width: 424px; margin: 0 auto; box-sizing: border-box"
+      style="gap: clamp(12px, 3vw, 36px); padding: 32px clamp(16px, 5vw, 32px); width: 100%; max-width: 424px; margin: 0 auto; box-sizing: border-box"
     >
       <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
         <div class="relative size-24">

@@ -8,21 +8,21 @@ export function Skeleton() {
   return (
     <div className="okk">
       <div
-        style={{ padding: "32px", width: "100%", maxWidth: "626px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "clamp(24px, 6vw, 32px)", width: "100%", maxWidth: "626px", margin: "0 auto", boxSizing: "border-box" }}
         aria-busy="true"
         aria-label="Loading"
       >
         <span className="cf-skel cf-skel--title" />
-        <div style={{ display: "flex", gap: "40px", margin: "28px 0 36px" }}>
-          <div className="cf-skel-stack">
+        <div style={{ display: "flex", gap: "clamp(20px, 6vw, 40px)", margin: "28px 0 36px" }}>
+          <div className="cf-skel-stack" style={{ flex: "0 1 88px" }}>
             <span className="cf-skel cf-skel--stat" />
             <span className="cf-skel" style={{ width: "70px" }} />
           </div>
-          <div className="cf-skel-stack">
+          <div className="cf-skel-stack" style={{ flex: "0 1 88px" }}>
             <span className="cf-skel cf-skel--stat" />
             <span className="cf-skel" style={{ width: "90px" }} />
           </div>
-          <div className="cf-skel-stack">
+          <div className="cf-skel-stack" style={{ flex: "0 1 88px" }}>
             <span className="cf-skel cf-skel--stat" />
             <span className="cf-skel" style={{ width: "60px" }} />
           </div>

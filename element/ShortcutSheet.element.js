@@ -32,7 +32,7 @@ const HTML = `
           >
             <circle cx="11" cy="11" r="6.5"></circle>
             <path d="m20 20-4-4"></path>
-          </svg><input class="cf-input" id="ssq" placeholder="Search a shortcut" aria-label="Search a shortcut"></label>
+          </svg><input class="cf-input" id="ssq" placeholder="Search" aria-label="Search a shortcut"></label>
       </div>
       <div class="cf-shortcuts__cols" id="ssc"></div>
     </div>

@@ -204,7 +204,7 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" ref="root">
     <section
-      class="x-ll grid justify-items-center gap-8.5 px-6 pt-21 pb-18 [--ease:cubic-bezier(0.22,1,0.36,1)] [--pop:cubic-bezier(0.3,1.45,0.5,1)] [&_h2]:m-0 [&_h2]:text-[length:clamp(38px,8.4vw,84px)]/[1.06] [&_h2]:font-medium [&_h2]:tracking-[-0.042em] [&_h2]:text-center [&_h2]:text-(--ink-strong) [&_h2]:cursor-default [&_h2]:select-none [&_h2]:[font-feature-settings:normal] [&_i]:not-italic [&_h2_span]:block [&_h2_span]:whitespace-nowrap [&_.ch]:inline-block [&_.ch]:relative [&_.ch]:w-[var(--w,auto)] [&_.ch]:text-center [&_.ch]:[perspective:520px] [&_.ch]:transition-[width] [&_.ch]:duration-380 [&_.ch]:ease-(--ease) [&_.ch.on]:w-(--on) motion-reduce:[&_*]:transition-none!"
+      class="x-ll grid justify-items-center gap-8.5 px-[clamp(0px,3vw,24px)] pt-[clamp(40px,9vw,84px)] pb-[clamp(36px,8vw,72px)] [--ease:cubic-bezier(0.22,1,0.36,1)] [--pop:cubic-bezier(0.3,1.45,0.5,1)] [&_h2]:m-0 [&_h2]:text-[length:clamp(29px,8.4vw,84px)]/[1.1] [&_h2]:font-medium [&_h2]:tracking-[-0.042em] [&_h2]:text-center [&_h2]:text-(--ink-strong) [&_h2]:cursor-default [&_h2]:select-none [&_h2]:[font-feature-settings:normal] [&_i]:not-italic [&_h2_span]:block [&_h2_span]:whitespace-nowrap [&_.ch]:inline-block [&_.ch]:relative [&_.ch]:w-[var(--w,auto)] [&_.ch]:text-center [&_.ch]:[perspective:520px] [&_.ch]:transition-[width] [&_.ch]:duration-380 [&_.ch]:ease-(--ease) [&_.ch.on]:w-(--on) motion-reduce:[&_*]:transition-none!"
     >
       <h2 aria-label="Works with everything you use">
         <span aria-hidden="true">Works with</span>

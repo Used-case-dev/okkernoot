@@ -86,7 +86,7 @@
     id="s3"
   >
     <article
-      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-raised) [--bg:#dfe9ff] [--fg:#1c4796] [--sd:#2a64dc] shadow-[0_0_0_1px_var(--line)] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#1b2b49] [[data-theme=dark]_&]:[--fg:#b9d0ff] [[data-theme=dark]_&]:[--sd:#3b74ea]"
+      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#dfe9ff] [--fg:#1c4796] [--sd:#2a64dc] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#1b2b49] [[data-theme=dark]_&]:[--fg:#b9d0ff] [[data-theme=dark]_&]:[--sd:#3b74ea]"
     >
       <h3 class="m-0 text-[15px]/[21px] font-normal">Requests a week</h3>
       <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums" data-a>54</b>
@@ -98,7 +98,7 @@
       ></div>
     </article>
     <article
-      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-raised) [--bg:#d8f1e0] [--fg:#175c38] [--sd:#1f8a55] shadow-[0_0_0_1px_var(--line)] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#17352a] [[data-theme=dark]_&]:[--fg:#a9e3c3] [[data-theme=dark]_&]:[--sd:#24935c]"
+      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#d8f1e0] [--fg:#175c38] [--sd:#1f8a55] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#17352a] [[data-theme=dark]_&]:[--fg:#a9e3c3] [[data-theme=dark]_&]:[--sd:#24935c]"
     >
       <h3 class="m-0 text-[15px]/[21px] font-normal">Minutes on the page</h3>
       <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums" data-b>4.8</b>
@@ -120,7 +120,7 @@
       </div>
     </article>
     <article
-      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-raised) [--bg:#ffe5cc] [--fg:#8a4211] [--sd:#c9560f] shadow-[0_0_0_1px_var(--line)] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#41291a] [[data-theme=dark]_&]:[--fg:#ffcda3] [[data-theme=dark]_&]:[--sd:#d96f25]"
+      class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#ffe5cc] [--fg:#8a4211] [--sd:#c9560f] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#41291a] [[data-theme=dark]_&]:[--fg:#ffcda3] [[data-theme=dark]_&]:[--sd:#d96f25]"
     >
       <h3 class="m-0 text-[15px]/[21px] font-normal">Found through friends</h3>
       <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums">61%</b>

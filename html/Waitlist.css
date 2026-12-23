@@ -45,7 +45,7 @@ textarea.cf-input {height: auto;}
 .cf-affix > span + input {padding-left: 4px;}
 .cf-affix > .cf-btn, .cf-affix > .cf-ib {margin-right: 3px; flex: none;}
 .cf-affix > .cf-btn {height: 30px;}
-.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 18px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 .cf-wait {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; max-width: 1120px; margin: 0 auto; padding: 56px 40px;}
 @media (max-width: 820px) {
   .cf-wait {grid-template-columns: 1fr; gap: 28px; padding: 36px 24px;}

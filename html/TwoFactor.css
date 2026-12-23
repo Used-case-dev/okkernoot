@@ -26,6 +26,10 @@
 .cf-otp__c {width: 44px; height: 52px; display: grid; place-items: center; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 22px/1 var(--font-mono); color: var(--ink-strong); transition: background-color var(--dur-fast), box-shadow var(--dur-fast);}
 .cf-otp__c.is-on {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
 .cf-otp__c.is-on:empty::after {content: ""; width: 1.5px; height: 22px; background: var(--ink-strong); animation: cf-caret 1s steps(1) infinite;}
+@media (max-width: 420px) {
+  .cf-otp {gap: 6px;}
+  .cf-otp__c {width: 40px; height: 48px;}
+}
 .cf-otp__gap {width: 10px; align-self: center; height: 1.5px; background: var(--ink-faint);}
 .cf-otp.is-ok .cf-otp__c {background: var(--tag-green-bg); color: var(--tag-green-ink);}
 .cf-otp.is-bad .cf-otp__c {animation: cf-shake 320ms var(--ease-out);}
@@ -34,6 +38,11 @@
 .cf-alert > div {flex: 1; min-width: 0;}
 .cf-alert b {font-weight: 500; color: var(--ink-strong);}
 .cf-alert .cf-btn {height: 30px; padding: 0 12px; font-size: 13px; margin-top: -4px;}
+@media (max-width: 480px) {
+  .cf-alert {flex-wrap: wrap;}
+  .cf-alert > div {flex: 1 1 calc(100% - 76px);}
+  .cf-alert .cf-btn {margin: -2px 0 2px 29px;}
+}
 .cf-alert--ok > svg {color: var(--success);}
 .cf-alert.is-gone {animation: cf-row-out 320ms var(--ease-out) forwards;}
 .cf-2fa {display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 28px; align-items: start;}

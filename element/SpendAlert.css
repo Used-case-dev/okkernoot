@@ -24,7 +24,7 @@
 .cf-affix > span:last-child {padding: 0 12px 0 0;}
 .cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-affix > span + input {padding-left: 4px;}
-.cf-affix select {height: 100%; border: 0; background: none; padding: 0 4px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 18px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 .cf-setrow {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 56px; padding: 6px 0;}
 .cf-setrow + .cf-setrow {box-shadow: 0 -1px 0 var(--line);}
 .cf-setrow > div {flex: 1; min-width: 200px;}

@@ -4,6 +4,7 @@
 import { useEffect, useRef } from "react";
 import { mount } from "./okkernoot.js";
 import "./okkernoot.css";
+import "./Select.css";
 
 export function Select() {
   const root = useRef(null);

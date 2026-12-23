@@ -45,7 +45,7 @@ export function ButtonGroup() {
     function draw() {
       var e = new Date(d);
       e.setDate(e.getDate() + 6);
-      w.textContent = d.getDate() + " " + M[d.getMonth()] + " to " + e.getDate() + " " + M[e.getMonth()];
+      w.textContent = M[d.getMonth()] + " " + d.getDate() + " to " + (d.getMonth() === e.getMonth() ? "" : M[e.getMonth()] + " ") + e.getDate();
     }
     bg.addEventListener("click", function (e) {
       var b = e.target.closest("[data-d]");
@@ -71,8 +71,8 @@ export function ButtonGroup() {
       <div
         style={{ padding: "28px", display: "flex", flexDirection: "column", gap: "24px", alignItems: "flex-start", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-          <span className="cf-meta" style={{ width: "90px" }}>Split</span>
+        <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
+          <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Split</span>
           <div className="cf-splitbtn" id="sb">
             <button type="button"><span>Publish</span></button>
             <button type="button" aria-label="More options" aria-haspopup="menu" aria-expanded="false">
@@ -141,8 +141,8 @@ export function ButtonGroup() {
             </div>
           </div>
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-          <span className="cf-meta" style={{ width: "90px" }}>Together</span>
+        <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
+          <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Together</span>
           <div className="cf-btngroup" id="bg">
             <button className="cf-ib" type="button" aria-label="Previous week" data-d="-7">
               <svg
@@ -176,10 +176,10 @@ export function ButtonGroup() {
               </svg>
             </button>
           </div>
-          <span className="cf-item__s" id="bgw" />
+          <span className="cf-item__s" id="bgw" style={{ whiteSpace: "nowrap" }} />
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-          <span className="cf-meta" style={{ width: "90px" }}>Copy</span>
+        <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
+          <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Copy</span>
           <button className="cf-btn cf-btn--soft cf-copybtn" type="button" id="cpb">
             <span>
               <svg

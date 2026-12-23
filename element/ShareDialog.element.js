@@ -12,7 +12,7 @@ const HTML = `
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     place-items: center;
-    padding: 20px;
+    padding: clamp(12px, 5vw, 20px);
   "
   >
     <div class="cf-scrim"></div>

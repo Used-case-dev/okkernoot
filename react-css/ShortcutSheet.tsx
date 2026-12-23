@@ -111,12 +111,7 @@ export function ShortcutSheet() {
                 <circle cx="11" cy="11" r="6.5" />
                 <path d="m20 20-4-4" />
               </svg>
-              <input
-                className="cf-input"
-                id="ssq"
-                placeholder="Search a shortcut"
-                aria-label="Search a shortcut"
-              />
+              <input className="cf-input" id="ssq" placeholder="Search" aria-label="Search a shortcut" />
             </label>
           </div>
           <div className="cf-shortcuts__cols" id="ssc" />

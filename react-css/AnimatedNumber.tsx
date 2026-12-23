@@ -60,7 +60,7 @@ export function AnimatedNumber() {
         <div className="cf-meta" style={{ marginBottom: "8px" }}>Revenue this month</div>
         <div style={{ display: "flex", alignItems: "baseline", gap: "12px" }}>
           <span className="cf-odo" id="odo" aria-live="polite" />
-          <span className="cf-stat__delta" id="odd" />
+          <span className="cf-stat__delta" id="odd" style={{ whiteSpace: "nowrap" }} />
         </div>
         <div style={{ display: "flex", gap: "8px", marginTop: "20px" }}>
           <button className="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>

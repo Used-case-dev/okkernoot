@@ -56,4 +56,8 @@
 }
 .cf-bpf__f {--ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #55555c;}
 :is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
+@media (max-width: 720px) {
+  .cf-bpw__st {width: min(300px, 100%);}
+  .cf-bpc {width: 100%;}
+}
 @keyframes cfBpc { from { opacity: 0; transform: translateX(-120px) rotate(-7deg) scale(.86); filter: blur(6px); } }

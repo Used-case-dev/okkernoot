@@ -22,9 +22,12 @@ export function TextShimmer() {
         <p>
           A small{" "}<button type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt="" /></i>house in the dunes
-          </button>{" "}with a{" "}<button type="button" aria-expanded="false">
-            <i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt="" /></i>long table
-          </button>,{" "}<button type="button" aria-expanded="false">
+          </button>{" "}with a{" "}<span style={{ whiteSpace: "nowrap" }}>
+            <button type="button" aria-expanded="false">
+              <i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt="" /></i>long table
+            </button>,
+          </span>{" "}
+          <button type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt="" /></i>bread
           </button>{" "}at eight and a{" "}<button type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt="" /></i>bike

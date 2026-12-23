@@ -18,8 +18,8 @@ const HTML = `
     box-sizing: border-box;
   "
   >
-    <div style="display: flex; align-items: center; gap: 16px">
-      <span class="cf-meta" style="width: 90px">Split</span>
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
+      <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Split</span>
       <div class="cf-splitbtn" id="sb">
         <button type="button"><span>Publish</span></button>
         <button type="button" aria-label="More options" aria-haspopup="menu" aria-expanded="false">
@@ -82,8 +82,8 @@ const HTML = `
         </div>
       </div>
     </div>
-    <div style="display: flex; align-items: center; gap: 16px">
-      <span class="cf-meta" style="width: 90px">Together</span>
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
+      <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Together</span>
       <div class="cf-btngroup" id="bg">
         <button class="cf-ib" type="button" aria-label="Previous week" data-d="-7">
           <svg
@@ -117,10 +117,10 @@ const HTML = `
           </svg>
         </button>
       </div>
-      <span class="cf-item__s" id="bgw"></span>
+      <span class="cf-item__s" id="bgw" style="white-space: nowrap"></span>
     </div>
-    <div style="display: flex; align-items: center; gap: 16px">
-      <span class="cf-meta" style="width: 90px">Copy</span>
+    <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
+      <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Copy</span>
       <button class="cf-btn cf-btn--soft cf-copybtn" type="button" id="cpb">
         <span><svg
             viewBox="0 0 24 24"
@@ -199,7 +199,7 @@ customElements.define("okk-button-group", class extends HTMLElement {
       function draw() {
         var e = new Date(d);
         e.setDate(e.getDate() + 6);
-        w.textContent = d.getDate() + " " + M[d.getMonth()] + " to " + e.getDate() + " " + M[e.getMonth()];
+        w.textContent = M[d.getMonth()] + " " + d.getDate() + " to " + (d.getMonth() === e.getMonth() ? "" : M[e.getMonth()] + " ") + e.getDate();
       }
       bg.addEventListener("click", function (e) {
         var b = e.target.closest("[data-d]");

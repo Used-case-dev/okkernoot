@@ -30,3 +30,4 @@ textarea.cf-input {height: auto;}
 .cf-check input:indeterminate {background: var(--action) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M6 12h12'/%3E%3C/svg%3E") center/10px no-repeat; box-shadow: inset 0 0 0 1px var(--action);}
 .cf-check input:focus-visible {outline: 0; box-shadow: inset 0 0 0 1px var(--ink-strong), 0 0 0 1px var(--ink-strong);}
 :is(.cf-affix, .cf-goaladd, .cf-btn, .cf-dialog, .cf-scrim, .cf-pop, .cf-item, .cf-rows, .cf-field)[hidden] {display: none;}
+select.cf-select {-webkit-appearance: none; appearance: none; padding-right: 30px; background: var(--surface-chip) no-repeat right 10px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");}
