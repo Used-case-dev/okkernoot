@@ -43,7 +43,7 @@ Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use
 | `html` | HTML with a CSS file |
 | `element` | A web component, for WordPress, Webflow and Shopify |
 
-Okkernoot has 605 parts. The other 397 are Pro, one payment of €99 (€149 after the first fifty) without a subscription. You can open and try those on the site as well.
+Okkernoot has 605 parts. The other 397 are Pro, one payment of €49.99 without a subscription. You can open and try those on the site as well.
 
 ## The parts
 
