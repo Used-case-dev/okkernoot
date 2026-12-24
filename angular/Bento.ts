@@ -82,7 +82,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <img
                 class="block"
-                src="https://okkernoot.dev/lib/media/brands/googlecalendar.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/googlecalendar.svg"
                 width="24"
                 height="24"
                 alt=""
@@ -93,7 +93,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <img
                 class="block"
-                src="https://okkernoot.dev/lib/media/brands/slack.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
                 width="24"
                 height="24"
                 alt=""
@@ -104,7 +104,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <img
                 class="block"
-                src="https://okkernoot.dev/lib/media/brands/stripe.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/stripe.svg"
                 width="24"
                 height="24"
                 alt=""
@@ -115,7 +115,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <img
                 class="block"
-                src="https://okkernoot.dev/lib/media/brands/gmail.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/gmail.svg"
                 width="24"
                 height="24"
                 alt=""
@@ -126,7 +126,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <img
                 class="block"
-                src="https://okkernoot.dev/lib/media/brands/notion.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/notion.svg"
                 width="24"
                 height="24"
                 alt=""

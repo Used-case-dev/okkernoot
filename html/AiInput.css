@@ -1,6 +1,6 @@
 /* AiInput from Okkernoot, https://okkernoot.dev/lib/#/c/AiInput. Text, data and pictures are samples: put in your own. */
 
-.cf-logo {display: block;}
+.cf-logo {display: block; flex: none; object-fit: contain;}
 .cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
@@ -17,7 +17,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-btn {white-space: nowrap; text-decoration: none;}
 .cf-aihome {text-align: center;}
 .cf-aihome h2 {margin: 0 0 22px; font: 400 26px/32px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong);}

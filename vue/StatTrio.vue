@@ -135,15 +135,27 @@ onBeforeUnmount(() => stop?.());
           <div
             class="grid grid-cols-[minmax(0,1fr)_auto] items-center h-11.5 py-0 px-[15px] rounded-[8px] bg-[linear-gradient(90deg,var(--bg)_calc(var(--v)_*_100%),var(--surface-sunk)_0)] text-(--fg) font-medium tabular-nums"
             style="--v: 0.61"
-          ><span>Friends</span>61%</div>
+          ><span><img
+                class="inline-block size-[1.2em] my-0 mr-[.45em] ml-0 object-contain [vertical-align:-.24em]"
+                src="https://okkernoot.dev/lib/media/brands-color/whatsapp.svg"
+                alt=""
+            >WhatsApp</span>61%</div>
           <div
             class="grid grid-cols-[minmax(0,1fr)_auto] items-center h-11.5 mt-[-5px] py-0 px-[15px] rounded-[8px] bg-[linear-gradient(90deg,var(--bg)_calc(var(--v)_*_100%),var(--surface-sunk)_0)] text-(--fg) font-medium tabular-nums"
             style="--v: 0.27"
-          ><span>Google</span>27%</div>
+          ><span><img
+                class="inline-block size-[1.2em] my-0 mr-[.45em] ml-0 object-contain [vertical-align:-.24em]"
+                src="https://okkernoot.dev/lib/media/brands-color/google.svg"
+                alt=""
+            >Google</span>27%</div>
           <div
             class="grid grid-cols-[minmax(0,1fr)_auto] items-center h-11.5 mt-[-5px] py-0 px-[15px] rounded-[8px] bg-[linear-gradient(90deg,var(--bg)_calc(var(--v)_*_100%),var(--surface-sunk)_0)] text-(--fg) font-medium tabular-nums"
             style="--v: 0.12"
-          ><span>Ads</span>12%</div>
+          ><span><img
+                class="inline-block size-[1.2em] my-0 mr-[.45em] ml-0 object-contain [vertical-align:-.24em]"
+                src="https://okkernoot.dev/lib/media/brands-color/instagram.svg"
+                alt=""
+            >Instagram ads</span>12%</div>
         </div>
       </article>
     </div>

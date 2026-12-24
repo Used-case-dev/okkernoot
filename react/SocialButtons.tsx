@@ -145,7 +145,7 @@ export function SocialButtons() {
           >
             <img
               className="size-5.5 object-contain"
-              src="https://okkernoot.dev/lib/media/brands/slack.svg"
+              src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
               alt=""
             />
           </button>{" "}

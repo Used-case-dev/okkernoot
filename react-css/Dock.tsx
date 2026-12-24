@@ -55,35 +55,35 @@ export function Dock() {
       <div className="cf-mid" style={{ minHeight: "300px", alignContent: "end" }}>
         <nav className="cf-dock" id="dk" aria-label="Apps">
           <button data-part="app" className="cf-gbtn is-open" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/notion.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/notion.svg" width="28" height="28" alt="" />
             <span>Notion</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/slack.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/slack.svg" width="28" height="28" alt="" />
             <span>Slack</span>
           </button>
           <button data-part="app" className="cf-gbtn is-open" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/figma.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/figma.svg" width="28" height="28" alt="" />
             <span>Figma</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/linear.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/linear.svg" width="28" height="28" alt="" />
             <span>Linear</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/github.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/github.svg" width="28" height="28" alt="" />
             <span>GitHub</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/gmail.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/gmail.svg" width="28" height="28" alt="" />
             <span>Gmail</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/stripe.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/stripe.svg" width="28" height="28" alt="" />
             <span>Stripe</span>
           </button>
           <button data-part="app" className="cf-gbtn" type="button">
-            <img src="https://okkernoot.dev/lib/media/brands/zoom.svg" width="28" height="28" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/zoom.svg" width="28" height="28" alt="" />
             <span>Zoom</span>
           </button>
         </nav>

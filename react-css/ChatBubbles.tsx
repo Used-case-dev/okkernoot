@@ -105,19 +105,33 @@ export function ChatBubbles() {
                 </tr>
                 <tr>
                   <td>Winter deal</td>
-                  <td>Meta</td>
+                  <td style={{ whiteSpace: "nowrap" }}>
+                    <img className="cf-lg" src="https://okkernoot.dev/lib/media/brands-color/meta.svg" alt="" />Meta
+                  </td>
                   <td className="r">$2,140</td>
                   <td className="r">312</td>
                 </tr>
                 <tr>
                   <td>Brand name</td>
-                  <td>Google</td>
+                  <td style={{ whiteSpace: "nowrap" }}>
+                    <img
+                      className="cf-lg"
+                      src="https://okkernoot.dev/lib/media/brands-color/google.svg"
+                      alt=""
+                    />Google
+                  </td>
                   <td className="r">$980</td>
                   <td className="r">140</td>
                 </tr>
                 <tr>
                   <td>Decision makers</td>
-                  <td>LinkedIn</td>
+                  <td style={{ whiteSpace: "nowrap" }}>
+                    <img
+                      className="cf-lg"
+                      src="https://okkernoot.dev/lib/media/brands-color/linkedin.svg"
+                      alt=""
+                    />LinkedIn
+                  </td>
                   <td className="r">$1,320</td>
                   <td className="r">58</td>
                 </tr>

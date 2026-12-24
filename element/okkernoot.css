@@ -157,6 +157,22 @@
 @media (prefers-reduced-motion: reduce) { :where(.okk) *, :where(.okk) *::before, :where(.okk) *::after { animation: none !important; transition-duration: 0s !important; } }
 
 /* Menus and messages */
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
+.cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
+.cf-ib[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); transition-delay: 0s; z-index: 5;}
+.cf-ib[data-tip]:hover::after, .cf-ib[data-tip]:focus-visible::after, .cf-ib.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-ib.is-tip::after {transition-delay: 0s;}
+.cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px); transform: translate(-50%, -4px);}
+.cf-ib kbd {font: inherit; opacity: .6; margin-left: 6px;}
+.cf-tip {position: relative;}
+.cf-tip[data-tip]::after {content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px); padding: 5px 9px; border-radius: 7px; background: var(--action); color: var(--on-action); font: 500 12px/16px var(--font-sans); white-space: nowrap; max-width: min(280px, 80vw); overflow: hidden; text-overflow: ellipsis; opacity: 0; pointer-events: none; transition: opacity var(--dur-fast) ease, transform var(--dur-base) var(--ease-out); z-index: 30;}
+.cf-tip[data-tip]:hover::after, .cf-tip[data-tip]:focus-visible::after, .cf-tip.is-tip::after {opacity: 1; transform: translate(-50%, 0); transition-delay: 350ms;}
+.cf-tip[data-tip-side="bottom"]::after, .cf-ib[data-tip-side="bottom"]::after {bottom: auto; top: calc(100% + 8px);}
+.cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
+.cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-tipf {position: fixed; z-index: 2147483000; width: max-content; max-width: min(280px, calc(100vw - 12px)); padding: 6px 11px; box-sizing: border-box; border-radius: 9px; background: var(--action); color: var(--on-action); font: 500 13px/18px var(--font-sans); pointer-events: none; animation: cfTipf .16s var(--ease-out);}
 .cf-toast {display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 40px; padding: 0 16px; border-radius: var(--radius-md); background: var(--action); color: var(--on-action); font: 400 13.5px/20px var(--font-sans); box-shadow: var(--shadow-pop); animation: cf-toast-in var(--dur-slow) var(--ease-out) backwards;}
 .cf-toast:has(button) {padding-right: 6px;}
@@ -164,6 +180,7 @@
 .cf-toast button:hover {opacity: 1; background: rgba(127,127,127,.18);}
 .cf-style {display: flex; flex-direction: column; gap: 8px; cursor: pointer;}
 .cf-spin {width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid currentColor; border-right-color: transparent; animation: cf-spin .7s linear infinite;}
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
 .cf-pop {position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); min-width: 100%; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
 .cf-pop[hidden] {display: none;}
 .cf-listbox__o {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 8px; height: 32px; padding: 0 12px 0 8px; border: 0; border-radius: var(--radius-md); background: none; font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; text-align: left; transition: background-color var(--dur-fast);}

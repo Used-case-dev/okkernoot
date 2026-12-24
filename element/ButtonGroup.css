@@ -18,7 +18,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-item__s {font: 400 13px/18px var(--font-sans); color: var(--ink-muted);}
 .cf-menu {width: 240px; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
 .cf-menu__item {display: flex; width: 100%; box-sizing: border-box; align-items: center; gap: 10px; height: 32px; padding: 0 10px; border-radius: var(--radius-md); font: 400 13.5px/20px var(--font-sans); color: var(--ink); cursor: pointer; transition: background-color var(--dur-fast);}

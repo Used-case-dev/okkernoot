@@ -12,40 +12,26 @@ const HTML = `
     </div>
     <div id="ssl">
       <div class="cf-device">
-        <svg
-          viewBox="0 0 24 24"
-          width="20"
-          height="20"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+        <img
+          class="cf-logo"
+          src="https://okkernoot.dev/lib/media/brands-color/googlechrome.svg"
+          alt=""
+          width="24"
+          height="24"
         >
-          <rect x="3" y="5" width="18" height="11" rx="2"></rect>
-          <path d="M1.5 19h21"></path>
-        </svg>
         <div>
           <b>MacBook, Chrome<span class="cf-tag cf-tag--blue">This device</span></b>
           <small>Utrecht, Netherlands, active now</small>
         </div>
       </div>
       <div class="cf-device" data-x>
-        <svg
-          viewBox="0 0 24 24"
-          width="20"
-          height="20"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+        <img
+          class="cf-logo"
+          src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+          alt=""
+          width="24"
+          height="24"
         >
-          <rect x="7" y="2.5" width="10" height="19" rx="2.5"></rect>
-          <path d="M11 18.5h2"></path>
-        </svg>
         <div><b>iPhone, Safari</b><small>Utrecht, Netherlands, 2 hours ago</small></div>
         <button
           data-part="sign-out"
@@ -55,20 +41,13 @@ const HTML = `
         >Sign out</button>
       </div>
       <div class="cf-device" data-x>
-        <svg
-          viewBox="0 0 24 24"
-          width="20"
-          height="20"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+        <img
+          class="cf-logo"
+          src="https://okkernoot.dev/lib/media/brands-color/edge.svg"
+          alt=""
+          width="24"
+          height="24"
         >
-          <rect x="3" y="4" width="18" height="12" rx="2"></rect>
-          <path d="M8 20h8M12 16v4"></path>
-        </svg>
         <div><b>Windows, Edge</b><small>Amsterdam, Netherlands, 3 days ago</small></div>
         <button
           data-part="sign-out"
@@ -78,20 +57,13 @@ const HTML = `
         >Sign out</button>
       </div>
       <div class="cf-device" data-x>
-        <svg
-          viewBox="0 0 24 24"
-          width="20"
-          height="20"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+        <img
+          class="cf-logo"
+          src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+          alt=""
+          width="24"
+          height="24"
         >
-          <rect x="5" y="2.5" width="14" height="19" rx="2.5"></rect>
-          <path d="M11 18.5h2"></path>
-        </svg>
         <div><b>iPad, Safari</b><small>Lisbon, Portugal, 12 days ago</small></div>
         <button
           data-part="sign-out"

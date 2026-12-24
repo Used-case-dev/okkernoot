@@ -33,7 +33,7 @@ export function FormPanel() {
         return (
           '<div class="cf-item">' +
           (c[1]
-            ? '<img src="https://okkernoot.dev/lib/media/brands/' + c[1] + '.svg" width="22" height="22" alt="">'
+            ? '<img src="https://okkernoot.dev/lib/media/brands-color/' + c[1] + '.svg" width="22" height="22" alt="">'
             : '<span class="cf-av cf-av--sm">' + c[0][0] + "</span>") +
           '<div><div class="cf-item__t"></div></div></div>'
         );
@@ -52,7 +52,7 @@ export function FormPanel() {
         k = K[u];
       if (k) {
         h.innerHTML =
-          '<img src="https://okkernoot.dev/lib/media/brands/' +
+          '<img src="https://okkernoot.dev/lib/media/brands-color/' +
           k[2] +
           '.svg" width="26" height="26" alt=""><span>' +
           k[0] +

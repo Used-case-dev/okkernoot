@@ -53,7 +53,7 @@ export function SocialButtons() {
             <img src="https://okkernoot.dev/lib/media/brands/x.svg" alt="" />
           </button>{" "}
           <button data-part="slack" type="button" aria-label="Slack" data-tip="Slack">
-            <img src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="" />
+            <img src="https://okkernoot.dev/lib/media/brands-color/slack.svg" alt="" />
           </button>{" "}
           <button data-part="email" type="button" aria-label="Email" data-tip="Email">
             <svg

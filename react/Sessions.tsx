@@ -49,21 +49,13 @@ export function Sessions() {
         </div>
         <div id="ssl">
           <div className="cf-device flex items-center gap-3.5 min-h-15">
-            <svg
-              className="text-(--ink-muted)"
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="3" y="5" width="18" height="11" rx="2" />
-              <path d="M1.5 19h21" />
-            </svg>
+            <img
+              className="block flex-none object-contain"
+              src="https://okkernoot.dev/lib/media/brands-color/googlechrome.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div className="flex-1 min-w-0">
               <b
                 className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
@@ -85,21 +77,13 @@ export function Sessions() {
             className="cf-device flex items-center gap-3.5 min-h-15 shadow-[0_-1px_0_var(--line)]"
             data-x=""
           >
-            <svg
-              className="text-(--ink-muted)"
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="7" y="2.5" width="10" height="19" rx="2.5" />
-              <path d="M11 18.5h2" />
-            </svg>
+            <img
+              className="block flex-none object-contain"
+              src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div className="flex-1 min-w-0">
               <b
                 className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
@@ -125,21 +109,13 @@ export function Sessions() {
             className="cf-device flex items-center gap-3.5 min-h-15 shadow-[0_-1px_0_var(--line)]"
             data-x=""
           >
-            <svg
-              className="text-(--ink-muted)"
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="3" y="4" width="18" height="12" rx="2" />
-              <path d="M8 20h8M12 16v4" />
-            </svg>
+            <img
+              className="block flex-none object-contain"
+              src="https://okkernoot.dev/lib/media/brands-color/edge.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div className="flex-1 min-w-0">
               <b
                 className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
@@ -165,21 +141,13 @@ export function Sessions() {
             className="cf-device flex items-center gap-3.5 min-h-15 shadow-[0_-1px_0_var(--line)]"
             data-x=""
           >
-            <svg
-              className="text-(--ink-muted)"
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="5" y="2.5" width="14" height="19" rx="2.5" />
-              <path d="M11 18.5h2" />
-            </svg>
+            <img
+              className="block flex-none object-contain"
+              src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div className="flex-1 min-w-0">
               <b
                 className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"

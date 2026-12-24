@@ -1,7 +1,7 @@
 /* Notifications from Okkernoot, https://okkernoot.dev/lib/#/c/Notifications. Text, data and pictures are samples: put in your own. */
 
 .cf-col {display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); max-width: 380px;}
-.cf-logo {display: block;}
+.cf-logo {display: block; flex: none; object-fit: contain;}
 .cf-h2 {font: 500 19px/26px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); margin: 0;}
 .cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}

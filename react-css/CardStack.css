@@ -12,7 +12,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 :where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
 .cf-cstack {position: relative; width: 280px; height: 340px;}
 .cf-cstack__c {position: absolute; inset: 0; border-radius: 20px; overflow: hidden; background: var(--surface-sunk); box-shadow: 0 10px 30px rgba(10,10,11,.10); transition: transform 460ms var(--ease-out), opacity 300ms; touch-action: none; cursor: grab;}

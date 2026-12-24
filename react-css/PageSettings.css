@@ -17,8 +17,9 @@
 .cf-face img {position: absolute; inset: 0; width: 100%; height: 100%;}
 .cf-face i img {position: static;}
 .cf-desk {display: grid; grid-template-columns: 76px minmax(0, 1fr); min-height: 100vh; background: var(--surface); font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
-.cf-desk__r {position: sticky; top: 0; height: 100vh; max-height: 1000px; padding: 18px 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px;}
+.cf-desk__r {position: sticky; z-index: 5; top: 0; height: 100vh; max-height: 1000px; padding: 18px 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px;}
 .cf-desk__r > b {width: 40px; height: 40px; margin-bottom: 14px; border-radius: 13px; background: var(--action); color: var(--on-action); display: grid; place-items: center; font: 600 17px/20px var(--font-sans); letter-spacing: -.04em;}
+.cf-desk__r > img {width: 36px; height: 36px; margin: 2px 0 16px; object-fit: contain;}
 .cf-desk__r button {position: relative; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 15px; background: none; color: var(--ink-muted); display: grid; place-items: center; cursor: pointer; transition: background-color .2s, color .2s;}
 .cf-desk__r button:hover {background: var(--surface-sunk); color: var(--ink-strong);}
 .cf-desk__r button[aria-current] {background: var(--surface-chip); color: var(--ink-strong);}
@@ -29,7 +30,7 @@
 @media (max-width: 760px) {
   .cf-desk {grid-template-columns: minmax(0, 1fr); padding-bottom: 74px;}
   .cf-desk__r {position: fixed; z-index: 20; top: auto; left: 12px; right: 12px; bottom: 12px; height: 60px; padding: 0 10px; flex-direction: row; justify-content: space-between; border-radius: 24px; background: var(--surface-raised); box-shadow: var(--shadow-pop);}
-  .cf-desk__r > b, .cf-desk__r .cf-face, .cf-desk__r button::after {display: none;}
+  .cf-desk__r > b, .cf-desk__r > img, .cf-desk__r .cf-face, .cf-desk__r button::after {display: none;}
   .cf-desk__m {padding: 18px 16px 24px;}
 }
 .cf-pset {display: grid; grid-template-columns: 220px minmax(0, 640px); justify-content: center; gap: 56px; padding: 10px 0 110px;}

@@ -9,12 +9,14 @@ import "./okkernoot.css";
     id="st"
   >
     <nav
-      class="sticky top-0 flex flex-col items-center gap-1.5 h-screen max-h-250 py-4.5 px-0 max-[760px]:py-0 max-[760px]:px-2.5 max-[760px]:inset-x-3 max-[760px]:rounded-[24px] max-[760px]:fixed max-[760px]:z-20 max-[760px]:top-auto max-[760px]:bottom-3 max-[760px]:h-15 max-[760px]:flex-row max-[760px]:justify-between max-[760px]:bg-(--surface-raised) max-[760px]:shadow-(--shadow-pop) [&_button]:p-0 [&_button]:size-11 [&_button]:rounded-[15px] [&_button]:border-0 [&_button]:relative [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:transition-[background-color,color] [&_button]:duration-200 [&_button]:ease-[ease] [&_button]:after:py-1.5 [&_button]:after:px-[11px] [&_button]:after:rounded-[11px] [&_button]:after:text-[13px]/[18px] [&_button]:after:content-[attr(aria-label)] [&_button]:after:absolute [&_button]:after:left-[calc(100%_+_10px)] [&_button]:after:top-1/2 [&_button]:after:z-30 [&_button]:after:bg-(--action) [&_button]:after:text-(--on-action) [&_button]:after:font-medium [&_button]:after:whitespace-nowrap [&_button]:after:opacity-0 [&_button]:after:[translate:-6px_-50%] [&_button]:after:pointer-events-none [&_button]:after:[transition:opacity_.15s,translate_.3s_var(--ease-out)] max-[760px]:[&_button]:after:hidden [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_button[aria-current]]:bg-(--surface-chip) [&_button[aria-current]]:text-(--ink-strong) [&_button:hover]:after:opacity-100 [&_button:hover]:after:[translate:0_-50%] [&_button:focus-visible]:after:opacity-100 [&_button:focus-visible]:after:[translate:0_-50%]"
+      class="sticky top-0 z-5 flex flex-col items-center gap-1.5 h-screen max-h-250 py-4.5 px-0 max-[760px]:py-0 max-[760px]:px-2.5 max-[760px]:inset-x-3 max-[760px]:rounded-[24px] max-[760px]:fixed max-[760px]:z-20 max-[760px]:top-auto max-[760px]:bottom-3 max-[760px]:h-15 max-[760px]:flex-row max-[760px]:justify-between max-[760px]:bg-(--surface-raised) max-[760px]:shadow-(--shadow-pop) [&_button]:p-0 [&_button]:size-11 [&_button]:rounded-[15px] [&_button]:border-0 [&_button]:relative [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:transition-[background-color,color] [&_button]:duration-200 [&_button]:ease-[ease] [&_button]:after:py-1.5 [&_button]:after:px-[11px] [&_button]:after:rounded-[11px] [&_button]:after:text-[13px]/[18px] [&_button]:after:content-[attr(aria-label)] [&_button]:after:absolute [&_button]:after:left-[calc(100%_+_10px)] [&_button]:after:top-1/2 [&_button]:after:z-30 [&_button]:after:bg-(--action) [&_button]:after:text-(--on-action) [&_button]:after:font-medium [&_button]:after:whitespace-nowrap [&_button]:after:opacity-0 [&_button]:after:[translate:-6px_-50%] [&_button]:after:pointer-events-none [&_button]:after:[transition:opacity_.15s,translate_.3s_var(--ease-out)] max-[760px]:[&_button]:after:hidden [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_button[aria-current]]:bg-(--surface-chip) [&_button[aria-current]]:text-(--ink-strong) [&_button:hover]:after:opacity-100 [&_button:hover]:after:[translate:0_-50%] [&_button:focus-visible]:after:opacity-100 [&_button:focus-visible]:after:[translate:0_-50%]"
       aria-label="Main"
     >
-      <b
-        class="grid items-center justify-items-center size-10 mb-3.5 rounded-[13px] bg-(--action) text-[17px]/[20px] text-(--on-action) font-semibold tracking-[-.04em] max-[760px]:hidden"
-      >N</b>
+      <img
+        class="size-9 mx-0 mt-0.5 mb-4 object-contain max-[760px]:hidden"
+        src="https://okkernoot.dev/lib/media/brand/tijd.svg"
+        alt="Tijd"
+      >
       <button data-part="today" type="button" aria-label="Today" data-do="toast:Today">
         <svg
           viewBox="0 0 24 24"
@@ -258,7 +260,7 @@ import "./okkernoot.css";
             >
               <img
                 class="flex-none size-7"
-                src="https://okkernoot.dev/lib/media/brands/googlecalendar.svg"
+                src="https://okkernoot.dev/lib/media/brands-color/googlecalendar.svg"
                 alt=""
               >
               <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Google Calendar</b>Both ways, last time a minute ago</span>
@@ -272,7 +274,11 @@ import "./okkernoot.css";
             <div
               class="cf-srow flex items-center gap-4 min-h-13 py-3.5 px-0 text-[14px]/[20px] font-normal text-(--ink-muted) shadow-[0_1px_0_var(--line)] [&>input]:py-0 [&>input]:px-4 [&>input]:rounded-[15px] [&>input]:border-0 [&>input]:text-[15px]/[20px] [&>input]:w-65 [&>input]:h-11 [&>input]:outline-none [&>input]:bg-(--surface-chip) [&>input]:font-normal [&>input]:text-(--ink-strong) last:shadow-none [&>span:not(.cf-face)]:flex-1 [&>span:not(.cf-face)]:min-w-0 [&>input:focus]:bg-(--surface-raised) [&>input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
             >
-              <img class="flex-none size-7" src="https://okkernoot.dev/lib/media/brands/stripe.svg" alt="">
+              <img
+                class="flex-none size-7"
+                src="https://okkernoot.dev/lib/media/brands-color/stripe.svg"
+                alt=""
+              >
               <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Stripe</b>Your bookings can be paid</span>
               <button
                 data-part="disconnect"
@@ -284,7 +290,11 @@ import "./okkernoot.css";
             <div
               class="cf-srow flex items-center gap-4 min-h-13 py-3.5 px-0 text-[14px]/[20px] font-normal text-(--ink-muted) shadow-[0_1px_0_var(--line)] [&>input]:py-0 [&>input]:px-4 [&>input]:rounded-[15px] [&>input]:border-0 [&>input]:text-[15px]/[20px] [&>input]:w-65 [&>input]:h-11 [&>input]:outline-none [&>input]:bg-(--surface-chip) [&>input]:font-normal [&>input]:text-(--ink-strong) last:shadow-none [&>span:not(.cf-face)]:flex-1 [&>span:not(.cf-face)]:min-w-0 [&>input:focus]:bg-(--surface-raised) [&>input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
             >
-              <img class="flex-none size-7" src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="">
+              <img
+                class="flex-none size-7"
+                src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
+                alt=""
+              >
               <span><b class="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Slack</b>New bookings in one channel</span>
               <button
                 data-part="connect"

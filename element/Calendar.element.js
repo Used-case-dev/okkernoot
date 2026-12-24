@@ -147,7 +147,7 @@ customElements.define("okk-calendar", class extends HTMLElement {
                     })
                     .join("") +
                   "</span>" +
-                  (e[5] ? '<img class="cf-ecd__l" src="https://okkernoot.dev/lib/media/brands/' + e[5] + '.svg" alt="Zoom call">' : "") +
+                  (e[5] ? '<img class="cf-ecd__l" src="https://okkernoot.dev/lib/media/brands-color/' + e[5] + '.svg" alt="Zoom call">' : "") +
                   "</footer>"
                 : "") +
               "</div>"

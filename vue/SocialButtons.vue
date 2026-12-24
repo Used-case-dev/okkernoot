@@ -124,7 +124,11 @@ import "./SocialButtons.css";
           aria-label="Slack"
           data-tip="Slack"
         >
-          <img class="size-5.5 object-contain" src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="">
+          <img
+            class="size-5.5 object-contain"
+            src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
+            alt=""
+          >
         </button> <button
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
           data-part="email"

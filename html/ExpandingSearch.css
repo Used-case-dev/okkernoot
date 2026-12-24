@@ -19,7 +19,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-kbd {font: 500 11px/18px var(--font-mono); color: var(--ink-faint);}
 .cf-btn {white-space: nowrap; text-decoration: none;}
 .cf-btn, .cf-btn--lg, .cf-btn--white, .cf-btn--dark, .cf-btn--ink, .cf-btn--danger {border-radius: var(--radius-pill);}

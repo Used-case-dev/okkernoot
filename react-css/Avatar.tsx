@@ -55,7 +55,14 @@ export function Avatar() {
             </span>
             <span className="cf-face" style={{ "--s": "56px" }}>
               <img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="Sanne, from Slack" />
-              <i className="b"><img src="https://okkernoot.dev/lib/media/brands/slack.svg" width="14" height="14" alt="" /></i>
+              <i className="b">
+                <img
+                  src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
+                  width="14"
+                  height="14"
+                  alt=""
+                />
+              </i>
             </span>
             <span className="cf-face cf-face--ring" style={{ "--s": "56px", marginLeft: "6px" }}>
               <img src="https://okkernoot.dev/lib/media/photos/head-joris.jpg" alt="Joris, has a new story" />

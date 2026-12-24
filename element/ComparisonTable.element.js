@@ -62,7 +62,7 @@ customElements.define("okk-comparison-table", class extends HTMLElement {
       t.innerHTML =
         '<thead><tr><th scope="col"><span class="cf-vh">Tool</span></th>' +
         H.map(function (h, i) {
-          return '<th scope="col"' + (i ? "" : ' class="me"') + "><span><i>" + h[0] + "</i>" + h + "</span></th>";
+          return '<th scope="col"' + (i ? "" : ' class="me"') + "><span>" + h + "</span></th>";
         }).join("") +
         "</tr></thead><tbody>" +
         R.map(function (r) {

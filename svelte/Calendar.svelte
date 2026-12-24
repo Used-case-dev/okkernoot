@@ -88,7 +88,7 @@
                     })
                     .join("") +
                   "</span>" +
-                  (e[5] ? '<img class="cf-ecd-l size-[21px] rounded-[7px] object-contain [.cf-mcd-l_&]:size-6.5 [.cf-mcd-l_&]:rounded-[9px]" src="https://okkernoot.dev/lib/media/brands/' + e[5] + '.svg" alt="Zoom call">' : "") +
+                  (e[5] ? '<img class="cf-ecd-l size-[21px] rounded-[7px] object-contain [.cf-mcd-l_&]:size-6.5 [.cf-mcd-l_&]:rounded-[9px]" src="https://okkernoot.dev/lib/media/brands-color/' + e[5] + '.svg" alt="Zoom call">' : "") +
                   "</footer>"
                 : "") +
               "</div>"

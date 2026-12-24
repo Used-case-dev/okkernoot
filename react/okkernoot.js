@@ -9,11 +9,18 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
       if (r.top < 40 && !el.getAttribute("data-tip-side")) el.setAttribute("data-tip-side", "bottom");
     });
   };
-  /* The tooltip for a finger. It lies on top of the page, so the edge of a menu or of the screen never cuts it off. */
-  function fingerTip(el) {
-    var t = document.createElement("span"), r = el.getBoundingClientRect(), w, h, up; t.className = "cf-tipf"; t.textContent = el.getAttribute("data-tip"); t.setAttribute("aria-hidden", "true"); document.body.appendChild(t);
-    w = t.offsetWidth; h = t.offsetHeight; up = el.getAttribute("data-tip-side") !== "bottom" && r.top - h - 8 > 4;
-    t.style.left = Math.max(6, Math.min(innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px"; t.style.top = (up ? r.top - h - 8 : r.bottom + 8) + "px"; return t;
+  /* The tooltip, for a mouse, a finger and the keyboard. It lies on top of the page, so the edge of a menu, a card or the screen never cuts it off.
+     In a dialog it hangs in that dialog, because a dialog lies on top of everything. */
+  function bubbleFor(el) {
+    var t = document.createElement("span"), cs = getComputedStyle(el); t.className = "cf-tipf"; t.setAttribute("aria-hidden", "true");
+    ["--action", "--on-action"].forEach(function (n) { var v = cs.getPropertyValue(n); if (v) t.style.setProperty(n, v); });
+    (el.closest("dialog[open], [popover]") || document.body).appendChild(t); fit(t, el); return t;
+  }
+  function fit(t, el) {
+    var r = el.getBoundingClientRect(), w, h, up; t.textContent = el.getAttribute("data-tip"); t.style.left = t.style.top = "0px";
+    w = t.offsetWidth; h = t.offsetHeight; up = el.getAttribute("data-tip-side") !== "bottom" && r.top - h - 8 > 4; if (!up && r.bottom + h + 8 > innerHeight) up = r.top - h - 8 > 4;
+    t.style.left = Math.max(6, Math.min(innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px"; t.style.top = (up ? r.top - h - 8 : r.bottom + 8) + "px";
+    var q = t.getBoundingClientRect(), x = parseFloat(t.style.left), y = parseFloat(t.style.top); if (Math.abs(q.left - x) + Math.abs(q.top - y) > 1) { t.style.left = 2 * x - q.left + "px"; t.style.top = 2 * y - q.top + "px"; } // a box around it that moves or scales
   }
   /* WebGL on one canvas. frag gets: uniform vec2 r (size), float t (seconds), vec2 m (pointer, -1 to 1) and every key of opts.u.
      Draws only while visible, one still frame with reduced motion. Returns { set(name, value), draw() }. */
@@ -161,13 +168,23 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
        Not on a button that opens something: what opens is the answer. */
     var tip = null, tipT = 0, held = false, finger = false, bubble = null,
       hide = function () { clearTimeout(tipT); if (tip) tip.classList.remove("is-tip"); if (bubble) bubble.remove(); tip = bubble = null; held = false; },
-      show = function (el, ms) { hide(); if (!el.isConnected || !el.getAttribute("data-tip")) return; tip = el; bubble = fingerTip(el); el.classList.add("is-tip"); if (ms) tipT = setTimeout(hide, ms); };
+      show = function (el, ms) { hide(); if (!el.isConnected || !el.getAttribute("data-tip")) return; tip = el; bubble = bubbleFor(el); el.classList.add("is-tip"); if (ms) tipT = setTimeout(hide, ms); };
     document.addEventListener("pointerdown", function (e) {
       finger = e.pointerType !== "mouse"; if (!finger) return;
       root.setAttribute("data-touch", ""); hide(); var el = e.target.closest && e.target.closest("[data-tip]"); if (el) tipT = setTimeout(function () { show(el); held = true; }, 380);
     }, true);
     addEventListener("scroll", function () { if (tip) hide(); }, { capture: true, passive: true });
-    document.addEventListener("pointerover", function (e) { if (e.pointerType === "mouse") root.removeAttribute("data-touch"); }, true);
+    /* A mouse that rests on something, or the keyboard that stands on it, shows the same tooltip. The words may change while it is there: Copy, then Copied. */
+    var on = null, card = null, wait = 0, watch = 0, last = 0, words = "", CAN = ".cf-tip[data-tip], .cf-ib[data-tip]",
+      off = function () { clearTimeout(wait); clearInterval(watch); if (card) { card.remove(); last = Date.now(); } on = card = null; },
+      put = function () { if (!on || !on.isConnected || !on.getAttribute("data-tip")) return off(); words = on.getAttribute("data-tip"); card = bubbleFor(on); clearInterval(watch); watch = setInterval(function () { if (!on || !on.isConnected || !on.matches(":hover, :focus-visible") || on.getAttribute("aria-expanded") === "true") return off(); if (on.getAttribute("data-tip") !== words) { words = on.getAttribute("data-tip"); if (words) fit(card, on); else off(); } }, 120); },
+      rest = function (el) { if (el === on) return; var quick = card || Date.now() - last < 260; off(); if (!el) return; on = el; wait = setTimeout(put, quick ? 0 : 350); };
+    root.setAttribute("data-tips", "");
+    document.addEventListener("pointerover", function (e) { if (e.pointerType !== "mouse") return; root.removeAttribute("data-touch"); rest(e.target.closest ? e.target.closest(CAN) : null); }, true);
+    document.documentElement.addEventListener("pointerleave", off); addEventListener("blur", off);
+    document.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches(CAN) && e.target.matches(":focus-visible")) rest(e.target); });
+    document.addEventListener("focusout", off);
+    addEventListener("scroll", function () { if (card) off(); }, { capture: true, passive: true });
     ["pointerup", "pointercancel"].forEach(function (n) { document.addEventListener(n, function () { if (held) { held = false; tipT = setTimeout(hide, 1200); } else if (!tip) clearTimeout(tipT); }, true); });
     /* A finger cannot hover either. What a rule shows on :hover shows after a tap on that thing, until you tap somewhere else: the first touch
        gives every :hover rule a second one with .is-touch, and a tap puts that class on what you tapped and everything around it. */

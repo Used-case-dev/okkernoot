@@ -106,9 +106,15 @@ export function StatTrio() {
           <b>61%</b>
           <p>More than all ads together.</p>
           <div className="cf-s3__c cf-s3__p">
-            <div style={{ "--v": "0.61" }}><span>Friends</span>61%</div>
-            <div style={{ "--v": "0.27" }}><span>Google</span>27%</div>
-            <div style={{ "--v": "0.12" }}><span>Ads</span>12%</div>
+            <div style={{ "--v": "0.61" }}>
+              <span><img className="cf-lg" src="https://okkernoot.dev/lib/media/brands-color/whatsapp.svg" alt="" />WhatsApp</span>61%
+            </div>
+            <div style={{ "--v": "0.27" }}>
+              <span><img className="cf-lg" src="https://okkernoot.dev/lib/media/brands-color/google.svg" alt="" />Google</span>27%
+            </div>
+            <div style={{ "--v": "0.12" }}>
+              <span><img className="cf-lg" src="https://okkernoot.dev/lib/media/brands-color/instagram.svg" alt="" />Instagram ads</span>12%
+            </div>
           </div>
         </article>
       </div>

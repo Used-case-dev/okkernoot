@@ -31,11 +31,18 @@ const HTML = `
         <h3>Works with what you use</h3>
         <p>Connected in one minute.</p>
         <div class="cf-bnt__g">
-          <i><img src="https://okkernoot.dev/lib/media/brands/googlecalendar.svg" width="24" height="24" alt=""></i>
-          <i><img src="https://okkernoot.dev/lib/media/brands/slack.svg" width="24" height="24" alt=""></i>
-          <i><img src="https://okkernoot.dev/lib/media/brands/stripe.svg" width="24" height="24" alt=""></i>
-          <i><img src="https://okkernoot.dev/lib/media/brands/gmail.svg" width="24" height="24" alt=""></i>
-          <i><img src="https://okkernoot.dev/lib/media/brands/notion.svg" width="24" height="24" alt=""></i>
+          <i>
+            <img
+              src="https://okkernoot.dev/lib/media/brands-color/googlecalendar.svg"
+              width="24"
+              height="24"
+              alt=""
+            >
+          </i>
+          <i><img src="https://okkernoot.dev/lib/media/brands-color/slack.svg" width="24" height="24" alt=""></i>
+          <i><img src="https://okkernoot.dev/lib/media/brands-color/stripe.svg" width="24" height="24" alt=""></i>
+          <i><img src="https://okkernoot.dev/lib/media/brands-color/gmail.svg" width="24" height="24" alt=""></i>
+          <i><img src="https://okkernoot.dev/lib/media/brands-color/notion.svg" width="24" height="24" alt=""></i>
         </div>
       </div>
     </div>

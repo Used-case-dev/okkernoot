@@ -1,5 +1,6 @@
 /* ChatBubbles from Okkernoot, https://okkernoot.dev/lib/#/c/ChatBubbles. Text, data and pictures are samples: put in your own. */
 
+.cf-lg {display: inline-block; width: 1.2em; height: 1.2em; margin: 0 .45em 0 0; object-fit: contain; vertical-align: -.24em;}
 :is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
 .cf-ib {position: relative; width: 32px; height: 32px; display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;}
 .cf-ib:hover, .cf-ib[aria-pressed="true"] {background: var(--surface-hover); color: var(--ink-strong);}
@@ -12,7 +13,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-thread {display: flex; flex-direction: column; gap: 6px;}
 .cf-umsg {align-self: flex-end; display: flex; flex-direction: column; align-items: flex-end; gap: 4px;}
 .cf-umsg__b {max-width: 380px; padding: 10px 16px; border-radius: 20px; background: var(--surface-chip); font: 400 15px/22px var(--font-sans); color: var(--ink-strong);}

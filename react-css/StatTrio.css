@@ -1,5 +1,6 @@
 /* StatTrio from Okkernoot, https://okkernoot.dev/lib/#/c/StatTrio. Text, data and pictures are samples: put in your own. */
 
+.cf-lg {display: inline-block; width: 1.2em; height: 1.2em; margin: 0 .45em 0 0; object-fit: contain; vertical-align: -.24em;}
 .cf-tb {--bg: #dfe9ff; --fg: #1c4796; --sd: #2a64dc;}
 .cf-tg {--bg: #d8f1e0; --fg: #175c38; --sd: #1a7d4c;}
 .cf-to {--bg: #ffe5cc; --fg: #8a4211; --sd: #b94d0c;}

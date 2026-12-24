@@ -1,5 +1,6 @@
 /* AnnouncementBar from Okkernoot, https://okkernoot.dev/lib/#/c/AnnouncementBar. Text, data and pictures are samples: put in your own. */
 
+.cf-lg {display: inline-block; width: 1.2em; height: 1.2em; margin: 0 .45em 0 0; object-fit: contain; vertical-align: -.24em;}
 .cf-btn {font: 500 13.5px/20px var(--font-sans); height: var(--control-height); padding: 0 14px; border-radius: var(--radius-md); border: 0; background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2); transition: background-color .2s var(--ease-out), opacity .2s var(--ease-out), transform .45s var(--spring);}
 .cf-btn:hover {background: var(--surface-hover);}
 .cf-btn:active {transform: scale(.98);}
@@ -18,7 +19,7 @@
 .cf-tip[data-tip-align="start"]::after, .cf-ib[data-tip-align="start"]::after {left: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align="end"]::after, .cf-ib[data-tip-align="end"]::after {left: auto; right: 0; transform: translate(0, 4px);}
 .cf-tip[data-tip-align]:hover::after, .cf-ib[data-tip-align]:hover::after, .cf-tip[data-tip-align]:focus-visible::after, .cf-ib[data-tip-align]:focus-visible::after {transform: translate(0, 0);}
-[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after {display: none;}
+[data-touch] :is(.cf-tip, .cf-ib)[data-tip]::after, [data-tips] :is(.cf-tip, .cf-ib)[data-tip]:not(.is-tip)::after {display: none;}
 .cf-btn {white-space: nowrap; text-decoration: none;}
 .cf-navbar {display: flex; align-items: center; gap: 22px; height: 56px; padding: 0 18px; background: var(--surface);}
 .cf-navbar__brand {display: flex; align-items: center; gap: 8px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong);}

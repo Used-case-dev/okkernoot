@@ -56,7 +56,7 @@ customElements.define("okk-provider-picker", class extends HTMLElement {
               (k ? "radio" : "checkbox") +
               '" aria-checked="' +
               !!d[2] +
-              '"><img src="https://okkernoot.dev/lib/media/brands/' +
+              '"><img src="https://okkernoot.dev/lib/media/brands-color/' +
               d[0] +
               '.svg" alt=""><span>' +
               d[1] +

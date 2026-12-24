@@ -152,14 +152,14 @@ export function PageSettings() {
         id="st"
       >
         <nav
-          className="sticky top-0 flex flex-col items-center gap-1.5 h-screen max-h-250 py-4.5 px-0 max-[760px]:py-0 max-[760px]:px-2.5 max-[760px]:inset-x-3 max-[760px]:rounded-[24px] max-[760px]:fixed max-[760px]:z-20 max-[760px]:top-auto max-[760px]:bottom-3 max-[760px]:h-15 max-[760px]:flex-row max-[760px]:justify-between max-[760px]:bg-(--surface-raised) max-[760px]:shadow-(--shadow-pop) [&_button]:p-0 [&_button]:size-11 [&_button]:rounded-[15px] [&_button]:border-0 [&_button]:relative [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:transition-[background-color,color] [&_button]:duration-200 [&_button]:ease-[ease] [&_button]:after:py-1.5 [&_button]:after:px-[11px] [&_button]:after:rounded-[11px] [&_button]:after:text-[13px]/[18px] [&_button]:after:content-[attr(aria-label)] [&_button]:after:absolute [&_button]:after:left-[calc(100%_+_10px)] [&_button]:after:top-1/2 [&_button]:after:z-30 [&_button]:after:bg-(--action) [&_button]:after:text-(--on-action) [&_button]:after:font-medium [&_button]:after:whitespace-nowrap [&_button]:after:opacity-0 [&_button]:after:[translate:-6px_-50%] [&_button]:after:pointer-events-none [&_button]:after:[transition:opacity_.15s,translate_.3s_var(--ease-out)] max-[760px]:[&_button]:after:hidden [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_button[aria-current]]:bg-(--surface-chip) [&_button[aria-current]]:text-(--ink-strong) [&_button:hover]:after:opacity-100 [&_button:hover]:after:[translate:0_-50%] [&_button:focus-visible]:after:opacity-100 [&_button:focus-visible]:after:[translate:0_-50%]"
+          className="sticky top-0 z-5 flex flex-col items-center gap-1.5 h-screen max-h-250 py-4.5 px-0 max-[760px]:py-0 max-[760px]:px-2.5 max-[760px]:inset-x-3 max-[760px]:rounded-[24px] max-[760px]:fixed max-[760px]:z-20 max-[760px]:top-auto max-[760px]:bottom-3 max-[760px]:h-15 max-[760px]:flex-row max-[760px]:justify-between max-[760px]:bg-(--surface-raised) max-[760px]:shadow-(--shadow-pop) [&_button]:p-0 [&_button]:size-11 [&_button]:rounded-[15px] [&_button]:border-0 [&_button]:relative [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:transition-[background-color,color] [&_button]:duration-200 [&_button]:ease-[ease] [&_button]:after:py-1.5 [&_button]:after:px-[11px] [&_button]:after:rounded-[11px] [&_button]:after:text-[13px]/[18px] [&_button]:after:content-[attr(aria-label)] [&_button]:after:absolute [&_button]:after:left-[calc(100%_+_10px)] [&_button]:after:top-1/2 [&_button]:after:z-30 [&_button]:after:bg-(--action) [&_button]:after:text-(--on-action) [&_button]:after:font-medium [&_button]:after:whitespace-nowrap [&_button]:after:opacity-0 [&_button]:after:[translate:-6px_-50%] [&_button]:after:pointer-events-none [&_button]:after:[transition:opacity_.15s,translate_.3s_var(--ease-out)] max-[760px]:[&_button]:after:hidden [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_button[aria-current]]:bg-(--surface-chip) [&_button[aria-current]]:text-(--ink-strong) [&_button:hover]:after:opacity-100 [&_button:hover]:after:[translate:0_-50%] [&_button:focus-visible]:after:opacity-100 [&_button:focus-visible]:after:[translate:0_-50%]"
           aria-label="Main"
         >
-          <b
-            className="grid items-center justify-items-center size-10 mb-3.5 rounded-[13px] bg-(--action) text-[17px]/[20px] text-(--on-action) font-semibold tracking-[-.04em] max-[760px]:hidden"
-          >
-            N
-          </b>
+          <img
+            className="size-9 mx-0 mt-0.5 mb-4 object-contain max-[760px]:hidden"
+            src="https://okkernoot.dev/lib/media/brand/tijd.svg"
+            alt="Tijd"
+          />
           <button data-part="today" type="button" aria-label="Today" data-do="toast:Today">
             <svg
               viewBox="0 0 24 24"
@@ -445,7 +445,7 @@ export function PageSettings() {
                 >
                   <img
                     className="flex-none size-7"
-                    src="https://okkernoot.dev/lib/media/brands/googlecalendar.svg"
+                    src="https://okkernoot.dev/lib/media/brands-color/googlecalendar.svg"
                     alt=""
                   />
                   <span>
@@ -465,7 +465,7 @@ export function PageSettings() {
                 >
                   <img
                     className="flex-none size-7"
-                    src="https://okkernoot.dev/lib/media/brands/stripe.svg"
+                    src="https://okkernoot.dev/lib/media/brands-color/stripe.svg"
                     alt=""
                   />
                   <span>
@@ -485,7 +485,7 @@ export function PageSettings() {
                 >
                   <img
                     className="flex-none size-7"
-                    src="https://okkernoot.dev/lib/media/brands/slack.svg"
+                    src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
                     alt=""
                   />
                   <span>

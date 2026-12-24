@@ -145,9 +145,13 @@
         var bb = s.getBoundingClientRect(),
           cb = c.getBoundingClientRect();
         tip.innerHTML =
-          "<b>" + c.dataset.n + "</b> $" + String(c.dataset.x).replace(".", ",") + ", " + c.dataset.y + "% full";
-        tip.style.left = cb.left - bb.left + cb.width / 2 + "px";
-        tip.style.top = cb.top - bb.top + "px";
+          "<b>" + c.dataset.n + "</b> $" + (+c.dataset.x).toFixed(2) + ", " + c.dataset.y + "% full";
+        /* It stays inside the chart: at the sides it moves along, at the top it goes under the dot. */
+        var half = tip.offsetWidth / 2,
+          up = cb.top - bb.top;
+        tip.style.left = Math.max(half, Math.min(bb.width - half, cb.left - bb.left + cb.width / 2)) + "px";
+        tip.style.top = up + "px";
+        tip.classList.toggle("is-under", up < tip.offsetHeight + 12);
         tip.classList.add("on");
       });
       s.addEventListener("mouseleave", function () {
@@ -180,7 +184,7 @@
         aria-label="Price against occupancy"
       ></svg>
       <div
-        class="absolute z-10 py-1.5 px-2.5 rounded-[8px] bg-(--action) text-[12.5px]/[17px] text-(--on-action) font-normal whitespace-nowrap tabular-nums pointer-events-none transform-[translate(-50%,calc(-100%_-_10px))] opacity-0 [transition:opacity_var(--dur-fast)] [font-feature-settings:normal] [&_b]:font-medium [&.on]:opacity-100"
+        class="absolute z-10 py-1.5 px-2.5 rounded-[8px] bg-(--action) text-[12.5px]/[17px] text-(--on-action) font-normal whitespace-nowrap tabular-nums pointer-events-none transform-[translate(-50%,calc(-100%_-_10px))] opacity-0 [transition:opacity_var(--dur-fast)] [font-feature-settings:normal] [&_b]:font-medium [&.is-under]:transform-[translate(-50%,18px)] [&.on]:opacity-100"
         id="sct"
       ></div>
     </div>

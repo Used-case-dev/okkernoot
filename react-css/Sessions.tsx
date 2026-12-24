@@ -39,40 +39,26 @@ export function Sessions() {
         </div>
         <div id="ssl">
           <div className="cf-device">
-            <svg
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="3" y="5" width="18" height="11" rx="2" />
-              <path d="M1.5 19h21" />
-            </svg>
+            <img
+              className="cf-logo"
+              src="https://okkernoot.dev/lib/media/brands-color/googlechrome.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div>
               <b>MacBook, Chrome<span className="cf-tag cf-tag--blue">This device</span></b>
               <small>Utrecht, Netherlands, active now</small>
             </div>
           </div>
           <div className="cf-device" data-x="">
-            <svg
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="7" y="2.5" width="10" height="19" rx="2.5" />
-              <path d="M11 18.5h2" />
-            </svg>
+            <img
+              className="cf-logo"
+              src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div>
               <b>iPhone, Safari</b>
               <small>Utrecht, Netherlands, 2 hours ago</small>
@@ -87,20 +73,13 @@ export function Sessions() {
             </button>
           </div>
           <div className="cf-device" data-x="">
-            <svg
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="3" y="4" width="18" height="12" rx="2" />
-              <path d="M8 20h8M12 16v4" />
-            </svg>
+            <img
+              className="cf-logo"
+              src="https://okkernoot.dev/lib/media/brands-color/edge.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div>
               <b>Windows, Edge</b>
               <small>Amsterdam, Netherlands, 3 days ago</small>
@@ -115,20 +94,13 @@ export function Sessions() {
             </button>
           </div>
           <div className="cf-device" data-x="">
-            <svg
-              viewBox="0 0 24 24"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <rect x="5" y="2.5" width="14" height="19" rx="2.5" />
-              <path d="M11 18.5h2" />
-            </svg>
+            <img
+              className="cf-logo"
+              src="https://okkernoot.dev/lib/media/brands-color/safari.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
             <div>
               <b>iPad, Safari</b>
               <small>Lisbon, Portugal, 12 days ago</small>

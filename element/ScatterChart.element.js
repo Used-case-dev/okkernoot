@@ -163,9 +163,13 @@ customElements.define("okk-scatter-chart", class extends HTMLElement {
         var bb = s.getBoundingClientRect(),
           cb = c.getBoundingClientRect();
         tip.innerHTML =
-          "<b>" + c.dataset.n + "</b> $" + String(c.dataset.x).replace(".", ",") + ", " + c.dataset.y + "% full";
-        tip.style.left = cb.left - bb.left + cb.width / 2 + "px";
-        tip.style.top = cb.top - bb.top + "px";
+          "<b>" + c.dataset.n + "</b> $" + (+c.dataset.x).toFixed(2) + ", " + c.dataset.y + "% full";
+        /* It stays inside the chart: at the sides it moves along, at the top it goes under the dot. */
+        var half = tip.offsetWidth / 2,
+          up = cb.top - bb.top;
+        tip.style.left = Math.max(half, Math.min(bb.width - half, cb.left - bb.left + cb.width / 2)) + "px";
+        tip.style.top = up + "px";
+        tip.classList.toggle("is-under", up < tip.offsetHeight + 12);
         tip.classList.add("on");
       });
       s.addEventListener("mouseleave", function () {

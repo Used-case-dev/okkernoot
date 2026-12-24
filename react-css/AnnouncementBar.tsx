@@ -24,7 +24,9 @@ export function AnnouncementBar() {
     <div className="okk" data-okk="AnnouncementBar" ref={root}>
       <div className="cf-announce" id="an">
         <span className="cf-announce__new">New</span>
-        <span>Connect your own Claude to your workspace.</span>
+        <span>
+          Connect your own{" "}<img className="cf-lg" src="https://okkernoot.dev/lib/media/brands-color/claude.svg" alt="" />Claude to your workspace.
+        </span>
         <a data-part="see-how" href="#an" data-do="toast:Opens the article">
           See how<svg
             viewBox="0 0 24 24"

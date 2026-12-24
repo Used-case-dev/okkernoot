@@ -71,7 +71,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/notion.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/notion.svg"
             width="28"
             height="28"
             alt=""
@@ -87,7 +87,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/slack.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
             width="28"
             height="28"
             alt=""
@@ -103,7 +103,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/figma.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/figma.svg"
             width="28"
             height="28"
             alt=""
@@ -119,7 +119,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/linear.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/linear.svg"
             width="28"
             height="28"
             alt=""
@@ -135,7 +135,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/github.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/github.svg"
             width="28"
             height="28"
             alt=""
@@ -151,7 +151,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/gmail.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/gmail.svg"
             width="28"
             height="28"
             alt=""
@@ -167,7 +167,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/stripe.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/stripe.svg"
             width="28"
             height="28"
             alt=""
@@ -183,7 +183,7 @@ onBeforeUnmount(() => stop?.());
         >
           <img
             class="size-[54%] object-contain"
-            src="https://okkernoot.dev/lib/media/brands/zoom.svg"
+            src="https://okkernoot.dev/lib/media/brands-color/zoom.svg"
             width="28"
             height="28"
             alt=""

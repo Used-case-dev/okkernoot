@@ -142,7 +142,7 @@ export function Avatar() {
               >
                 <img
                   className="static inset-0 block size-[74%] rounded-none object-contain"
-                  src="https://okkernoot.dev/lib/media/brands/slack.svg"
+                  src="https://okkernoot.dev/lib/media/brands-color/slack.svg"
                   width="14"
                   height="14"
                   alt=""
