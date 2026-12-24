@@ -61,7 +61,7 @@ export function ContextMenu() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ContextMenu" ref={root}>
       <div
         className="cf-ctxarea"
         id="cx"
@@ -97,7 +97,7 @@ export function ContextMenu() {
         </div>
         <div className="cf-ctx" id="cxm" style={{ left: "330px", top: "150px" }}>
           <div className="cf-menu">
-            <div className="cf-menu__item" role="menuitem">
+            <div data-part="menu-item" className="cf-menu__item" role="menuitem">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -112,7 +112,7 @@ export function ContextMenu() {
                 <path d="M14 4h6v6M20 4l-8 8M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4" />
               </svg>Open
             </div>
-            <div className="cf-menu__item" role="menuitem">
+            <div data-part="menu-item" className="cf-menu__item" role="menuitem">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -127,7 +127,7 @@ export function ContextMenu() {
                 <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3" />
               </svg>Rename<span className="cf-kbd">R</span>
             </div>
-            <div className="cf-menu__item" role="menuitem">
+            <div data-part="menu-item" className="cf-menu__item" role="menuitem">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -143,7 +143,12 @@ export function ContextMenu() {
                 <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
               </svg>Duplicate<span className="cf-kbd">⌘D</span>
             </div>
-            <div className="cf-menu__item has-sub is-open" role="menuitem" aria-haspopup="true">
+            <div
+              data-part="menu-item"
+              className="cf-menu__item has-sub is-open"
+              role="menuitem"
+              aria-haspopup="true"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -158,14 +163,14 @@ export function ContextMenu() {
                 <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
               </svg>Move to{" "}<div className="cf-menu__sub">
                 <div className="cf-menu" style={{ width: "200px" }}>
-                  <div className="cf-menu__item on">Campaigns</div>
-                  <div className="cf-menu__item">Customers</div>
-                  <div className="cf-menu__item">Website</div>
-                  <div className="cf-menu__item">Archive</div>
+                  <div data-part="menu-item" className="cf-menu__item on">Campaigns</div>
+                  <div data-part="menu-item" className="cf-menu__item">Customers</div>
+                  <div data-part="menu-item" className="cf-menu__item">Website</div>
+                  <div data-part="menu-item" className="cf-menu__item">Archive</div>
                 </div>
               </div>
             </div>
-            <div className="cf-menu__item" role="menuitem">
+            <div data-part="menu-item" className="cf-menu__item" role="menuitem">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -183,7 +188,7 @@ export function ContextMenu() {
               </svg>Copy link
             </div>
             <hr />
-            <div className="cf-menu__item is-danger" role="menuitem">
+            <div data-part="menu-item" className="cf-menu__item is-danger" role="menuitem">
               <svg
                 viewBox="0 0 24 24"
                 width="16"

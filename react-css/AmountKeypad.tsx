@@ -57,7 +57,7 @@ export function AmountKeypad() {
       show(true);
     }
     "1 2 3 4 5 6 7 8 9 . 0 <".split(" ").forEach(function (c) {
-      var q = document.createElement("button");
+      var q = document.createElement("button"); q.dataset.part = "delete";
       q.type = "button";
       if (c === "<") {
         q.setAttribute("aria-label", "Delete");
@@ -145,7 +145,7 @@ export function AmountKeypad() {
     show();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AmountKeypad" ref={root}>
       <div className="cf-mid" style={{ minHeight: "760px" }}>
         <div className="cf-phn cf-phn--k" id="ak">
           <div className="cf-phn__s" aria-hidden="true">
@@ -180,7 +180,12 @@ export function AmountKeypad() {
                 <span>Slide to add</span>
                 <span />
               </div>
-              <button className="cf-s2c__k" type="button" aria-label="Slide to add the money">
+              <button
+                data-part="slide-add-money"
+                className="cf-s2c__k"
+                type="button"
+                aria-label="Slide to add the money"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="22"
@@ -236,7 +241,7 @@ export function AmountKeypad() {
             </div>
             <div className="cf-paid__n" style={{ "--i": "2" }} />
             <span style={{ "--i": "3", color: "rgba(255, 255, 255, 0.55)" }}>New balance</span>
-            <button type="button" style={{ "--i": "4" }}>Done</button>
+            <button data-part="done" type="button" style={{ "--i": "4" }}>Done</button>
           </div>
         </div>
       </div>

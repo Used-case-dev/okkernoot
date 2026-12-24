@@ -15,6 +15,7 @@ const HTML = `
 customElements.define("okk-metric-ticker", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "MetricTicker";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

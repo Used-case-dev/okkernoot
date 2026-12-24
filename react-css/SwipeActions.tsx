@@ -25,15 +25,15 @@ export function SwipeActions() {
       };
     L.innerHTML = D.map(function (d) {
       return (
-        '<div class="cf-swipe"><div class="cf-swipe__acts"><div><button type="button" class="is-mark" data-a="mark">' +
+        '<div class="cf-swipe"><div class="cf-swipe__acts"><div><button data-part=unread type="button" class="is-mark" data-a="mark">' +
         I('<circle cx="12" cy="12" r="5"/>') +
-        'Unread</button></div><div><button type="button" data-a="arch">' +
+        'Unread</button></div><div><button data-part=archive type="button" data-a="arch">' +
         I(
           '<rect x="3" y="5" width="18" height="4" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>',
         ) +
-        'Archive</button><button type="button" class="is-danger" data-a="del">' +
+        'Archive</button><button data-part=delete type="button" class="is-danger" data-a="del">' +
         I('<path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/>') +
-        'Delete</button></div></div><div class="cf-swipe__row"><div><b>' +
+        'Delete</button></div></div><div class="cf-swipe__row" data-part="row" data-drag><div><b>' +
         d[0] +
         "</b><span>" +
         d[1] +
@@ -92,7 +92,7 @@ export function SwipeActions() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SwipeActions" ref={root}>
       <div style={{ padding: "24px 20px", display: "flex", justifyContent: "center" }}>
         <div className="cf-swipelist" id="sw" style={{ width: "min(380px, 100%)" }} />
       </div>

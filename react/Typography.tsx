@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Typography() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Typography">
       <div
         className="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
         style={{ gap: "14px", width: "100%", maxWidth: "487px", margin: "0 auto", boxSizing: "border-box" }}

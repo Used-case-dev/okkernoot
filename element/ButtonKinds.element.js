@@ -5,7 +5,7 @@ import { styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "ButtonKinds.css");
 
 const HTML = `
-  <div class="x-bk"><button type="button">Save changes</button> <button type="button" class="soft">Preview</button> <button type="button" class="line">Share</button> <button type="button" class="text">Read the rest</button> <button type="button" class="key">Press me</button> <button type="button" class="rim">Turn it on</button> <button type="button" class="sq">Order now</button> <button type="button" class="cut">Get a ticket</button> <button type="button" class="ico">Start<i>
+  <div class="x-bk"><button data-part="save-changes" type="button">Save changes</button> <button data-part="preview" type="button" class="soft">Preview</button> <button data-part="share" type="button" class="line">Share</button> <button data-part="read-the-rest" type="button" class="text">Read the rest</button> <button data-part="press-me" type="button" class="key">Press me</button> <button data-part="turn" type="button" class="rim">Turn it on</button> <button data-part="order-now" type="button" class="sq">Order now</button> <button data-part="get-ticket" type="button" class="cut">Get a ticket</button> <button data-part="start" type="button" class="ico">Start<i>
         <svg
           class="ok-arrow-right"
           xmlns="http://www.w3.org/2000/svg"
@@ -22,12 +22,13 @@ const HTML = `
         >
           <path d="M4 12h15M13 6l6 6-6 6" class="o" style="--m:3px 0"></path>
         </svg>
-    </i></button> <button type="button" class="two">Book a table<small>Tonight at 19:30</small></button> <button type="button" class="face"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="">Call Emma</button> <button type="button" class="big">Begin</button></div>
+    </i></button> <button data-part="book-table-tonight" type="button" class="two">Book a table<small>Tonight at 19:30</small></button> <button data-part="call" type="button" class="face"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="">Call Emma</button> <button data-part="begin" type="button" class="big">Begin</button></div>
 `;
 
 customElements.define("okk-button-kinds", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ButtonKinds";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

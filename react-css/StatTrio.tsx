@@ -20,7 +20,7 @@ export function StatTrio() {
       P = c.querySelectorAll("path");
     b.innerHTML = A.map(function (v, i) {
       return (
-        '<button type="button" style="--h:' +
+        '<button data-part=period type="button" style="--h:' +
         v / 54 +
         ";--i:" +
         i +
@@ -81,7 +81,7 @@ export function StatTrio() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="StatTrio" ref={root}>
       <div className="cf-s3" id="s3">
         <article className="cf-tb">
           <h3>Requests a week</h3>

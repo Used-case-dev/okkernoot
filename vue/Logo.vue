@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Logo" v-pre>
     <div
       style="padding: clamp(20px, 6vw, 28px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px"
     >

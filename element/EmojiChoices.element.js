@@ -7,7 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "EmojiChoices.css");
 const HTML = `
   <div style="padding: 24px">
     <div class="cf-eg">
-      <div class="cf-ecat s12" role="radiogroup" aria-label="Category" data-em-group><button type="button" role="radio" aria-checked="true">
+      <div class="cf-ecat s12" role="radiogroup" aria-label="Category" data-em-group><button data-part="category" type="button" role="radio" aria-checked="true">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/house.webp"
@@ -18,7 +18,7 @@ const HTML = `
             draggable="false"
           >
           <span>Homes</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="category" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/bed.webp"
@@ -29,7 +29,7 @@ const HTML = `
             draggable="false"
           >
           <span>Rooms</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="category" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/sailboat.webp"
@@ -40,7 +40,7 @@ const HTML = `
             draggable="false"
           >
           <span>Boats</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="category" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp"
@@ -51,7 +51,7 @@ const HTML = `
             draggable="false"
           >
           <span>Bikes</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="category" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/guitar.webp"
@@ -62,7 +62,7 @@ const HTML = `
             draggable="false"
           >
           <span>Music</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="option" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/cake.webp"
@@ -73,7 +73,7 @@ const HTML = `
             draggable="false"
           >
           <span>Party</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="option" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/camera.webp"
@@ -84,7 +84,7 @@ const HTML = `
             draggable="false"
           >
           <span>Photo</span>
-        </button> <button type="button" role="radio" aria-checked="false">
+        </button> <button data-part="option" type="button" role="radio" aria-checked="false">
           <img
             class="cf-em"
             src="https://okkernoot.dev/lib/media/emoji3d/realistic/coffee-cup.webp"
@@ -111,6 +111,7 @@ const HTML = `
             >
             <span>Notifications</span>
             <button
+              data-part="toggle"
               class="cf-toggle"
               type="button"
               role="switch"
@@ -131,6 +132,7 @@ const HTML = `
             >
             <span>Sign in with a code</span>
             <button
+              data-part="toggle"
               class="cf-toggle"
               type="button"
               role="switch"
@@ -151,6 +153,7 @@ const HTML = `
             >
             <span>Backup every night</span>
             <button
+              data-part="toggle"
               class="cf-toggle"
               type="button"
               role="switch"
@@ -238,6 +241,7 @@ const HTML = `
 customElements.define("okk-emoji-choices", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiChoices";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

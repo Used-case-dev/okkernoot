@@ -52,7 +52,7 @@ export function PasswordField() {
     check();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="PasswordField" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "360px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -60,6 +60,7 @@ export function PasswordField() {
           <label htmlFor="pwi">New password</label>
           <div className="cf-pw">
             <input
+              data-part="new-password"
               className="cf-input"
               id="pwi"
               type="password"
@@ -67,6 +68,7 @@ export function PasswordField() {
               autoComplete="new-password"
             />
             <button
+              data-part="show-password"
               className="cf-ib"
               type="button"
               id="pwe"

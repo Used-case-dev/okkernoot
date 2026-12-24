@@ -41,7 +41,7 @@ export function TableOfContents() {
     spy();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TableOfContents" ref={root}>
       <div className="cf-tocwrap" style={{ height: "460px" }}>
         <article className="cf-tocwrap__art" id="toca">
           <h2 id="t1">Make an upload link</h2>
@@ -78,11 +78,11 @@ export function TableOfContents() {
         <nav className="cf-toc" id="toc" aria-label="Contents">
           <div className="cf-meta">Contents</div>
           <span className="cf-toc__bar" />
-          <a href="#t1">Make an upload link</a>
-          <a href="#t2">What the client sees</a>
-          <a href="#t3">Files and sizes</a>
-          <a href="#t4">Lining up the ads</a>
-          <a href="#t5">Cancelling</a>
+          <a data-part="chapter" href="#t1">Make an upload link</a>
+          <a data-part="chapter" href="#t2">What the client sees</a>
+          <a data-part="chapter" href="#t3">Files and sizes</a>
+          <a data-part="chapter" href="#t4">Lining up the ads</a>
+          <a data-part="chapter" href="#t5">Cancelling</a>
         </nav>
       </div>
     </div>

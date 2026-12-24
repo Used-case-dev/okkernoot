@@ -8,13 +8,13 @@
     return { destroy: mount(root, ({ query, repeat }) => {
       var w = query("#x-ml"), r = w.querySelector(".x-ml-r"), m = w.querySelector(".x-ml-m"), T = 30, t, n;
       function wait() { n = T; r.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8" pathLength="1"/></svg><span></span>'; step(); t = repeat(step, 1000); }
-      function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
+      function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button data-part=send-it-again type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
       wait();
     }) };
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="MagicLink" use:start>
   <section
     class="x-ml grid justify-items-center content-center w-full max-w-115 min-h-130 my-0 mx-auto py-10 px-6 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] motion-reduce:[&_*]:animate-none!"
     id="x-ml"
@@ -43,11 +43,13 @@
       </i><span><b class="block text-[15px]/[21px] font-medium tracking-[-.012em] text-(--ink-strong)">Halfway</b>Your link to come in</span><small class="text-[13px]/[21px] [align-self:start]">now</small></div>
     <div class="flex gap-2"><a
         class="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
+        data-part="open-gmail"
         href="https://mail.google.com"
         target="_blank"
         rel="noopener"
       ><img class="size-[21px]" src="https://okkernoot.dev/lib/media/brands-color/gmail.svg" alt="">Open Gmail</a><a
         class="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
+        data-part="other-mail"
         href="#"
       ><svg
           viewBox="0 0 24 24"

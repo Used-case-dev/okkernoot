@@ -13,7 +13,7 @@ const HTML = `
         <p>Classes are small, with fourteen people at most, so the teacher sees everyone. New here? Start with Hatha for beginners on Wednesday morning. Mats, blocks and blankets are ready.</p>
         <p>After class there is tea in the hall. Your class card stays valid for a year.</p>
       </div>
-      <button class="cf-btn cf-btn--text" type="button" aria-expanded="false">Read more</button>
+      <button data-part="read-more" class="cf-btn cf-btn--text" type="button" aria-expanded="false">Read more</button>
     </div>
   </div>
 `;
@@ -21,6 +21,7 @@ const HTML = `
 customElements.define("okk-expandable-text", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ExpandableText";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

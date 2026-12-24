@@ -2,11 +2,11 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="HoverCard.css">
 
-<div class="okk" id="okk-hovercard">
+<div class="okk" data-okk="HoverCard" id="okk-hovercard">
   <div
     style="padding: 30px 28px; width: 100%; max-width: 600px; margin: 0 auto; box-sizing: border-box; min-height: 287px"
   >
-    <p style="margin: 0; font: 400 15px/27px var(--font-sans); color: var(--ink)">The new intake was written by <span class="cf-hc is-open"><a tabindex="0">Sanne Visser</a><span class="cf-hc__card" role="tooltip"><span class="cf-hc__top"><span class="cf-av cf-av--lg"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span><span><b>Sanne Visser</b>Customer care, Studio North</span></span><span style="display: block">Usually answers within an hour.</span><span class="cf-hc__meta"><span><svg
+    <p style="margin: 0; font: 400 15px/27px var(--font-sans); color: var(--ink)">The new intake was written by <span class="cf-hc is-open"><a data-part="person" tabindex="0">Sanne Visser</a><span class="cf-hc__card" role="tooltip"><span class="cf-hc__top"><span class="cf-av cf-av--lg"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span><span><b>Sanne Visser</b>Customer care, Studio North</span></span><span style="display: block">Usually answers within an hour.</span><span class="cf-hc__meta"><span><svg
                 viewBox="0 0 24 24"
                 width="13"
                 height="13"
@@ -32,7 +32,9 @@
               >
                 <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path>
                 <circle cx="12" cy="9.5" r="2.5"></circle>
-      </svg>Utrecht</span></span><span class="cf-hc__acts"><button class="cf-btn cf-btn--soft" type="button">Send a message</button></span></span></span> and checked by Joris. Please send feedback before Friday.</p>
+          </svg>Utrecht</span></span><span class="cf-hc__acts">
+            <button data-part="send-message" class="cf-btn cf-btn--soft" type="button">Send a message</button>
+      </span></span></span> and checked by Joris. Please send feedback before Friday.</p>
   </div>
 </div>
 

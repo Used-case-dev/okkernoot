@@ -139,7 +139,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="EmojiStates" use:start>
   <div style="padding: 24px">
     <div class="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
       <article
@@ -179,6 +179,7 @@
           >Nothing found for lamp</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
+              data-part="clear-the-search"
               class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
               type="button"
               data-em-to="clear"
@@ -200,6 +201,7 @@
           >48 products</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
+              data-part="search-again"
               class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
               type="button"
               data-em-to="empty"
@@ -226,6 +228,7 @@
           >No connection</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
+              data-part="option"
               class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
               type="button"
               data-em-to="on"
@@ -248,6 +251,7 @@
           >You are online again</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
+              data-part="disconnect"
               class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
               type="button"
               data-em-to="off"
@@ -274,6 +278,7 @@
             >This page has moved</h3>
             <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
               <button
+                data-part="option"
                 class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                 type="button"
                 aria-pressed="false"
@@ -305,6 +310,7 @@
             >$64.00 on December 21.</p>
             <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
               <button
+                data-part="option"
                 class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                 type="button"
                 aria-pressed="false"

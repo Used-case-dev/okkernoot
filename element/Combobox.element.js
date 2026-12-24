@@ -26,6 +26,7 @@ const HTML = `
           <path d="m20 20-4-4"></path>
         </svg>
         <input
+          data-part="search-city"
           class="cf-input"
           id="cbi"
           role="combobox"
@@ -45,6 +46,7 @@ const HTML = `
 customElements.define("okk-combobox", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Combobox";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -102,7 +104,7 @@ customElements.define("okk-combobox", class extends HTMLElement {
               ? esc(p.slice(0, k)) + "<mark>" + esc(p.slice(k, k + q.length)) + "</mark>" + esc(p.slice(k + q.length))
               : esc(p);
             return (
-              '<button class="cf-listbox__o' +
+              '<button data-part=option class="cf-listbox__o' +
               (i === ai ? " is-active" : "") +
               '" role="option" aria-selected="false" data-v="' +
               p +

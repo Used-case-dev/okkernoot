@@ -19,7 +19,7 @@ export function FeedPost() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FeedPost" ref={root}>
       <div className="cf-mid" style={{ minHeight: "640px" }}>
         <article className="cf-pst" id="fp">
           <div className="cf-pst__h">
@@ -28,7 +28,13 @@ export function FeedPost() {
               <b>Joris Bakker</b>
               <small>2 hours ago</small>
             </div>
-            <button className="cf-ib" type="button" aria-label="More" data-do="menu:Save|Copy link|Mute Joris">
+            <button
+              data-part="more"
+              className="cf-ib"
+              type="button"
+              aria-label="More"
+              data-do="menu:Save|Copy link|Mute Joris"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -55,7 +61,7 @@ export function FeedPost() {
             <img src="https://okkernoot.dev/lib/media/photos/cafe-latte.jpg" alt="Coffee in the shop" />
           </div>
           <div className="cf-pst__a">
-            <button type="button" aria-pressed="false" aria-label="Like" data-n="128">
+            <button data-part="like" type="button" aria-pressed="false" aria-label="Like" data-n="128">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -73,7 +79,7 @@ export function FeedPost() {
               </svg>
               <span>128</span>
             </button>
-            <button type="button" data-do="toast:Opens the comments">
+            <button data-part="comments" type="button" data-do="toast:Opens the comments">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -90,7 +96,7 @@ export function FeedPost() {
                 />
               </svg>24
             </button>
-            <button type="button" data-do="copy:https://example.com/p/118">
+            <button data-part="share" type="button" data-do="copy:https://example.com/p/118">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -105,7 +111,7 @@ export function FeedPost() {
                 <path d="M20 4 10.5 13.500M20 4l-6 16-3.5-6.500L4 10z" />
               </svg>Share
             </button>
-            <button type="button" aria-pressed="false" aria-label="Save">
+            <button data-part="save" type="button" aria-pressed="false" aria-label="Save">
               <svg
                 viewBox="0 0 24 24"
                 width="19"

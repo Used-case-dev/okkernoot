@@ -9,7 +9,13 @@ const HTML = `
     <div>
       <header>
         <h2></h2>
-        <button class="cf-b cf-b--i" type="button" aria-label="Month before" data-m="-1">
+        <button
+          data-part="month-before"
+          class="cf-b cf-b--i"
+          type="button"
+          aria-label="Month before"
+          data-m="-1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -24,8 +30,8 @@ const HTML = `
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button class="cf-b cf-b--text cf-b--s" type="button" data-t>Today</button>
-        <button class="cf-b cf-b--i" type="button" aria-label="Next month" data-m="1">
+        <button data-part="today" class="cf-b cf-b--text cf-b--s" type="button" data-t>Today</button>
+        <button data-part="next-month" class="cf-b cf-b--i" type="button" aria-label="Next month" data-m="1">
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -53,6 +59,7 @@ const HTML = `
 customElements.define("okk-calendar", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Calendar";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -117,7 +124,7 @@ customElements.define("okk-calendar", class extends HTMLElement {
         l.innerHTML =
           L.map(function (e, i) {
             return (
-              '<div class="cf-ecd cf-t' +
+              '<div data-part=event class="cf-ecd cf-t' +
               e[2] +
               '" style="--i:' +
               i +
@@ -160,7 +167,7 @@ customElements.define("okk-calendar", class extends HTMLElement {
           var d = new Date(mo.getFullYear(), mo.getMonth(), 1 - o + i),
             L = ev(d);
           h +=
-            '<button type="button" data-d="' +
+            '<button data-part=day type="button" data-d="' +
             d.getTime() +
             '" class="' +
             (d.getMonth() !== mo.getMonth() ? "is-out " : "") +
@@ -181,7 +188,7 @@ customElements.define("okk-calendar", class extends HTMLElement {
             "</span>" +
             L.slice(0, L.length > 2 ? 1 : 2)
               .map(function (e) {
-                return '<div class="cf-ecd is-row cf-t' + e[2] + '"><b>' + e[1] + "</b></div>";
+                return '<div data-part=event class="cf-ecd is-row cf-t' + e[2] + '"><b>' + e[1] + "</b></div>";
               })
               .join("") +
             (L.length > 2 ? "<small>" + (L.length - 1) + " more</small>" : "") +

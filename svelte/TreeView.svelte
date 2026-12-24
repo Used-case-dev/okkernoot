@@ -31,7 +31,7 @@
       function li(n) {
         var kids = n[2];
         return (
-          '<li role="treeitem"' +
+          '<li data-part=row role="treeitem"' +
           (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
           '><div class="cf-tree-r flex items-center gap-1.5 w-full h-7.5 py-0 pr-2 pl-1 rounded-[6px] cursor-pointer [transition:background-color_var(--dur-fast)] [&>svg]:text-(--ink-muted) [&_small]:ml-2 [&_small]:text-[12px] [&_small]:text-(--ink-faint) hover:bg-(--surface-hover) [&.is-sel]:bg-(--surface-chip) [&.is-sel]:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]' +
           (n[0] === "january.md" ? " is-sel" : "") +
@@ -107,7 +107,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="TreeView" use:start>
   <div style="padding: 22px 28px; width: 100%; max-width: 360px; margin: 0 auto; box-sizing: border-box">
     <div
       class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"

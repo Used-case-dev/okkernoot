@@ -24,9 +24,9 @@ export function TimePicker() {
       return String(n).padStart(2, "0");
     }
     for (var i = 6; i <= 22; i++)
-      H.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
+      H.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
     [0, 15, 30, 45].forEach(function (x) {
-      M.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
+      M.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
     });
     function draw() {
       [
@@ -96,14 +96,20 @@ export function TimePicker() {
     jump();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TimePicker" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", gap: "28px", flexWrap: "wrap", alignItems: "flex-start", width: "100%", maxWidth: "557px", margin: "0 auto", boxSizing: "border-box", minHeight: "340px" }}
       >
         <div className="cf-field" style={{ width: "180px" }}>
           <label id="tpl">Starts at</label>
           <div className="cf-dd" id="tp">
-            <button className="cf-select" type="button" aria-expanded="true" aria-labelledby="tpl">
+            <button
+              data-part="time"
+              className="cf-select"
+              type="button"
+              aria-expanded="true"
+              aria-labelledby="tpl"
+            >
               <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                 <svg
                   viewBox="0 0 24 24"
@@ -146,10 +152,10 @@ export function TimePicker() {
         <div className="cf-field">
           <label>Length</label>
           <div className="cf-seg" role="group" id="tpd">
-            <button aria-pressed="false" data-m="30">30 min</button>
-            <button aria-pressed="false" data-m="45">45 min</button>
-            <button aria-pressed="true" data-m="60">1 hour</button>
-            <button aria-pressed="false" data-m="90">1.5 hours</button>
+            <button data-part="option" aria-pressed="false" data-m="30">30 min</button>
+            <button data-part="option" aria-pressed="false" data-m="45">45 min</button>
+            <button data-part="option" aria-pressed="true" data-m="60">1 hour</button>
+            <button data-part="option" aria-pressed="false" data-m="90">1.5 hours</button>
           </div>
           <span className="cf-item__s" id="tps" style={{ marginTop: "6px" }} />
         </div>

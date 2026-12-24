@@ -36,7 +36,7 @@ export function ChatBubbles() {
       if (b) {
         var t = b.closest(".cf-umsg").querySelector(".cf-umsg__b"),
           on = t.contentEditable !== "true";
-        t.contentEditable = on;
+        t.contentEditable = on; t.dataset.part = "question";
         b.setAttribute("aria-pressed", on);
         if (on) {
           t.focus();
@@ -46,7 +46,7 @@ export function ChatBubbles() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ChatBubbles" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -54,7 +54,13 @@ export function ChatBubbles() {
           <div className="cf-umsg">
             <div className="cf-umsg__b">Make a table of my campaigns this month</div>
             <div className="cf-acts2">
-              <button className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
+              <button
+                data-part="copy"
+                className="cf-ib"
+                data-tip="Copy"
+                aria-label="Copy"
+                data-do="copy:.cf-umsg__b"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -70,7 +76,7 @@ export function ChatBubbles() {
                   <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Edit" aria-label="Edit">
+              <button data-part="edit" className="cf-ib" data-tip="Edit" aria-label="Edit">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -118,7 +124,7 @@ export function ChatBubbles() {
               </tbody>
             </table>
             <div className="cf-acts2">
-              <button className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
+              <button data-part="copy" className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -134,7 +140,13 @@ export function ChatBubbles() {
                   <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Good answer" aria-label="Good answer" data-toggle="">
+              <button
+                data-part="good-answer"
+                className="cf-ib"
+                data-tip="Good answer"
+                aria-label="Good answer"
+                data-toggle=""
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -152,7 +164,13 @@ export function ChatBubbles() {
                   />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Bad answer" aria-label="Bad answer" data-toggle="">
+              <button
+                data-part="bad-answer"
+                className="cf-ib"
+                data-tip="Bad answer"
+                aria-label="Bad answer"
+                data-toggle=""
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -172,7 +190,13 @@ export function ChatBubbles() {
                   </g>
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Read aloud" aria-label="Read aloud" data-do="press">
+              <button
+                data-part="read-aloud"
+                className="cf-ib"
+                data-tip="Read aloud"
+                aria-label="Read aloud"
+                data-do="press"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -189,6 +213,7 @@ export function ChatBubbles() {
                 </svg>
               </button>
               <button
+                data-part="share"
                 className="cf-ib"
                 data-tip="Share"
                 aria-label="Share"
@@ -208,7 +233,7 @@ export function ChatBubbles() {
                   <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Again" aria-label="Again" data-again="">
+              <button data-part="again" className="cf-ib" data-tip="Again" aria-label="Again" data-again="">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -225,6 +250,7 @@ export function ChatBubbles() {
                 </svg>
               </button>
               <button
+                data-part="more"
                 className="cf-ib"
                 data-tip="More"
                 aria-label="More"
@@ -251,7 +277,13 @@ export function ChatBubbles() {
           <div className="cf-umsg">
             <div className="cf-umsg__b">Which one should I scale up?</div>
             <div className="cf-acts2">
-              <button className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
+              <button
+                data-part="copy"
+                className="cf-ib"
+                data-tip="Copy"
+                aria-label="Copy"
+                data-do="copy:.cf-umsg__b"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -267,7 +299,7 @@ export function ChatBubbles() {
                   <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Edit" aria-label="Edit">
+              <button data-part="edit" className="cf-ib" data-tip="Edit" aria-label="Edit">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -289,7 +321,7 @@ export function ChatBubbles() {
               Winter deal: it has the lowest cost per lead ($6.86) and conversion has gone up for three weeks. Raise the budget in steps of 20% and look again after four days.
             </p>
             <div className="cf-acts2">
-              <button className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
+              <button data-part="copy" className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -305,7 +337,13 @@ export function ChatBubbles() {
                   <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Good answer" aria-label="Good answer" data-toggle="">
+              <button
+                data-part="good-answer"
+                className="cf-ib"
+                data-tip="Good answer"
+                aria-label="Good answer"
+                data-toggle=""
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -323,7 +361,13 @@ export function ChatBubbles() {
                   />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Bad answer" aria-label="Bad answer" data-toggle="">
+              <button
+                data-part="bad-answer"
+                className="cf-ib"
+                data-tip="Bad answer"
+                aria-label="Bad answer"
+                data-toggle=""
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -343,7 +387,13 @@ export function ChatBubbles() {
                   </g>
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Read aloud" aria-label="Read aloud" data-do="press">
+              <button
+                data-part="read-aloud"
+                className="cf-ib"
+                data-tip="Read aloud"
+                aria-label="Read aloud"
+                data-do="press"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -360,6 +410,7 @@ export function ChatBubbles() {
                 </svg>
               </button>
               <button
+                data-part="share"
                 className="cf-ib"
                 data-tip="Share"
                 aria-label="Share"
@@ -379,7 +430,7 @@ export function ChatBubbles() {
                   <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" />
                 </svg>
               </button>
-              <button className="cf-ib" data-tip="Again" aria-label="Again" data-again="">
+              <button data-part="again" className="cf-ib" data-tip="Again" aria-label="Again" data-again="">
                 <svg
                   viewBox="0 0 24 24"
                   width="15"
@@ -396,6 +447,7 @@ export function ChatBubbles() {
                 </svg>
               </button>
               <button
+                data-part="more"
                 className="cf-ib"
                 data-tip="More"
                 aria-label="More"

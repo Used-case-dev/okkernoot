@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-text-effects",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TextEffects" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 16px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">

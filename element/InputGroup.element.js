@@ -21,15 +21,15 @@ const HTML = `
       <label for="igs">Address of your page</label>
       <div class="cf-affix">
         <span>https://</span>
-        <input id="igs" value="lightroom" autocomplete="off">
+        <input data-part="size" id="igs" value="lightroom" autocomplete="off">
         <span>.okkernoot.dev</span>
       </div>
     </div>
     <div class="cf-field">
       <label for="ige">Invite a colleague</label>
       <div class="cf-affix">
-        <input id="ige" type="email" placeholder="name@company.com">
-        <button class="cf-btn cf-btn--soft" type="button" id="igb">Invite</button>
+        <input data-part="invite-colleague" id="ige" type="email" placeholder="name@company.com">
+        <button data-part="invite" class="cf-btn cf-btn--soft" type="button" id="igb">Invite</button>
       </div>
       <small id="igm">They get a mail with a link that works for 7 days.</small>
     </div>
@@ -37,12 +37,21 @@ const HTML = `
       <label for="igk">Public key</label>
       <div class="cf-affix">
         <input
+          data-part="public-key"
           id="igk"
           readonly
           value="pk_live_51Hx8sQ2eZvKYlo2C"
           style="font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted)"
         >
-        <button class="cf-ib" type="button" data-tip="Copy" data-tip-align="end" aria-label="Copy" id="igc">
+        <button
+          data-part="copy"
+          class="cf-ib"
+          type="button"
+          data-tip="Copy"
+          data-tip-align="end"
+          aria-label="Copy"
+          id="igc"
+        >
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -66,6 +75,7 @@ const HTML = `
 customElements.define("okk-input-group", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "InputGroup";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

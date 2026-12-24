@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-text-shimmer",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TextShimmer" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -16,7 +16,7 @@ import { mount } from "./okkernoot.js";
     >
       <p
         class="w-full max-w-225 m-0 font-normal tracking-[-.05em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,60px)]/[1.26] motion-reduce:transition-none!"
-      >A small <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+      >A small <button class="motion-reduce:transition-none!" data-part="photo" type="button" aria-expanded="false"><i
             class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
           >
             <img
@@ -24,7 +24,7 @@ import { mount } from "./okkernoot.js";
               src="https://okkernoot.dev/lib/media/photos/dune-house.jpg"
               alt=""
             >
-        </i>house in the dunes</button> with a <span class="motion-reduce:transition-none!" style="white-space: nowrap"><button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+        </i>house in the dunes</button> with a <span class="motion-reduce:transition-none!" style="white-space: nowrap"><button class="motion-reduce:transition-none!" data-part="photo" type="button" aria-expanded="false"><i
               class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
             >
               <img
@@ -32,7 +32,7 @@ import { mount } from "./okkernoot.js";
                 src="https://okkernoot.dev/lib/media/photos/table.jpg"
                 alt=""
               >
-        </i>long table</button>,</span> <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+        </i>long table</button>,</span> <button class="motion-reduce:transition-none!" data-part="photo" type="button" aria-expanded="false"><i
             class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
           >
             <img
@@ -40,7 +40,7 @@ import { mount } from "./okkernoot.js";
               src="https://okkernoot.dev/lib/media/photos/bread.jpg"
               alt=""
             >
-        </i>bread</button> at eight and a <button class="motion-reduce:transition-none!" type="button" aria-expanded="false"><i
+        </i>bread</button> at eight and a <button class="motion-reduce:transition-none!" data-part="photo" type="button" aria-expanded="false"><i
             class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
           >
             <img

@@ -4,7 +4,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="SaasHero">
   <section class="overflow-hidden bg-(--surface)">
     <nav
       class="flex items-center gap-7 h-17 py-0 px-[clamp(18px,4vw,40px)] text-[14.5px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
@@ -12,20 +12,24 @@
       <b class="text-[18px]/[22px] font-semibold tracking-[-.04em]">Studio North</b>
       <a
         class="text-inherit no-underline opacity-72 transition-opacity duration-200 ease-[ease] max-[720px]:hidden hover:opacity-100"
+        data-part="product"
         href="#"
         data-do="toast:Product"
       >Product</a>
       <a
         class="text-inherit no-underline opacity-72 transition-opacity duration-200 ease-[ease] max-[720px]:hidden hover:opacity-100"
+        data-part="prices"
         href="#"
         data-do="toast:Prices"
       >Prices</a>
       <a
         class="text-inherit no-underline opacity-72 transition-opacity duration-200 ease-[ease] max-[720px]:hidden hover:opacity-100"
+        data-part="customers"
         href="#"
         data-do="toast:Customers"
       >Customers</a>
       <button
+        data-part="start-for-free"
         class="inline-flex items-center gap-2 h-10 ml-auto py-0 px-4.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
         type="button"
         data-do="toast:Your free studio is ready"
@@ -42,6 +46,7 @@
         style="--i: 1"
       >Drag a visit to someone who has time. Their phone knows it before you let go.</p>
       <button
+        data-part="try-free"
         class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] animate-[cfHro_.9s_var(--ease-out)_backwards] [animation-delay:calc(var(--i,0)_*_80ms)] hover:opacity-88 active:scale-97"
         style="--i: 2"
         type="button"

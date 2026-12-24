@@ -33,7 +33,7 @@ export function TreeView() {
     function li(n) {
       var kids = n[2];
       return (
-        '<li role="treeitem"' +
+        '<li data-part=row role="treeitem"' +
         (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
         '><div class="cf-tree-r flex items-center gap-1.5 w-full h-7.5 py-0 pr-2 pl-1 rounded-[6px] cursor-pointer [transition:background-color_var(--dur-fast)] [&>svg]:text-(--ink-muted) [&_small]:ml-2 [&_small]:text-[12px] [&_small]:text-(--ink-faint) hover:bg-(--surface-hover) [&.is-sel]:bg-(--surface-chip) [&.is-sel]:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]' +
         (n[0] === "january.md" ? " is-sel" : "") +
@@ -107,7 +107,7 @@ export function TreeView() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TreeView" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "360px", margin: "0 auto", boxSizing: "border-box" }}
       >

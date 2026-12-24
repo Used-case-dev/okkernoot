@@ -14,12 +14,23 @@ const HTML = `
       <p>The rent is paid, the class is full and it is only ten o'clock.</p>
     </div>
     <div class="cf-auth2__f">
-      <form id="a2">
+      <form data-part="form" id="a2">
         <h1>Sign in</h1>
-        <button class="cf-btn cf-btn--soft" type="button" data-do="busy:Signed in"><img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="18" height="18" alt="">Continue with Google</button>
-        <button class="cf-btn cf-btn--soft" type="button" data-do="busy:Signed in"><img src="https://okkernoot.dev/lib/media/brands/github.svg" width="18" height="18" alt="">Continue with GitHub</button>
+        <button
+          data-part="continue-with-google"
+          class="cf-btn cf-btn--soft"
+          type="button"
+          data-do="busy:Signed in"
+        ><img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="18" height="18" alt="">Continue with Google</button>
+        <button
+          data-part="continue-with-github"
+          class="cf-btn cf-btn--soft"
+          type="button"
+          data-do="busy:Signed in"
+        ><img src="https://okkernoot.dev/lib/media/brands/github.svg" width="18" height="18" alt="">Continue with GitHub</button>
         <div class="cf-auth2__o">or with your mail</div>
         <input
+          data-part="mail-address"
           class="cf-input"
           type="email"
           placeholder="you@studio.com"
@@ -27,7 +38,7 @@ const HTML = `
           autocomplete="email"
           required
         >
-        <button class="cf-btn cf-btn--primary" type="submit">Send me a link</button>
+        <button data-part="send-me-link" class="cf-btn cf-btn--primary" type="submit">Send me a link</button>
         <p class="cf-auth2__s">New here? You can use the same link to start.</p>
       </form>
     </div>
@@ -37,6 +48,7 @@ const HTML = `
 customElements.define("okk-sign-in-split", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SignInSplit";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -20,7 +20,7 @@ export function DirectoryFooter() {
       g = root.querySelector(".x-df__g");
     g.innerHTML = D.map(
       ([t, ...l]) =>
-        `<div><h3>${t}<button type="button" aria-expanded="false">${t}<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button></h3><div class="x-df__l"><ul>${l.map((x) => `<li><a href="#${x.toLowerCase().replace(/[^a-z]+/g, "-")}">${x}</a></li>`).join("")}</ul></div></div>`,
+        `<div><h3>${t}<button data-part=group type="button" aria-expanded="false">${t}<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button></h3><div class="x-df__l"><ul>${l.map((x) => `<li><a data-part=link href="#${x.toLowerCase().replace(/[^a-z]+/g, "-")}">${x}</a></li>`).join("")}</ul></div></div>`,
     ).join("");
     /* On a phone the columns are drawers. A closed drawer is skipped by the Tab key. */
     const small = matchMedia("(max-width: 720px)"),
@@ -41,7 +41,7 @@ export function DirectoryFooter() {
     sync();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DirectoryFooter" ref={root}>
       <footer className="x-df">
         <div>
           <ol className="x-df__n">
@@ -57,11 +57,12 @@ export function DirectoryFooter() {
           <div className="x-df__e">
             <span>© 2026 noor, made in Haarlem</span>
             <nav aria-label="Legal">
-              <a href="#privacy">Privacy</a>
-              <a href="#terms">Terms</a>
-              <a href="#cookies">Cookies</a>
+              <a data-part="privacy" href="#privacy">Privacy</a>
+              <a data-part="terms" href="#terms">Terms</a>
+              <a data-part="cookies" href="#cookies">Cookies</a>
             </nav>
             <button
+              data-part="country"
               type="button"
               data-do="menu:Netherlands, €|Belgium, €|United Kingdom, £|United States, $"
               data-set=""

@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function CommandPalette() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="CommandPalette">
       <div style={{ padding: "24px", display: "flex", justifyContent: "center" }}>
         <div
           className="w-[min(560px,100%)] overflow-hidden rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards]"
@@ -27,6 +27,7 @@ export function CommandPalette() {
             </svg>
             <input
               className="flex-1 border-0 bg-transparent bg-none text-[15px]/[24px] font-normal font-(family-name:--font-sans) text-(--ink-strong) outline-none [font-feature-settings:normal] placeholder:text-(--ink-faint)"
+              data-part="search-type-command"
               placeholder="Search or type a command"
               defaultValue="pro"
             />
@@ -43,6 +44,7 @@ export function CommandPalette() {
               Projects
             </div>
             <div
+              data-part="menu-item"
               className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             >
               <svg
@@ -65,6 +67,7 @@ export function CommandPalette() {
               </span>
             </div>
             <div
+              data-part="menu-item"
               className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             >
               <svg
@@ -88,6 +91,7 @@ export function CommandPalette() {
               Actions
             </div>
             <div
+              data-part="menu-item"
               className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             >
               <svg
@@ -110,6 +114,7 @@ export function CommandPalette() {
               </span>
             </div>
             <div
+              data-part="menu-item"
               className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             >
               <svg
@@ -129,6 +134,7 @@ export function CommandPalette() {
               </svg>Invite someone
             </div>
             <div
+              data-part="menu-item"
               className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             >
               <svg

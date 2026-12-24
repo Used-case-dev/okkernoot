@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-testimonials",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Testimonials" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section

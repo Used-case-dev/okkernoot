@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-review-score",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ReviewScore" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section class="w-full max-w-190 my-0 mx-auto px-7 pt-8.5 pb-9.5">

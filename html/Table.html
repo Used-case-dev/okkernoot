@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Table.css">
 
-<div class="okk" id="okk-table">
+<div class="okk" data-okk="Table" id="okk-table">
   <div style="padding: 24px 28px">
     <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 18px">
       <h2 class="cf-h2" style="margin-right: auto">Customers</h2>
@@ -19,8 +19,14 @@
         >
           <circle cx="11" cy="11" r="6.5"></circle>
           <path d="m20 20-4-4"></path>
-        </svg><input class="cf-input" placeholder="Search" style="height: 32px"></label>
-      <button class="cf-ib" data-tip="Filter" aria-label="Filter">
+        </svg><input
+          data-part="search"
+          class="cf-input"
+          aria-label="Search"
+          placeholder="Search"
+          style="height: 32px"
+        ></label>
+      <button data-part="filter" class="cf-ib" data-tip="Filter" aria-label="Filter">
         <svg
           viewBox="0 0 24 24"
           width="17"
@@ -36,6 +42,7 @@
         </svg>
       </button>
       <button
+        data-part="export"
         class="cf-ib"
         data-tip="Export"
         aria-label="Export"

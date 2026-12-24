@@ -9,58 +9,132 @@ import "./LineChart.css";
 export function LineChart() {
   const root = useRef(null);
   useEffect(() => mount(root.current, ({ query }) => {
-    var s = query("#ln"),
-      box = s.parentNode,
-      W = 600,
-      H = 170,
-      mx,
-      d,
-      U = "";
-    var D = {
-      Week: ["312", [38, 44, 41, 52, 47, 36, 54], "per day"],
-      Month: ["1,204", [12, 14, 13, 18, 17, 22, 21, 26, 24, 31, 29, 35, 33, 40, 38, 46, 44, 52, 57, 55, 63], "per day"],
-      Year: ["9.860", [420, 468, 512, 590, 640, 712, 770, 812, 905, 1012, 1108, 1204], "per month"],
+    /* Put your own numbers here: the period itself, and the one before it for the dotted line. The totals are counted from them. */
+    var DATA = {
+      Week: { step: "day", before: "last week", now: [38, 44, 41, 52, 47, 36, 54], was: [35, 39, 42, 40, 44, 31, 38] },
+      Month: {
+        step: "day",
+        before: "the month before",
+        now: [28, 31, 26, 34, 38, 29, 24, 36, 41, 39, 44, 47, 33, 30, 42, 45, 49, 46, 52, 37, 34, 48, 53, 51, 57, 60, 43, 40, 55, 63],
+        was: [24, 27, 25, 29, 31, 23, 20, 28, 33, 30, 34, 36, 27, 24, 33, 35, 38, 34, 39, 29, 26, 35, 40, 37, 41, 44, 32, 30, 39, 45],
+      },
+      Year: {
+        step: "month",
+        before: "the year before",
+        now: [420, 468, 512, 590, 640, 712, 770, 812, 905, 1012, 1108, 1204],
+        was: [310, 335, 322, 378, 401, 440, 428, 495, 520, 561, 604, 648],
+      },
     };
-    function x(i) {
-      return (i / (d.length - 1)) * W;
+    var LAST = new Date(2026, 11, 22); // the day of the last number
+    var svg = query("#ln"),
+      box = query("#lnb"),
+      line = box.querySelector(".cf-line__x"),
+      value = query("#lnv"),
+      note = query("#lnw"),
+      W = 600,
+      H = 200,
+      cur,
+      top,
+      at = -1;
+    var num = function (n) {
+      return n.toLocaleString("en-US");
+    };
+    var sum = function (a) {
+      return a.reduce(function (s, v) {
+        return s + v;
+      }, 0);
+    };
+    function when(i, long) {
+      var d = new Date(LAST),
+        back = cur.now.length - 1 - i;
+      if (cur.step === "month") {
+        d.setDate(1);
+        d.setMonth(d.getMonth() - back);
+        return d.toLocaleDateString("en-US", long ? { month: "long", year: "numeric" } : { month: "short" });
+      }
+      d.setDate(d.getDate() - back);
+      return d.toLocaleDateString("en-US", long ? { weekday: "long", month: "long", day: "numeric" } : { month: "short", day: "numeric" });
     }
-    function y(v) {
-      return H - (v / mx) * H;
+    /* A round number above the highest one, that can be cut in two. */
+    function ceiling(v) {
+      var p = Math.pow(10, Math.floor(Math.log10(v)));
+      return [1, 1.2, 1.4, 1.6, 2, 2.4, 3, 4, 5, 6, 8, 10].map(function (k) { return k * p; }).find(function (k) { return k >= v; });
     }
-    function draw(k) {
-      d = D[k][1];
-      U = D[k][2];
-      mx = Math.max.apply(null, d) * 1.12;
-      query("#lnv").textContent = D[k][0];
-      var p = d
+    function path(a) {
+      return a
         .map(function (v, i) {
-          return (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1);
+          return (i ? "L" : "M") + ((i / (a.length - 1)) * W).toFixed(1) + " " + (H - (v / top) * H).toFixed(1);
         })
         .join(" ");
-      s.innerHTML =
-        '<defs><linearGradient id="lf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--grad-sky)" stop-opacity=".9"/><stop offset="1" stop-color="var(--grad-sky)" stop-opacity="0"/></linearGradient></defs><path d="' +
+    }
+    function total() {
+      at = -1;
+      box.classList.remove("is-on");
+      var a = sum(cur.now),
+        up = Math.round((a / sum(cur.was) - 1) * 100);
+      value.textContent = num(a);
+      note.textContent = (up < 0 ? "" : "+") + up + "% on " + cur.before;
+    }
+    /* One moment: the big number becomes that day, so there is no box over the line. */
+    function point(i) {
+      i = Math.max(0, Math.min(cur.now.length - 1, i));
+      box.classList.add("is-on");
+      line.style.left = (i / (cur.now.length - 1)) * 100 + "%";
+      line.style.setProperty("--y", (1 - cur.now[i] / top) * 100 + "%");
+      if (i === at) return;
+      at = i;
+      value.textContent = num(cur.now[i]);
+      note.textContent = when(i, true) + ", " + num(cur.was[i]) + " " + cur.before;
+    }
+    function draw(k) {
+      cur = DATA[k];
+      top = ceiling(Math.max.apply(null, cur.now.concat(cur.was)));
+      var p = path(cur.now),
+        n = cur.now.length,
+        marks = [0, Math.round((n - 1) / 3), Math.round(((n - 1) * 2) / 3), n - 1];
+      svg.innerHTML =
+        '<path class="rule" vector-effect="non-scaling-stroke" d="M0 0H600M0 100H600M0 200H600"/><path d="' +
         p +
-        " L" +
-        W +
-        " " +
-        H +
-        " L0 " +
-        H +
-        ' Z" fill="url(#lf)"/><path class="path" d="' +
+        'L600 200L0 200Z" fill="var(--ink-strong)" opacity=".05"/><path class="was" vector-effect="non-scaling-stroke" d="' +
+        path(cur.was) +
+        '"/><path class="path" vector-effect="non-scaling-stroke" d="' +
         p +
         '"/>';
+      box.querySelectorAll(".cf-line__y, .cf-line__d").forEach(function (e) {
+        e.remove();
+      });
+      [1, 0.5].forEach(function (f) {
+        var y = document.createElement("span");
+        y.className = "cf-line__y";
+        y.style.top = (1 - f) * 100 + "%";
+        y.textContent = num(top * f);
+        box.append(y);
+      });
+      marks.forEach(function (i, j) {
+        var d = document.createElement("span");
+        d.className = "cf-line__d" + (j ? (j === marks.length - 1 ? " is-last" : "") : " is-first");
+        d.style.left = (i / (n - 1)) * 100 + "%";
+        d.textContent = when(i);
+        box.append(d);
+      });
+      total();
     }
-    var xl = box.querySelector(".cf-line__x"),
-      tip = box.querySelector(".cf-line__tip");
-    box.addEventListener("mousemove", function (e) {
-      var r = box.getBoundingClientRect(),
-        f = (e.clientX - r.left) / r.width,
-        i = Math.max(0, Math.min(d.length - 1, Math.round(f * (d.length - 1)))),
-        px = (i / (d.length - 1)) * r.width;
-      xl.style.left = px + "px";
-      tip.style.left = px + "px";
-      tip.style.top = (y(d[i]) / H) * r.height + "px";
-      tip.textContent = d[i].toLocaleString("en-US") + " " + U;
+    var near = function (e) {
+      var r = box.getBoundingClientRect();
+      point(Math.round(((e.clientX - r.left) / r.width) * (cur.now.length - 1)));
+    };
+    box.addEventListener("pointermove", near);
+    box.addEventListener("pointerdown", near);
+    box.addEventListener("pointerleave", total);
+    box.addEventListener("pointercancel", total);
+    box.addEventListener("blur", total);
+    box.addEventListener("keydown", function (e) {
+      var last = cur.now.length - 1,
+        to = { ArrowLeft: at < 0 ? last : at - 1, ArrowRight: at < 0 ? 0 : at + 1, Home: 0, End: last }[e.key];
+      if (e.key === "Escape") return total();
+      if (to === undefined) return;
+      e.preventDefault();
+      point(to);
     });
     box.parentNode.querySelector(".cf-tabs").addEventListener("click", function (e) {
       var b = e.target.closest("button");
@@ -75,25 +149,35 @@ export function LineChart() {
     draw("Month");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="LineChart" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "660px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div style={{ display: "flex", alignItems: "flex-end", marginBottom: "18px" }}>
-          <div>
+        <div
+          style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", gap: "14px 24px", marginBottom: "34px" }}
+        >
+          <div style={{ marginRight: "auto" }}>
             <div className="cf-meta">Sign-ups</div>
-            <div className="cf-stat__value" id="lnv" />
+            <div className="cf-line__v" aria-live="polite">
+              <span className="cf-stat__value" id="lnv" />
+              <small id="lnw" />
+            </div>
           </div>
-          <div className="cf-tabs" style={{ marginLeft: "auto" }}>
-            <button type="button" aria-pressed="false">Week</button>
-            <button type="button" aria-pressed="true">Month</button>
-            <button type="button" aria-pressed="false">Year</button>
+          <div className="cf-tabs" role="group" aria-label="Period">
+            <button data-part="option" type="button" aria-pressed="false">Week</button>
+            <button data-part="option" type="button" aria-pressed="true">Month</button>
+            <button data-part="option" type="button" aria-pressed="false">Year</button>
           </div>
         </div>
-        <div className="cf-line">
-          <svg id="ln" viewBox="0 0 600 170" preserveAspectRatio="none" />
+        <div
+          className="cf-line"
+          id="lnb"
+          tabIndex={0}
+          role="group"
+          aria-label="Sign-ups over time. Use the arrow keys to go from day to day"
+        >
+          <svg id="ln" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" />
           <div className="cf-line__x" />
-          <div className="cf-line__tip" />
         </div>
       </div>
     </div>

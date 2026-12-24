@@ -8,26 +8,26 @@ const HTML = `
   <section class="cf-k cf-kd x-strip">
     <div class="x-strip__v">
       <nav>
-        <button data-w>Shop</button>
-        <button data-w>Story</button>
+        <button data-part="shop" data-w>Shop</button>
+        <button data-part="story" data-w>Story</button>
         <b>jarful</b>
-        <button data-m>Basket<i>0</i></button>
+        <button data-part="basket" data-m>Basket<i>0</i></button>
       </nav>
       <div class="x-strip__l">
         <h2>How it works</h2>
         <div class="x-strip__n">Jar broken? Put it in the glass bin and ask for a new one. It costs nothing. <div>
             <svg class="cf-i" viewBox="0 0 24 24"><path d="M8 4h8v3H8ZM7 7h10v12.5H7ZM11 11l2.5 2-3 2 2 2"></path></svg>
-            <button aria-label="Remove the note" title="Remove">
+            <button data-part="remove-the-note" aria-label="Remove the note" title="Remove">
               <svg class="cf-i" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"></path></svg>
             </button>
           </div></div>
       </div>
       <div class="x-strip__k"><ol></ol></div>
       <div class="x-strip__p">
-        <button aria-label="Previous step" disabled>
+        <button data-part="previous-step" aria-label="Previous step" disabled>
           <svg class="cf-i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
         </button>
-        <button aria-label="Next step">
+        <button data-part="next-step" aria-label="Next step">
           <svg class="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </button>
       </div>
@@ -38,6 +38,7 @@ const HTML = `
 customElements.define("okk-step-strip", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "StepStrip";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

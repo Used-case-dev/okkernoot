@@ -76,7 +76,7 @@ export function Select() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Select" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", gap: "40px", alignItems: "flex-start", flexWrap: "wrap", width: "100%", maxWidth: "616px", margin: "0 auto", boxSizing: "border-box", minHeight: "262px" }}
       >
@@ -89,6 +89,7 @@ export function Select() {
           </label>
           <div className="relative w-full max-w-75" data-select="">
             <button
+              data-part="city"
               className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-haspopup="listbox"
@@ -123,6 +124,7 @@ export function Select() {
                   Europe
                 </div>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
@@ -142,6 +144,7 @@ export function Select() {
                   </svg>London{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">GMT</small>
                 </button>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="true"
@@ -161,6 +164,7 @@ export function Select() {
                   </svg>Amsterdam{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">CET</small>
                 </button>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
@@ -180,6 +184,7 @@ export function Select() {
                   </svg>Berlin{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">CET</small>
                 </button>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
@@ -204,6 +209,7 @@ export function Select() {
                   America
                 </div>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
@@ -223,6 +229,7 @@ export function Select() {
                   </svg>New York{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">EST</small>
                 </button>
                 <button
+                  data-part="option"
                   className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
@@ -254,6 +261,7 @@ export function Select() {
           </label>
           <div className="relative w-full max-w-75" data-select="">
             <button
+              data-part="role"
               className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-haspopup="listbox"
@@ -281,6 +289,7 @@ export function Select() {
               role="listbox"
             >
               <button
+                data-part="option"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"
@@ -300,6 +309,7 @@ export function Select() {
                 </svg>Owner{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">payments too</small>
               </button>
               <button
+                data-part="option"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"
@@ -319,6 +329,7 @@ export function Select() {
                 </svg>Admin{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">members and settings</small>
               </button>
               <button
+                data-part="option"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="true"
@@ -338,6 +349,7 @@ export function Select() {
                 </svg>Editor{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">make and change</small>
               </button>
               <button
+                data-part="option"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"

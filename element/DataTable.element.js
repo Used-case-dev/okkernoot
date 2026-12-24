@@ -9,10 +9,10 @@ const HTML = `
     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap">
       <div class="cf-h1" style="margin-right: auto">Members</div>
       <div class="cf-filters" style="margin: 0" id="dtf">
-        <button class="cf-filter" type="button" aria-pressed="true" data-f>All</button>
-        <button class="cf-filter" type="button" aria-pressed="false" data-f="Active">Active</button>
-        <button class="cf-filter" type="button" aria-pressed="false" data-f="Trial">Trial</button>
-        <button class="cf-filter" type="button" aria-pressed="false" data-f="Cancelled">Cancelled</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="true" data-f>All</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="false" data-f="Active">Active</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="false" data-f="Trial">Trial</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="false" data-f="Cancelled">Cancelled</button>
       </div>
     </div>
     <div class="cf-dtable-wrap">
@@ -20,10 +20,10 @@ const HTML = `
         <thead>
           <tr>
             <th>
-              <span class="cf-check"><input type="checkbox" aria-label="Select all" id="dta"></span>
+              <span class="cf-check"><input data-part="select-all" type="checkbox" aria-label="Select all" id="dta"></span>
             </th>
             <th data-k="0">
-              <button type="button">Name<svg
+              <button data-part="name" type="button">Name<svg
                   viewBox="0 0 24 24"
                   width="13"
                   height="13"
@@ -38,7 +38,7 @@ const HTML = `
                 </svg></button>
             </th>
             <th data-k="1">
-              <button type="button">City<svg
+              <button data-part="city" type="button">City<svg
                   viewBox="0 0 24 24"
                   width="13"
                   height="13"
@@ -54,7 +54,7 @@ const HTML = `
             </th>
             <th>Status</th>
             <th data-k="3" class="r">
-              <button type="button">Classes<svg
+              <button data-part="classes" type="button">Classes<svg
                   viewBox="0 0 24 24"
                   width="13"
                   height="13"
@@ -69,7 +69,7 @@ const HTML = `
                 </svg></button>
             </th>
             <th data-k="4" class="r" aria-sort="descending">
-              <button type="button">Revenue<svg
+              <button data-part="revenue" type="button">Revenue<svg
                   viewBox="0 0 24 24"
                   width="13"
                   height="13"
@@ -84,7 +84,7 @@ const HTML = `
                 </svg></button>
             </th>
             <th data-k="5">
-              <button type="button">Latest<svg
+              <button data-part="latest" type="button">Latest<svg
                   viewBox="0 0 24 24"
                   width="13"
                   height="13"
@@ -105,7 +105,14 @@ const HTML = `
     </div>
     <div class="cf-pager" id="dtp" style="margin-top: 10px">
       <span class="cf-pager__info"></span>
-      <button class="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+      <button
+        data-part="previous"
+        class="cf-ib"
+        type="button"
+        data-tip="Previous"
+        aria-label="Previous"
+        data-m="-1"
+      >
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -120,7 +127,15 @@ const HTML = `
           <path d="m14 6-6 6 6 6"></path>
         </svg>
       </button>
-      <button class="cf-ib" type="button" data-tip="Next" data-tip-align="end" aria-label="Next" data-m="1">
+      <button
+        data-part="next"
+        class="cf-ib"
+        type="button"
+        data-tip="Next"
+        data-tip-align="end"
+        aria-label="Next"
+        data-m="1"
+      >
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -142,6 +157,7 @@ const HTML = `
 customElements.define("okk-data-table", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DataTable";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -198,7 +214,7 @@ customElements.define("okk-data-table", class extends HTMLElement {
             return (
               '<tr class="' +
               (sel[id] ? "is-sel" : "") +
-              '"><td><span class="cf-check"><input type="checkbox" aria-label="' +
+              '"><td><span class="cf-check"><input data-part=option type="checkbox" aria-label="' +
               id +
               ' select" data-id="' +
               id +

@@ -139,7 +139,7 @@ export function EmojiStates() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiStates" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <article className="cf-ec cf-ec--plain cf-ec--mid cf-ec--ctr s4">
@@ -169,7 +169,7 @@ export function EmojiStates() {
               />
               <h3>Nothing found for lamp</h3>
               <div className="cf-ec__acts">
-                <button className="cf-ec__link" type="button" data-em-to="clear">Clear the search</button>
+                <button data-part="clear-the-search" className="cf-ec__link" type="button" data-em-to="clear">Clear the search</button>
               </div>
             </div>
             <div data-when="clear" hidden>
@@ -184,7 +184,7 @@ export function EmojiStates() {
               />
               <h3>48 products</h3>
               <div className="cf-ec__acts">
-                <button className="cf-ec__link" type="button" data-em-to="empty">Search again</button>
+                <button data-part="search-again" className="cf-ec__link" type="button" data-em-to="empty">Search again</button>
               </div>
             </div>
           </article>
@@ -201,7 +201,7 @@ export function EmojiStates() {
               />
               <h3>No connection</h3>
               <div className="cf-ec__acts">
-                <button className="cf-btn" type="button" data-em-to="on" data-em-busy="">Try again</button>
+                <button data-part="option" className="cf-btn" type="button" data-em-to="on" data-em-busy="">Try again</button>
               </div>
             </div>
             <div data-when="on" hidden>
@@ -215,7 +215,9 @@ export function EmojiStates() {
                 draggable="false"
               />
               <h3>You are online again</h3>
-              <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="off">Disconnect</button></div>
+              <div className="cf-ec__acts">
+                <button data-part="disconnect" className="cf-ec__link" type="button" data-em-to="off">Disconnect</button>
+              </div>
             </div>
           </article>
           <article className="cf-ec cf-ec--sun cf-ec--side s6">
@@ -232,7 +234,15 @@ export function EmojiStates() {
               <div>
                 <h3>This page has moved</h3>
                 <div className="cf-ec__acts">
-                  <button className="cf-btn" type="button" aria-pressed="false" data-em-press="">To the front page</button>
+                  <button
+                    data-part="option"
+                    className="cf-btn"
+                    type="button"
+                    aria-pressed="false"
+                    data-em-press=""
+                  >
+                    To the front page
+                  </button>
                 </div>
               </div>
             </div>
@@ -252,7 +262,15 @@ export function EmojiStates() {
                 <h3>Paid</h3>
                 <p>$64.00 on December 21.</p>
                 <div className="cf-ec__acts">
-                  <button className="cf-btn" type="button" aria-pressed="false" data-em-press="">See the invoice</button>
+                  <button
+                    data-part="option"
+                    className="cf-btn"
+                    type="button"
+                    aria-pressed="false"
+                    data-em-press=""
+                  >
+                    See the invoice
+                  </button>
                 </div>
               </div>
             </div>

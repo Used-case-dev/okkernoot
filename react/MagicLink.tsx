@@ -10,11 +10,11 @@ export function MagicLink() {
   useEffect(() => mount(root.current, ({ query, repeat }) => {
     var w = query("#x-ml"), r = w.querySelector(".x-ml-r"), m = w.querySelector(".x-ml-m"), T = 30, t, n;
     function wait() { n = T; r.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8" pathLength="1"/></svg><span></span>'; step(); t = repeat(step, 1000); }
-    function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
+    function step() { r.lastChild.textContent = "Send again in 0:" + String(n).padStart(2, "0"); r.firstChild.style.setProperty("--o", 1 - n / T); if (n-- <= 0) { clearInterval(t); r.innerHTML = '<button data-part=send-it-again type="button">Send it again</button>'; r.firstChild.onclick = function () { T = 60; m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; wait(); }; } }
     wait();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MagicLink" ref={root}>
       <section
         className="x-ml grid justify-items-center content-center w-full max-w-115 min-h-130 my-0 mx-auto py-10 px-6 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] motion-reduce:[&_*]:animate-none!"
         id="x-ml"
@@ -50,6 +50,7 @@ export function MagicLink() {
         <div className="flex gap-2">
           <a
             className="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
+            data-part="open-gmail"
             href="https://mail.google.com"
             target="_blank"
             rel="noopener"
@@ -58,6 +59,7 @@ export function MagicLink() {
           </a>
           <a
             className="inline-flex items-center gap-2.5 h-12 py-0 pr-4.5 pl-[15px] rounded-[16px] bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) no-underline [transition:background-color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-97"
+            data-part="other-mail"
             href="#"
           >
             <svg

@@ -59,7 +59,7 @@ export function CompareLines() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CompareLines" ref={root}>
       <div className="cf-mid" style={{ minHeight: "440px", padding: "28px 20px" }}>
         <div className="cf-duo" id="cl2">
           <div className="cf-h2">Customers</div>

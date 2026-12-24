@@ -51,7 +51,7 @@ export function ShareDialog() {
           "beforeend",
           '<div class="cf-share__p"><span class="cf-av cf-av--chrome"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
             i.value.replace(/</g, "&lt;") +
-            '</b><span>Invited, just now</span></div><button class="cf-rolebtn" type="button">Send again</button></div>',
+            '</b><span>Invited, just now</span></div><button data-part=send-again class="cf-rolebtn" type="button">Send again</button></div>',
         );
       i.value = "";
     };
@@ -69,7 +69,7 @@ export function ShareDialog() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ShareDialog" ref={root}>
       <div
         style={{ position: "relative", minHeight: "max(540px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "clamp(12px, 5vw, 20px)" }}
       >
@@ -78,8 +78,14 @@ export function ShareDialog() {
           <div className="cf-h2">Share the January schedule</div>
           <div className="cf-share__invite">
             <div className="cf-affix">
-              <input type="email" placeholder="Mail address" aria-label="Mail address" id="shi" />
-              <button className="cf-rolebtn" type="button" data-role="">
+              <input
+                data-part="mail-address"
+                type="email"
+                placeholder="Mail address"
+                aria-label="Mail address"
+                id="shi"
+              />
+              <button data-part="can-edit" className="cf-rolebtn" type="button" data-role="">
                 Can edit<svg
                   viewBox="0 0 24 24"
                   width="13"
@@ -95,7 +101,7 @@ export function ShareDialog() {
                 </svg>
               </button>
             </div>
-            <button className="cf-btn cf-btn--primary" type="button" id="shb">Invite</button>
+            <button data-part="invite" className="cf-btn cf-btn--primary" type="button" id="shb">Invite</button>
           </div>
           <div className="cf-share__people" id="shp">
             <div className="cf-share__p">
@@ -112,7 +118,7 @@ export function ShareDialog() {
                 <b>Joris de Vries</b>
                 <span>joris@studionorth.com</span>
               </div>
-              <button className="cf-rolebtn" type="button" data-role="">
+              <button data-part="can-edit" className="cf-rolebtn" type="button" data-role="">
                 Can edit<svg
                   viewBox="0 0 24 24"
                   width="13"
@@ -134,7 +140,7 @@ export function ShareDialog() {
                 <b>Lina Bakker</b>
                 <span>lina@studionorth.com</span>
               </div>
-              <button className="cf-rolebtn" type="button" data-role="">
+              <button data-part="can-comment" className="cf-rolebtn" type="button" data-role="">
                 Can comment<svg
                   viewBox="0 0 24 24"
                   width="13"
@@ -156,7 +162,7 @@ export function ShareDialog() {
                 <b style={{ color: "var(--ink-muted)", fontWeight: "400" }}>emma@lightroom.com</b>
                 <span>Invited, 2 days ago</span>
               </div>
-              <button className="cf-rolebtn" type="button">Send again</button>
+              <button data-part="send-again" className="cf-rolebtn" type="button">Send again</button>
             </div>
           </div>
           <div className="cf-share__general">
@@ -180,7 +186,7 @@ export function ShareDialog() {
               <div className="cf-item__t" style={{ fontSize: "13.5px" }}>Everyone with the link</div>
               <div className="cf-item__s">Also without an account</div>
             </div>
-            <button className="cf-rolebtn" type="button" data-role="">
+            <button data-part="can-view" className="cf-rolebtn" type="button" data-role="">
               Can view<svg
                 viewBox="0 0 24 24"
                 width="13"
@@ -197,7 +203,7 @@ export function ShareDialog() {
             </button>
           </div>
           <div className="cf-share__foot">
-            <button className="cf-btn cf-btn--soft" type="button" id="shl">
+            <button data-part="copy-link" className="cf-btn cf-btn--soft" type="button" id="shl">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -214,7 +220,7 @@ export function ShareDialog() {
                 />
               </svg>Copy link
             </button>
-            <button className="cf-btn" type="button">Ready</button>
+            <button data-part="ready" className="cf-btn" type="button">Ready</button>
           </div>
           <div
             className="cf-menu"
@@ -222,11 +228,11 @@ export function ShareDialog() {
             hidden
             style={{ position: "absolute", width: "190px", zIndex: "30" }}
           >
-            <div className="cf-menu__item" data-r="Can edit">Can edit</div>
-            <div className="cf-menu__item" data-r="Can comment">Can comment</div>
-            <div className="cf-menu__item" data-r="Can view">Can view</div>
+            <div data-part="menu-item" className="cf-menu__item" data-r="Can edit">Can edit</div>
+            <div data-part="menu-item" className="cf-menu__item" data-r="Can comment">Can comment</div>
+            <div data-part="menu-item" className="cf-menu__item" data-r="Can view">Can view</div>
             <hr />
-            <div className="cf-menu__item is-danger" data-r="x">Remove access</div>
+            <div data-part="menu-item" className="cf-menu__item is-danger" data-r="x">Remove access</div>
           </div>
         </div>
       </div>

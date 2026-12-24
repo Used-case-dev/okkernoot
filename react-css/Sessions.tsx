@@ -29,13 +29,13 @@ export function Sessions() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Sessions" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-set-h">
           <div className="cf-h1">Devices</div>
-          <button className="cf-btn" type="button" id="sso">Sign out everywhere else</button>
+          <button data-part="sign-out-everywhere" className="cf-btn" type="button" id="sso">Sign out everywhere else</button>
         </div>
         <div id="ssl">
           <div className="cf-device">
@@ -78,6 +78,7 @@ export function Sessions() {
               <small>Utrecht, Netherlands, 2 hours ago</small>
             </div>
             <button
+              data-part="sign-out"
               className="cf-btn cf-btn--text"
               type="button"
               style={{ fontWeight: "400", color: "var(--ink-muted)" }}
@@ -105,6 +106,7 @@ export function Sessions() {
               <small>Amsterdam, Netherlands, 3 days ago</small>
             </div>
             <button
+              data-part="sign-out"
               className="cf-btn cf-btn--text"
               type="button"
               style={{ fontWeight: "400", color: "var(--ink-muted)" }}
@@ -132,6 +134,7 @@ export function Sessions() {
               <small>Lisbon, Portugal, 12 days ago</small>
             </div>
             <button
+              data-part="sign-out"
               className="cf-btn cf-btn--text"
               type="button"
               style={{ fontWeight: "400", color: "var(--ink-muted)" }}

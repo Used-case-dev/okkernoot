@@ -5,12 +5,13 @@
   import "./SocialButtons.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="SocialButtons">
   <div
     class="x-so grid grid-cols-[300px_auto] justify-center items-center gap-y-6.5 gap-x-16 py-8.5 px-5 max-[700px]:grid-cols-[minmax(0,320px)]"
   >
     <div class="grid gap-2"><button
         class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+        data-part="continue-with-google"
         type="button"
         data-do="toast:Google opens"
       ><img
@@ -18,6 +19,7 @@
           src="https://okkernoot.dev/lib/media/brands/google-color.svg"
           alt=""
       >Continue with Google</button> <button
+        data-part="continue-with-apple"
         type="button"
         class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-[#0a0a0b] text-[15.5px]/[20px] font-medium tracking-[-.01em] text-white cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] hover:bg-[#2c2c31]"
         data-do="toast:Apple opens"
@@ -26,6 +28,7 @@
           src="https://okkernoot.dev/lib/media/brands/apple.svg"
           alt=""
       >Continue with Apple</button> <button
+        data-part="continue-with-github"
         type="button"
         class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
         data-do="toast:GitHub opens"
@@ -35,6 +38,7 @@
           alt=""
       >Continue with GitHub</button> <button
         class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+        data-part="use-passkey"
         type="button"
         data-do="toast:Your passkey opens"
       ><svg
@@ -66,6 +70,7 @@
       </svg>Use a passkey</button></div>
     <div class="grid grid-cols-[repeat(3,58px)] gap-2 max-[700px]:grid-cols-[repeat(3,1fr)]"><button
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+        data-part="google"
         type="button"
         aria-label="Google"
         data-tip="Google"
@@ -76,6 +81,7 @@
           alt=""
         >
       </button> <button
+        data-part="apple"
         type="button"
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
         aria-label="Apple"
@@ -87,6 +93,7 @@
           alt=""
         >
       </button> <button
+        data-part="github"
         type="button"
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
         aria-label="GitHub"
@@ -98,6 +105,7 @@
           alt=""
         >
       </button> <button
+        data-part="x"
         type="button"
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
         aria-label="X"
@@ -110,6 +118,7 @@
         >
       </button> <button
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+        data-part="slack"
         type="button"
         aria-label="Slack"
         data-tip="Slack"
@@ -117,6 +126,7 @@
         <img class="size-5.5 object-contain" src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="">
       </button> <button
         class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+        data-part="email"
         type="button"
         aria-label="Email"
         data-tip="Email"

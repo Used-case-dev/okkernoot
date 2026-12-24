@@ -98,7 +98,7 @@ export function FormPanel() {
     look();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FormPanel" ref={root}>
       <div className="cf-fpanel" id="fp">
         <div className="cf-fpanel__bg">
           <div className="cf-scr__h">
@@ -107,14 +107,14 @@ export function FormPanel() {
             >
               Companies
             </h2>
-            <button className="cf-btn cf-btn--primary" type="button" data-o="">Add a company</button>
+            <button data-part="add-company" className="cf-btn cf-btn--primary" type="button" data-o="">Add a company</button>
           </div>
           <div className="cf-rows" id="fpl" />
         </div>
-        <form className="cf-fpanel__p" aria-label="Add a company">
+        <form data-part="add-company" className="cf-fpanel__p" aria-label="Add a company">
           <div style={{ display: "flex", alignItems: "center" }}>
             <div className="cf-h2" style={{ marginRight: "auto" }}>New company</div>
-            <button className="cf-ib" type="button" aria-label="Close" data-x="">
+            <button data-part="close" className="cf-ib" type="button" aria-label="Close" data-x="">
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -130,12 +130,13 @@ export function FormPanel() {
               </svg>
             </button>
           </div>
-          <label>Website<input className="cf-input" name="url" defaultValue="figma.com" autoComplete="off" /></label>
+          <label>Website<input data-part="url" className="cf-input" name="url" defaultValue="figma.com" autoComplete="off" /></label>
           <div className="cf-fpanel__hit" />
           <div className="cf-fpanel__2">
-            <label>Name<input className="cf-input" name="name" defaultValue="Figma" /></label>
+            <label>Name<input data-part="name" className="cf-input" name="name" defaultValue="Figma" /></label>
             <label>
               People<button
+                data-part="more-than"
                 className="cf-select"
                 type="button"
                 data-do="menu:1 to 10|11 to 50|51 to 200|More than 200"
@@ -159,6 +160,7 @@ export function FormPanel() {
           </div>
           <label>
             Who looks after them<button
+              data-part="person"
               className="cf-select"
               type="button"
               data-do="menu:Emma Jansen|David Smith|Lina Baker"
@@ -179,10 +181,10 @@ export function FormPanel() {
               </svg>
             </button>
           </label>
-          <label>Note<textarea className="cf-textarea" rows={3} placeholder="How did you meet them?" /></label>
+          <label>Note<textarea data-part="note" className="cf-textarea" rows={3} placeholder="How did you meet them?" /></label>
           <div style={{ display: "flex", gap: "8px", marginTop: "auto", justifyContent: "flex-end" }}>
-            <button className="cf-btn" type="button" data-x="">Cancel</button>
-            <button className="cf-btn cf-btn--primary" type="submit">Add</button>
+            <button data-part="cancel" className="cf-btn" type="button" data-x="">Cancel</button>
+            <button data-part="add" className="cf-btn cf-btn--primary" type="submit">Add</button>
           </div>
         </form>
       </div>

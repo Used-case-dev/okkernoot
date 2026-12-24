@@ -6,7 +6,7 @@ import "./PricingDuo.css";
 
 export function PricingDuo() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="PricingDuo">
       <section
         className="cf-k cf-kd x-p2 grid grid-cols-[320px_minmax(0,500px)] justify-center gap-5 py-14 px-6 bg-(--surface) max-[860px]:py-6 max-[860px]:px-4 max-[860px]:grid-cols-[minmax(0,1fr)]"
       >
@@ -47,6 +47,7 @@ export function PricingDuo() {
               €39<small className="ml-[5px] text-[14px] tracking-normal font-normal opacity-60">per month</small>
             </b>
             <a
+              data-part="choose"
               className="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
               href="#choose"
             >
@@ -111,6 +112,7 @@ export function PricingDuo() {
               €59<small className="ml-[5px] text-[14px] tracking-normal font-normal opacity-60">per month</small>
             </b>
             <a
+              data-part="choose"
               className="cf-kbtn inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-white font-medium text-[14.5px] whitespace-nowrap text-[#111113] [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
               href="#choose"
             >

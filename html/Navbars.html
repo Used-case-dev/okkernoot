@@ -2,15 +2,15 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Navbars.css">
 
-<div class="okk" id="okk-navbars">
+<div class="okk" data-okk="Navbars" id="okk-navbars">
   <div class="x-nb" id="x-nb">
     <header>
       <nav>
         <b>Studio North</b>
-        <div class="x-nb__l"><i></i><a href="#">Work</a><a href="#">Prices</a><a href="#">People</a><a href="#">Journal</a></div>
+        <div class="x-nb__l"><i></i><a data-part="work" href="#">Work</a><a data-part="prices" href="#">Prices</a><a data-part="people" href="#">People</a><a data-part="journal" href="#">Journal</a></div>
         <div>
-          <button class="g" type="button">Plan a call</button>
-          <button class="k x-nb__m" type="button" aria-label="Menu">
+          <button data-part="plan-call" class="g" type="button">Plan a call</button>
+          <button data-part="menu" class="k x-nb__m" type="button" aria-label="Menu">
             <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
           </button>
         </div>
@@ -19,11 +19,11 @@
     <header class="photo">
       <img src="https://okkernoot.dev/lib/media/photos/fjord.jpg" alt="">
       <nav>
-        <div class="x-nb__l"><i></i><a href="#">Cabins</a><a href="#">Getting there</a></div>
+        <div class="x-nb__l"><i></i><a data-part="cabins" href="#">Cabins</a><a data-part="getting-there" href="#">Getting there</a></div>
         <b class="mid">Norr</b>
         <div>
-          <button class="g" type="button">See the dates</button>
-          <button class="k x-nb__m" type="button" aria-label="Menu">
+          <button data-part="see-the-dates" class="g" type="button">See the dates</button>
+          <button data-part="menu" class="k x-nb__m" type="button" aria-label="Menu">
             <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
           </button>
         </div>
@@ -32,18 +32,18 @@
     <header>
       <nav>
         <b>Harbor</b>
-        <div class="x-nb__l"><i></i><a href="#">Bikes</a><a href="#">Parts</a><a href="#">Repairs</a></div>
+        <div class="x-nb__l"><i></i><a data-part="bikes" href="#">Bikes</a><a data-part="parts" href="#">Parts</a><a data-part="repairs" href="#">Repairs</a></div>
         <div>
           <div class="x-nb__q">
-            <input aria-label="Search" placeholder="Bell, tire, light" tabindex="-1">
-            <button class="k" type="button" aria-label="Search" title="Search">
+            <input data-part="search" aria-label="Search" placeholder="Bell, tire, light" tabindex="-1">
+            <button data-part="search" class="k" type="button" aria-label="Search" title="Search">
               <svg viewBox="0 0 24 24">
                 <circle cx="11" cy="11" r="6"></circle>
                 <path d="m16 16 4 4"></path>
               </svg>
             </button>
           </div>
-          <button class="k" type="button" aria-label="Bag" title="Bag">
+          <button data-part="bag" class="k" type="button" aria-label="Bag" title="Bag">
             <svg viewBox="0 0 24 24">
               <path d="M6 8.500h12l-.8 10a2 2 0 0 1-2 1.800H8.800a2 2 0 0 1-2-1.800Z"></path>
               <path d="M9 11V7.500a3 3 0 0 1 6 0V11"></path>
@@ -56,10 +56,10 @@
     <header class="dark">
       <nav>
         <b>Half Light</b>
-        <div class="x-nb__l"><i></i><a href="#">Tonight</a><a href="#">Program</a><a href="#">Bar</a></div>
+        <div class="x-nb__l"><i></i><a data-part="tonight" href="#">Tonight</a><a data-part="program" href="#">Program</a><a data-part="bar" href="#">Bar</a></div>
         <div>
-          <button class="g" type="button">Tickets</button>
-          <button class="k x-nb__m" type="button" aria-label="Menu">
+          <button data-part="tickets" class="g" type="button">Tickets</button>
+          <button data-part="menu" class="k x-nb__m" type="button" aria-label="Menu">
             <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"></path></svg>
           </button>
         </div>

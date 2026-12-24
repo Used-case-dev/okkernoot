@@ -12,7 +12,7 @@ const HTML = `
         <div data-when="1">
           <h3>What do you want to do first?</h3>
           <div class="cf-ec__tiles" role="radiogroup" aria-label="First goal" data-em-group>
-            <button type="button" role="radio" aria-checked="true">
+            <button data-part="goal" type="button" role="radio" aria-checked="true">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/shopping-bag.webp"
@@ -24,7 +24,7 @@ const HTML = `
               >
               <span>Sell</span>
             </button>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="goal" type="button" role="radio" aria-checked="false">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/calendar.webp"
@@ -36,7 +36,7 @@ const HTML = `
               >
               <span>Plan</span>
             </button>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="goal" type="button" role="radio" aria-checked="false">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -48,7 +48,7 @@ const HTML = `
               >
               <span>Promote</span>
             </button>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="goal" type="button" role="radio" aria-checked="false">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/graduation-cap.webp"
@@ -62,13 +62,13 @@ const HTML = `
             </button>
           </div>
           <div class="cf-ec__acts">
-            <button class="cf-btn cf-btn--primary" type="button" data-em-to="2">Choose your team</button>
+            <button data-part="choose-your-team" class="cf-btn cf-btn--primary" type="button" data-em-to="2">Choose your team</button>
           </div>
         </div>
         <div data-when="2" hidden>
           <h3>Who do you work with?</h3>
           <div class="cf-ec__tiles cf-ec__tiles--3" role="radiogroup" aria-label="Team" data-em-group>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="team" type="button" role="radio" aria-checked="false">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/armchair.webp"
@@ -80,7 +80,7 @@ const HTML = `
               >
               <span>On my own</span>
             </button>
-            <button type="button" role="radio" aria-checked="true">
+            <button data-part="team" type="button" role="radio" aria-checked="true">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/building-blocks.webp"
@@ -92,7 +92,7 @@ const HTML = `
               >
               <span>Small team</span>
             </button>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="team" type="button" role="radio" aria-checked="false">
               <img
                 class="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/storefront.webp"
@@ -106,8 +106,14 @@ const HTML = `
             </button>
           </div>
           <div class="cf-ec__acts">
-            <button class="cf-btn cf-btn--primary" type="button" data-em-to="3" data-em-busy>Make workspace</button>
-            <button class="cf-ec__link" type="button" data-em-to="1">Back</button>
+            <button
+              data-part="make-workspace"
+              class="cf-btn cf-btn--primary"
+              type="button"
+              data-em-to="3"
+              data-em-busy
+            >Make workspace</button>
+            <button data-part="back" class="cf-ec__link" type="button" data-em-to="1">Back</button>
           </div>
         </div>
         <div data-when="3" hidden class="cf-ec__fin">
@@ -121,7 +127,9 @@ const HTML = `
             draggable="false"
           >
           <h3>Your workspace is ready</h3>
-          <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="1">See it again</button></div>
+          <div class="cf-ec__acts">
+            <button data-part="see-it-again" class="cf-ec__link" type="button" data-em-to="1">See it again</button>
+          </div>
         </div>
       </article>
       <article class="cf-ec cf-ec--plain s5" data-em-list>
@@ -130,7 +138,7 @@ const HTML = `
           <span data-em-count>2 of 5</span>
         </div>
         <div class="cf-ec__bar"><i style="width: 40%" data-em-bar></i></div>
-        <div class="cf-ek"><button type="button" role="checkbox" aria-checked="true" data-em-check>
+        <div class="cf-ek"><button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check>
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/key.webp"
@@ -156,7 +164,7 @@ const HTML = `
                 <path d="m5 12.5 4.5 4.5L19 7.5"></path>
               </svg>
             </i>
-          </button> <button type="button" role="checkbox" aria-checked="true" data-em-check>
+          </button> <button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check>
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/instant-photo.webp"
@@ -182,7 +190,7 @@ const HTML = `
                 <path d="m5 12.5 4.5 4.5L19 7.5"></path>
               </svg>
             </i>
-          </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+          </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/envelope.webp"
@@ -208,7 +216,7 @@ const HTML = `
                 <path d="m5 12.5 4.5 4.5L19 7.5"></path>
               </svg>
             </i>
-          </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+          </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/paint-palette.webp"
@@ -234,7 +242,7 @@ const HTML = `
                 <path d="m5 12.5 4.5 4.5L19 7.5"></path>
               </svg>
             </i>
-          </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+          </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -303,9 +311,9 @@ const HTML = `
           <p>Press <kbd>O</kbd> to sort.</p>
         </div>
         <div class="cf-ec__dots" role="group" aria-label="Tips">
-          <button type="button" aria-label="Tip 1" data-em-to="1"></button>
-          <button type="button" aria-label="Tip 2" data-em-to="2"></button>
-          <button type="button" aria-label="Tip 3" data-em-to="3"></button>
+          <button data-part="tip" type="button" aria-label="Tip 1" data-em-to="1"></button>
+          <button data-part="tip" type="button" aria-label="Tip 2" data-em-to="2"></button>
+          <button data-part="tip" type="button" aria-label="Tip 3" data-em-to="3"></button>
         </div>
       </article>
       <article class="cf-ec cf-ec--plain s7">
@@ -316,7 +324,7 @@ const HTML = `
           aria-label="Plan"
           data-em-group
         >
-          <button type="button" role="radio" aria-checked="false">
+          <button data-part="plan" type="button" role="radio" aria-checked="false">
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/bicycle.webp"
@@ -329,7 +337,7 @@ const HTML = `
             <span>Solo</span>
             <b>$9</b>
           </button>
-          <button type="button" role="radio" aria-checked="true">
+          <button data-part="plan" type="button" role="radio" aria-checked="true">
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/car.webp"
@@ -342,7 +350,7 @@ const HTML = `
             <span>Team</span>
             <b>$29</b>
           </button>
-          <button type="button" role="radio" aria-checked="false">
+          <button data-part="plan" type="button" role="radio" aria-checked="false">
             <img
               class="cf-em"
               src="https://okkernoot.dev/lib/media/emoji3d/glass/rocket.webp"
@@ -364,6 +372,7 @@ const HTML = `
 customElements.define("okk-emoji-onboarding", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiOnboarding";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

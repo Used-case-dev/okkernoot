@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="StatTrio.css">
 
-<div class="okk" id="okk-stattrio">
+<div class="okk" data-okk="StatTrio" id="okk-stattrio">
   <div class="cf-s3" id="s3">
     <article class="cf-tb">
       <h3>Requests a week</h3>
@@ -50,7 +50,7 @@
       P = c.querySelectorAll("path");
     b.innerHTML = A.map(function (v, i) {
       return (
-        '<button type="button" style="--h:' +
+        '<button data-part=period type="button" style="--h:' +
         v / 54 +
         ";--i:" +
         i +

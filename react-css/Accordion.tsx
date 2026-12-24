@@ -38,13 +38,13 @@ export function Accordion() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Accordion" ref={root}>
       <div
         style={{ padding: "16px 28px", width: "100%", maxWidth: "679px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-accordion" id="acc">
           <details open>
-            <summary>
+            <summary data-part="question">
               <span>What do I bring to class?</span>
               <svg
                 viewBox="0 0 24 24"
@@ -64,7 +64,7 @@ export function Accordion() {
             </div>
           </details>
           <details>
-            <summary>
+            <summary data-part="question">
               <span>Can I cancel a class?</span>
               <svg
                 viewBox="0 0 24 24"
@@ -84,7 +84,7 @@ export function Accordion() {
             </div>
           </details>
           <details>
-            <summary>
+            <summary data-part="question">
               <span>Can I get in with a wheelchair?</span>
               <svg
                 viewBox="0 0 24 24"
@@ -104,7 +104,7 @@ export function Accordion() {
             </div>
           </details>
           <details>
-            <summary>
+            <summary data-part="question">
               <span>Where can I park?</span>
               <svg
                 viewBox="0 0 24 24"

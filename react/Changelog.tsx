@@ -15,7 +15,7 @@ export function Changelog() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Changelog" ref={root}>
       <div className="max-w-280 my-0 mx-auto py-14 px-8" style={{ paddingTop: "32px" }}>
         <div className="flex flex-wrap items-end justify-between gap-6 mb-7">
           <div
@@ -24,6 +24,7 @@ export function Changelog() {
             New
           </div>
           <a
+            data-part="follow-by-mail"
             className="text-(--ink-strong) [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [transition:text-decoration-color_var(--dur-fast)] [&&]:[text-decoration-color:color-mix(in_srgb,var(--ink-strong)_25%,transparent)] [&&]:hover:[text-decoration-color:var(--ink-strong)]"
             href="#"
             style={{ fontSize: "14px" }}

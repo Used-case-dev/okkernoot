@@ -22,7 +22,7 @@ const HTML = `
     <div class="cf-field" style="width: 180px">
       <label id="tpl">Starts at</label>
       <div class="cf-dd" id="tp">
-        <button class="cf-select" type="button" aria-expanded="true" aria-labelledby="tpl">
+        <button data-part="time" class="cf-select" type="button" aria-expanded="true" aria-labelledby="tpl">
           <span style="display: flex; align-items: center; gap: 8px"><svg
               viewBox="0 0 24 24"
               width="15"
@@ -62,10 +62,10 @@ const HTML = `
     <div class="cf-field">
       <label>Length</label>
       <div class="cf-seg" role="group" id="tpd">
-        <button aria-pressed="false" data-m="30">30 min</button>
-        <button aria-pressed="false" data-m="45">45 min</button>
-        <button aria-pressed="true" data-m="60">1 hour</button>
-        <button aria-pressed="false" data-m="90">1.5 hours</button>
+        <button data-part="option" aria-pressed="false" data-m="30">30 min</button>
+        <button data-part="option" aria-pressed="false" data-m="45">45 min</button>
+        <button data-part="option" aria-pressed="true" data-m="60">1 hour</button>
+        <button data-part="option" aria-pressed="false" data-m="90">1.5 hours</button>
       </div>
       <span class="cf-item__s" id="tps" style="margin-top: 6px"></span>
     </div>
@@ -75,6 +75,7 @@ const HTML = `
 customElements.define("okk-time-picker", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TimePicker";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -95,9 +96,9 @@ customElements.define("okk-time-picker", class extends HTMLElement {
         return String(n).padStart(2, "0");
       }
       for (var i = 6; i <= 22; i++)
-        H.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
+        H.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
       [0, 15, 30, 45].forEach(function (x) {
-        M.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
+        M.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
       });
       function draw() {
         [

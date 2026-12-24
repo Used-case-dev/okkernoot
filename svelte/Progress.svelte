@@ -31,7 +31,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Progress" use:start>
   <div
     style="
     padding: 24px 28px;

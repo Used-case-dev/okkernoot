@@ -30,7 +30,12 @@ const HTML = `
     </div>
     <div style="display: flex; align-items: center; gap: 16px; margin-top: 22px">
       <span class="cf-item__s">Saturday January 9, 10:00 Amsterdam</span>
-      <button class="cf-btn cf-btn--soft" type="button" data-do="busy:In your calendar">Add to calendar</button>
+      <button
+        data-part="add-to-calendar"
+        class="cf-btn cf-btn--soft"
+        type="button"
+        data-do="busy:In your calendar"
+      >Add to calendar</button>
     </div>
   </div>
 `;
@@ -38,6 +43,7 @@ const HTML = `
 customElements.define("okk-countdown", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Countdown";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

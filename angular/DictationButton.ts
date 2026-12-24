@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-dictation-button",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "DictationButton" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -22,7 +22,7 @@ import { mount } from "./okkernoot.js";
       >
         <canvas width="340" height="80" aria-hidden="true"></canvas>
         <time>0:00</time>
-        <button type="button" aria-label="Start talking">
+        <button data-part="start-talking" type="button" aria-label="Start talking">
           <svg
             viewBox="0 0 24 24"
             width="25"

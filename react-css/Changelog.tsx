@@ -16,11 +16,19 @@ export function Changelog() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Changelog" ref={root}>
       <div className="cf-sec" style={{ paddingTop: "32px" }}>
         <div className="cf-sec__h">
           <div className="cf-title">New</div>
-          <a className="cf-link" href="#" style={{ fontSize: "14px" }} data-do="press">Follow by mail</a>
+          <a
+            data-part="follow-by-mail"
+            className="cf-link"
+            href="#"
+            style={{ fontSize: "14px" }}
+            data-do="press"
+          >
+            Follow by mail
+          </a>
         </div>
         <div className="cf-clog">
           <div className="cf-clog__e">

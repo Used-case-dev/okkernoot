@@ -18,7 +18,7 @@ export function MetricTrio() {
     clock(0); new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { o.disconnect(); setTimeout(play, 150); } }).observe(w); pickOne(".x-mt-c").onclick = play;
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MetricTrio" ref={root}>
       <div
         className="x-mt grid grid-cols-3 gap-y-10 gap-x-12 w-full max-w-240 my-0 mx-auto py-13 px-8 text-[15.5px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:py-8 max-[760px]:px-6 max-[760px]:gap-11 max-[760px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
         id="x-mt"

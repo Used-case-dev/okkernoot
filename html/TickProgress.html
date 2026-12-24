@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="TickProgress.css">
 
-<div class="okk" id="okk-tickprogress">
+<div class="okk" data-okk="TickProgress" id="okk-tickprogress">
   <div class="cf-mid" style="min-height: 340px">
     <div class="cf-tprog" id="tp">
       <div class="cf-tprog__d"><svg viewBox="0 0 180 180"></svg><b></b></div>
@@ -19,6 +19,7 @@
           <dd id="tpe"></dd>
         </dl>
         <button
+          data-part="pause"
           class="cf-btn"
           type="button"
           id="tpb"

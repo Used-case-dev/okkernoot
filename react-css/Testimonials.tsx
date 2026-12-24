@@ -6,7 +6,7 @@ import "./Testimonials.css";
 
 export function Testimonials() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Testimonials">
       <section className="cf-pg">
         <h2 style={{ maxWidth: "560px", marginBottom: "30px" }}>They stopped making the schedule on Sunday</h2>
         <div className="cf-say">

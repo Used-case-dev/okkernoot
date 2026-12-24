@@ -7,19 +7,24 @@ const ready = styles(import.meta.url, "okkernoot.css", "PageLogin.css");
 const HTML = `
   <main class="cf-welc">
     <div class="cf-welc__f">
-      <form id="lf" novalidate>
+      <form data-part="form" id="lf" novalidate>
         <b style="font: 600 20px/24px var(--font-sans); letter-spacing: -0.04em; color: var(--ink-strong)">Studio North</b>
         <h1>Welcome back</h1>
-        <button class="cf-welc__o" type="button" data-do="toast:Opens Google"><img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="19" height="19" alt="">Continue with Google</button>
-        <button class="cf-welc__o" type="button" data-do="toast:Opens GitHub"><img src="https://okkernoot.dev/lib/media/brands/github.svg" width="19" height="19" alt="">Continue with GitHub</button>
+        <button data-part="continue-with-google" class="cf-welc__o" type="button" data-do="toast:Opens Google"><img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="19" height="19" alt="">Continue with Google</button>
+        <button data-part="continue-with-github" class="cf-welc__o" type="button" data-do="toast:Opens GitHub"><img src="https://okkernoot.dev/lib/media/brands/github.svg" width="19" height="19" alt="">Continue with GitHub</button>
         <small>or with your mail</small>
-        <label>Mail<input type="email" autocomplete="email" placeholder="you@studio.com"></label>
-        <label>Password<input type="password" autocomplete="current-password" placeholder="At least 8 characters"></label>
+        <label>Mail<input data-part="mail" type="email" autocomplete="email" placeholder="you@studio.com"></label>
+        <label>Password<input
+            data-part="password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="At least 8 characters"
+          ></label>
         <output aria-live="polite"></output>
-        <button class="cf-lbtn" type="submit">Sign in</button>
+        <button data-part="sign" class="cf-lbtn" type="submit">Sign in</button>
         <div class="cf-welc__l">
-          <a href="#" data-do="toast:We mail you a link">Forgot password</a>
-          <a href="#" data-do="toast:Goes on without an account">Go on without an account</a>
+          <a data-part="forgot-password" href="#" data-do="toast:We mail you a link">Forgot password</a>
+          <a data-part="go-without-account" href="#" data-do="toast:Goes on without an account">Go on without an account</a>
         </div>
       </form>
     </div>
@@ -30,6 +35,7 @@ const HTML = `
 customElements.define("okk-page-login", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "PageLogin";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

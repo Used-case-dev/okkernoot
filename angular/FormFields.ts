@@ -7,7 +7,7 @@ import "./okkernoot.js";
   selector: "okk-form-fields",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "FormFields" },
   styleUrls: ["./okkernoot.css", "./FormFields.css"],
   template: `
     <div
@@ -15,12 +15,14 @@ import "./okkernoot.js";
       style="gap: 18px; width: 100%; max-width: 400px; margin: 0 auto; box-sizing: border-box"
     >
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden"><label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Name</label><input
+          data-part="name"
           class="cf-input w-full h-(--control-height) py-0 px-(--space-3) rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
           value="Project framework"
         ></div>
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden">
         <label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Category</label>
         <button
+          data-part="saas"
           class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
           data-do="menu:SaaS|Online store|Services|App"
           data-set
@@ -42,6 +44,7 @@ import "./okkernoot.js";
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden">
         <label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Description</label>
         <textarea
+          data-part="description"
           class="block w-full min-h-24 py-2.5 px-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[22px] font-normal text-(--ink) resize-y outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] placeholder:text-(--ink-faint) focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
           placeholder="What is it about?"
         ></textarea>
@@ -51,14 +54,16 @@ import "./okkernoot.js";
         <label
           class="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal]"
         ><input
-            class="flex-none size-4 m-0 rounded-(--radius-sm) appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] [&&]:checked:bg-(--action) checked:shadow-[inset_0_0_0_1px_var(--action)] indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)]"
+            class="relative flex-none size-4 m-0 rounded-(--radius-sm) appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] before:-inset-2 before:absolute [&&]:checked:bg-(--action) checked:shadow-[inset_0_0_0_1px_var(--action)] indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)]"
+            data-part="option"
             type="checkbox"
             checked
           >Public</label>
         <label
           class="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal]"
         ><input
-            class="flex-none size-4 m-0 rounded-full appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] checked:bg-(--surface) [&&]:checked:shadow-[inset_0_0_0_5px_var(--action)]"
+            class="relative flex-none size-4 m-0 rounded-full appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] before:-inset-2 before:absolute indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] checked:bg-(--surface) [&&]:checked:shadow-[inset_0_0_0_5px_var(--action)]"
+            data-part="option"
             type="radio"
             name="r"
             checked
@@ -66,7 +71,8 @@ import "./okkernoot.js";
         <label
           class="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal]"
         ><input
-            class="flex-none size-4 m-0 rounded-full appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] checked:bg-(--surface) [&&]:checked:shadow-[inset_0_0_0_5px_var(--action)]"
+            class="relative flex-none size-4 m-0 rounded-full appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast)] before:-inset-2 before:absolute indeterminate:shadow-[inset_0_0_0_1px_var(--action)] focus-visible:outline-none focus-visible:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] checked:bg-(--surface) [&&]:checked:shadow-[inset_0_0_0_5px_var(--action)]"
+            data-part="option"
             type="radio"
             name="r"
           >Yearly</label>

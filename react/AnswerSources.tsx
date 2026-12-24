@@ -34,7 +34,7 @@ export function AnswerSources() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AnswerSources" ref={root}>
       <div
         className="w-full max-w-160 my-0 mx-auto font-normal tracking-[-.018em] text-(--ink-strong) [font-feature-settings:normal] text-[length:clamp(18px,2.3vw,21px)]/[1.62] max-[760px]:py-0 max-[760px]:px-4 [&_p_button.on]:bg-(--action) [&_p_button.on]:text-(--on-action) [&_p_span.on]:[background-size:100%_100%]"
         id="ax"
@@ -52,6 +52,7 @@ export function AnswerSources() {
             Yes, if at least 1.5 meters stay free for people who walk past.
           </span><button
             className="inline-grid items-center justify-items-center min-w-5.5 h-5.5 my-0 mx-0.5 py-0 px-[5px] rounded-[8px] border-0 bg-(--surface-chip) text-[12.5px]/none font-medium tracking-normal text-(--ink-strong) [vertical-align:3px] cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--action) hover:text-(--on-action)"
+            data-part="source"
             type="button"
             data-n="1"
             aria-label="Source 1"
@@ -64,6 +65,7 @@ export function AnswerSources() {
             That takes about eight weeks and costs $96 a year for one table.
           </span><button
             className="inline-grid items-center justify-items-center min-w-5.5 h-5.5 my-0 mx-0.5 py-0 px-[5px] rounded-[8px] border-0 bg-(--surface-chip) text-[12.5px]/none font-medium tracking-normal text-(--ink-strong) [vertical-align:3px] cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--action) hover:text-(--on-action)"
+            data-part="source"
             type="button"
             data-n="2"
             aria-label="Source 2"
@@ -77,6 +79,7 @@ export function AnswerSources() {
             Between November and March you have to take it inside at night.
           </span><button
             className="inline-grid items-center justify-items-center min-w-5.5 h-5.5 my-0 mx-0.5 py-0 px-[5px] rounded-[8px] border-0 bg-(--surface-chip) text-[12.5px]/none font-medium tracking-normal text-(--ink-strong) [vertical-align:3px] cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--action) hover:text-(--on-action)"
+            data-part="source"
             type="button"
             data-n="3"
             aria-label="Source 3"
@@ -89,6 +92,7 @@ export function AnswerSources() {
         >
           <a
             className="grid gap-1 py-[15px] px-4 rounded-[22px] bg-(--surface-sunk) text-[13.5px]/[19px] font-normal tracking-normal text-(--ink-muted) no-underline [transition:background-color_.2s,translate_.4s_var(--spring)] hover:bg-(--surface-chip) hover:[translate:0_-3px]"
+            data-part="source"
             href="#ax"
             data-n="1"
           >
@@ -96,6 +100,7 @@ export function AnswerSources() {
           </a>
           <a
             className="grid gap-1 py-[15px] px-4 rounded-[22px] bg-(--surface-sunk) text-[13.5px]/[19px] font-normal tracking-normal text-(--ink-muted) no-underline [transition:background-color_.2s,translate_.4s_var(--spring)] hover:bg-(--surface-chip) hover:[translate:0_-3px]"
+            data-part="source"
             href="#ax"
             data-n="2"
           >
@@ -103,6 +108,7 @@ export function AnswerSources() {
           </a>
           <a
             className="grid gap-1 py-[15px] px-4 rounded-[22px] bg-(--surface-sunk) text-[13.5px]/[19px] font-normal tracking-normal text-(--ink-muted) no-underline [transition:background-color_.2s,translate_.4s_var(--spring)] hover:bg-(--surface-chip) hover:[translate:0_-3px]"
+            data-part="source"
             href="#ax"
             data-n="3"
           >

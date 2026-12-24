@@ -141,7 +141,7 @@ export function Transitions() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Transitions" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -149,12 +149,12 @@ export function Transitions() {
           style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px", marginBottom: "14px" }}
         >
           <div className="cf-seg" role="group" id="tm">
-            <button aria-pressed="true" data-m="blur">Blur up</button>
-            <button aria-pressed="false" data-m="grow">Shape grows</button>
-            <button aria-pressed="false" data-m="fade">Crossfade</button>
-            <button aria-pressed="false" data-m="panel">Panel</button>
+            <button data-part="option" aria-pressed="true" data-m="blur">Blur up</button>
+            <button data-part="option" aria-pressed="false" data-m="grow">Shape grows</button>
+            <button data-part="option" aria-pressed="false" data-m="fade">Crossfade</button>
+            <button data-part="option" aria-pressed="false" data-m="panel">Panel</button>
           </div>
-          <button className="cf-btn" id="tp" style={{ marginLeft: "auto" }}>
+          <button data-part="play" className="cf-btn" id="tp" style={{ marginLeft: "auto" }}>
             <svg
               viewBox="0 0 24 24"
               width="14"
@@ -174,15 +174,15 @@ export function Transitions() {
           <div className="cf-tview ta">
             <div className="cf-meta" style={{ marginBottom: "12px" }}>Projects</div>
             <div className="cf-tcards">
-              <div className="cf-tcard">
+              <div data-part="card" className="cf-tcard">
                 <span className="cf-meta">Campaign</span>
                 <b>Winter deal</b>
               </div>
-              <div className="cf-tcard">
+              <div data-part="card" className="cf-tcard">
                 <span className="cf-meta">Website</span>
                 <b>Northlight</b>
               </div>
-              <div className="cf-tcard">
+              <div data-part="card" className="cf-tcard">
                 <span className="cf-meta">Onboarding</span>
                 <b>Time</b>
               </div>
@@ -193,7 +193,7 @@ export function Transitions() {
             <span className="cf-meta">Campaign</span>
             <h3>Winter deal</h3>
             <p className="cf-sub" style={{ fontSize: "14px", marginBottom: "16px" }}>Four ads on Meta and Google, live from December 8.</p>
-            <button className="cf-btn">
+            <button data-part="back" className="cf-btn">
               <svg
                 viewBox="0 0 24 24"
                 width="15"

@@ -15,6 +15,7 @@ const HTML = `
 customElements.define("okk-sortable-list", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SortableList";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -32,7 +33,7 @@ customElements.define("okk-sortable-list", class extends HTMLElement {
         '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><circle cx="9" cy="6" r="1.4"/><circle cx="15" cy="6" r="1.4"/><circle cx="9" cy="12" r="1.4"/><circle cx="15" cy="12" r="1.4"/><circle cx="9" cy="18" r="1.4"/><circle cx="15" cy="18" r="1.4"/></svg>';
       L.innerHTML = I.map(function (x) {
         return (
-          '<div class="cf-sortitem"><button class="cf-sortitem__h" type="button" aria-label="' +
+          '<div class="cf-sortitem"><button data-part=move class="cf-sortitem__h" type="button" aria-label="' +
           x[0] +
           ' move">' +
           H +

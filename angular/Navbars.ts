@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-navbars",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Navbars" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -27,15 +27,17 @@ import { mount } from "./okkernoot.js";
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Work</a><a class="motion-reduce:transition-none!" href="#">Prices</a><a class="motion-reduce:transition-none!" href="#">People</a><a class="motion-reduce:transition-none!" href="#">Journal</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="work" href="#">Work</a><a class="motion-reduce:transition-none!" data-part="prices" href="#">Prices</a><a class="motion-reduce:transition-none!" data-part="people" href="#">People</a><a class="motion-reduce:transition-none!" data-part="journal" href="#">Journal</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="plan-call"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Plan a call</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
@@ -65,7 +67,7 @@ import { mount } from "./okkernoot.js";
             class="x-nb-l relative flex ml-[-15px] max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-[rgba(255,255,255,.18)] opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Cabins</a><a class="motion-reduce:transition-none!" href="#">Getting there</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="cabins" href="#">Cabins</a><a class="motion-reduce:transition-none!" data-part="getting-there" href="#">Getting there</a></div>
           <b
             class="text-[19px]/[26px] font-medium tracking-[-.034em] max-[760px]:-order-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Norr</b>
@@ -73,10 +75,12 @@ import { mount } from "./okkernoot.js";
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="see-the-dates"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-white [&&]:text-[#111113] [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >See the dates</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-[rgba(255,255,255,.18)] max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
@@ -104,7 +108,7 @@ import { mount } from "./okkernoot.js";
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Bikes</a><a class="motion-reduce:transition-none!" href="#">Parts</a><a class="motion-reduce:transition-none!" href="#">Repairs</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="bikes" href="#">Bikes</a><a class="motion-reduce:transition-none!" data-part="parts" href="#">Parts</a><a class="motion-reduce:transition-none!" data-part="repairs" href="#">Repairs</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
@@ -113,11 +117,13 @@ import { mount } from "./okkernoot.js";
             >
               <input
                 class="motion-reduce:transition-none!"
+                data-part="search"
                 aria-label="Search"
                 placeholder="Bell, tire, light"
                 tabindex="-1"
               >
               <button
+                data-part="search"
                 class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
                 type="button"
                 aria-label="Search"
@@ -133,6 +139,7 @@ import { mount } from "./okkernoot.js";
               </button>
             </div>
             <button
+              data-part="bag"
               class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
               type="button"
               aria-label="Bag"
@@ -170,15 +177,17 @@ import { mount } from "./okkernoot.js";
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Tonight</a><a class="motion-reduce:transition-none!" href="#">Program</a><a class="motion-reduce:transition-none!" href="#">Bar</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="tonight" href="#">Tonight</a><a class="motion-reduce:transition-none!" data-part="program" href="#">Program</a><a class="motion-reduce:transition-none!" data-part="bar" href="#">Bar</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="tickets"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Tickets</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"

@@ -2,10 +2,11 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Toggle.css">
 
-<div class="okk" id="okk-toggle">
+<div class="okk" data-okk="Toggle" id="okk-toggle">
   <div class="x-to" id="x-to"><label>
       <span><b>Tell me about new bookings</b>On your phone, right away</span>
       <button
+        data-part="option"
         class="x-to__k"
         type="button"
         role="switch"
@@ -14,13 +15,37 @@
       ></button>
     </label> <label>
       <span><b>Sound</b><span data-l>Quiet until you turn it on</span></span>
-      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Sound"></button>
+      <button
+        data-part="option"
+        class="x-to__k"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Sound"
+      ></button>
     </label> <label>
       <span><b data-n>By day</b>Lights and colors go along</span>
-      <button class="x-to__k x-to__s" type="button" role="switch" aria-checked="false" aria-label="Night"><i></i></button>
+      <button
+        data-part="option"
+        class="x-to__k x-to__s"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Night"
+      >
+        <i></i>
+      </button>
     </label> <label>
       <span><b>Backup</b>Comes with a plan</span>
-      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Backup" disabled></button>
+      <button
+        data-part="option"
+        class="x-to__k"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Backup"
+        disabled
+      ></button>
     </label></div>
 </div>
 

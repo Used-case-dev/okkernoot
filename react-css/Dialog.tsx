@@ -13,7 +13,7 @@ export function Dialog() {
       s = query(".cf-scrim"),
       w = d.parentNode,
       b = d.querySelectorAll("button"),
-      o = document.createElement("button");
+      o = document.createElement("button"); o.dataset.part = "delete-project";
     o.className = "cf-btn cf-btn--soft";
     o.type = "button";
     o.textContent = "Delete project";
@@ -47,7 +47,7 @@ export function Dialog() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Dialog" ref={root}>
       <div
         style={{ position: "relative", minHeight: "max(300px, 100vh)", display: "grid", placeItems: "center" }}
       >
@@ -56,8 +56,8 @@ export function Dialog() {
           <div className="cf-h2">Delete project?</div>
           <p className="cf-sub" style={{ fontSize: "14px" }}>Project framework and its 11 tasks will be deleted. You cannot undo this.</p>
           <div className="cf-dialog__actions">
-            <button className="cf-btn">Cancel</button>
-            <button className="cf-btn cf-btn--danger">Delete</button>
+            <button data-part="cancel" className="cf-btn">Cancel</button>
+            <button data-part="delete" className="cf-btn cf-btn--danger">Delete</button>
           </div>
         </div>
       </div>

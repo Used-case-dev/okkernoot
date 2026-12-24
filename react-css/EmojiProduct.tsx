@@ -139,7 +139,7 @@ export function EmojiProduct() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiProduct" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg" data-em-shop="">
           <article className="cf-ep s3">
@@ -154,6 +154,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="cf-ec__go"
                 type="button"
                 aria-pressed="true"
@@ -210,6 +211,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="cf-ec__go"
                 type="button"
                 aria-pressed="true"
@@ -266,6 +268,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="cf-ec__go"
                 type="button"
                 aria-pressed="false"
@@ -322,6 +325,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="cf-ec__go"
                 type="button"
                 aria-pressed="false"
@@ -372,6 +376,7 @@ export function EmojiProduct() {
               <span className="cf-ec__price">$240</span>
               <div className="cf-ec__sw" role="radiogroup" aria-label="Color" data-em-group="">
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="true"
@@ -381,6 +386,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#f2a35c" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"
@@ -390,6 +396,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#5cc99a" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"
@@ -399,6 +406,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#6aa6f2" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"

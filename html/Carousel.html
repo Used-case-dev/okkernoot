@@ -2,12 +2,19 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Carousel.css">
 
-<div class="okk" id="okk-carousel">
+<div class="okk" data-okk="Carousel" id="okk-carousel">
   <div style="padding: 24px 28px">
     <div class="cf-carousel" id="car">
       <div class="cf-carousel__head">
         <div class="cf-h1">New in</div>
-        <button class="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+        <button
+          data-part="previous"
+          class="cf-ib"
+          type="button"
+          data-tip="Previous"
+          aria-label="Previous"
+          data-m="-1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -22,7 +29,15 @@
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button class="cf-ib" type="button" data-tip="Next" data-tip-align="end" aria-label="Next" data-m="1">
+        <button
+          data-part="next"
+          class="cf-ib"
+          type="button"
+          data-tip="Next"
+          data-tip-align="end"
+          aria-label="Next"
+          data-m="1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="17"

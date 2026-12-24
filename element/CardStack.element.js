@@ -7,25 +7,32 @@ const ready = styles(import.meta.url, "okkernoot.css", "CardStack.css");
 const HTML = `
   <div style="padding: 28px; display: flex; flex-direction: column; align-items: center; gap: 18px">
     <div class="cf-cstack" id="cs">
-      <figure class="cf-cstack__c" style="margin: 0">
+      <figure class="cf-cstack__c" data-part="card" data-drag style="margin: 0">
         <img src="https://okkernoot.dev/lib/media/photos/sun-woman.jpg" alt="">
         <figcaption>Morning class in the sun<span>Every Tuesday 07:30</span></figcaption>
       </figure>
-      <figure class="cf-cstack__c" style="margin: 0">
+      <figure class="cf-cstack__c" data-part="card" data-drag style="margin: 0">
         <img src="https://okkernoot.dev/lib/media/photos/sky-woman.jpg" alt="">
         <figcaption>Breathwork on the roof<span>Friday 18:00</span></figcaption>
       </figure>
-      <figure class="cf-cstack__c" style="margin: 0">
+      <figure class="cf-cstack__c" data-part="card" data-drag style="margin: 0">
         <img src="https://okkernoot.dev/lib/media/photos/home-living.jpg" alt="">
         <figcaption>Yin by candlelight<span>Sunday 19:30</span></figcaption>
       </figure>
-      <figure class="cf-cstack__c" style="margin: 0">
+      <figure class="cf-cstack__c" data-part="card" data-drag style="margin: 0">
         <img src="https://okkernoot.dev/lib/media/photos/cafe-latte.jpg" alt="">
         <figcaption>Tea after class<span>Every day</span></figcaption>
       </figure>
     </div>
     <div style="display: flex; gap: 6px">
-      <button class="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+      <button
+        data-part="previous"
+        class="cf-ib"
+        type="button"
+        data-tip="Previous"
+        aria-label="Previous"
+        data-m="-1"
+      >
         <svg
           viewBox="0 0 24 24"
           width="17"
@@ -40,7 +47,7 @@ const HTML = `
           <path d="m14 6-6 6 6 6"></path>
         </svg>
       </button>
-      <button class="cf-ib" type="button" data-tip="Next" aria-label="Next" data-m="1">
+      <button data-part="next" class="cf-ib" type="button" data-tip="Next" aria-label="Next" data-m="1">
         <svg
           viewBox="0 0 24 24"
           width="17"
@@ -62,6 +69,7 @@ const HTML = `
 customElements.define("okk-card-stack", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CardStack";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

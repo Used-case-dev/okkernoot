@@ -17,7 +17,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Navbars" ref="root">
     <div
       class="x-nb grid gap-3.5 w-full max-w-280 my-0 mx-auto py-7 px-5 text-[15px]/[20px] font-medium tracking-[-.012em] [font-feature-settings:normal] max-[760px]:py-4 max-[760px]:px-3 [&_a]:text-inherit [&_a]:no-underline [&_button]:border-0 [&_button]:[font:inherit] [&_button]:text-inherit [&_button]:cursor-pointer [&_button]:[transition:scale_.4s_var(--spring),background-color_.2s] [&_button:active]:scale-94 [&_a:focus-visible]:rounded-[12px] [&_a:focus-visible]:[outline:1px_solid_currentColor] [&&_a:focus-visible]:[outline-offset:2px] [&_button:focus-visible]:rounded-[12px] [&_button:focus-visible]:[outline:1px_solid_currentColor] [&&_button:focus-visible]:[outline-offset:2px]"
       id="x-nb"
@@ -35,15 +35,17 @@ onBeforeUnmount(() => stop?.());
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Work</a><a class="motion-reduce:transition-none!" href="#">Prices</a><a class="motion-reduce:transition-none!" href="#">People</a><a class="motion-reduce:transition-none!" href="#">Journal</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="work" href="#">Work</a><a class="motion-reduce:transition-none!" data-part="prices" href="#">Prices</a><a class="motion-reduce:transition-none!" data-part="people" href="#">People</a><a class="motion-reduce:transition-none!" data-part="journal" href="#">Journal</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="plan-call"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Plan a call</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
@@ -73,7 +75,7 @@ onBeforeUnmount(() => stop?.());
             class="x-nb-l relative flex ml-[-15px] max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-[rgba(255,255,255,.18)] opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Cabins</a><a class="motion-reduce:transition-none!" href="#">Getting there</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="cabins" href="#">Cabins</a><a class="motion-reduce:transition-none!" data-part="getting-there" href="#">Getting there</a></div>
           <b
             class="text-[19px]/[26px] font-medium tracking-[-.034em] max-[760px]:-order-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Norr</b>
@@ -81,10 +83,12 @@ onBeforeUnmount(() => stop?.());
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="see-the-dates"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-white [&&]:text-[#111113] [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >See the dates</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-[rgba(255,255,255,.18)] max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
@@ -112,7 +116,7 @@ onBeforeUnmount(() => stop?.());
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Bikes</a><a class="motion-reduce:transition-none!" href="#">Parts</a><a class="motion-reduce:transition-none!" href="#">Repairs</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="bikes" href="#">Bikes</a><a class="motion-reduce:transition-none!" data-part="parts" href="#">Parts</a><a class="motion-reduce:transition-none!" data-part="repairs" href="#">Repairs</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
@@ -121,11 +125,13 @@ onBeforeUnmount(() => stop?.());
             >
               <input
                 class="motion-reduce:transition-none!"
+                data-part="search"
                 aria-label="Search"
                 placeholder="Bell, tire, light"
                 tabindex="-1"
               >
               <button
+                data-part="search"
                 class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
                 type="button"
                 aria-label="Search"
@@ -141,6 +147,7 @@ onBeforeUnmount(() => stop?.());
               </button>
             </div>
             <button
+              data-part="bag"
               class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
               type="button"
               aria-label="Bag"
@@ -178,15 +185,17 @@ onBeforeUnmount(() => stop?.());
             class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
               class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
-            ></i><a class="motion-reduce:transition-none!" href="#">Tonight</a><a class="motion-reduce:transition-none!" href="#">Program</a><a class="motion-reduce:transition-none!" href="#">Bar</a></div>
+            ></i><a class="motion-reduce:transition-none!" data-part="tonight" href="#">Tonight</a><a class="motion-reduce:transition-none!" data-part="program" href="#">Program</a><a class="motion-reduce:transition-none!" data-part="bar" href="#">Bar</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
+              data-part="tickets"
               class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Tickets</button>
             <button
+              data-part="menu"
               class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"

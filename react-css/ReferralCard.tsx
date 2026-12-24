@@ -28,14 +28,19 @@ export function ReferralCard() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ReferralCard" ref={root}>
       <div className="cf-sbx cf-refc" id="rf" style={{ maxWidth: "640px" }}>
         <div>
           <h2>A month for them, a month for you</h2>
           <p aria-live="polite">Lina and Joris came through you. That is two months free.</p>
           <div className="cf-refl">
-            <input readOnly defaultValue="okkernoot.dev/with/emma" aria-label="Your link" />
-            <button className="cf-b cf-b--main" type="button">Copy</button>
+            <input
+              data-part="your-link"
+              readOnly
+              defaultValue="okkernoot.dev/with/emma"
+              aria-label="Your link"
+            />
+            <button data-part="copy" className="cf-b cf-b--main" type="button">Copy</button>
           </div>
         </div>
         <div aria-hidden="true">

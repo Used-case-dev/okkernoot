@@ -73,13 +73,14 @@ export function Gauge() {
     set();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Gauge" ref={root}>
       <div className="cf-mid" style={{ minHeight: "480px" }}>
         <div className="cf-dial" id="ga">
           <svg viewBox="0 0 400 210" aria-hidden="true" />
           <strong>0</strong>
           <span />
           <input
+            data-part="how-full"
             className="cf-slider"
             type="range"
             min="0"

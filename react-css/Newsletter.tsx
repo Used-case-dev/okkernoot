@@ -15,20 +15,21 @@ export function Newsletter() {
     f.onsubmit = function (e) { e.preventDefault(); var p = document.createElement("p"); p.className = "x-nl__y"; p.setAttribute("role", "status"); p.textContent = "The next one comes on the first of January."; f.replaceWith(p); };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Newsletter" ref={root}>
       <section className="x-nl" id="x-nl">
         <div className="x-nl__l">
           <h2>One letter a month, about one house</h2>
           <p>What it cost, what went wrong and what we would do again.</p>
-          <form>
+          <form data-part="form">
             <input
+              data-part="your-mail-address"
               type="email"
               autoComplete="email"
               placeholder="Your mail address"
               aria-label="Your mail address"
               required
             />
-            <button type="submit" aria-label="Send me the letter">
+            <button data-part="send-me-letter" type="submit" aria-label="Send me the letter">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -52,7 +53,7 @@ export function Newsletter() {
               <span className="t" />
             </span>
             <div>
-              <button type="button" aria-label="Older letter">
+              <button data-part="older-letter" type="button" aria-label="Older letter">
                 <svg
                   viewBox="0 0 24 24"
                   width="19"
@@ -66,7 +67,7 @@ export function Newsletter() {
                   <path d="m14.500 6-6 6 6 6" />
                 </svg>
               </button>
-              <button type="button" aria-label="Newer letter">
+              <button data-part="newer-letter" type="button" aria-label="Newer letter">
                 <svg
                   viewBox="0 0 24 24"
                   width="19"

@@ -24,7 +24,7 @@ onMounted(() => {
         d[1] +
         '">' +
         (d[5] ? "<span>" + d[5] + "</span>" : "") +
-        '<button type="button" aria-label="Put ' +
+        '<button data-part=put type="button" aria-label="Put ' +
         d[1] +
         ' in the bag"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.500L19 7.5"/></svg></button></div><div class="cf-pcs2-t flex justify-between gap-2.5 px-0.5 pt-3 pb-0 text-[15px]/[21px] font-medium text-(--ink-strong)"><span>' +
         d[1] +
@@ -36,7 +36,7 @@ onMounted(() => {
         d[4]
           .map(function (c, k) {
             return (
-              '<button type="button" role="radio" aria-checked="' +
+              '<button data-part=color type="button" role="radio" aria-checked="' +
               (k === 0) +
               '" aria-label="Color ' +
               (k + 1) +
@@ -71,7 +71,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ProductCard" ref="root">
     <div
       class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_img]:block"
     >

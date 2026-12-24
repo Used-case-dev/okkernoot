@@ -58,7 +58,7 @@ export function CompareLines() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CompareLines" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "440px", padding: "28px 20px" }}

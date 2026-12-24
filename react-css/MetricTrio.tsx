@@ -19,7 +19,7 @@ export function MetricTrio() {
     clock(0); new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { o.disconnect(); setTimeout(play, 150); } }).observe(w); pickOne(".x-mt__c").onclick = play;
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MetricTrio" ref={root}>
       <div className="x-mt" id="x-mt">
         <div>
           <figure>

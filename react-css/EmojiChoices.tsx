@@ -139,11 +139,11 @@ export function EmojiChoices() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiChoices" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <div className="cf-ecat s12" role="radiogroup" aria-label="Category" data-em-group="">
-            <button type="button" role="radio" aria-checked="true">
+            <button data-part="category" type="button" role="radio" aria-checked="true">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/house.webp"
@@ -155,7 +155,7 @@ export function EmojiChoices() {
               />
               <span>Homes</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/bed.webp"
@@ -167,7 +167,7 @@ export function EmojiChoices() {
               />
               <span>Rooms</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/sailboat.webp"
@@ -179,7 +179,7 @@ export function EmojiChoices() {
               />
               <span>Boats</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp"
@@ -191,7 +191,7 @@ export function EmojiChoices() {
               />
               <span>Bikes</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/guitar.webp"
@@ -203,7 +203,7 @@ export function EmojiChoices() {
               />
               <span>Music</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/cake.webp"
@@ -215,7 +215,7 @@ export function EmojiChoices() {
               />
               <span>Party</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/camera.webp"
@@ -227,7 +227,7 @@ export function EmojiChoices() {
               />
               <span>Photo</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="cf-em"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/coffee-cup.webp"
@@ -255,6 +255,7 @@ export function EmojiChoices() {
                 />
                 <span>Notifications</span>
                 <button
+                  data-part="toggle"
                   className="cf-toggle"
                   type="button"
                   role="switch"
@@ -275,6 +276,7 @@ export function EmojiChoices() {
                 />
                 <span>Sign in with a code</span>
                 <button
+                  data-part="toggle"
                   className="cf-toggle"
                   type="button"
                   role="switch"
@@ -295,6 +297,7 @@ export function EmojiChoices() {
                 />
                 <span>Backup every night</span>
                 <button
+                  data-part="toggle"
                   className="cf-toggle"
                   type="button"
                   role="switch"

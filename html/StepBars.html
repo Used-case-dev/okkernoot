@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="StepBars.css">
 
-<div class="okk" id="okk-stepbars">
+<div class="okk" data-okk="StepBars" id="okk-stepbars">
   <div class="cf-mid" style="min-height: 460px; padding: 28px 20px">
     <div class="cf-steps3" id="sb">
       <div class="cf-h2">Payments this week</div>
@@ -32,7 +32,7 @@
       var h = (d[1] / 650) * M,
         n = D[i + 1] ? (D[i + 1][1] / 650) * M : h;
       return (
-        '<button class="cf-gbtn" type="button" data-i="' +
+        '<button data-part=step class="cf-gbtn" type="button" data-i="' +
         i +
         '" style="--h:' +
         h +

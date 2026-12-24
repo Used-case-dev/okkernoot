@@ -6,7 +6,7 @@ import "./Bento.css";
 
 export function Bento() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Bento">
       <section className="cf-pg" style={{ paddingTop: "44px" }}>
         <h2 style={{ maxWidth: "560px" }}>Everything a studio does before nine</h2>
         <div className="cf-bnt">

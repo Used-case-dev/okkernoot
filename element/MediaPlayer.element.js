@@ -13,7 +13,14 @@ const HTML = `
         <div class="cf-tune__c"></div>
         <div class="cf-tune__t">
           <div><b></b><span></span></div>
-          <button class="cf-rbn" type="button" aria-label="Keep" aria-pressed="false" style="background: none">
+          <button
+            data-part="keep"
+            class="cf-rbn"
+            type="button"
+            aria-label="Keep"
+            aria-pressed="false"
+            style="background: none"
+          >
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -31,10 +38,17 @@ const HTML = `
             </svg>
           </button>
         </div>
-        <div class="cf-tune__w" role="slider" tabindex="0" aria-label="Place in the song" aria-valuemin="0"></div>
+        <div
+          data-part="place-song"
+          class="cf-tune__w"
+          role="slider"
+          tabindex="0"
+          aria-label="Place in the song"
+          aria-valuemin="0"
+        ></div>
         <div class="cf-tune__s"><span></span><span></span></div>
         <div class="cf-tune__b">
-          <button class="cf-rbn" type="button" aria-label="Previous">
+          <button data-part="previous" class="cf-rbn" type="button" aria-label="Previous">
             <svg
               viewBox="0 0 24 24"
               width="24"
@@ -49,8 +63,8 @@ const HTML = `
               <path d="M18 6v12l-8-6zM6 6v12"></path>
             </svg>
           </button>
-          <button class="cf-rbn cf-tune__p" type="button" aria-label="Play"></button>
-          <button class="cf-rbn" type="button" aria-label="Next">
+          <button data-part="play" class="cf-rbn cf-tune__p" type="button" aria-label="Play"></button>
+          <button data-part="next" class="cf-rbn" type="button" aria-label="Next">
             <svg
               viewBox="0 0 24 24"
               width="24"
@@ -76,10 +90,17 @@ const HTML = `
           playsinline
         ></video>
         <div>
-          <button type="button" aria-label="Play"></button>
+          <button data-part="play" type="button" aria-label="Play"></button>
           <span>0:00</span>
-          <input type="range" min="0" max="1000" value="0" aria-label="Place in the video">
-          <button type="button" aria-label="Full screen">
+          <input
+            data-part="place-video"
+            type="range"
+            min="0"
+            max="1000"
+            value="0"
+            aria-label="Place in the video"
+          >
+          <button data-part="full-screen" type="button" aria-label="Full screen">
             <svg
               viewBox="0 0 24 24"
               width="19"
@@ -103,6 +124,7 @@ const HTML = `
 customElements.define("okk-media-player", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "MediaPlayer";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

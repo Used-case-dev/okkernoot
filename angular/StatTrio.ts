@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-stat-trio",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "StatTrio" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -15,7 +15,7 @@ import { mount } from "./okkernoot.js";
       id="s3"
     >
       <article
-        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#dfe9ff] [--fg:#1c4796] [--sd:#2a64dc] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#1b2b49] [[data-theme=dark]_&]:[--fg:#b9d0ff] [[data-theme=dark]_&]:[--sd:#3b74ea]"
+        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#dfe9ff] [--fg:#1c4796] [--sd:#2a64dc] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#1b2b49] [[data-theme=dark]_&]:[--fg:#b9d0ff] [[data-theme=dark]_&]:[--sd:#2f68de]"
       >
         <h3 class="m-0 text-[15px]/[21px] font-normal">Requests a week</h3>
         <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums" data-a>54</b>
@@ -27,7 +27,7 @@ import { mount } from "./okkernoot.js";
         ></div>
       </article>
       <article
-        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#d8f1e0] [--fg:#175c38] [--sd:#1f8a55] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#17352a] [[data-theme=dark]_&]:[--fg:#a9e3c3] [[data-theme=dark]_&]:[--sd:#24935c]"
+        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#d8f1e0] [--fg:#175c38] [--sd:#1a7d4c] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#17352a] [[data-theme=dark]_&]:[--fg:#a9e3c3] [[data-theme=dark]_&]:[--sd:#1d8050]"
       >
         <h3 class="m-0 text-[15px]/[21px] font-normal">Minutes on the page</h3>
         <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums" data-b>4.8</b>
@@ -49,7 +49,7 @@ import { mount } from "./okkernoot.js";
         </div>
       </article>
       <article
-        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#ffe5cc] [--fg:#8a4211] [--sd:#c9560f] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#41291a] [[data-theme=dark]_&]:[--fg:#ffcda3] [[data-theme=dark]_&]:[--sd:#d96f25]"
+        class="flex flex-col min-w-0 h-101 px-6 pt-6 pb-5.5 rounded-[30px] bg-(--surface-sunk) [--bg:#ffe5cc] [--fg:#8a4211] [--sd:#b94d0c] max-[820px]:h-89 [[data-theme=dark]_&]:[--bg:#41291a] [[data-theme=dark]_&]:[--fg:#ffcda3] [[data-theme=dark]_&]:[--sd:#b95813]"
       >
         <h3 class="m-0 text-[15px]/[21px] font-normal">Found through friends</h3>
         <b class="text-[46px]/[54px] font-normal tracking-[-.06em] text-(--ink-strong) tabular-nums">61%</b>
@@ -90,7 +90,7 @@ export class StatTrio {
         P = c.querySelectorAll("path");
       b.innerHTML = A.map(function (v, i) {
         return (
-          '<button type="button" style="--h:' +
+          '<button data-part=period type="button" style="--h:' +
           v / 54 +
           ";--i:" +
           i +

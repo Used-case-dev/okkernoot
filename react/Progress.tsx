@@ -31,7 +31,7 @@ export function Progress() {
     }, 420);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Progress" ref={root}>
       <div
         style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "26px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >

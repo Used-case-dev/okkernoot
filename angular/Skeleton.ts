@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-skeleton",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Skeleton" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

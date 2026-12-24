@@ -27,13 +27,14 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="QuoteCards" ref="root">
     <section class="cf-k cf-kd x-qc py-14 px-0 bg-(--surface) text-white">
       <div
         class="x-qc-r flex gap-5 py-0 px-[max(20px,calc(50%_-_500px))] overflow-x-auto [scrollbar-width:none] [scroll-snap-type:x_mandatory] [scroll-padding:0_max(20px,calc(50%_-_500px))]"
       >
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img
@@ -55,6 +56,7 @@ onBeforeUnmount(() => stop?.());
         </button>
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img
@@ -76,6 +78,7 @@ onBeforeUnmount(() => stop?.());
         </button>
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img

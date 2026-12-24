@@ -40,7 +40,7 @@ const HTML = `
       </div>
       <div class="cf-fab is-open" id="fab">
         <div class="cf-fab__acts">
-          <button type="button"><svg
+          <button data-part="upload-photo" type="button"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -55,7 +55,7 @@ const HTML = `
               <circle cx="9" cy="10" r="1.5"></circle>
               <path d="m20 16-4.5-4.5L7 19"></path>
             </svg>Upload photo</button>
-          <button type="button"><svg
+          <button data-part="plan-class" type="button"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -69,7 +69,7 @@ const HTML = `
               <rect x="4" y="5" width="16" height="15" rx="2.5"></rect>
               <path d="M8 3v4M16 3v4M4 10h16"></path>
             </svg>Plan a class</button>
-          <button type="button"><svg
+          <button data-part="note" type="button"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -82,7 +82,7 @@ const HTML = `
             >
               <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3"></path>
             </svg>Note</button>
-          <button type="button"><svg
+          <button data-part="task" type="button"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -96,7 +96,7 @@ const HTML = `
               <path d="m5 12 4 4 10-10"></path>
             </svg>Task</button>
         </div>
-        <button class="cf-fab__main" type="button" aria-label="Add" aria-expanded="true">
+        <button data-part="add" class="cf-fab__main" type="button" aria-label="Add" aria-expanded="true">
           <svg
             viewBox="0 0 24 24"
             width="22"
@@ -118,6 +118,7 @@ const HTML = `
 customElements.define("okk-floating-actions", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "FloatingActions";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

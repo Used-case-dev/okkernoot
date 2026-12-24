@@ -2,11 +2,11 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="AiInput.css">
 
-<div class="okk" id="okk-aiinput">
+<div class="okk" data-okk="AiInput" id="okk-aiinput">
   <div style="padding: 32px 28px; max-width: 720px; margin: 0 auto" class="cf-aihome">
     <h2>How can I help, Nora?</h2>
     <div class="cf-aibar">
-      <button class="cf-aibar__plus" aria-expanded="true" aria-label="Add">
+      <button data-part="add" class="cf-aibar__plus" aria-expanded="true" aria-label="Add">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -21,8 +21,8 @@
           <path d="M12 5v14M5 12h14"></path>
         </svg>
       </button>
-      <input placeholder="Ask a question">
-      <button class="cf-aibar__opt" aria-pressed="false">
+      <input data-part="ask-question" placeholder="Ask a question">
+      <button data-part="think-longer" class="cf-aibar__opt" aria-pressed="false">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -41,7 +41,7 @@
         </svg>
         <span>Think longer</span>
       </button>
-      <button class="cf-ib" data-tip="Dictate" aria-label="Dictate" data-do="press">
+      <button data-part="dictate" class="cf-ib" data-tip="Dictate" aria-label="Dictate" data-do="press">
         <svg
           viewBox="0 0 24 24"
           width="17"
@@ -57,7 +57,7 @@
           <path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path>
         </svg>
       </button>
-      <button class="cf-aibar__voice" aria-label="Voice" data-do="press">
+      <button data-part="voice" class="cf-aibar__voice" aria-label="Voice" data-do="press">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -75,7 +75,7 @@
     </div>
     <div class="cf-aimenu">
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             viewBox="0 0 24 24"
             width="17"
             height="17"
@@ -92,7 +92,7 @@
           </svg>Add photos and files<span>Upload from your computer</span></div>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             viewBox="0 0 24 24"
             width="17"
             height="17"
@@ -107,7 +107,7 @@
           </svg>Add from library<span>Browse your files</span></div>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             viewBox="0 0 24 24"
             width="17"
             height="17"
@@ -124,7 +124,7 @@
           </svg>Make an image<span>Describe what you want to see</span></div>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             viewBox="0 0 24 24"
             width="17"
             height="17"
@@ -140,7 +140,7 @@
           </svg>Search the web<span>With current sources</span></div>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             viewBox="0 0 24 24"
             width="17"
             height="17"
@@ -158,7 +158,7 @@
           </svg>Think<span>For longer answers</span></div>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             class="cf-logo"
             viewBox="0 0 24 24"
             width="17"
@@ -170,10 +170,10 @@
               d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"
             ></path>
           </svg>Gmail<span>Read and manage your mail</span></div>
-        <button class="cf-btn" data-do="busy:Connected">Connect</button>
+        <button data-part="connect" class="cf-btn" data-do="busy:Connected">Connect</button>
       </div>
       <div class="cf-aimenu__row">
-        <div class="cf-aimenu__item"><svg
+        <div data-part="menu-item" class="cf-aimenu__item"><svg
             class="cf-logo"
             viewBox="0 0 24 24"
             width="17"
@@ -185,7 +185,7 @@
               d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
             ></path>
           </svg>GitHub<span>Repositories and pull requests</span></div>
-        <button class="cf-btn" data-do="busy:Connected">Connect</button>
+        <button data-part="connect" class="cf-btn" data-do="busy:Connected">Connect</button>
       </div>
     </div>
   </div>

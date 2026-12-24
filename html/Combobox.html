@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Combobox.css">
 
-<div class="okk" id="okk-combobox">
+<div class="okk" data-okk="Combobox" id="okk-combobox">
   <div
     style="padding: 28px; width: 100%; max-width: 340px; margin: 0 auto; box-sizing: border-box; min-height: 294px"
   >
@@ -24,6 +24,7 @@
           <path d="m20 20-4-4"></path>
         </svg>
         <input
+          data-part="search-city"
           class="cf-input"
           id="cbi"
           role="combobox"
@@ -96,7 +97,7 @@
             ? esc(p.slice(0, k)) + "<mark>" + esc(p.slice(k, k + q.length)) + "</mark>" + esc(p.slice(k + q.length))
             : esc(p);
           return (
-            '<button class="cf-listbox__o' +
+            '<button data-part=option class="cf-listbox__o' +
             (i === ai ? " is-active" : "") +
             '" role="option" aria-selected="false" data-v="' +
             p +

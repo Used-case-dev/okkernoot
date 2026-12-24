@@ -7,7 +7,7 @@ import "./ThankYou.css";
 
 export function ThankYou() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="ThankYou">
       <div className="cf-mid" style={{ minHeight: "640px" }}>
         <div className="cf-thx">
           <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
@@ -31,8 +31,16 @@ export function ThankYou() {
             <dt>Renews on</dt>
             <dd>December 22, 2027</dd>
           </dl>
-          <button className="cf-b cf-b--main" type="button" data-do="toast:Opens your studio">Open your studio</button>
           <button
+            data-part="open-your-studio"
+            className="cf-b cf-b--main"
+            type="button"
+            data-do="toast:Opens your studio"
+          >
+            Open your studio
+          </button>
+          <button
+            data-part="download-receipt"
             className="cf-b cf-b--text"
             type="button"
             style={{ marginTop: "4px" }}

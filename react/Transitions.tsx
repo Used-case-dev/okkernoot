@@ -141,7 +141,7 @@ export function Transitions() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Transitions" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -153,12 +153,13 @@ export function Transitions() {
             role="group"
             id="tm"
           >
-            <button aria-pressed="true" data-m="blur">Blur up</button>
-            <button aria-pressed="false" data-m="grow">Shape grows</button>
-            <button aria-pressed="false" data-m="fade">Crossfade</button>
-            <button aria-pressed="false" data-m="panel">Panel</button>
+            <button data-part="option" aria-pressed="true" data-m="blur">Blur up</button>
+            <button data-part="option" aria-pressed="false" data-m="grow">Shape grows</button>
+            <button data-part="option" aria-pressed="false" data-m="fade">Crossfade</button>
+            <button data-part="option" aria-pressed="false" data-m="panel">Panel</button>
           </div>
           <button
+            data-part="play"
             className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             id="tp"
             style={{ marginLeft: "auto" }}
@@ -188,7 +189,8 @@ export function Transitions() {
             </div>
             <div className="grid grid-cols-3 gap-3">
               <div
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left]"
+                data-part="card"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
               >
                 <span
                   className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
@@ -202,7 +204,8 @@ export function Transitions() {
                 </b>
               </div>
               <div
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left]"
+                data-part="card"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
               >
                 <span
                   className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
@@ -216,7 +219,8 @@ export function Transitions() {
                 </b>
               </div>
               <div
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left]"
+                data-part="card"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
               >
                 <span
                   className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
@@ -255,6 +259,7 @@ export function Transitions() {
               Four ads on Meta and Google, live from December 8.
             </p>
             <button
+              data-part="back"
               className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             >
               <svg

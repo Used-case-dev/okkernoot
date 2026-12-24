@@ -60,24 +60,24 @@ export function Segmented() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Segmented" ref={root}>
       <div
         className="cf-col"
         style={{ width: "100%", maxWidth: "380px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-seg" role="group">
-          <button aria-pressed="true">Log in</button>
-          <button aria-pressed="false">Sign up</button>
+          <button data-part="option" aria-pressed="true">Log in</button>
+          <button data-part="option" aria-pressed="false">Sign up</button>
         </div>
         <div className="cf-seg" role="group">
-          <button aria-pressed="false">List</button>
-          <button aria-pressed="true">Cards</button>
-          <button aria-pressed="false">Timeline</button>
+          <button data-part="option" aria-pressed="false">List</button>
+          <button data-part="option" aria-pressed="true">Cards</button>
+          <button data-part="option" aria-pressed="false">Timeline</button>
         </div>
         <div className="cf-tabs" role="group">
-          <button aria-pressed="false">Day</button>
-          <button aria-pressed="false">Week</button>
-          <button aria-pressed="true">Month</button>
+          <button data-part="option" aria-pressed="false">Day</button>
+          <button data-part="option" aria-pressed="false">Week</button>
+          <button data-part="option" aria-pressed="true">Month</button>
         </div>
       </div>
     </div>

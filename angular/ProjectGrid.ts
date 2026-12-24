@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-project-grid",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ProjectGrid" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -23,10 +23,10 @@ import { mount } from "./okkernoot.js";
           role="radiogroup"
           aria-label="Kind of work"
         >
-          <button type="button" role="radio" aria-checked="true" data-f>All</button>
-          <button type="button" role="radio" aria-checked="false" data-f="product">Product</button>
-          <button type="button" role="radio" aria-checked="false" data-f="site">Website</button>
-          <button type="button" role="radio" aria-checked="false" data-f="print">Print</button>
+          <button data-part="kind-of-work" type="button" role="radio" aria-checked="true" data-f>All</button>
+          <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="product">Product</button>
+          <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="site">Website</button>
+          <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="print">Print</button>
         </div>
       </div>
       <div
@@ -35,6 +35,7 @@ import { mount } from "./okkernoot.js";
       >
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="product"
         >
@@ -50,6 +51,7 @@ import { mount } from "./okkernoot.js";
         </a>
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="product"
         >
@@ -65,6 +67,7 @@ import { mount } from "./okkernoot.js";
         </a>
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="print"
         >
@@ -80,6 +83,7 @@ import { mount } from "./okkernoot.js";
         </a>
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="site"
         >
@@ -95,6 +99,7 @@ import { mount } from "./okkernoot.js";
         </a>
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="product"
         >
@@ -110,6 +115,7 @@ import { mount } from "./okkernoot.js";
         </a>
         <a
           class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+          data-part="project"
           href="#"
           data-k="site"
         >

@@ -53,7 +53,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Tabs" ref="root">
     <div style="padding: 28px; width: 100%; max-width: 312px; margin: 0 auto; box-sizing: border-box">
       <div class="cf-tabline relative flex gap-5.5 shadow-none" role="tablist">
         <span
@@ -61,21 +61,25 @@ onBeforeUnmount(() => stop?.());
         ></span>
         <button
           class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+          data-part="tab"
           role="tab"
           aria-selected="true"
         >Overview</button>
         <button
           class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+          data-part="tab"
           role="tab"
           aria-selected="false"
         >Activity</button>
         <button
           class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+          data-part="tab"
           role="tab"
           aria-selected="false"
         >Files</button>
         <button
           class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+          data-part="tab"
           role="tab"
           aria-selected="false"
         >Settings</button>

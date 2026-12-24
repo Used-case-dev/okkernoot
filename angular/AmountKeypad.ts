@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-amount-keypad",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "AmountKeypad" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -68,6 +68,7 @@ import { mount } from "./okkernoot.js";
               class="absolute inset-y-0 right-5 left-16 grid items-center justify-items-center [&_span]:[grid-area:1_/_1] [&_span]:[transition:opacity_.3s,filter_.3s,translate_.5s_var(--spring)] [&_span:first-child]:opacity-[calc(1_-_var(--p,0)_*_1.6)] [&_span:first-child]:[background:linear-gradient(100deg,var(--ink-muted)_40%,var(--surface-raised)_50%,var(--ink-muted)_60%)_0_0_/_250%_100%] [&&_span:first-child]:bg-clip-text [&_span:first-child]:text-transparent [&_span:first-child]:animate-[cfS2c_2.6s_linear_infinite] [&_span:last-child]:opacity-0 [&_span:last-child]:blur-[6px] [&_span:last-child]:[translate:0_8px] [&_span:last-child]:text-(--on-action) [&&_span:first-child]:bg-[linear-gradient(100deg,rgba(255,255,255,.5)_40%,#fff_50%,rgba(255,255,255,.5)_60%)]"
             ><span>Slide to add</span><span></span></div>
             <button
+              data-part="slide-add-money"
               class="absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_svg]:[grid-area:1_/_1] [&_svg]:relative [&_svg]:[transition:opacity_.25s,scale_.4s_var(--spring)] [&_svg:last-child]:opacity-0 [&_svg:last-child]:scale-40 [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring)"
               type="button"
               aria-label="Slide to add the money"
@@ -137,7 +138,7 @@ import { mount } from "./okkernoot.js";
             ></i><b class="absolute left-4.5 bottom-4 text-[20px]/[24px] font-medium tracking-[-.04em]">North</b><small class="absolute right-4.5 bottom-4.5 opacity-60">4417</small></div>
           <div class="cf-paid-n text-[44px]/[48px] font-medium tracking-[-.042em] tabular-nums" style="--i: 2"></div>
           <span style="--i: 3; color: rgba(255, 255, 255, 0.55)">New balance</span>
-          <button type="button" style="--i: 4">Done</button>
+          <button data-part="done" type="button" style="--i: 4">Done</button>
         </div>
       </div>
     </div>
@@ -196,7 +197,7 @@ export class AmountKeypad {
         show(true);
       }
       "1 2 3 4 5 6 7 8 9 . 0 <".split(" ").forEach(function (c) {
-        var q = document.createElement("button");
+        var q = document.createElement("button"); q.dataset.part = "delete";
         q.type = "button";
         if (c === "<") {
           q.setAttribute("aria-label", "Delete");

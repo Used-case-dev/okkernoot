@@ -21,7 +21,7 @@ export function SortableList() {
       '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><circle cx="9" cy="6" r="1.4"/><circle cx="15" cy="6" r="1.4"/><circle cx="9" cy="12" r="1.4"/><circle cx="15" cy="12" r="1.4"/><circle cx="9" cy="18" r="1.4"/><circle cx="15" cy="18" r="1.4"/></svg>';
     L.innerHTML = I.map(function (x) {
       return (
-        '<div class="cf-sortitem"><button class="cf-sortitem__h" type="button" aria-label="' +
+        '<div class="cf-sortitem"><button data-part=move class="cf-sortitem__h" type="button" aria-label="' +
         x[0] +
         ' move">' +
         H +
@@ -121,7 +121,7 @@ export function SortableList() {
     nums();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SortableList" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "496px", margin: "0 auto", boxSizing: "border-box" }}
       >

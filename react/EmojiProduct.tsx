@@ -139,7 +139,7 @@ export function EmojiProduct() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiProduct" ref={root}>
       <div style={{ padding: "24px" }}>
         <div
           className="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3"
@@ -161,6 +161,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                 type="button"
                 aria-pressed="true"
@@ -223,6 +224,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                 type="button"
                 aria-pressed="true"
@@ -285,6 +287,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                 type="button"
                 aria-pressed="false"
@@ -347,6 +350,7 @@ export function EmojiProduct() {
                 draggable="false"
               />
               <button
+                data-part="option"
                 className="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                 type="button"
                 aria-pressed="false"
@@ -415,6 +419,7 @@ export function EmojiProduct() {
                 data-em-group=""
               >
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="true"
@@ -424,6 +429,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#f2a35c" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"
@@ -433,6 +439,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#5cc99a" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"
@@ -442,6 +449,7 @@ export function EmojiProduct() {
                   style={{ "--c": "#6aa6f2" }}
                 />
                 <button
+                  data-part="color"
                   type="button"
                   role="radio"
                   aria-checked="false"

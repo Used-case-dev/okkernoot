@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="ReviewScore" v-pre>
     <section class="w-full max-w-190 my-0 mx-auto px-7 pt-8.5 pb-9.5">
       <div class="flex items-center justify-center gap-1"><img
           class="size-23 object-contain"

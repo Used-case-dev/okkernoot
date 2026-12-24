@@ -21,8 +21,14 @@ const HTML = `
         >
           <circle cx="11" cy="11" r="6.5"></circle>
           <path d="m20 20-4-4"></path>
-        </svg><input class="cf-input" placeholder="Search" style="height: 32px"></label>
-      <button class="cf-ib" data-tip="Filter" aria-label="Filter">
+        </svg><input
+          data-part="search"
+          class="cf-input"
+          aria-label="Search"
+          placeholder="Search"
+          style="height: 32px"
+        ></label>
+      <button data-part="filter" class="cf-ib" data-tip="Filter" aria-label="Filter">
         <svg
           viewBox="0 0 24 24"
           width="17"
@@ -38,6 +44,7 @@ const HTML = `
         </svg>
       </button>
       <button
+        data-part="export"
         class="cf-ib"
         data-tip="Export"
         aria-label="Export"
@@ -127,6 +134,7 @@ const HTML = `
 customElements.define("okk-table", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Table";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

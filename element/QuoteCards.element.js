@@ -7,17 +7,17 @@ const ready = styles(import.meta.url, "okkernoot.css", "QuoteCards.css");
 const HTML = `
   <section class="cf-k cf-kd x-qc">
     <div class="x-qc__r">
-      <button aria-expanded="false">
+      <button data-part="quote" aria-expanded="false">
         <img style="--b: 3px" src="https://okkernoot.dev/lib/media/scenes/haze-dune.jpg" alt="">
         <span>Northern Daily</span>
         <p>“A thermostat you forget after a week, and that is the point.”<small><i>From a test of twelve smart thermostats, 14 November.</i></small></p>
       </button>
-      <button aria-expanded="false">
+      <button data-part="quote" aria-expanded="false">
         <img style="--b: 9px" src="https://okkernoot.dev/lib/media/scenes/haze-forest.jpg" alt="">
         <span>Home Guide</span>
         <p>“The only one that explains why it does something.”<small><i>Recommended buy in the winter issue, under 200 euros.</i></small></p>
       </button>
-      <button aria-expanded="false">
+      <button data-part="quote" aria-expanded="false">
         <img style="--b: 4px" src="https://okkernoot.dev/lib/media/scenes/haze-flower.jpg" alt="">
         <span>Installer, Assen</span>
         <p>“I fit four a day and never get a call back.”<small><i>Jelle Postma has been fitting them in Drenthe since March.</i></small></p>
@@ -29,6 +29,7 @@ const HTML = `
 customElements.define("okk-quote-cards", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "QuoteCards";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

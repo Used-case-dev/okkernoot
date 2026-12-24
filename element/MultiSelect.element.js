@@ -12,7 +12,7 @@ const HTML = `
       <label for="msi">Labels</label>
       <div class="cf-dd" id="ms" style="max-width: none">
         <div class="cf-ms">
-          <input id="msi" placeholder="Search or make a label" autocomplete="off">
+          <input data-part="labels" id="msi" placeholder="Search or make a label" autocomplete="off">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -36,6 +36,7 @@ const HTML = `
 customElements.define("okk-multi-select", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "MultiSelect";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -61,7 +62,7 @@ customElements.define("okk-multi-select", class extends HTMLElement {
         on.forEach(function (v) {
           var c = document.createElement("span");
           c.className = "cf-chipx";
-          c.innerHTML = v + '<button type="button" aria-label="' + v + ' remove">' + X + "</button>";
+          c.innerHTML = v + '<button data-part=take-away type="button" aria-label="' + v + ' remove">' + X + "</button>";
           c.querySelector("button").onclick = function (e) {
             e.stopPropagation();
             toggle(v);
@@ -79,7 +80,7 @@ customElements.define("okk-multi-select", class extends HTMLElement {
           ? hits
               .map(function (v, i) {
                 return (
-                  '<button class="cf-listbox__o' +
+                  '<button data-part=option class="cf-listbox__o' +
                   (i === ai ? " is-active" : "") +
                   '" role="option" aria-selected="' +
                   (on.indexOf(v) > -1) +

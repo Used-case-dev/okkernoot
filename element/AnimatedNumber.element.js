@@ -12,8 +12,8 @@ const HTML = `
       <span class="cf-stat__delta" id="odd" style="white-space: nowrap"></span>
     </div>
     <div style="display: flex; gap: 8px; margin-top: 20px">
-      <button class="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
-      <button class="cf-btn" type="button" data-v="-95">Refund</button>
+      <button data-part="class-card-sold" class="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
+      <button data-part="refund" class="cf-btn" type="button" data-v="-95">Refund</button>
     </div>
   </div>
 `;
@@ -21,6 +21,7 @@ const HTML = `
 customElements.define("okk-animated-number", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "AnimatedNumber";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

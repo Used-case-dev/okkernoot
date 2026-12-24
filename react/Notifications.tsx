@@ -17,7 +17,7 @@ export function Notifications() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Notifications" ref={root}>
       <div
         className="cf-col flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
         style={{ gap: "0", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
@@ -30,6 +30,7 @@ export function Notifications() {
             Notifications
           </span>
           <button
+            data-part="mark-all-read"
             className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             style={{ height: "30px", fontSize: "13px" }}
           >
@@ -37,6 +38,7 @@ export function Notifications() {
           </button>
         </div>
         <div
+          data-part="message"
           className="flex items-start gap-3 my-0 -mx-2.5 py-3 px-2.5 rounded-(--radius-md) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
         >
           <span className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
@@ -54,6 +56,7 @@ export function Notifications() {
           <span className="cf-unread flex-none size-1.5 mt-2 rounded-full bg-(--accent)" />
         </div>
         <div
+          data-part="message"
           className="flex items-start gap-3 my-0 -mx-2.5 py-3 px-2.5 rounded-(--radius-md) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
         >
           <svg
@@ -76,6 +79,7 @@ export function Notifications() {
           <span className="cf-unread flex-none size-1.5 mt-2 rounded-full bg-(--accent)" />
         </div>
         <div
+          data-part="message"
           className="flex items-start gap-3 my-0 -mx-2.5 py-3 px-2.5 rounded-(--radius-md) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
         >
           <svg
@@ -97,6 +101,7 @@ export function Notifications() {
           </div>
         </div>
         <div
+          data-part="message"
           className="flex items-start gap-3 my-0 -mx-2.5 py-3 px-2.5 rounded-(--radius-md) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
         >
           <span className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">

@@ -15,7 +15,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="CtaSection" ref="root">
     <section
       class="x-ct w-full max-w-240 my-0 mx-auto px-7 pt-21 pb-20 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:px-5 max-[600px]:pt-15 max-[600px]:pb-14"
       id="x-ct"
@@ -51,6 +51,7 @@ onBeforeUnmount(() => stop?.());
         class="flex flex-wrap items-center justify-center gap-y-3 gap-x-5 motion-reduce:animate-none! motion-reduce:transition-none!"
       >
         <button
+          data-part="open-my-shop"
           class="relative inline-flex items-center justify-center gap-[9px] h-13.5 py-0 px-7.5 rounded-[27px] border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[16px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] motion-reduce:animate-none! motion-reduce:transition-none!"
           type="button"
         >Open my shop</button>

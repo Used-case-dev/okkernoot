@@ -25,7 +25,7 @@ export function StepBars() {
       var h = (d[1] / 650) * M,
         n = D[i + 1] ? (D[i + 1][1] / 650) * M : h;
       return (
-        '<button class="cf-gbtn" type="button" data-i="' +
+        '<button data-part=step class="cf-gbtn" type="button" data-i="' +
         i +
         '" style="--h:' +
         h +
@@ -66,7 +66,7 @@ export function StepBars() {
     say(0);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="StepBars" ref={root}>
       <div className="cf-mid" style={{ minHeight: "460px", padding: "28px 20px" }}>
         <div className="cf-steps3" id="sb">
           <div className="cf-h2">Payments this week</div>

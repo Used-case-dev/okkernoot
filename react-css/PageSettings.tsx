@@ -22,7 +22,7 @@ export function PageSettings() {
     S.forEach(function (s, i) {
       nv.insertAdjacentHTML(
         "beforeend",
-        '<a href="#' + s.id + '" class="' + (i ? "" : "on") + '">' + s.dataset.t + "</a>",
+        '<a data-part=link href="#' + s.id + '" class="' + (i ? "" : "on") + '">' + s.dataset.t + "</a>",
       );
     });
     var A = [].slice.call(nv.querySelectorAll("a")),
@@ -147,11 +147,11 @@ export function PageSettings() {
     base = snap();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="PageSettings" ref={root}>
       <div className="cf-desk" id="st">
         <nav className="cf-desk__r" aria-label="Main">
           <b>N</b>
-          <button type="button" aria-label="Today" data-do="toast:Today">
+          <button data-part="today" type="button" aria-label="Today" data-do="toast:Today">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -166,7 +166,7 @@ export function PageSettings() {
               <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />
             </svg>
           </button>
-          <button type="button" aria-label="Calendar" data-do="toast:Calendar">
+          <button data-part="calendar" type="button" aria-label="Calendar" data-do="toast:Calendar">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -182,7 +182,7 @@ export function PageSettings() {
               <path d="M8 3.500v4M16 3.500v4M4 10h16" />
             </svg>
           </button>
-          <button type="button" aria-label="Team" data-do="toast:Team">
+          <button data-part="team" type="button" aria-label="Team" data-do="toast:Team">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -199,7 +199,7 @@ export function PageSettings() {
               <path d="M16 5.600a3 3 0 0 1 0 5.800M17.5 14.400c1.7.7 2.7 2.3 3 4.6" />
             </svg>
           </button>
-          <button type="button" aria-label="Files" data-do="toast:Files">
+          <button data-part="files" type="button" aria-label="Files" data-do="toast:Files">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -216,7 +216,7 @@ export function PageSettings() {
               />
             </svg>
           </button>
-          <button type="button" aria-label="Settings" aria-current="page">
+          <button data-part="settings" type="button" aria-label="Settings" aria-current="page">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -239,9 +239,14 @@ export function PageSettings() {
         <main className="cf-desk__m">
           <div className="cf-pset">
             <nav className="cf-pset__n" aria-label="Settings">
-              <input type="search" placeholder="Find a setting" aria-label="Find a setting" />
+              <input
+                data-part="find-setting"
+                type="search"
+                placeholder="Find a setting"
+                aria-label="Find a setting"
+              />
             </nav>
-            <form>
+            <form data-part="form">
               <section id="st-you" data-t="You">
                 <h2>You</h2>
                 <div className="cf-srow">
@@ -249,21 +254,29 @@ export function PageSettings() {
                     <img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="" />
                   </span>
                   <span><b>Photo</b>Square, at least 400 pixels</span>
-                  <button className="cf-b cf-b--soft cf-b--s" type="button" data-do="toast:Choose a photo">Change</button>
+                  <button
+                    data-part="change"
+                    className="cf-b cf-b--soft cf-b--s"
+                    type="button"
+                    data-do="toast:Choose a photo"
+                  >
+                    Change
+                  </button>
                 </div>
                 <label className="cf-srow is-field">
                   <span><b>Name</b></span>
-                  <input name="name" defaultValue="Sanne Visser" />
+                  <input data-part="name" name="name" defaultValue="Sanne Visser" />
                 </label>
                 <label className="cf-srow is-field">
                   <span><b>Mail</b>This is where receipts go</span>
-                  <input name="mail" type="email" defaultValue="sanne@studionorth.com" />
+                  <input data-part="mail" name="mail" type="email" defaultValue="sanne@studionorth.com" />
                 </label>
               </section>
               <section id="st-look" data-t="Look">
                 <h2>Look</h2>
                 <div className="cf-looks" role="radiogroup" aria-label="Look">
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="true"
@@ -272,6 +285,7 @@ export function PageSettings() {
                     <i><span /></i>Light
                   </button>
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="false"
@@ -280,6 +294,7 @@ export function PageSettings() {
                     <i><span /></i>Dark
                   </button>
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="false"
@@ -291,6 +306,7 @@ export function PageSettings() {
                 <div className="cf-srow">
                   <span><b>Move less</b>Things appear without sliding in</span>
                   <button
+                    data-part="option"
                     className="cf-sw2"
                     type="button"
                     role="switch"
@@ -304,6 +320,7 @@ export function PageSettings() {
                 <div className="cf-srow">
                   <span><b>Someone books</b>Right away, on your phone</span>
                   <button
+                    data-part="option"
                     className="cf-sw2"
                     type="button"
                     role="switch"
@@ -314,6 +331,7 @@ export function PageSettings() {
                 <div className="cf-srow">
                   <span><b>Someone cancels</b>Right away, on your phone</span>
                   <button
+                    data-part="option"
                     className="cf-sw2"
                     type="button"
                     role="switch"
@@ -324,6 +342,7 @@ export function PageSettings() {
                 <div className="cf-srow">
                   <span><b>Your week</b>One mail on Monday at 8:00</span>
                   <button
+                    data-part="option"
                     className="cf-sw2"
                     type="button"
                     role="switch"
@@ -337,28 +356,36 @@ export function PageSettings() {
                 <div className="cf-srow">
                   <img src="https://okkernoot.dev/lib/media/brands/googlecalendar.svg" alt="" />
                   <span><b>Google Calendar</b>Both ways, last time a minute ago</span>
-                  <button className="cf-b cf-b--soft cf-b--s" type="button" data-con="">Disconnect</button>
+                  <button data-part="disconnect" className="cf-b cf-b--soft cf-b--s" type="button" data-con="">Disconnect</button>
                 </div>
                 <div className="cf-srow">
                   <img src="https://okkernoot.dev/lib/media/brands/stripe.svg" alt="" />
                   <span><b>Stripe</b>Your bookings can be paid</span>
-                  <button className="cf-b cf-b--soft cf-b--s" type="button" data-con="">Disconnect</button>
+                  <button data-part="disconnect" className="cf-b cf-b--soft cf-b--s" type="button" data-con="">Disconnect</button>
                 </div>
                 <div className="cf-srow">
                   <img src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="" />
                   <span><b>Slack</b>New bookings in one channel</span>
-                  <button className="cf-b cf-b--main cf-b--s" type="button" data-con="">Connect</button>
+                  <button data-part="connect" className="cf-b cf-b--main cf-b--s" type="button" data-con="">Connect</button>
                 </div>
               </section>
               <section id="st-end" data-t="Leave">
                 <h2>Leave</h2>
                 <div className="cf-srow">
                   <span><b>Take everything with you</b>Bookings, people and invoices as CSV</span>
-                  <button className="cf-b cf-b--soft cf-b--s" type="button" data-do="busy:Sent to your mail">Download</button>
+                  <button
+                    data-part="download"
+                    className="cf-b cf-b--soft cf-b--s"
+                    type="button"
+                    data-do="busy:Sent to your mail"
+                  >
+                    Download
+                  </button>
                 </div>
                 <div className="cf-srow">
                   <span><b>Delete this account</b>You have thirty days to come back</span>
                   <button
+                    data-part="delete"
                     className="cf-b cf-b--soft cf-b--s"
                     type="button"
                     style={{ color: "var(--danger)" }}
@@ -379,8 +406,8 @@ export function PageSettings() {
           </div>
           <div className="cf-savebar" role="status">
             <span />
-            <button className="cf-b" type="button">Put back</button>
-            <button className="cf-b" type="button">Save</button>
+            <button data-part="put-back" className="cf-b" type="button">Put back</button>
+            <button data-part="save" className="cf-b" type="button">Save</button>
           </div>
         </main>
       </div>

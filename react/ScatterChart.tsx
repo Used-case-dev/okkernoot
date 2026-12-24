@@ -157,7 +157,7 @@ export function ScatterChart() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ScatterChart" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "696px", margin: "0 auto", boxSizing: "border-box" }}
       >

@@ -20,14 +20,14 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="AnnouncementBar" use:start>
   <div
     class="cf-announce relative flex items-center justify-center gap-2.5 min-h-10 py-1.5 px-11 bg-(--surface-sunk) text-[13.5px]/[20px] font-normal text-(--ink) text-center [font-feature-settings:normal] max-[480px]:py-[9px] max-[480px]:justify-start max-[480px]:pr-10.5 max-[480px]:pl-4 max-[480px]:text-left [&_a]:gap-1 [&_a]:text-(--ink-strong) [&_a]:font-medium [&_a]:no-underline [&_a]:inline-flex [&_a]:items-center [&_a]:whitespace-nowrap [&.is-gone]:overflow-hidden [&.is-gone]:animate-[cf-announce-out_320ms_var(--ease-out)_forwards]"
     id="an"
   >
     <span class="text-[12px]/[16px] font-medium text-(--accent-ink) max-[480px]:hidden">New</span>
     <span>Connect your own Claude to your workspace.</span>
-    <a href="#an" data-do="toast:Opens the article">See how<svg
+    <a data-part="see-how" href="#an" data-do="toast:Opens the article">See how<svg
         class="[transition:transform_var(--dur-base)_var(--ease-out)] [a:hover_&]:transform-[translateX(3px)]"
         viewBox="0 0 24 24"
         width="14"
@@ -42,6 +42,7 @@
         <path d="M5 12h14M13 6l6 6-6 6"></path>
       </svg></a>
     <button
+      data-part="close"
       class="cf-ib absolute right-2 top-1/2 inline-grid items-center justify-items-center size-7 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] transform-[translateY(-50%)] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
       type="button"
       data-tip="Close"
@@ -76,14 +77,16 @@
     </span>
     <div
       class="flex gap-1 my-0 mx-auto [&_a]:py-1.5 [&_a]:px-2.5 [&_a]:rounded-(--radius-md) [&_a]:text-[14px]/[20px] [&_a]:w-fit [&_a]:font-normal [&_a]:text-(--ink-muted) [&_a]:cursor-pointer [&_a]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_a:hover]:bg-(--surface-hover) [&_a:hover]:text-(--ink-strong) max-[640px]:hidden"
-    ><a>Product</a><a>Library</a><a>Price</a></div>
+    ><a data-part="product">Product</a><a data-part="library">Library</a><a data-part="price">Price</a></div>
     <div class="flex items-center gap-1.5 ml-auto max-[640px]:ml-auto">
       <button
+        data-part="sign"
         class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] max-[640px]:hidden"
         type="button"
         data-do="toast:Opens sign in"
       >Sign in</button>
       <button
+        data-part="start"
         class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         type="button"
         data-do="toast:Opens the maker"

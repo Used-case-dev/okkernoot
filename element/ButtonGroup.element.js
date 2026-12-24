@@ -21,8 +21,14 @@ const HTML = `
     <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Split</span>
       <div class="cf-splitbtn" id="sb">
-        <button type="button"><span>Publish</span></button>
-        <button type="button" aria-label="More options" aria-haspopup="menu" aria-expanded="false">
+        <button data-part="publish" type="button"><span>Publish</span></button>
+        <button
+          data-part="more-options"
+          type="button"
+          aria-label="More options"
+          aria-haspopup="menu"
+          aria-expanded="false"
+        >
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -38,7 +44,7 @@ const HTML = `
           </svg>
         </button>
         <div class="cf-menu" hidden style="width: 230px">
-          <div class="cf-menu__item" data-a="Publish"><svg
+          <div data-part="menu-item" class="cf-menu__item" data-a="Publish"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -51,7 +57,7 @@ const HTML = `
             >
               <path d="M12 19V5M6 11l6-6 6 6"></path>
             </svg>Publish now</div>
-          <div class="cf-menu__item" data-a="Schedule"><svg
+          <div data-part="menu-item" class="cf-menu__item" data-a="Schedule"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -65,7 +71,7 @@ const HTML = `
               <circle cx="12" cy="12" r="8.5"></circle>
               <path d="M12 7.5V12l3 2"></path>
             </svg>Schedule</div>
-          <div class="cf-menu__item" data-a="Save draft"><svg
+          <div data-part="menu-item" class="cf-menu__item" data-a="Save draft"><svg
               viewBox="0 0 24 24"
               width="16"
               height="16"
@@ -85,7 +91,7 @@ const HTML = `
     <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Together</span>
       <div class="cf-btngroup" id="bg">
-        <button class="cf-ib" type="button" aria-label="Previous week" data-d="-7">
+        <button data-part="previous-week" class="cf-ib" type="button" aria-label="Previous week" data-d="-7">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -100,8 +106,8 @@ const HTML = `
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button type="button" data-d="0">Today</button>
-        <button class="cf-ib" type="button" aria-label="Next week" data-d="7">
+        <button data-part="today" type="button" data-d="0">Today</button>
+        <button data-part="next-week" class="cf-ib" type="button" aria-label="Next week" data-d="7">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -121,7 +127,7 @@ const HTML = `
     </div>
     <div style="display: flex; align-items: center; gap: clamp(12px, 3.5vw, 16px)">
       <span class="cf-meta" style="width: clamp(60px, 18vw, 90px)">Copy</span>
-      <button class="cf-btn cf-btn--soft cf-copybtn" type="button" id="cpb">
+      <button data-part="copy-link-copied" class="cf-btn cf-btn--soft cf-copybtn" type="button" id="cpb">
         <span><svg
             viewBox="0 0 24 24"
             width="15"
@@ -158,6 +164,7 @@ const HTML = `
 customElements.define("okk-button-group", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ButtonGroup";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

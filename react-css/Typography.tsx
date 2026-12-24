@@ -6,7 +6,7 @@ import "./Typography.css";
 
 export function Typography() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Typography">
       <div
         className="cf-col cf-stagger"
         style={{ gap: "14px", width: "100%", maxWidth: "487px", margin: "0 auto", boxSizing: "border-box" }}

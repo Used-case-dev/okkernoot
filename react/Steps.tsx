@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Steps() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Steps">
       <div
         className="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
         style={{ width: "100%", maxWidth: "420px", margin: "0 auto", boxSizing: "border-box" }}

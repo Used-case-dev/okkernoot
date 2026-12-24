@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-properties",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Properties" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 24px; width: 100%; max-width: 319px; margin: 0 auto; box-sizing: border-box">

@@ -19,6 +19,7 @@ const HTML = `
 customElements.define("okk-two-factor", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TwoFactor";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -84,10 +85,10 @@ customElements.define("okk-two-factor", class extends HTMLElement {
           P.innerHTML =
             '<div class="cf-2fa cf-msf__pane"><div class="cf-qr">' +
             qr() +
-            '</div><div><p class="cf-sub" style="font-size:14px;margin:0 0 12px">Scan the code with an app like 1Password, Authy or your password manager.</p><div class="cf-meta" style="margin-bottom:6px">Cannot scan? Type this key</div><div class="cf-mono" style="font-size:13px;color:var(--ink-strong);margin-bottom:20px">JBSW Y3DP EHPK 3PXP</div><button class="cf-btn cf-btn--primary" type="button" data-n>I have scanned it</button></div></div>';
+            '</div><div><p class="cf-sub" style="font-size:14px;margin:0 0 12px">Scan the code with an app like 1Password, Authy or your password manager.</p><div class="cf-meta" style="margin-bottom:6px">Cannot scan? Type this key</div><div class="cf-mono" style="font-size:13px;color:var(--ink-strong);margin-bottom:20px">JBSW Y3DP EHPK 3PXP</div><button data-part=have-scanned class="cf-btn cf-btn--primary" type="button" data-n>I have scanned it</button></div></div>';
         if (i === 1)
           P.innerHTML =
-            '<div class="cf-msf__pane"><p class="cf-sub" style="font-size:14px;margin:0 0 14px">Enter the six digits your app shows now.</p><div class="cf-otp" id="tfo"><input inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="Six digit code"><span class="cf-otp__c is-on"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__gap"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span></div><div class="cf-msf__nav"><button class="cf-btn" type="button" data-b>Back</button></div></div>';
+            '<div class="cf-msf__pane"><p class="cf-sub" style="font-size:14px;margin:0 0 14px">Enter the six digits your app shows now.</p><div class="cf-otp" id="tfo"><input data-part=six-digit-code inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="Six digit code"><span class="cf-otp__c is-on"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__gap"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span></div><div class="cf-msf__nav"><button data-part=back class="cf-btn" type="button" data-b>Back</button></div></div>';
         if (i === 2)
           P.innerHTML =
             '<div class="cf-msf__pane"><p class="cf-sub" style="font-size:14px;margin:0 0 12px">If you lose your phone, you get in with one of these codes. Each code works once.</p><div class="cf-codes">' +
@@ -96,7 +97,7 @@ customElements.define("okk-two-factor", class extends HTMLElement {
                 return "<span>" + c + "</span>";
               })
               .join("") +
-            '</div><div class="cf-msf__nav"><button class="cf-btn cf-btn--soft" type="button">Download</button><button class="cf-btn" type="button">Copy</button><button class="cf-btn cf-btn--primary" type="button" style="margin-left:auto" data-done>Ready</button></div></div>';
+            '</div><div class="cf-msf__nav"><button data-part=download class="cf-btn cf-btn--soft" type="button">Download</button><button data-part=copy class="cf-btn" type="button">Copy</button><button data-part=ready class="cf-btn cf-btn--primary" type="button" style="margin-left:auto" data-done>Ready</button></div></div>';
         if (i === 1) {
           var w = query("#tfo"),
             inp = w.querySelector("input"),

@@ -37,11 +37,11 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ButtonStates" ref="root">
     <div
-      class="x-bs flex flex-wrap justify-center gap-4.5 py-9 px-5 [&_button]:py-0 [&_button]:px-6.5 [&_button]:overflow-hidden [&_button]:rounded-[26px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:relative [&_button]:inline-flex [&_button]:items-center [&_button]:justify-center [&_button]:h-13 [&_button]:min-w-13 [&_button]:bg-(--action) [&_button]:font-medium [&_button]:tracking-[-.012em] [&_button]:text-(--on-action) [&_button]:whitespace-nowrap [&_button]:cursor-pointer [&_button]:[transition:width_.5s_cubic-bezier(.3,1.2,.4,1),background-color_.3s,transform_.16s] [&_button]:[font-feature-settings:normal] [&_span]:gap-[9px] [&_span]:relative [&_span]:z-1 [&_span]:inline-flex [&_span]:items-center [&_span]:[transition:opacity_.2s,translate_.35s_var(--ease-out),filter_.2s] [&_svg]:flex-none [&&_.no]:[background:var(--danger)] [&&_.no]:text-white [&&_.no]:animate-[xno_.42s_var(--ease-out)] [&_button:active]:transform-[scale(.965)] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:3px] [&_span.out]:opacity-0 [&_span.out]:[translate:0_-10px] [&_span.out]:blur-[3px] [&_span.in]:opacity-0 [&&_span.in]:[translate:0_10px] [&_span.in]:blur-[3px] [&_span.in]:transition-none motion-reduce:[&_svg_*]:animate-none!"
+      class="x-bs flex flex-wrap justify-center gap-4.5 py-9 px-5 [&_button]:py-0 [&_button]:px-6.5 [&_button]:overflow-hidden [&_button]:rounded-[26px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:relative [&_button]:inline-flex [&_button]:items-center [&_button]:justify-center [&_button]:h-13 [&_button]:min-w-13 [&_button]:bg-(--action) [&_button]:font-medium [&_button]:tracking-[-.012em] [&_button]:text-(--on-action) [&_button]:whitespace-nowrap [&_button]:cursor-pointer [&_button]:[transition:width_.5s_cubic-bezier(.3,1.2,.4,1),background-color_.3s,transform_.16s] [&_button]:[font-feature-settings:normal] [&_span]:gap-[9px] [&_span]:relative [&_span]:z-1 [&_span]:inline-flex [&_span]:items-center [&_span]:[transition:opacity_.2s,translate_.35s_var(--ease-out),filter_.2s] [&_svg]:flex-none [&&_.no]:[background:var(--danger-fill,var(--danger))] [&&_.no]:text-white [&&_.no]:animate-[xno_.42s_var(--ease-out)] [&_button:active]:transform-[scale(.965)] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:3px] [&_span.out]:opacity-0 [&_span.out]:[translate:0_-10px] [&_span.out]:blur-[3px] [&_span.in]:opacity-0 [&&_span.in]:[translate:0_10px] [&_span.in]:blur-[3px] [&_span.in]:transition-none motion-reduce:[&_svg_*]:animate-none!"
       id="bs"
-    ><button type="button" data-k="send">
+    ><button data-part="send-invoice" type="button" data-k="send">
         <span><svg
             class="ok-send [&_*]:origin-[12px_12px]"
             xmlns="http://www.w3.org/2000/svg"
@@ -63,6 +63,7 @@ onBeforeUnmount(() => stop?.());
             ></path>
           </svg>Send invoice</span>
       </button> <button
+        data-part="download"
         type="button"
         data-k="load"
         class="[&&]:bg-(--surface-chip) [&&]:text-(--ink-strong) before:inset-0 before:absolute before:bg-(--ink-strong) before:opacity-13 before:origin-[0_50%] before:[scale:var(--p,0)_1] [&_b]:font-medium [&_b]:tabular-nums"
@@ -88,7 +89,8 @@ onBeforeUnmount(() => stop?.());
             ></path>
             <path d="M4.5 16v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"></path>
           </svg>Download, 48 MB</span>
-      </button> <button type="button" data-k="pay"><span>Pay $24.00</span></button> <button
+      </button> <button data-part="pay" type="button" data-k="pay"><span>Pay $24.00</span></button> <button
+        data-part="tell-me-when"
         type="button"
         data-k="sub"
         class="[&&]:bg-(--surface-chip) [&&]:text-(--ink-strong) before:inset-0 before:absolute before:bg-(--ink-strong) before:opacity-13 before:origin-[0_50%] before:[scale:var(--p,0)_1] [&_b]:font-medium [&_b]:tabular-nums"

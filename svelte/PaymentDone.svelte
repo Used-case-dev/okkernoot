@@ -24,7 +24,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="PaymentDone" use:start>
   <div
     class="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip max-[480px]:[&:has(>.cf-ph)]:p-0"
     style="min-height: 800px"
@@ -65,6 +65,7 @@
           aria-hidden="true"
         ></i>
         <button
+          data-part="paid"
           class="cf-okc grid items-center justify-items-center size-23 m-0 p-0 rounded-full border-0 bg-(--action) text-(--on-action) [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] animate-[cf-okpop_.6s_cubic-bezier(.3,1.6,.5,1)_backwards] motion-reduce:animate-none [&_path]:[stroke-dasharray:1] [&_path]:animate-[cf-drawl_.5s_.3s_var(--ease-out)_both] motion-reduce:[&&_path]:animate-none focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
           aria-label="Paid"
@@ -104,11 +105,13 @@
         </div>
         <div style="width: 100%; display: grid; gap: 8px; margin-top: auto">
           <button
+            data-part="share-receipt"
             class="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-12 py-0 px-8.5! rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             data-do="copy:https://studionorth.com/r/QQ-20418"
           >Share receipt</button>
           <button
+            data-part="done"
             class="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-12 py-0 px-8.5! rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             data-do="toast:Back to your home screen"

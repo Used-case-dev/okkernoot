@@ -238,6 +238,7 @@ const HTML = `
 customElements.define("okk-emoji3-d", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Emoji3D";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

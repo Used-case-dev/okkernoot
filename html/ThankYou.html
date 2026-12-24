@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ThankYou.css">
 
-<div class="okk" id="okk-thankyou">
+<div class="okk" data-okk="ThankYou" id="okk-thankyou">
   <div class="cf-mid" style="min-height: 640px">
     <div class="cf-thx">
       <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
@@ -26,8 +26,14 @@
         <dt>Renews on</dt>
         <dd>December 22, 2027</dd>
       </dl>
-      <button class="cf-b cf-b--main" type="button" data-do="toast:Opens your studio">Open your studio</button>
       <button
+        data-part="open-your-studio"
+        class="cf-b cf-b--main"
+        type="button"
+        data-do="toast:Opens your studio"
+      >Open your studio</button>
+      <button
+        data-part="download-receipt"
         class="cf-b cf-b--text"
         type="button"
         style="margin-top: 4px"

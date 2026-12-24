@@ -143,7 +143,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="EmojiOnboarding" ref="root">
     <div style="padding: 24px">
       <div class="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
         <article
@@ -167,7 +167,7 @@ onBeforeUnmount(() => stop?.());
               aria-label="First goal"
               data-em-group
             >
-              <button type="button" role="radio" aria-checked="true">
+              <button data-part="goal" type="button" role="radio" aria-checked="true">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/shopping-bag.webp"
@@ -179,7 +179,7 @@ onBeforeUnmount(() => stop?.());
                 >
                 <span>Sell</span>
               </button>
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="goal" type="button" role="radio" aria-checked="false">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/calendar.webp"
@@ -191,7 +191,7 @@ onBeforeUnmount(() => stop?.());
                 >
                 <span>Plan</span>
               </button>
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="goal" type="button" role="radio" aria-checked="false">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -203,7 +203,7 @@ onBeforeUnmount(() => stop?.());
                 >
                 <span>Promote</span>
               </button>
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="goal" type="button" role="radio" aria-checked="false">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/graduation-cap.webp"
@@ -218,6 +218,7 @@ onBeforeUnmount(() => stop?.());
             </div>
             <div class="flex flex-wrap items-center gap-4 mt-auto pt-5.5">
               <button
+                data-part="choose-your-team"
                 class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-em-to="2"
@@ -234,7 +235,7 @@ onBeforeUnmount(() => stop?.());
               aria-label="Team"
               data-em-group
             >
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="team" type="button" role="radio" aria-checked="false">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/armchair.webp"
@@ -246,7 +247,7 @@ onBeforeUnmount(() => stop?.());
                 >
                 <span>On my own</span>
               </button>
-              <button type="button" role="radio" aria-checked="true">
+              <button data-part="team" type="button" role="radio" aria-checked="true">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/building-blocks.webp"
@@ -258,7 +259,7 @@ onBeforeUnmount(() => stop?.());
                 >
                 <span>Small team</span>
               </button>
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="team" type="button" role="radio" aria-checked="false">
                 <img
                   class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/storefront.webp"
@@ -273,12 +274,14 @@ onBeforeUnmount(() => stop?.());
             </div>
             <div class="flex flex-wrap items-center gap-4 mt-auto pt-5.5">
               <button
+                data-part="make-workspace"
                 class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-em-to="3"
                 data-em-busy
               >Make workspace</button>
               <button
+                data-part="back"
                 class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                 type="button"
                 data-em-to="1"
@@ -300,6 +303,7 @@ onBeforeUnmount(() => stop?.());
             >Your workspace is ready</h3>
             <div class="flex flex-wrap items-center gap-4 mt-0! pt-2.5!">
               <button
+                data-part="see-it-again"
                 class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                 type="button"
                 data-em-to="1"
@@ -328,7 +332,7 @@ onBeforeUnmount(() => stop?.());
           </div>
           <div
             class="grid gap-0.5 -mx-2.5 mt-4 -mb-2 [&_button]:py-1.5 [&_button]:px-2.5 [&_button]:gap-3 [&_button]:rounded-[16px] [&_button]:border-0 [&_button]:text-[15.5px]/[21px] [&_button]:flex [&_button]:items-center [&_button]:min-h-13.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_button]:transition-[background-color] [&_button]:duration-150 [&_button]:ease-[ease] [&_button]:[font-feature-settings:normal] [&_span]:flex-1 [&_span]:transition-[color] [&_span]:duration-200 [&_span]:ease-[ease] [&_button:hover]:bg-(--surface-hover) [&_[aria-checked=true]_span]:text-(--ink-muted)"
-          ><button type="button" role="checkbox" aria-checked="true" data-em-check>
+          ><button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/key.webp"
@@ -356,7 +360,7 @@ onBeforeUnmount(() => stop?.());
                   <path d="m5 12.5 4.5 4.5L19 7.5"></path>
                 </svg>
               </i>
-            </button> <button type="button" role="checkbox" aria-checked="true" data-em-check>
+            </button> <button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/instant-photo.webp"
@@ -384,7 +388,7 @@ onBeforeUnmount(() => stop?.());
                   <path d="m5 12.5 4.5 4.5L19 7.5"></path>
                 </svg>
               </i>
-            </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+            </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/envelope.webp"
@@ -412,7 +416,7 @@ onBeforeUnmount(() => stop?.());
                   <path d="m5 12.5 4.5 4.5L19 7.5"></path>
                 </svg>
               </i>
-            </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+            </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/paint-palette.webp"
@@ -440,7 +444,7 @@ onBeforeUnmount(() => stop?.());
                   <path d="m5 12.5 4.5 4.5L19 7.5"></path>
                 </svg>
               </i>
-            </button> <button type="button" role="checkbox" aria-checked="false" data-em-check>
+            </button> <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -536,9 +540,9 @@ onBeforeUnmount(() => stop?.());
             role="group"
             aria-label="Tips"
           >
-            <button type="button" aria-label="Tip 1" data-em-to="1"></button>
-            <button type="button" aria-label="Tip 2" data-em-to="2"></button>
-            <button type="button" aria-label="Tip 3" data-em-to="3"></button>
+            <button data-part="tip" type="button" aria-label="Tip 1" data-em-to="1"></button>
+            <button data-part="tip" type="button" aria-label="Tip 2" data-em-to="2"></button>
+            <button data-part="tip" type="button" aria-label="Tip 3" data-em-to="3"></button>
           </div>
         </article>
         <article
@@ -553,7 +557,7 @@ onBeforeUnmount(() => stop?.());
             aria-label="Plan"
             data-em-group
           >
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="plan" type="button" role="radio" aria-checked="false">
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/bicycle.webp"
@@ -568,7 +572,7 @@ onBeforeUnmount(() => stop?.());
                 class="text-[26px]/[32px] font-light font-(family-name:--font-sans) tracking-[-.03em] [font-feature-settings:normal]"
               >$9</b>
             </button>
-            <button type="button" role="radio" aria-checked="true">
+            <button data-part="plan" type="button" role="radio" aria-checked="true">
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/car.webp"
@@ -583,7 +587,7 @@ onBeforeUnmount(() => stop?.());
                 class="text-[26px]/[32px] font-light font-(family-name:--font-sans) tracking-[-.03em] [font-feature-settings:normal]"
               >$29</b>
             </button>
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="plan" type="button" role="radio" aria-checked="false">
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/rocket.webp"

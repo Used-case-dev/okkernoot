@@ -69,7 +69,7 @@ export function Drawer() {
     count();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Drawer" ref={root}>
       <div className="cf-screenbox" style={{ padding: "20px", display: "grid", placeItems: "center" }}>
         <div
           className="cf-drawer is-open"
@@ -79,7 +79,7 @@ export function Drawer() {
           <div style={{ padding: "22px 20px" }}>
             <div style={{ display: "flex", alignItems: "center", marginBottom: "14px" }}>
               <div className="cf-h1" style={{ marginRight: "auto" }}>Classes</div>
-              <button className="cf-btn cf-btn--soft" type="button" id="drwo">Filters</button>
+              <button data-part="filters" className="cf-btn cf-btn--soft" type="button" id="drwo">Filters</button>
             </div>
             <div className="cf-rows">
               <div className="cf-item">
@@ -104,31 +104,39 @@ export function Drawer() {
           </div>
           <div className="cf-scrim" />
           <div className="cf-drawer__sheet" role="dialog" aria-label="Filters">
-            <div className="cf-drawer__handle" />
+            <div className="cf-drawer__handle" data-part="drawer" data-drag="" />
             <div className="cf-drawer__body">
               <div className="cf-h2" style={{ marginBottom: "16px" }}>Filters</div>
               <div className="cf-meta" style={{ marginBottom: "8px" }}>Kind of class</div>
               <div className="cf-chips" data-chips="" style={{ marginBottom: "18px" }}>
-                <button className="cf-filter" type="button" aria-pressed="true">Vinyasa</button>
-                <button className="cf-filter" type="button" aria-pressed="false">Yin</button>
-                <button className="cf-filter" type="button" aria-pressed="true">Hatha</button>
-                <button className="cf-filter" type="button" aria-pressed="false">Meditation</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="true">Vinyasa</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Yin</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="true">Hatha</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Meditation</button>
               </div>
               <div className="cf-meta" style={{ marginBottom: "8px" }}>Time of day</div>
               <div className="cf-chips" data-chips="" style={{ marginBottom: "18px" }}>
-                <button className="cf-filter" type="button" aria-pressed="true">Morning</button>
-                <button className="cf-filter" type="button" aria-pressed="false">Afternoon</button>
-                <button className="cf-filter" type="button" aria-pressed="false">Evening</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="true">Morning</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Afternoon</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Evening</button>
               </div>
               <div className="cf-meta" style={{ marginBottom: "8px" }}>Level</div>
               <div className="cf-chips" data-chips="">
-                <button className="cf-filter" type="button" aria-pressed="false">Beginner</button>
-                <button className="cf-filter" type="button" aria-pressed="false">Advanced</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Beginner</button>
+                <button data-part="filter" className="cf-filter" type="button" aria-pressed="false">Advanced</button>
               </div>
             </div>
             <div className="cf-drawer__foot">
-              <button className="cf-btn cf-btn--text" type="button" id="drwx" style={{ marginRight: "auto" }}>Clear</button>
-              <button className="cf-btn cf-btn--primary" type="button" id="drwb">Show 14 classes</button>
+              <button
+                data-part="clear"
+                className="cf-btn cf-btn--text"
+                type="button"
+                id="drwx"
+                style={{ marginRight: "auto" }}
+              >
+                Clear
+              </button>
+              <button data-part="show-classes" className="cf-btn cf-btn--primary" type="button" id="drwb">Show 14 classes</button>
             </div>
           </div>
         </div>

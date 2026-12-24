@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-right-menu",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "RightMenu" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -42,7 +42,7 @@ import { mount } from "./okkernoot.js";
             class="cf-rmenu-on absolute right-[11px] size-10.5 rounded-[15px] bg-(--surface-chip) [transition:top_.45s_var(--spring),opacity_.2s] motion-reduce:transition-none [.cf-rmenu:not(.is-open)_&]:opacity-0"
             aria-hidden="true"
           ></span>
-          <button type="button" data-v="info" aria-expanded="true" aria-label="Details">
+          <button data-part="details" type="button" data-v="info" aria-expanded="true" aria-label="Details">
             <svg
               viewBox="0 0 24 24"
               width="20"
@@ -57,7 +57,7 @@ import { mount } from "./okkernoot.js";
               <path d="M5 7h14M5 12h9M5 17h11"></path>
             </svg>
           </button>
-          <button type="button" data-v="log" aria-expanded="false" aria-label="Activity">
+          <button data-part="activity" type="button" data-v="log" aria-expanded="false" aria-label="Activity">
             <svg
               viewBox="0 0 24 24"
               width="20"
@@ -73,7 +73,13 @@ import { mount } from "./okkernoot.js";
               <path d="M12 8v4l2.500 2"></path>
             </svg>
           </button>
-          <button type="button" data-v="say" aria-expanded="false" aria-label="Conversation">
+          <button
+            data-part="conversation"
+            type="button"
+            data-v="say"
+            aria-expanded="false"
+            aria-label="Conversation"
+          >
             <svg
               viewBox="0 0 24 24"
               width="20"
@@ -91,7 +97,7 @@ import { mount } from "./okkernoot.js";
             </svg>
             <u></u>
           </button>
-          <button type="button" data-v="set" aria-expanded="false" aria-label="Settings">
+          <button data-part="settings" type="button" data-v="set" aria-expanded="false" aria-label="Settings">
             <svg
               viewBox="0 0 24 24"
               width="20"
@@ -125,7 +131,7 @@ export class RightMenu {
         E = "https://okkernoot.dev/lib/media/emoji3d/frosted/";
       var file = function (e, t, s) {
         return (
-          '<button class="cf-rfile flex items-center gap-3 w-full my-0 -mx-2 p-2 rounded-[16px] border-0 bg-transparent bg-none text-[13px]/[18px] text-left font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] [&&_img]:size-10 [&&_img]:object-contain [&_b]:text-[14px]/[19px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] hover:bg-(--surface-hover)" type="button"><img src="' +
+          '<button data-part=file class="cf-rfile flex items-center gap-3 w-full my-0 -mx-2 p-2 rounded-[16px] border-0 bg-transparent bg-none text-[13px]/[18px] text-left font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] [&&_img]:size-10 [&&_img]:object-contain [&_b]:text-[14px]/[19px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] hover:bg-(--surface-hover)" type="button"><img src="' +
           E +
           e +
           '.webp" alt=""><span><b>' +
@@ -144,7 +150,7 @@ export class RightMenu {
           t +
           "<small>" +
           s +
-          '</small></span><button class="cf-toggle relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]" type="button" role="switch" aria-checked="' +
+          '</small></span><button data-part=toggle class="cf-toggle relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]" type="button" role="switch" aria-checked="' +
           v +
           '" aria-label="' +
           t +
@@ -185,7 +191,7 @@ export class RightMenu {
                 return '<p class="' + x[0] + '">' + x[1] + "</p>";
               })
               .join("") +
-            '<form><input placeholder="Write to Sanne" aria-label="Write to Sanne"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V6M7 11l5-5 5 5"/></svg></button></form></div>'
+            '<form data-part=form><input data-part=message placeholder="Write to Sanne" aria-label="Write to Sanne"><button data-part=send type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V6M7 11l5-5 5 5"/></svg></button></form></div>'
           );
         },
         set: function () {

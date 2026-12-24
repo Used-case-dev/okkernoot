@@ -44,7 +44,7 @@ export function LinkPreview() {
           x[1] +
           "</b>" +
           x[2] +
-          '</div><button type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
+          '</div><button data-part=take-card-away type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
         if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
           d.querySelector("img").animate(
             [
@@ -75,7 +75,7 @@ export function LinkPreview() {
     }, 900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="LinkPreview" ref={root}>
       <div
         className="w-full max-w-120 my-0 mx-auto py-0 px-3.5 text-[14.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
         id="lp"
@@ -83,7 +83,7 @@ export function LinkPreview() {
         <div
           className="p-2.5 rounded-[32px] bg-(--surface-raised) shadow-[0_0_0_1px_var(--line),0_26px_50px_-36px_rgba(10,10,11,.4)] [&_textarea]:px-3.5 [&_textarea]:border-0 [&_textarea]:text-[17px]/[25px] [&_textarea]:block [&_textarea]:w-full [&_textarea]:h-19 [&_textarea]:pt-3 [&_textarea]:pb-0 [&_textarea]:outline-none [&_textarea]:resize-none [&_textarea]:bg-transparent [&_textarea]:bg-none [&_textarea]:font-normal [&_textarea]:tracking-[-.015em] [&_textarea]:text-(--ink-strong)"
         >
-          <textarea aria-label="Message" defaultValue={"Look at this house, for the summer? "} />
+          <textarea data-part="message" aria-label="Message" defaultValue={"Look at this house, for the summer? "} />
           <div
             className="cf-lkp-c grid grid-rows-[0fr] opacity-0 [transition:grid-template-rows_.55s_var(--ease-out),opacity_.35s] [&>div]:overflow-hidden [&>div]:min-h-0 [&.on]:grid-rows-[1fr] [&.on]:opacity-100"
           >
@@ -91,6 +91,7 @@ export function LinkPreview() {
           </div>
           <div className="flex items-center justify-end mt-2.5">
             <button
+              data-part="paste-link"
               className="relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
               type="button"
               data-p=""
@@ -99,6 +100,7 @@ export function LinkPreview() {
               Paste a link
             </button>
             <button
+              data-part="send"
               className="relative inline-flex items-center justify-center gap-[9px] size-11.5 p-0 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
               type="button"
               aria-label="Send"

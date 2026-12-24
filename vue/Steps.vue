@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Steps" v-pre>
     <div
       class="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
       style="width: 100%; max-width: 420px; margin: 0 auto; box-sizing: border-box"

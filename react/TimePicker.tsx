@@ -24,9 +24,9 @@ export function TimePicker() {
       return String(n).padStart(2, "0");
     }
     for (var i = 6; i <= 22; i++)
-      H.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
+      H.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + i + '">' + p(i) + "</button>");
     [0, 15, 30, 45].forEach(function (x) {
-      M.insertAdjacentHTML("beforeend", '<button type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
+      M.insertAdjacentHTML("beforeend", '<button data-part=option type="button" role="option" data-v="' + x + '">' + p(x) + "</button>");
     });
     function draw() {
       [
@@ -96,7 +96,7 @@ export function TimePicker() {
     jump();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TimePicker" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", gap: "28px", flexWrap: "wrap", alignItems: "flex-start", width: "100%", maxWidth: "557px", margin: "0 auto", boxSizing: "border-box", minHeight: "340px" }}
       >
@@ -109,6 +109,7 @@ export function TimePicker() {
           </label>
           <div className="relative w-full max-w-75" id="tp">
             <button
+              data-part="time"
               className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-expanded="true"
@@ -177,10 +178,10 @@ export function TimePicker() {
             role="group"
             id="tpd"
           >
-            <button aria-pressed="false" data-m="30">30 min</button>
-            <button aria-pressed="false" data-m="45">45 min</button>
-            <button aria-pressed="true" data-m="60">1 hour</button>
-            <button aria-pressed="false" data-m="90">1.5 hours</button>
+            <button data-part="option" aria-pressed="false" data-m="30">30 min</button>
+            <button data-part="option" aria-pressed="false" data-m="45">45 min</button>
+            <button data-part="option" aria-pressed="true" data-m="60">1 hour</button>
+            <button data-part="option" aria-pressed="false" data-m="90">1.5 hours</button>
           </div>
           <span
             className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"

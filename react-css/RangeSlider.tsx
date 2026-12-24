@@ -62,7 +62,7 @@ export function RangeSlider() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="RangeSlider" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -74,8 +74,24 @@ export function RangeSlider() {
         <div className="cf-range" id="rg">
           <div className="cf-range__track" />
           <div className="cf-range__fill" />
-          <input type="range" min="0" max="300" step="5" defaultValue="60" aria-label="Minimum" />
-          <input type="range" min="0" max="300" step="5" defaultValue="180" aria-label="Maximum" />
+          <input
+            data-part="minimum"
+            type="range"
+            min="0"
+            max="300"
+            step="5"
+            defaultValue="60"
+            aria-label="Minimum"
+          />
+          <input
+            data-part="maximum"
+            type="range"
+            min="0"
+            max="300"
+            step="5"
+            defaultValue="180"
+            aria-label="Maximum"
+          />
         </div>
         <div
           style={{ display: "flex", justifyContent: "space-between", marginTop: "6px" }}
@@ -85,8 +101,22 @@ export function RangeSlider() {
           <span>$300 or more</span>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "16px", marginTop: "22px" }}>
-          <button className="cf-btn cf-btn--text" type="button" id="rgx" style={{ marginRight: "auto" }}>Clear</button>
-          <button className="cf-btn cf-btn--primary" type="button" id="rgb" data-do="toast:Shows the stays" />
+          <button
+            data-part="clear"
+            className="cf-btn cf-btn--text"
+            type="button"
+            id="rgx"
+            style={{ marginRight: "auto" }}
+          >
+            Clear
+          </button>
+          <button
+            data-part="show"
+            className="cf-btn cf-btn--primary"
+            type="button"
+            id="rgb"
+            data-do="toast:Shows the stays"
+          />
         </div>
       </div>
     </div>

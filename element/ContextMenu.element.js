@@ -40,7 +40,7 @@ const HTML = `
     </div>
     <div class="cf-ctx" id="cxm" style="left: 330px; top: 150px">
       <div class="cf-menu">
-        <div class="cf-menu__item" role="menuitem"><svg
+        <div data-part="menu-item" class="cf-menu__item" role="menuitem"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -53,7 +53,7 @@ const HTML = `
           >
             <path d="M14 4h6v6M20 4l-8 8M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"></path>
           </svg>Open</div>
-        <div class="cf-menu__item" role="menuitem"><svg
+        <div data-part="menu-item" class="cf-menu__item" role="menuitem"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -66,7 +66,7 @@ const HTML = `
           >
             <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3"></path>
           </svg>Rename<span class="cf-kbd">R</span></div>
-        <div class="cf-menu__item" role="menuitem"><svg
+        <div data-part="menu-item" class="cf-menu__item" role="menuitem"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -80,7 +80,7 @@ const HTML = `
             <rect x="8" y="8" width="12" height="12" rx="2.5"></rect>
             <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
           </svg>Duplicate<span class="cf-kbd">⌘D</span></div>
-        <div class="cf-menu__item has-sub is-open" role="menuitem" aria-haspopup="true"><svg
+        <div data-part="menu-item" class="cf-menu__item has-sub is-open" role="menuitem" aria-haspopup="true"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -94,13 +94,13 @@ const HTML = `
             <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
           </svg>Move to <div class="cf-menu__sub">
             <div class="cf-menu" style="width: 200px">
-              <div class="cf-menu__item on">Campaigns</div>
-              <div class="cf-menu__item">Customers</div>
-              <div class="cf-menu__item">Website</div>
-              <div class="cf-menu__item">Archive</div>
+              <div data-part="menu-item" class="cf-menu__item on">Campaigns</div>
+              <div data-part="menu-item" class="cf-menu__item">Customers</div>
+              <div data-part="menu-item" class="cf-menu__item">Website</div>
+              <div data-part="menu-item" class="cf-menu__item">Archive</div>
             </div>
           </div></div>
-        <div class="cf-menu__item" role="menuitem"><svg
+        <div data-part="menu-item" class="cf-menu__item" role="menuitem"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -116,7 +116,7 @@ const HTML = `
             ></path>
           </svg>Copy link</div>
         <hr>
-        <div class="cf-menu__item is-danger" role="menuitem"><svg
+        <div data-part="menu-item" class="cf-menu__item is-danger" role="menuitem"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -137,6 +137,7 @@ const HTML = `
 customElements.define("okk-context-menu", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ContextMenu";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

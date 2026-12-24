@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-donut-chart",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "DonutChart" },
   styleUrls: ["./okkernoot.css", "./DonutChart.css"],
   template: `
     <div style="padding: 24px 28px; width: 100%; max-width: 488px; margin: 0 auto; box-sizing: border-box">

@@ -11,13 +11,20 @@ const HTML = `
     <div style="padding: 28px; max-width: 520px">
       <div class="cf-title" style="font-size: 32px; line-height: 38px">Oak chair</div>
       <p class="cf-sub" style="margin-top: 6px">$289</p>
-      <button class="cf-btn cf-btn--primary" type="button" id="cdo" style="margin-top: 16px">Open bag</button>
+      <button
+        data-part="open-bag"
+        class="cf-btn cf-btn--primary"
+        type="button"
+        id="cdo"
+        style="margin-top: 16px"
+      >Open bag</button>
     </div>
     <div class="cf-cart__scrim" id="cdm"></div>
     <aside class="cf-cart" aria-label="Bag">
       <div class="cf-cart__h">
         <div class="cf-h2">Bag</div>
         <button
+          data-part="close"
           class="cf-ib"
           type="button"
           data-tip="Close"
@@ -44,7 +51,7 @@ const HTML = `
       <div class="cf-cart__list" id="cdl"></div>
       <div class="cf-cart__foot">
         <div class="cf-cart__sum">Total<b id="cdt"></b></div>
-        <button class="cf-btn cf-btn--primary" type="button" data-do="busy:To payment">Check out</button>
+        <button data-part="check-out" class="cf-btn cf-btn--primary" type="button" data-do="busy:To payment">Check out</button>
         <small>Shipping $4.95, free from $400. Return within 30 days.</small>
       </div>
     </aside>
@@ -54,6 +61,7 @@ const HTML = `
 customElements.define("okk-cart-drawer", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CartDrawer";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -87,17 +95,17 @@ customElements.define("okk-cart-drawer", class extends HTMLElement {
               eur(x[3] * x[4]) +
               "</span></b><small>" +
               x[1] +
-              '</small><div class="cf-cartitem__q"><div class="cf-stepper"><button type="button" aria-label="Less" data-i="' +
+              '</small><div class="cf-cartitem__q"><div class="cf-stepper"><button data-part=less type="button" aria-label="Less" data-i="' +
               i +
               '" data-d="-1">' +
               M +
               "</button><span>" +
               x[4] +
-              '</span><button type="button" aria-label="More" data-i="' +
+              '</span><button data-part=more type="button" aria-label="More" data-i="' +
               i +
               '" data-d="1">' +
               P +
-              '</button></div><button class="cf-btn cf-btn--text" type="button" style="font-weight:400;color:var(--ink-muted)" data-rm="' +
+              '</button></div><button data-part=remove class="cf-btn cf-btn--text" type="button" style="font-weight:400;color:var(--ink-muted)" data-rm="' +
               i +
               '">Remove</button></div></div></div>'
             );

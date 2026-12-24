@@ -7,15 +7,20 @@ import "./Team.css";
 
 export function Team() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Team">
       <div
         style={{ padding: "16px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", gap: "8px", marginBottom: "12px" }}>
-          <input className="cf-input" placeholder="Mail address" />
-          <button className="cf-btn cf-btn--primary" data-do="busy:Invited">Invite</button>
+          <input data-part="mail-address" className="cf-input" placeholder="Mail address" />
+          <button data-part="invite" className="cf-btn cf-btn--primary" data-do="busy:Invited">Invite</button>
         </div>
-        <button className="cf-btn cf-btn--soft" style={{ marginBottom: "10px" }} data-do="busy:3 people found">
+        <button
+          data-part="team-login"
+          className="cf-btn cf-btn--soft"
+          style={{ marginBottom: "10px" }}
+          data-do="busy:3 people found"
+        >
           <svg
             className="cf-logo"
             viewBox="0 0 24 24"
@@ -37,6 +42,7 @@ export function Team() {
               <div className="cf-item__s">nora@studionorth.com</div>
             </div>
             <button
+              data-part="role"
               className="cf-select"
               style={{ width: "auto" }}
               data-do="menu:Owner|Admin|Member"
@@ -64,6 +70,7 @@ export function Team() {
               <div className="cf-item__s">mila@example.com</div>
             </div>
             <button
+              data-part="role"
               className="cf-select"
               style={{ width: "auto" }}
               data-do="menu:Owner|Admin|Member"
@@ -91,6 +98,7 @@ export function Team() {
               <div className="cf-item__s">sam@example.com</div>
             </div>
             <button
+              data-part="role"
               className="cf-select"
               style={{ width: "auto" }}
               data-do="menu:Owner|Admin|Member"

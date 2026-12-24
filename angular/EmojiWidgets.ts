@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-emoji-widgets",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "EmojiWidgets" },
   styleUrls: ["./okkernoot.css", "./EmojiWidgets.css"],
   template: `
     <div style="padding: 24px">
@@ -296,6 +296,7 @@ import { mount } from "./okkernoot.js";
                 ></i>
               </div>
               <button
+                data-part="play"
                 class="relative grid items-center justify-items-center size-10.5 mt-3.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                 type="button"
                 aria-pressed="false"
@@ -357,11 +358,13 @@ import { mount } from "./okkernoot.js";
               >One cookie to count visits</h3>
               <div class="flex flex-wrap items-center gap-4 mt-4.5">
                 <button
+                  data-part="fine"
                   class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                   type="button"
                   data-em-to="yes"
                 >Fine</button>
                 <button
+                  data-part="rather-not"
                   class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="no"
@@ -385,6 +388,7 @@ import { mount } from "./okkernoot.js";
               >Kept for a year</h3>
               <div class="flex flex-wrap items-center gap-4 mt-4.5">
                 <button
+                  data-part="change"
                   class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="ask"
@@ -408,6 +412,7 @@ import { mount } from "./okkernoot.js";
               >The tin stays closed</h3>
               <div class="flex flex-wrap items-center gap-4 mt-4.5">
                 <button
+                  data-part="change"
                   class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="ask"
@@ -435,6 +440,7 @@ import { mount } from "./okkernoot.js";
               >20% off your first order</h3>
               <div class="flex flex-wrap items-center gap-4 mt-4.5">
                 <button
+                  data-part="season"
                   class="inline-flex items-center justify-center gap-2.5 min-w-37 h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 whitespace-nowrap no-underline text-[14px]/[20px] font-normal font-(family-name:--font-mono) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                   type="button"
                   data-em-copy="WINTER20"

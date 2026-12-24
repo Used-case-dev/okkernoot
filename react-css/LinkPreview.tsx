@@ -45,7 +45,7 @@ export function LinkPreview() {
           x[1] +
           "</b>" +
           x[2] +
-          '</div><button type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
+          '</div><button data-part=take-card-away type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
         if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
           d.querySelector("img").animate(
             [
@@ -76,13 +76,14 @@ export function LinkPreview() {
     }, 900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="LinkPreview" ref={root}>
       <div className="cf-lkp" id="lp">
         <div className="cf-lkp__b">
-          <textarea aria-label="Message" defaultValue={"Look at this house, for the summer? "} />
+          <textarea data-part="message" aria-label="Message" defaultValue={"Look at this house, for the summer? "} />
           <div className="cf-lkp__c"><div /></div>
           <div className="cf-lkp__f">
             <button
+              data-part="paste-link"
               className="cf-b cf-b--soft cf-b--s"
               type="button"
               data-p=""
@@ -90,7 +91,13 @@ export function LinkPreview() {
             >
               Paste a link
             </button>
-            <button className="cf-b cf-b--main cf-b--i" type="button" aria-label="Send" data-do="toast:Sent">
+            <button
+              data-part="send"
+              className="cf-b cf-b--main cf-b--i"
+              type="button"
+              aria-label="Send"
+              data-do="toast:Sent"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="20"

@@ -7,13 +7,14 @@ const ready = styles(import.meta.url, "okkernoot.css", "ChoiceCards.css");
 const HTML = `
   <fieldset class="x-cc" id="x-cc" style="border:0">
     <h2>How do you want it?</h2>
-    <div class="x-cc__g" style="--at:1"><i></i> <label><input type="radio" name="how"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp" alt=""><span><b>By bike</b>Tonight before nine</span><span>$6</span></label> <label><input type="radio" name="how" checked><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/delivery-van.webp" alt=""><span><b>By van</b>Tomorrow, between ten and twelve</span><span>$3</span></label> <label><input type="radio" name="how"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt=""><span><b>I come and get it</b>Ready in an hour</span><span>Free</span></label></div>
+    <div class="x-cc__g" style="--at:1"><i></i> <label><input data-part="option" type="radio" name="how"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp" alt=""><span><b>By bike</b>Tonight before nine</span><span>$6</span></label> <label><input data-part="option" type="radio" name="how" checked><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/delivery-van.webp" alt=""><span><b>By van</b>Tomorrow, between ten and twelve</span><span>$3</span></label> <label><input data-part="option" type="radio" name="how"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt=""><span><b>I come and get it</b>Ready in an hour</span><span>Free</span></label></div>
   </fieldset>
 `;
 
 customElements.define("okk-choice-cards", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ChoiceCards";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

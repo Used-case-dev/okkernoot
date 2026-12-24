@@ -11,9 +11,9 @@ const HTML = `
       <span aria-hidden="true">everything you use</span>
     </h2>
     <div class="cf-seg" role="group" aria-label="What the letters turn into">
-      <button type="button" aria-pressed="true" data-s="logos">Logos</button>
-      <button type="button" aria-pressed="false" data-s="emoji">Emoji</button>
-      <button type="button" aria-pressed="false" data-s="heads">Heads</button>
+      <button data-part="word" type="button" aria-pressed="true" data-s="logos">Logos</button>
+      <button data-part="word" type="button" aria-pressed="false" data-s="emoji">Emoji</button>
+      <button data-part="word" type="button" aria-pressed="false" data-s="heads">Heads</button>
     </div>
   </section>
 `;
@@ -21,6 +21,7 @@ const HTML = `
 customElements.define("okk-logo-letters", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "LogoLetters";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

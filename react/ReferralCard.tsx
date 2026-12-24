@@ -27,7 +27,7 @@ export function ReferralCard() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ReferralCard" ref={root}>
       <div
         className="relative grid grid-cols-[minmax(0,1fr)_auto] items-center gap-6 w-full max-w-140 my-0 mx-auto p-7 overflow-hidden rounded-[34px] bg-(--surface-raised) text-[15px]/[22px] font-normal text-(--ink-muted) shadow-[0_0_0_1px_var(--line),0_30px_60px_-44px_rgba(10,10,11,.35)] [font-feature-settings:normal] max-[560px]:py-5.5 max-[560px]:px-5 max-[560px]:rounded-[28px] max-[560px]:w-full max-[560px]:grid-cols-[minmax(0,1fr)]"
         id="rf"
@@ -43,8 +43,14 @@ export function ReferralCard() {
           <div
             className="flex gap-2 mt-5 [&_input]:py-0 [&_input]:px-4.5 [&_input]:rounded-[23px] [&_input]:border-0 [&_input]:text-[15.5px]/[22px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-11.5 [&_input]:outline-none [&_input]:bg-(--surface-sunk) [&_input]:font-normal [&_input]:text-(--ink-strong)"
           >
-            <input readOnly defaultValue="okkernoot.dev/with/emma" aria-label="Your link" />
+            <input
+              data-part="your-link"
+              readOnly
+              defaultValue="okkernoot.dev/with/emma"
+              aria-label="Your link"
+            />
             <button
+              data-part="copy"
               className="relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
               type="button"
             >

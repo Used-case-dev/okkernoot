@@ -71,14 +71,14 @@ export function NumberField() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="NumberField" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-numrow">
           <label>Places per class</label>
           <div className="cf-stepper" id="stp">
-            <button type="button" aria-label="Less" data-d="-1">
+            <button data-part="less" type="button" aria-label="Less" data-d="-1">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -93,7 +93,7 @@ export function NumberField() {
               </svg>
             </button>
             <span aria-live="polite">12</span>
-            <button type="button" aria-label="More" data-d="1">
+            <button data-part="more" type="button" aria-label="More" data-d="1">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -113,25 +113,26 @@ export function NumberField() {
           <label htmlFor="nmo">Price per class</label>
           <div className="cf-affix" style={{ maxWidth: "220px" }}>
             <span>$</span>
-            <input id="nmo" inputMode="decimal" defaultValue="18.50" />
+            <input data-part="digit" id="nmo" inputMode="decimal" defaultValue="18.50" />
             <span>incl. VAT</span>
           </div>
         </div>
         <div className="cf-numrow">
           <label htmlFor="ntel">Phone</label>
           <div className="cf-affix" style={{ maxWidth: "260px" }}>
-            <select aria-label="Country code">
+            <select data-part="country-code" aria-label="Country code">
               <option>+31</option>
               <option>+32</option>
               <option>+49</option>
               <option>+44</option>
             </select>
-            <input id="ntel" type="tel" inputMode="tel" defaultValue="6 12 34 56 78" />
+            <input data-part="phone" id="ntel" type="tel" inputMode="tel" defaultValue="6 12 34 56 78" />
           </div>
         </div>
         <div className="cf-numrow">
           <label>Length</label>
           <div
+            data-part="length-in-minutes"
             className="cf-scrubv"
             id="scr"
             role="slider"

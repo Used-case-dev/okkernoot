@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="AnimatedNumber.css">
 
-<div class="okk" id="okk-animatednumber">
+<div class="okk" data-okk="AnimatedNumber" id="okk-animatednumber">
   <div style="padding: 28px; width: 100%; max-width: 271px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-meta" style="margin-bottom: 8px">Revenue this month</div>
     <div style="display: flex; align-items: baseline; gap: 12px">
@@ -10,8 +10,8 @@
       <span class="cf-stat__delta" id="odd" style="white-space: nowrap"></span>
     </div>
     <div style="display: flex; gap: 8px; margin-top: 20px">
-      <button class="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
-      <button class="cf-btn" type="button" data-v="-95">Refund</button>
+      <button data-part="class-card-sold" class="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
+      <button data-part="refund" class="cf-btn" type="button" data-v="-95">Refund</button>
     </div>
   </div>
 </div>

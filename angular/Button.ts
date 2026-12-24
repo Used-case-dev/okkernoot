@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-button",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Button" },
   styleUrls: ["./okkernoot.css", "./Button.css"],
   template: `
     <div
@@ -18,18 +18,22 @@ import { mount } from "./okkernoot.js";
         class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Weight <div class="flex flex-wrap items-center gap-3">
           <button
+            data-part="save-changes"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Save changes</button>
           <button
+            data-part="preview"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Preview</button>
           <button
+            data-part="share"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] shadow-[inset_0_0_0_1px_var(--line)] active:scale-97 hover:shadow-[inset_0_0_0_1px_var(--ink-strong)] disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Share</button>
           <button
+            data-part="cancel"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-2 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Cancel</button>
@@ -38,14 +42,17 @@ import { mount } from "./okkernoot.js";
         class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Size <div class="flex flex-wrap items-center gap-3">
           <button
+            data-part="add"
             class="cf-b relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Add</button>
           <button
+            data-part="add-client"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Add client</button>
           <button
+            data-part="add-first-client"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-14 py-0 px-7.5 rounded-full border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[17px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Add your first client</button>
@@ -54,6 +61,7 @@ import { mount } from "./okkernoot.js";
         class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >With an icon <div class="flex flex-wrap items-center gap-3">
           <button
+            data-part="new-booking"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           ><svg
@@ -70,6 +78,7 @@ import { mount } from "./okkernoot.js";
               <path d="M12 5v14M5 12h14"></path>
             </svg>New booking</button>
           <button
+            data-part="continue"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
           >Continue<svg
@@ -86,6 +95,7 @@ import { mount } from "./okkernoot.js";
               <path d="M5 12h14M13 6l6 6-6 6"></path>
             </svg></button>
           <button
+            data-part="share"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] size-11.5 p-0 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             aria-label="Share"
@@ -107,6 +117,7 @@ import { mount } from "./okkernoot.js";
             </svg>
           </button>
           <button
+            data-part="like"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] size-11.5 p-0 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] shadow-[inset_0_0_0_1px_var(--line)] active:scale-97 hover:shadow-[inset_0_0_0_1px_var(--ink-strong)] disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             aria-label="Like"
@@ -132,11 +143,13 @@ import { mount } from "./okkernoot.js";
         class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >State <div class="flex flex-wrap items-center gap-3">
           <button
+            data-part="send-invoice"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             data-busy
           >Send invoice</button>
           <button
+            data-part="copy-link"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             data-copy
@@ -158,6 +171,7 @@ import { mount } from "./okkernoot.js";
             <span>Copy link</span>
           </button>
           <button
+            data-part="sold-out"
             class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             disabled
@@ -167,7 +181,8 @@ import { mount } from "./okkernoot.js";
         class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Cannot be undone <div class="flex flex-wrap items-center gap-3">
           <button
-            class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 text-[15px]/[20px] font-medium whitespace-nowrap text-white cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [background:var(--danger)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
+            data-part="delete-account"
+            class="cf-b relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 text-[15px]/[20px] font-medium whitespace-nowrap text-white cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [background:var(--danger-fill,var(--danger))] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed [&.is-busy]:pointer-events-none active:[transition-duration:.09s] [&.is-busy]:text-transparent!"
             type="button"
             data-sure
           >Delete account</button>

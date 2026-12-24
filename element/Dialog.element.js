@@ -11,8 +11,8 @@ const HTML = `
       <div class="cf-h2">Delete project?</div>
       <p class="cf-sub" style="font-size: 14px">Project framework and its 11 tasks will be deleted. You cannot undo this.</p>
       <div class="cf-dialog__actions">
-        <button class="cf-btn">Cancel</button>
-        <button class="cf-btn cf-btn--danger">Delete</button>
+        <button data-part="cancel" class="cf-btn">Cancel</button>
+        <button data-part="delete" class="cf-btn cf-btn--danger">Delete</button>
       </div>
     </div>
   </div>
@@ -21,6 +21,7 @@ const HTML = `
 customElements.define("okk-dialog", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Dialog";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -30,7 +31,7 @@ customElements.define("okk-dialog", class extends HTMLElement {
         s = query(".cf-scrim"),
         w = d.parentNode,
         b = d.querySelectorAll("button"),
-        o = document.createElement("button");
+        o = document.createElement("button"); o.dataset.part = "delete-project";
       o.className = "cf-btn cf-btn--soft";
       o.type = "button";
       o.textContent = "Delete project";

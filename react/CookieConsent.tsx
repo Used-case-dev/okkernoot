@@ -16,7 +16,7 @@ export function CookieConsent() {
     w.querySelector(".x-ck-a").onclick = function () { c.inert = false; c.style.animation = "none"; c.classList.remove("bye"); };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CookieConsent" ref={root}>
       <div
         className="x-ck relative w-full h-130 overflow-hidden bg-[#cfd6da] text-[15px]/[23px] font-normal [font-feature-settings:normal] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:2px]"
         id="x-ck"
@@ -53,6 +53,7 @@ export function CookieConsent() {
                 </span>
                 <button
                   className="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  data-part="switch"
                   type="button"
                   role="switch"
                   aria-checked="false"
@@ -72,6 +73,7 @@ export function CookieConsent() {
                 </span>
                 <button
                   className="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  data-part="switch"
                   type="button"
                   role="switch"
                   aria-checked="false"
@@ -91,6 +93,7 @@ export function CookieConsent() {
                 </span>
                 <button
                   className="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  data-part="switch"
                   type="button"
                   role="switch"
                   aria-checked="false"
@@ -100,6 +103,7 @@ export function CookieConsent() {
           </div>
           <div className="flex gap-2 mt-4.5 motion-reduce:animate-none! motion-reduce:transition-none!">
             <button
+              data-part="no"
               className="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
               type="button"
               data-e=""
@@ -107,6 +111,7 @@ export function CookieConsent() {
               No
             </button>
             <button
+              data-part="yes-all"
               className="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
               type="button"
               data-e=""
@@ -114,6 +119,7 @@ export function CookieConsent() {
               Yes, all
             </button>
             <button
+              data-part="choose"
               className="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
               type="button"
               data-c=""
@@ -124,6 +130,7 @@ export function CookieConsent() {
           </div>
         </section>
         <button
+          data-part="cookies"
           className="x-ck-a absolute left-6 bottom-6 h-10.5 py-0 px-[17px] rounded-[14px] border-0 bg-[rgba(255,255,255,.86)] text-[14.5px]/[20px] font-medium text-[#111113] backdrop-blur-[16px] cursor-pointer opacity-0 pointer-events-none transition-opacity duration-300 ease-[ease] delay-300 [.bye+&]:opacity-100 [.bye+&]:pointer-events-auto motion-reduce:animate-none! motion-reduce:transition-none!"
           type="button"
         >

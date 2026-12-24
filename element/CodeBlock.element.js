@@ -9,7 +9,7 @@ const HTML = `
     <div class="cf-code">
       <div class="cf-code__head">
         <span class="cf-code__lang">JavaScript</span>
-        <button class="cf-ib" id="cp" data-tip="Copy" aria-label="Copy">
+        <button data-part="copy" class="cf-ib" id="cp" data-tip="Copy" aria-label="Copy">
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -42,6 +42,7 @@ const HTML = `
 customElements.define("okk-code-block", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CodeBlock";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

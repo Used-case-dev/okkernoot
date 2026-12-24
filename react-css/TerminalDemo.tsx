@@ -71,14 +71,38 @@ export function TerminalDemo() {
     run();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TerminalDemo" ref={root}>
       <div className="cf-trm" id="td">
         <div>
           <header role="tablist">
-            <button type="button" role="tab" aria-selected="true" data-t="npm create light-room@latest">npm</button>
-            <button type="button" role="tab" aria-selected="false" data-t="pnpm create light-room">pnpm</button>
-            <button type="button" role="tab" aria-selected="false" data-t="bun create light-room">bun</button>
-            <button type="button" aria-label="Copy" data-c="">
+            <button
+              data-part="npm"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-t="npm create light-room@latest"
+            >
+              npm
+            </button>
+            <button
+              data-part="pnpm"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-t="pnpm create light-room"
+            >
+              pnpm
+            </button>
+            <button
+              data-part="bun"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-t="bun create light-room"
+            >
+              bun
+            </button>
+            <button data-part="copy" type="button" aria-label="Copy" data-c="">
               <svg
                 viewBox="0 0 24 24"
                 width="18"

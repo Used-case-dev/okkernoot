@@ -78,16 +78,20 @@ export function IconPicker() {
     set(B[9]);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="IconPicker" ref={root}>
       <div className="cf-icp" id="ic">
         <div className="cf-icp__d">
           <span />
           <span><h2>Open day</h2>{" "}Where the plan for January lives</span>
         </div>
         <div className="cf-icp__p">
-          <input aria-label="Search an icon" placeholder="Search, for example money" />
+          <input
+            data-part="search-an-icon"
+            aria-label="Search an icon"
+            placeholder="Search, for example money"
+          />
           <div className="cf-icp__g" role="listbox" aria-label="Icons">
-            <button type="button" data-n="calendar date day">
+            <button data-part="icon" type="button" data-n="calendar date day">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -103,7 +107,7 @@ export function IconPicker() {
                 <path d="M8 3.500v4M16 3.500v4M4 10h16" />
               </svg>
             </button>
-            <button type="button" data-n="house home">
+            <button data-part="icon" type="button" data-n="house home">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -118,7 +122,7 @@ export function IconPicker() {
                 <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />
               </svg>
             </button>
-            <button type="button" data-n="people team">
+            <button data-part="icon" type="button" data-n="people team">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -135,7 +139,7 @@ export function IconPicker() {
                 <path d="M16 5.600a3 3 0 0 1 0 5.800M17.5 14.400c1.7.7 2.7 2.3 3 4.6" />
               </svg>
             </button>
-            <button type="button" data-n="person user">
+            <button data-part="icon" type="button" data-n="person user">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -151,7 +155,7 @@ export function IconPicker() {
                 <path d="M5 20c.8-3.7 3.5-5.5 7-5.500s6.2 1.8 7 5.5" />
               </svg>
             </button>
-            <button type="button" data-n="mail letter">
+            <button data-part="icon" type="button" data-n="mail letter">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -167,7 +171,7 @@ export function IconPicker() {
                 <path d="m4.5 7.5 7.5 6 7.5-6" />
               </svg>
             </button>
-            <button type="button" data-n="chat talk">
+            <button data-part="icon" type="button" data-n="chat talk">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -184,7 +188,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="phone call">
+            <button data-part="icon" type="button" data-n="phone call">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -201,7 +205,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="camera photo">
+            <button data-part="icon" type="button" data-n="camera photo">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -219,7 +223,7 @@ export function IconPicker() {
                 <circle cx="12" cy="13" r="3.3" />
               </svg>
             </button>
-            <button type="button" data-n="image picture photo">
+            <button data-part="icon" type="button" data-n="image picture photo">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -236,7 +240,7 @@ export function IconPicker() {
                 <path d="m5 17 4.5-4 3 2.5 3-3 4 4" />
               </svg>
             </button>
-            <button type="button" data-n="food eat dinner">
+            <button data-part="icon" type="button" data-n="food eat dinner">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -251,7 +255,7 @@ export function IconPicker() {
                 <path d="M7 4v6a2 2 0 0 0 4 0V4M9 12v8M16 4c-1.5 1-2.5 3-2.5 5.500S14.5 13 16 13v7" />
               </svg>
             </button>
-            <button type="button" data-n="bag shop money">
+            <button data-part="icon" type="button" data-n="bag shop money">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -267,7 +271,7 @@ export function IconPicker() {
                 <path d="M9 10V7a3 3 0 0 1 6 0v3" />
               </svg>
             </button>
-            <button type="button" data-n="card money pay">
+            <button data-part="icon" type="button" data-n="card money pay">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -283,7 +287,7 @@ export function IconPicker() {
                 <path d="M3.5 10.500h17M7 15h3" />
               </svg>
             </button>
-            <button type="button" data-n="tag price money">
+            <button data-part="icon" type="button" data-n="tag price money">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -299,7 +303,7 @@ export function IconPicker() {
                 <path d="M8 8h.01" />
               </svg>
             </button>
-            <button type="button" data-n="box parcel">
+            <button data-part="icon" type="button" data-n="box parcel">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -315,7 +319,7 @@ export function IconPicker() {
                 <path d="m4.5 7.5 7.5 4 7.5-4M12 11.500v9" />
               </svg>
             </button>
-            <button type="button" data-n="truck delivery">
+            <button data-part="icon" type="button" data-n="truck delivery">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -332,7 +336,7 @@ export function IconPicker() {
                 <circle cx="16.5" cy="17.5" r="1.8" />
               </svg>
             </button>
-            <button type="button" data-n="plane travel">
+            <button data-part="icon" type="button" data-n="plane travel">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -349,7 +353,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="pin place map">
+            <button data-part="icon" type="button" data-n="pin place map">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -365,7 +369,7 @@ export function IconPicker() {
                 <circle cx="12" cy="10" r="2.3" />
               </svg>
             </button>
-            <button type="button" data-n="globe world site">
+            <button data-part="icon" type="button" data-n="globe world site">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -381,7 +385,7 @@ export function IconPicker() {
                 <path d="M4 12h16M12 4c2.5 2.5 3.5 5 3.5 8s-1 5.5-3.5 8c-2.5-2.5-3.5-5-3.5-8s1-5.5 3.5-8z" />
               </svg>
             </button>
-            <button type="button" data-n="flag goal">
+            <button data-part="icon" type="button" data-n="flag goal">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -396,7 +400,7 @@ export function IconPicker() {
                 <path d="M6 21V4M6 5h11l-2 3.5 2 3.500H6" />
               </svg>
             </button>
-            <button type="button" data-n="star favorite">
+            <button data-part="icon" type="button" data-n="star favorite">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -411,7 +415,7 @@ export function IconPicker() {
                 <path d="m12 4 2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.600L7.2 19l.9-5.400L4.2 9.800l5.4-.8z" />
               </svg>
             </button>
-            <button type="button" data-n="heart love">
+            <button data-part="icon" type="button" data-n="heart love">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -428,7 +432,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="sun day light">
+            <button data-part="icon" type="button" data-n="sun day light">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -446,7 +450,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="moon night">
+            <button data-part="icon" type="button" data-n="moon night">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -461,7 +465,7 @@ export function IconPicker() {
                 <path d="M19.5 14.500A8 8 0 0 1 9.5 4.500a8 8 0 1 0 10 10z" />
               </svg>
             </button>
-            <button type="button" data-n="bolt energy fast">
+            <button data-part="icon" type="button" data-n="bolt energy fast">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -476,7 +480,7 @@ export function IconPicker() {
                 <path d="M13 3.5 5.5 13H11l-1 7.500L18.5 11H13z" />
               </svg>
             </button>
-            <button type="button" data-n="clock time">
+            <button data-part="icon" type="button" data-n="clock time">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -492,7 +496,7 @@ export function IconPicker() {
                 <path d="M12 7.500V12l3 2" />
               </svg>
             </button>
-            <button type="button" data-n="bell reminder">
+            <button data-part="icon" type="button" data-n="bell reminder">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -508,7 +512,7 @@ export function IconPicker() {
                 <path d="M10 20.500h4" />
               </svg>
             </button>
-            <button type="button" data-n="chart numbers">
+            <button data-part="icon" type="button" data-n="chart numbers">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -523,7 +527,7 @@ export function IconPicker() {
                 <path d="M5 20v-8M10 20V5M15 20v-6M20 20V9" />
               </svg>
             </button>
-            <button type="button" data-n="folder files">
+            <button data-part="icon" type="button" data-n="folder files">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -540,7 +544,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="file page text">
+            <button data-part="icon" type="button" data-n="file page text">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -556,7 +560,7 @@ export function IconPicker() {
                 <path d="M14 3.500v4h4" />
               </svg>
             </button>
-            <button type="button" data-n="pen write">
+            <button data-part="icon" type="button" data-n="pen write">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -572,7 +576,7 @@ export function IconPicker() {
                 <path d="m14 7 3 3" />
               </svg>
             </button>
-            <button type="button" data-n="list tasks">
+            <button data-part="icon" type="button" data-n="list tasks">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -587,7 +591,7 @@ export function IconPicker() {
                 <path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" />
               </svg>
             </button>
-            <button type="button" data-n="inbox mail">
+            <button data-part="icon" type="button" data-n="inbox mail">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -602,7 +606,7 @@ export function IconPicker() {
                 <path d="M4 13h4l1.5 2.500h5L16 13h4M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z" />
               </svg>
             </button>
-            <button type="button" data-n="archive keep">
+            <button data-part="icon" type="button" data-n="archive keep">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -618,7 +622,7 @@ export function IconPicker() {
                 <path d="M5.5 9v9a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9M10 13h4" />
               </svg>
             </button>
-            <button type="button" data-n="gear settings">
+            <button data-part="icon" type="button" data-n="gear settings">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -636,7 +640,7 @@ export function IconPicker() {
                 />
               </svg>
             </button>
-            <button type="button" data-n="lock private">
+            <button data-part="icon" type="button" data-n="lock private">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -652,7 +656,7 @@ export function IconPicker() {
                 <path d="M8.5 10.500V8a3.5 3.5 0 0 1 7 0v2.5" />
               </svg>
             </button>
-            <button type="button" data-n="shield safe">
+            <button data-part="icon" type="button" data-n="shield safe">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -667,7 +671,7 @@ export function IconPicker() {
                 <path d="M12 3.5 5 6v6c0 4.5 3 7.3 7 8.5 4-1.2 7-4 7-8.500V6z" />
               </svg>
             </button>
-            <button type="button" data-n="mic voice talk">
+            <button data-part="icon" type="button" data-n="mic voice talk">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -683,7 +687,7 @@ export function IconPicker() {
                 <path d="M5.5 11.500a6.5 6.5 0 0 0 13 0M12 18v2.5" />
               </svg>
             </button>
-            <button type="button" data-n="sound music">
+            <button data-part="icon" type="button" data-n="sound music">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -699,7 +703,7 @@ export function IconPicker() {
                 <path d="M15.5 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11" />
               </svg>
             </button>
-            <button type="button" data-n="play video">
+            <button data-part="icon" type="button" data-n="play video">
               <svg
                 viewBox="0 0 24 24"
                 width="21"
@@ -714,7 +718,7 @@ export function IconPicker() {
                 <path d="M8 5.500v13l10.5-6.500z" />
               </svg>
             </button>
-            <button type="button" data-n="link connect">
+            <button data-part="icon" type="button" data-n="link connect">
               <svg
                 viewBox="0 0 24 24"
                 width="21"

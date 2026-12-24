@@ -10,16 +10,22 @@ const HTML = `
   >
     <div class="cf-rows" id="pv">
       <div class="cf-taskrow">
-        <label class="cf-check"><input type="checkbox" aria-label="Ready"></label>
+        <label class="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready"></label>
         <span>Check the homepage texts</span>
         <small class="cf-due">Today</small>
       </div>
       <div class="cf-taskrow">
-        <label class="cf-check"><input type="checkbox" aria-label="Ready"></label>
+        <label class="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready"></label>
         <span>Send the December invoice</span>
         <small class="cf-due"></small>
         <div class="cf-dd" style="width: auto; max-width: none">
-          <button class="cf-ib" type="button" aria-expanded="true" aria-label="Pick a deadline">
+          <button
+            data-part="pick-deadline"
+            class="cf-ib"
+            type="button"
+            aria-expanded="true"
+            aria-label="Pick a deadline"
+          >
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -37,13 +43,14 @@ const HTML = `
           </button>
           <div class="cf-pop cf-pop--panel" style="left: auto; right: 0; transform-origin: top right">
             <div class="cf-pop__h">Deadline<button
+                data-part="clear"
                 class="cf-btn cf-btn--text"
                 type="button"
                 data-d
                 style="font-weight: 400; color: var(--ink-muted)"
               >Clear</button></div>
             <div class="cf-quick">
-              <button type="button" data-d="Today"><svg
+              <button data-part="quick-day" type="button" data-d="Today"><svg
                   viewBox="0 0 24 24"
                   width="16"
                   height="16"
@@ -59,7 +66,7 @@ const HTML = `
                     d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"
                   ></path>
                 </svg>Today <span>Mon</span></button>
-              <button type="button" data-d="Tomorrow"><svg
+              <button data-part="quick-day" type="button" data-d="Tomorrow"><svg
                   viewBox="0 0 24 24"
                   width="16"
                   height="16"
@@ -73,7 +80,7 @@ const HTML = `
                   <path d="M12 6v6l4 2"></path>
                   <circle cx="12" cy="12" r="8.5"></circle>
                 </svg>Tomorrow <span>Tue Dec 22</span></button>
-              <button type="button" data-d="28 dec"><svg
+              <button data-part="quick-day" type="button" data-d="28 dec"><svg
                   viewBox="0 0 24 24"
                   width="16"
                   height="16"
@@ -87,6 +94,7 @@ const HTML = `
                   <path d="M5 12h14M13 6l6 6-6 6"></path>
                 </svg>Next week <span>Mon Dec 28</span></button>
               <input
+                data-part="date"
                 type="date"
                 min="2026-12-21"
                 aria-label="Date"
@@ -100,7 +108,7 @@ const HTML = `
                 bottom: 10px;
               "
               >
-              <button type="button" data-d="pick"><svg
+              <button data-part="pick-date" type="button" data-d="pick"><svg
                   viewBox="0 0 24 24"
                   width="16"
                   height="16"
@@ -119,7 +127,7 @@ const HTML = `
         </div>
       </div>
       <div class="cf-taskrow">
-        <label class="cf-check"><input type="checkbox" aria-label="Ready"></label>
+        <label class="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready"></label>
         <span>Share the January schedule</span>
         <small class="cf-due">Jan 2</small>
       </div>
@@ -130,6 +138,7 @@ const HTML = `
 customElements.define("okk-popover", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Popover";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

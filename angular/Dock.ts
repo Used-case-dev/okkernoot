@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-dock",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Dock" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -20,6 +20,7 @@ import { mount } from "./okkernoot.js";
         aria-label="Apps"
       >
         <button
+          data-part="app"
           class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -35,6 +36,7 @@ import { mount } from "./okkernoot.js";
           >Notion</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -50,6 +52,7 @@ import { mount } from "./okkernoot.js";
           >Slack</span>
         </button>
         <button
+          data-part="app"
           class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -65,6 +68,7 @@ import { mount } from "./okkernoot.js";
           >Figma</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -80,6 +84,7 @@ import { mount } from "./okkernoot.js";
           >Linear</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -95,6 +100,7 @@ import { mount } from "./okkernoot.js";
           >GitHub</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -110,6 +116,7 @@ import { mount } from "./okkernoot.js";
           >Gmail</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >
@@ -125,6 +132,7 @@ import { mount } from "./okkernoot.js";
           >Stripe</span>
         </button>
         <button
+          data-part="app"
           class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
           type="button"
         >

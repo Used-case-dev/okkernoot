@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function ReviewScore() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="ReviewScore">
       <section className="w-full max-w-190 my-0 mx-auto px-7 pt-8.5 pb-9.5">
         <div className="flex items-center justify-center gap-1">
           <img

@@ -10,7 +10,15 @@ const HTML = `
       <svg viewBox="0 0 400 210" aria-hidden="true"></svg>
       <strong>0</strong>
       <span></span>
-      <input class="cf-slider" type="range" min="0" max="100" value="64" aria-label="How full it is">
+      <input
+        data-part="how-full"
+        class="cf-slider"
+        type="range"
+        min="0"
+        max="100"
+        value="64"
+        aria-label="How full it is"
+      >
     </div>
   </div>
 `;
@@ -18,6 +26,7 @@ const HTML = `
 customElements.define("okk-gauge", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Gauge";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

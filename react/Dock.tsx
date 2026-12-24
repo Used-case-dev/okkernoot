@@ -50,7 +50,7 @@ export function Dock() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Dock" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "300px", alignContent: "end" }}
@@ -61,6 +61,7 @@ export function Dock() {
           aria-label="Apps"
         >
           <button
+            data-part="app"
             className="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -78,6 +79,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -95,6 +97,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -112,6 +115,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -129,6 +133,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -146,6 +151,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -163,6 +169,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >
@@ -180,6 +187,7 @@ export function Dock() {
             </span>
           </button>
           <button
+            data-part="app"
             className="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
             type="button"
           >

@@ -9,30 +9,30 @@ const HTML = `
     style="padding:24px 28px;display:flex;flex-direction:column;gap:22px;width:100%;max-width:508px;margin:0 auto;box-sizing:border-box"
   >
     <nav class="cf-bc" aria-label="Breadcrumb">
-      <a href="#">Projects</a>
+      <a data-part="level" href="#">Projects</a>
       <span class="cf-bc__sep">/</span>
-      <a href="#">Light Room</a>
+      <a data-part="level" href="#">Light Room</a>
       <span class="cf-bc__sep">/</span>
-      <a aria-current="page">Schedule January</a>
+      <a data-part="level" aria-current="page">Schedule January</a>
     </nav>
     <nav class="cf-bc" aria-label="Breadcrumb">
-      <a href="#">Studio North</a>
+      <a data-part="level" href="#">Studio North</a>
       <span class="cf-bc__sep">/</span>
       <span class="cf-dd" id="bcm">
-        <button type="button" aria-label="More levels" aria-expanded="false">…</button>
+        <button data-part="more-levels" type="button" aria-label="More levels" aria-expanded="false">…</button>
         <div class="cf-pop" hidden style="min-width:180px">
-          <button class="cf-listbox__o" type="button">Customers</button>
-          <button class="cf-listbox__o" type="button">Garden Works Hoorn</button>
+          <button data-part="level" class="cf-listbox__o" type="button">Customers</button>
+          <button data-part="level" class="cf-listbox__o" type="button">Garden Works Hoorn</button>
         </div>
       </span>
       <span class="cf-bc__sep">/</span>
-      <a href="#">Campaigns</a>
+      <a data-part="level" href="#">Campaigns</a>
       <span class="cf-bc__sep">/</span>
-      <a aria-current="page">Spring 2027</a>
+      <a data-part="level" aria-current="page">Spring 2027</a>
     </nav>
     <nav class="cf-bc" aria-label="Breadcrumb">
       <span class="cf-dd" id="bcw">
-        <button type="button" aria-expanded="false"><span class="cf-bc__ws"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>Studio North<svg
+        <button data-part="level" type="button" aria-expanded="false"><span class="cf-bc__ws"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>Studio North<svg
             viewBox="0 0 24 24"
             width="13"
             height="13"
@@ -46,7 +46,7 @@ const HTML = `
             <path d="m7 10 5-5 5 5M7 14l5 5 5-5"></path>
           </svg></button>
         <div class="cf-pop" hidden style="min-width:200px">
-          <button class="cf-listbox__o" type="button" aria-selected="true"><svg
+          <button data-part="level" class="cf-listbox__o" type="button" aria-selected="true"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -58,7 +58,7 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Studio North</button>
-          <button class="cf-listbox__o" type="button" aria-selected="false"><svg
+          <button data-part="level" class="cf-listbox__o" type="button" aria-selected="false"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -75,6 +75,7 @@ const HTML = `
       <span class="cf-bc__sep">/</span>
       <span class="cf-dd" id="bcp">
         <button
+          data-part="level"
           type="button"
           aria-expanded="false"
           aria-current="page"
@@ -93,7 +94,7 @@ const HTML = `
             <path d="m7 10 5-5 5 5M7 14l5 5 5-5"></path>
           </svg></button>
         <div class="cf-pop" hidden style="min-width:200px">
-          <button class="cf-listbox__o" type="button" aria-selected="true"><svg
+          <button data-part="level" class="cf-listbox__o" type="button" aria-selected="true"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -105,7 +106,7 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Website</button>
-          <button class="cf-listbox__o" type="button" aria-selected="false"><svg
+          <button data-part="level" class="cf-listbox__o" type="button" aria-selected="false"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -117,7 +118,7 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Schedule</button>
-          <button class="cf-listbox__o" type="button" aria-selected="false"><svg
+          <button data-part="level" class="cf-listbox__o" type="button" aria-selected="false"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -138,6 +139,7 @@ const HTML = `
 customElements.define("okk-breadcrumb", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Breadcrumb";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

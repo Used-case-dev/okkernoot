@@ -4,12 +4,13 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Menu" v-pre>
     <div style="padding: 20px 24px; width: 100%; max-width: 288px; margin: 0 auto; box-sizing: border-box">
       <div
         class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
       >
         <div
+          data-part="menu-item"
           class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
@@ -28,6 +29,7 @@ import "./okkernoot.css";
             class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
           >R</span></div>
         <div
+          data-part="menu-item"
           class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
@@ -47,6 +49,7 @@ import "./okkernoot.css";
             class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
           >⌘D</span></div>
         <div
+          data-part="menu-item"
           class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
@@ -63,6 +66,7 @@ import "./okkernoot.css";
             <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"></path>
           </svg>Share</div>
         <div
+          data-part="menu-item"
           class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
@@ -80,6 +84,7 @@ import "./okkernoot.css";
           </svg>Move to</div>
         <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
         <div
+          data-part="menu-item"
           class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--danger)"

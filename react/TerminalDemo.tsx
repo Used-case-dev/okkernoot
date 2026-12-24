@@ -71,7 +71,7 @@ export function TerminalDemo() {
     run();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TerminalDemo" ref={root}>
       <div
         className="cf-trm w-full max-w-165 my-0 mx-auto py-0 px-3 [&_header]:gap-0.5 [&_header]:flex [&_header]:items-center [&_header]:pt-2.5 [&_header]:pr-2.5 [&_header]:pb-0 [&_header]:pl-4 [&_pre]:px-6.5 [&_pre]:m-0 [&_pre]:text-[14.5px]/[25px] [&_pre]:pt-4.5 [&_pre]:pb-6.5 [&_pre]:h-56.5 [&_pre]:font-normal [&_pre]:font-(family-name:--font-mono) [&_pre]:whitespace-pre-wrap [&_pre]:[font-feature-settings:normal] [&_header_button]:py-0 [&_header_button]:px-3.5 [&_header_button]:rounded-[18px] [&_header_button]:border-0 [&_header_button]:text-[14px]/[20px] [&_header_button]:h-9 [&_header_button]:bg-transparent [&_header_button]:bg-none [&_header_button]:font-medium [&_header_button]:font-(family-name:--font-sans) [&_header_button]:text-[#8d8d97] [&_header_button]:cursor-pointer [&_header_button]:transition-[background-color,color] [&_header_button]:duration-200 [&_header_button]:ease-[ease] [&_header_button]:[font-feature-settings:normal] [&_pre_b]:font-normal [&_pre_b]:text-white [&_pre_i]:inline-block [&_pre_i]:w-[9px] [&_pre_i]:h-[19px] [&_pre_i]:[vertical-align:-4px] [&_pre_i]:bg-white [&_pre_i]:animate-[cfCur_1s_steps(2)_infinite] motion-reduce:[&&_pre_i]:animate-none [&_header_button[aria-selected=true]]:bg-[#26262b] [&_header_button[aria-selected=true]]:text-white [&_header_button:last-child]:p-0 [&_header_button:last-child]:ml-auto [&_header_button:last-child]:w-10 [&_header_button:last-child]:grid [&_header_button:last-child]:items-center [&_header_button:last-child]:justify-items-center [[data-theme=dark]_&_header_button[aria-selected=true]]:bg-[#34343a]"
         id="td"
@@ -80,10 +80,34 @@ export function TerminalDemo() {
           className="overflow-hidden rounded-[30px] bg-[#101012] text-[#a3a3ad] shadow-[0_40px_70px_-46px_rgba(10,10,11,.7)]"
         >
           <header role="tablist">
-            <button type="button" role="tab" aria-selected="true" data-t="npm create light-room@latest">npm</button>
-            <button type="button" role="tab" aria-selected="false" data-t="pnpm create light-room">pnpm</button>
-            <button type="button" role="tab" aria-selected="false" data-t="bun create light-room">bun</button>
-            <button type="button" aria-label="Copy" data-c="">
+            <button
+              data-part="npm"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-t="npm create light-room@latest"
+            >
+              npm
+            </button>
+            <button
+              data-part="pnpm"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-t="pnpm create light-room"
+            >
+              pnpm
+            </button>
+            <button
+              data-part="bun"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-t="bun create light-room"
+            >
+              bun
+            </button>
+            <button data-part="copy" type="button" aria-label="Copy" data-c="">
               <svg
                 viewBox="0 0 24 24"
                 width="18"

@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-command-palette",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "CommandPalette" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 24px; display: flex; justify-content: center">
@@ -30,6 +30,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
           </svg>
           <input
             class="flex-1 border-0 bg-transparent bg-none text-[15px]/[24px] font-normal font-(family-name:--font-sans) text-(--ink-strong) outline-none [font-feature-settings:normal] placeholder:text-(--ink-faint)"
+            data-part="search-type-command"
             placeholder="Search or type a command"
             value="pro"
           >
@@ -42,6 +43,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             class="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
           >Projects</div>
           <div
+            data-part="menu-item"
             class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
@@ -60,6 +62,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >↵</span></div>
           <div
+            data-part="menu-item"
             class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
@@ -79,6 +82,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             class="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
           >Actions</div>
           <div
+            data-part="menu-item"
             class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
@@ -97,6 +101,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘N</span></div>
           <div
+            data-part="menu-item"
             class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
@@ -114,6 +119,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
               <path d="M4 20c.8-3.6 3.2-5.5 6-5.5 1.5 0 2.9.5 4 1.5M18 13v6M15 16h6"></path>
             </svg>Invite someone</div>
           <div
+            data-part="menu-item"
             class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"

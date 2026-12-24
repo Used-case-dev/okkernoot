@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-provider-picker",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ProviderPicker" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -39,6 +39,7 @@ import { mount } from "./okkernoot.js";
       </div>
       <div class="flex flex-wrap items-center gap-2.5" style="margin-top: 28px">
         <button
+          data-part="connect"
           class="cf-lbtn inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
           type="button"
         >Connect 2</button>
@@ -74,7 +75,7 @@ export class ProviderPicker {
         e.innerHTML = D[k]
           .map(function (d) {
             return (
-              '<button type="button" role="' +
+              '<button data-part=provider type="button" role="' +
               (k ? "radio" : "checkbox") +
               '" aria-checked="' +
               !!d[2] +

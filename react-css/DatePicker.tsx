@@ -62,7 +62,7 @@ export function DatePicker() {
           if (d > a && d < b) c.push("in");
         } else if (a && same(d, a)) c.push("start", "end");
         h +=
-          '<span class="' + c.join(" ") + '"><button data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
+          '<span class="' + c.join(" ") + '"><button data-part=day data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
       }
       G.innerHTML = h;
       S.innerHTML =
@@ -97,7 +97,7 @@ export function DatePicker() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DatePicker" ref={root}>
       <div
         style={{ padding: "24px", width: "100%", maxWidth: "314px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -107,7 +107,13 @@ export function DatePicker() {
               id="dpM"
               style={{ font: "500 14px/20px var(--font-sans)", color: "var(--ink-strong)", marginRight: "auto", paddingLeft: "6px" }}
             />
-            <button className="cf-ib" data-tip="Previous month" aria-label="Previous month" data-d="-1">
+            <button
+              data-part="previous-month"
+              className="cf-ib"
+              data-tip="Previous month"
+              aria-label="Previous month"
+              data-d="-1"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -122,7 +128,13 @@ export function DatePicker() {
                 <path d="m14 6-6 6 6 6" />
               </svg>
             </button>
-            <button className="cf-ib" data-tip="Next month" aria-label="Next month" data-d="1">
+            <button
+              data-part="next-month"
+              className="cf-ib"
+              data-tip="Next month"
+              aria-label="Next month"
+              data-d="1"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="16"

@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "Upload.css");
 
 const HTML = `
   <div class="cf-col" style="width: 100%; max-width: 440px; margin: 0 auto; box-sizing: border-box">
-    <div class="cf-drop">
+    <div data-part="drop-file" class="cf-drop">
       <svg
         viewBox="0 0 24 24"
         width="22"
@@ -21,7 +21,7 @@ const HTML = `
         <path d="M12 16V5M8 9l4-4 4 4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"></path>
       </svg>
       <div style="font: 500 14px/20px var(--font-sans); color: var(--ink-strong)">Drop files here</div>
-      <div class="cf-sub" style="font-size: 13px">or <a class="cf-link">choose from your computer</a></div>
+      <div class="cf-sub" style="font-size: 13px">or <a data-part="choose-computer" class="cf-link">choose from your computer</a></div>
     </div>
     <div class="cf-list">
       <div class="cf-file">
@@ -54,7 +54,13 @@ const HTML = `
           <div class="cf-item__t" style="font-weight: 400">framework.pdf</div>
           <div class="cf-item__s">2.4 MB</div>
         </div>
-        <button class="cf-ib" data-tip="Delete" aria-label="Delete" data-do="remove:.cf-file:File deleted">
+        <button
+          data-part="delete"
+          class="cf-ib"
+          data-tip="Delete"
+          aria-label="Delete"
+          data-do="remove:.cf-file:File deleted"
+        >
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -77,6 +83,7 @@ const HTML = `
 customElements.define("okk-upload", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Upload";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

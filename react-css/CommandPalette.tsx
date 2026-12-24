@@ -6,7 +6,7 @@ import "./CommandPalette.css";
 
 export function CommandPalette() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="CommandPalette">
       <div style={{ padding: "24px", display: "flex", justifyContent: "center" }}>
         <div className="cf-palette">
           <div className="cf-palette__in">
@@ -24,12 +24,12 @@ export function CommandPalette() {
               <circle cx="11" cy="11" r="6.5" />
               <path d="m20 20-4-4" />
             </svg>
-            <input placeholder="Search or type a command" defaultValue="pro" />
+            <input data-part="search-type-command" placeholder="Search or type a command" defaultValue="pro" />
             <span className="cf-kbd">esc</span>
           </div>
           <div className="cf-palette__list">
             <div className="cf-menu__label">Projects</div>
-            <div className="cf-menu__item on">
+            <div data-part="menu-item" className="cf-menu__item on">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -44,7 +44,7 @@ export function CommandPalette() {
                 <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
               </svg>Opening in March<span className="cf-kbd">↵</span>
             </div>
-            <div className="cf-menu__item">
+            <div data-part="menu-item" className="cf-menu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -60,7 +60,7 @@ export function CommandPalette() {
               </svg>Harbor Bikes
             </div>
             <div className="cf-menu__label">Actions</div>
-            <div className="cf-menu__item">
+            <div data-part="menu-item" className="cf-menu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -75,7 +75,7 @@ export function CommandPalette() {
                 <path d="M12 5v14M5 12h14" />
               </svg>New project<span className="cf-kbd">⌘N</span>
             </div>
-            <div className="cf-menu__item">
+            <div data-part="menu-item" className="cf-menu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="16"
@@ -91,7 +91,7 @@ export function CommandPalette() {
                 <path d="M4 20c.8-3.6 3.2-5.5 6-5.5 1.5 0 2.9.5 4 1.5M18 13v6M15 16h6" />
               </svg>Invite someone
             </div>
-            <div className="cf-menu__item">
+            <div data-part="menu-item" className="cf-menu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="16"

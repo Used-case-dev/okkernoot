@@ -139,7 +139,7 @@ export function EmojiStates() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiStates" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
           <article
@@ -185,6 +185,7 @@ export function EmojiStates() {
                 className="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto"
               >
                 <button
+                  data-part="clear-the-search"
                   className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="clear"
@@ -212,6 +213,7 @@ export function EmojiStates() {
                 className="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto"
               >
                 <button
+                  data-part="search-again"
                   className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="empty"
@@ -244,6 +246,7 @@ export function EmojiStates() {
                 className="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto"
               >
                 <button
+                  data-part="option"
                   className="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                   type="button"
                   data-em-to="on"
@@ -272,6 +275,7 @@ export function EmojiStates() {
                 className="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto"
               >
                 <button
+                  data-part="disconnect"
                   className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
                   type="button"
                   data-em-to="off"
@@ -302,6 +306,7 @@ export function EmojiStates() {
                 </h3>
                 <div className="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
                   <button
+                    data-part="option"
                     className="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                     type="button"
                     aria-pressed="false"
@@ -339,6 +344,7 @@ export function EmojiStates() {
                 </p>
                 <div className="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
                   <button
+                    data-part="option"
                     className="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                     type="button"
                     aria-pressed="false"

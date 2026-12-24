@@ -43,10 +43,12 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="GradientOrbs" ref="root">
     <div class="x-go w-full max-w-225 my-0 mx-auto py-8 px-6 max-[600px]:py-5 max-[600px]:px-2" id="x-go">
       <div
         class="x-go-s relative w-full aspect-[3/2] touch-pan-y cursor-grab max-[600px]:aspect-[2/3] active:cursor-grabbing"
+        data-part="marble"
+        data-drag
         role="img"
         aria-label="Six glass marbles. Drag to roll one."
       >

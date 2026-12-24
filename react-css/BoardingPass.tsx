@@ -63,7 +63,7 @@ export function BoardingPass() {
       '<div class="cf-bpf cf-bpf__b" aria-hidden="true"><svg viewBox="0 0 300 236" preserveAspectRatio="none"><path d="M0 24A24 24 0 0 1 24 0H102C114 0 119 6 125 14C131 22 137 28 149 28H276A24 24 0 0 1 300 52V212A24 24 0 0 1 276 236H24A24 24 0 0 1 0 212Z" fill="#9d9da8"/></svg></div>' +
       D.map(function (d, i) {
         return (
-          '<button class="cf-bps" type="button" tabindex="-1" aria-pressed="false" style="--i:' +
+          '<button data-part=pass class="cf-bps" type="button" tabindex="-1" aria-pressed="false" style="--i:' +
           i +
           ";--c:" +
           d[9] +
@@ -84,7 +84,7 @@ export function BoardingPass() {
           "</small></span></button>"
         );
       }).join("") +
-      '<button class="cf-bpf" type="button" aria-expanded="false" aria-label="Boarding passes, 3 flights"><span class="cf-bpf__f"><b>Boarding passes</b><span><span>3 flights, 1 traveller</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.500L13 8 4.8 6.200c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.300L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.300c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.200z"/></svg></span></span></button>';
+      '<button data-part=passes class="cf-bpf" type="button" aria-expanded="false" aria-label="Boarding passes, 3 flights"><span class="cf-bpf__f"><b>Boarding passes</b><span><span>3 flights, 1 traveller</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.500L13 8 4.8 6.200c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.300L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.300c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.200z"/></svg></span></span></button>';
     var f = s.querySelector("button.cf-bpf"),
       P = s.querySelectorAll(".cf-bps");
     f.style.zIndex = 6;
@@ -177,7 +177,7 @@ export function BoardingPass() {
         d[3] +
         ", " +
         d[12] +
-        '<br><button type="button" class="cf-btn cf-btn--soft" style="margin-top:10px;height:32px" data-do="toast:Added to your wallet">Add to wallet</button></span></div>';
+        '<br><button data-part=add-to-wallet type="button" class="cf-btn cf-btn--soft" style="margin-top:10px;height:32px" data-do="toast:Added to your wallet">Add to wallet</button></span></div>';
       s.appendChild(c);
     }
     f.onclick = function () {
@@ -199,7 +199,7 @@ export function BoardingPass() {
     }, 700);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BoardingPass" ref={root}>
       <div className="cf-mid" style={{ minHeight: "560px" }}>
         <div className="cf-bpw" id="bw"><div className="cf-bpw__st" /></div>
       </div>

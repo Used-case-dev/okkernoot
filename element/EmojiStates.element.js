@@ -34,7 +34,7 @@ const HTML = `
           >
           <h3>Nothing found for lamp</h3>
           <div class="cf-ec__acts">
-            <button class="cf-ec__link" type="button" data-em-to="clear">Clear the search</button>
+            <button data-part="clear-the-search" class="cf-ec__link" type="button" data-em-to="clear">Clear the search</button>
           </div>
         </div>
         <div data-when="clear" hidden>
@@ -49,7 +49,7 @@ const HTML = `
           >
           <h3>48 products</h3>
           <div class="cf-ec__acts">
-            <button class="cf-ec__link" type="button" data-em-to="empty">Search again</button>
+            <button data-part="search-again" class="cf-ec__link" type="button" data-em-to="empty">Search again</button>
           </div>
         </div>
       </article>
@@ -66,7 +66,7 @@ const HTML = `
           >
           <h3>No connection</h3>
           <div class="cf-ec__acts">
-            <button class="cf-btn" type="button" data-em-to="on" data-em-busy>Try again</button>
+            <button data-part="option" class="cf-btn" type="button" data-em-to="on" data-em-busy>Try again</button>
           </div>
         </div>
         <div data-when="on" hidden>
@@ -80,7 +80,9 @@ const HTML = `
             draggable="false"
           >
           <h3>You are online again</h3>
-          <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="off">Disconnect</button></div>
+          <div class="cf-ec__acts">
+            <button data-part="disconnect" class="cf-ec__link" type="button" data-em-to="off">Disconnect</button>
+          </div>
         </div>
       </article>
       <article class="cf-ec cf-ec--sun cf-ec--side s6">
@@ -97,7 +99,7 @@ const HTML = `
           <div>
             <h3>This page has moved</h3>
             <div class="cf-ec__acts">
-              <button class="cf-btn" type="button" aria-pressed="false" data-em-press>To the front page</button>
+              <button data-part="option" class="cf-btn" type="button" aria-pressed="false" data-em-press>To the front page</button>
             </div>
           </div>
         </div>
@@ -117,7 +119,7 @@ const HTML = `
             <h3>Paid</h3>
             <p>$64.00 on December 21.</p>
             <div class="cf-ec__acts">
-              <button class="cf-btn" type="button" aria-pressed="false" data-em-press>See the invoice</button>
+              <button data-part="option" class="cf-btn" type="button" aria-pressed="false" data-em-press>See the invoice</button>
             </div>
           </div>
         </div>
@@ -129,6 +131,7 @@ const HTML = `
 customElements.define("okk-emoji-states", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiStates";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-avatars",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Avatars" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div class="grid gap-8 p-7">

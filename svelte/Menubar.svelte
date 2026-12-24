@@ -53,7 +53,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Menubar" use:start>
   <div
     style="padding: 18px 22px; width: 100%; max-width: 332px; margin: 0 auto; box-sizing: border-box; min-height: 313px"
   >
@@ -63,29 +63,34 @@
       role="menubar"
     >
       <div class="relative">
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">File</button>
+        <button data-part="file" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">File</button>
         <div
           class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23 max-[480px]:[.cf-menubar>div:nth-last-child(3)_&]:-left-12"
           hidden
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >New document<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘N</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Open<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘O</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Make a copy</div>
           <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Export as PDF</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Print<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
@@ -93,16 +98,18 @@
         </div>
       </div>
       <div class="relative">
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="true">Edit</button>
+        <button data-part="edit" type="button" role="menuitem" aria-haspopup="true" aria-expanded="true">Edit</button>
         <div
           class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23 max-[480px]:[.cf-menubar>div:nth-last-child(3)_&]:-left-12"
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Undo<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘Z</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             aria-disabled="true"
           >Again<span
@@ -110,22 +117,26 @@
             >⇧⌘Z</span></div>
           <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Cut<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘X</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Copy<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘C</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Paste<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘V</span></div>
           <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Find and replace<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
@@ -133,32 +144,37 @@
         </div>
       </div>
       <div class="relative">
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">View</button>
+        <button data-part="view" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">View</button>
         <div
           class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23 max-[480px]:[.cf-menubar>div:nth-last-child(3)_&]:-left-12"
           hidden
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             data-tick
           ><span class="tick inline-grid items-center justify-items-center w-4 text-(--ink-strong)">✓</span>Sidebar<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘\</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             data-tick
           ><span class="tick inline-grid items-center justify-items-center w-4 text-(--ink-strong)"></span>Count words</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             data-tick
           ><span class="tick inline-grid items-center justify-items-center w-4 text-(--ink-strong)">✓</span>Comments</div>
           <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Zoom in<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘+</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Zoom out<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
@@ -166,40 +182,47 @@
         </div>
       </div>
       <div class="relative">
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Insert</button>
+        <button data-part="insert" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Insert</button>
         <div
           class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23 max-[480px]:[.cf-menubar>div:nth-last-child(3)_&]:-left-12"
           hidden
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Image</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Table</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Task list</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Code</div>
         </div>
       </div>
       <div class="relative">
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Help</button>
+        <button data-part="help" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Help</button>
         <div
           class="cf-menu absolute left-0 top-[calc(100%_+_6px)] z-20 w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px] [&[hidden]]:hidden max-[480px]:[.cf-menubar>div:last-child_&]:left-auto max-[480px]:[.cf-menubar>div:last-child_&]:right-0 max-[480px]:[.cf-menubar>div:nth-last-child(2)_&]:-left-23 max-[480px]:[.cf-menubar>div:nth-last-child(3)_&]:-left-12"
           hidden
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Shortcuts<span
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >?</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >What is new</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           >Contact</div>
         </div>

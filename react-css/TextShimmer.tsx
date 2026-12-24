@@ -17,19 +17,19 @@ export function TextShimmer() {
     p.onpointerleave = function (e) { if (e.pointerType !== "touch") auto(1800); }; auto(700);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TextShimmer" ref={root}>
       <div className="x-wp" id="x-wp">
         <p>
-          A small{" "}<button type="button" aria-expanded="false">
+          A small{" "}<button data-part="photo" type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt="" /></i>house in the dunes
           </button>{" "}with a{" "}<span style={{ whiteSpace: "nowrap" }}>
-            <button type="button" aria-expanded="false">
+            <button data-part="photo" type="button" aria-expanded="false">
               <i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt="" /></i>long table
             </button>,
           </span>{" "}
-          <button type="button" aria-expanded="false">
+          <button data-part="photo" type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt="" /></i>bread
-          </button>{" "}at eight and a{" "}<button type="button" aria-expanded="false">
+          </button>{" "}at eight and a{" "}<button data-part="photo" type="button" aria-expanded="false">
             <i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt="" /></i>bike
           </button>{" "}by the door.
         </p>

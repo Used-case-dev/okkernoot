@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-newsletter",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Newsletter" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section
@@ -19,9 +19,10 @@ import { mount } from "./okkernoot.js";
           class="m-0 font-normal tracking-[-.055em] text-(--ink-strong) text-balance text-[length:clamp(32px,4.6vw,50px)]/[1.08]"
         >One letter a month, about one house</h2>
         <p>What it cost, what went wrong and what we would do again.</p>
-        <form>
+        <form data-part="form">
           <input
             class="size-full py-0 pr-15.5 pl-5 rounded-[18px] border-0 bg-(--surface-chip) text-[16px]/[24px] font-normal tracking-[-.01em] text-(--ink-strong) outline-none placeholder:text-(--ink-muted)"
+            data-part="your-mail-address"
             type="email"
             autocomplete="email"
             placeholder="Your mail address"
@@ -30,6 +31,7 @@ import { mount } from "./okkernoot.js";
           >
           <button
             class="absolute right-[7px] top-[7px] grid items-center justify-items-center size-10 p-0 rounded-[13px] border-0 bg-(--action) text-(--on-action) cursor-pointer opacity-28 [transition:opacity_.3s,scale_.4s_var(--spring)] [form:has(input:valid)_&]:opacity-100"
+            data-part="send-me-letter"
             type="submit"
             aria-label="Send me the letter"
           >
@@ -59,6 +61,7 @@ import { mount } from "./okkernoot.js";
           <div>
             <button
               class="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+              data-part="older-letter"
               type="button"
               aria-label="Older letter"
             >
@@ -77,6 +80,7 @@ import { mount } from "./okkernoot.js";
             </button>
             <button
               class="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+              data-part="newer-letter"
               type="button"
               aria-label="Newer letter"
             >

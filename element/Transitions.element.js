@@ -8,12 +8,12 @@ const HTML = `
   <div style="padding: 24px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px">
       <div class="cf-seg" role="group" id="tm">
-        <button aria-pressed="true" data-m="blur">Blur up</button>
-        <button aria-pressed="false" data-m="grow">Shape grows</button>
-        <button aria-pressed="false" data-m="fade">Crossfade</button>
-        <button aria-pressed="false" data-m="panel">Panel</button>
+        <button data-part="option" aria-pressed="true" data-m="blur">Blur up</button>
+        <button data-part="option" aria-pressed="false" data-m="grow">Shape grows</button>
+        <button data-part="option" aria-pressed="false" data-m="fade">Crossfade</button>
+        <button data-part="option" aria-pressed="false" data-m="panel">Panel</button>
       </div>
-      <button class="cf-btn" id="tp" style="margin-left: auto"><svg
+      <button data-part="play" class="cf-btn" id="tp" style="margin-left: auto"><svg
           viewBox="0 0 24 24"
           width="14"
           height="14"
@@ -31,9 +31,9 @@ const HTML = `
       <div class="cf-tview ta">
         <div class="cf-meta" style="margin-bottom: 12px">Projects</div>
         <div class="cf-tcards">
-          <div class="cf-tcard"><span class="cf-meta">Campaign</span><b>Winter deal</b></div>
-          <div class="cf-tcard"><span class="cf-meta">Website</span><b>Northlight</b></div>
-          <div class="cf-tcard"><span class="cf-meta">Onboarding</span><b>Time</b></div>
+          <div data-part="card" class="cf-tcard"><span class="cf-meta">Campaign</span><b>Winter deal</b></div>
+          <div data-part="card" class="cf-tcard"><span class="cf-meta">Website</span><b>Northlight</b></div>
+          <div data-part="card" class="cf-tcard"><span class="cf-meta">Onboarding</span><b>Time</b></div>
         </div>
         <p class="cf-item__s" style="margin-top: 16px">Click a card or Play.</p>
       </div>
@@ -41,7 +41,7 @@ const HTML = `
         <span class="cf-meta">Campaign</span>
         <h3>Winter deal</h3>
         <p class="cf-sub" style="font-size: 14px; margin-bottom: 16px">Four ads on Meta and Google, live from December 8.</p>
-        <button class="cf-btn"><svg
+        <button data-part="back" class="cf-btn"><svg
             viewBox="0 0 24 24"
             width="15"
             height="15"
@@ -62,6 +62,7 @@ const HTML = `
 customElements.define("okk-transitions", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Transitions";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

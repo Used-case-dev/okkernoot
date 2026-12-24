@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="RangeSlider.css">
 
-<div class="okk" id="okk-rangeslider">
+<div class="okk" data-okk="RangeSlider" id="okk-rangeslider">
   <div style="padding: 28px; width: 100%; max-width: 460px; margin: 0 auto; box-sizing: border-box">
     <div style="display: flex; align-items: baseline; margin-bottom: 14px">
       <div class="cf-h2" style="font-size: 16px; margin-right: auto">Price per night</div>
@@ -12,16 +12,22 @@
     <div class="cf-range" id="rg">
       <div class="cf-range__track"></div>
       <div class="cf-range__fill"></div>
-      <input type="range" min="0" max="300" step="5" value="60" aria-label="Minimum">
-      <input type="range" min="0" max="300" step="5" value="180" aria-label="Maximum">
+      <input data-part="minimum" type="range" min="0" max="300" step="5" value="60" aria-label="Minimum">
+      <input data-part="maximum" type="range" min="0" max="300" step="5" value="180" aria-label="Maximum">
     </div>
     <div style="display: flex; justify-content: space-between; margin-top: 6px" class="cf-meta">
       <span>$0</span>
       <span>$300 or more</span>
     </div>
     <div style="display: flex; align-items: center; gap: 16px; margin-top: 22px">
-      <button class="cf-btn cf-btn--text" type="button" id="rgx" style="margin-right: auto">Clear</button>
-      <button class="cf-btn cf-btn--primary" type="button" id="rgb" data-do="toast:Shows the stays"></button>
+      <button data-part="clear" class="cf-btn cf-btn--text" type="button" id="rgx" style="margin-right: auto">Clear</button>
+      <button
+        data-part="show"
+        class="cf-btn cf-btn--primary"
+        type="button"
+        id="rgb"
+        data-do="toast:Shows the stays"
+      ></button>
     </div>
   </div>
 </div>

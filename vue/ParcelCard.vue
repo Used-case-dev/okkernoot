@@ -51,7 +51,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ParcelCard" ref="root">
     <section
       class="cf-k cf-kd x-pc grid items-center justify-items-center h-180 py-0 px-3.5 bg-(--surface) text-(--ink-strong) max-[480px]:p-0 max-[480px]:items-stretch max-[480px]:justify-items-stretch max-[480px]:h-160"
     >
@@ -67,6 +67,7 @@ onBeforeUnmount(() => stop?.());
           alt="Parcel"
         >
         <button
+          data-part="show-full-route"
           class="x-pc-p absolute! left-1/2 top-5.5 z-3 flex items-center gap-3 h-12 py-0 pr-5 pl-3.5 rounded-full bg-(--surface-raised) text-[17px] text-(--ink-muted) whitespace-nowrap transform-[translateX(-50%)] shadow-[0_6px_14px_-8px_#2f5f8a66,0_0_3px_#0000000f] [&_svg]:size-4.5 [&_svg]:[stroke-width:1.8]"
           aria-expanded="false"
         >
@@ -106,6 +107,7 @@ onBeforeUnmount(() => stop?.());
           <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14.5px]">Parcel 4471 0963 2208</p>
           <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14.5px]">Between three and five</p>
           <button
+            data-part="show-code-larger"
             class="x-pc-q absolute right-0 bottom-0.5 z-4 size-29 p-[11px] rounded-[15px] bg-white shadow-[0_8px_16px_-10px_#0004,0_0_3px_#00000014] transition-[transform] duration-500 ease-[cubic-bezier(0.2,1.2,0.3,1)] origin-[100%_100%] max-[420px]:size-25 [&_svg]:size-full aria-pressed:transform-[scale(2.3)]"
             aria-pressed="false"
             aria-label="Show the code larger"

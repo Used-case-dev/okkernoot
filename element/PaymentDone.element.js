@@ -29,7 +29,13 @@ const HTML = `
           </svg>
         </div>
         <i class="cf-phn__h" aria-hidden="true"></i>
-        <button class="cf-gbtn cf-okc" type="button" aria-label="Paid" style="margin-top: 70px">
+        <button
+          data-part="paid"
+          class="cf-gbtn cf-okc"
+          type="button"
+          aria-label="Paid"
+          style="margin-top: 70px"
+        >
           <svg
             viewBox="0 0 24 24"
             width="42"
@@ -58,8 +64,18 @@ const HTML = `
           </dl>
         </div>
         <div style="width: 100%; display: grid; gap: 8px; margin-top: auto">
-          <button class="cf-btn cf-btn--soft" type="button" data-do="copy:https://studionorth.com/r/QQ-20418">Share receipt</button>
-          <button class="cf-btn cf-btn--primary" type="button" data-do="toast:Back to your home screen">Done</button>
+          <button
+            data-part="share-receipt"
+            class="cf-btn cf-btn--soft"
+            type="button"
+            data-do="copy:https://studionorth.com/r/QQ-20418"
+          >Share receipt</button>
+          <button
+            data-part="done"
+            class="cf-btn cf-btn--primary"
+            type="button"
+            data-do="toast:Back to your home screen"
+          >Done</button>
         </div>
       </div>
     </div>
@@ -69,6 +85,7 @@ const HTML = `
 customElements.define("okk-payment-done", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "PaymentDone";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-changelog",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Changelog" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div class="max-w-280 my-0 mx-auto py-14 px-8" style="padding-top: 32px">
@@ -16,6 +16,7 @@ import { mount } from "./okkernoot.js";
           class="m-0 font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [@media(orientation:landscape)_and_(max-height:520px)]:text-[28px]/[32px] [&&]:text-[34px]/[40px]"
         >New</div>
         <a
+          data-part="follow-by-mail"
           class="text-(--ink-strong) [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [transition:text-decoration-color_var(--dur-fast)] [&&]:[text-decoration-color:color-mix(in_srgb,var(--ink-strong)_25%,transparent)] [&&]:hover:[text-decoration-color:var(--ink-strong)]"
           href="#"
           style="font-size: 14px"

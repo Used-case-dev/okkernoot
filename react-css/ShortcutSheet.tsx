@@ -88,7 +88,7 @@ export function ShortcutSheet() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ShortcutSheet" ref={root}>
       <div
         style={{ position: "relative", minHeight: "max(480px, 100vh)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", placeItems: "center", padding: "20px" }}
       >
@@ -111,7 +111,13 @@ export function ShortcutSheet() {
                 <circle cx="11" cy="11" r="6.5" />
                 <path d="m20 20-4-4" />
               </svg>
-              <input className="cf-input" id="ssq" placeholder="Search" aria-label="Search a shortcut" />
+              <input
+                data-part="search-shortcut"
+                className="cf-input"
+                id="ssq"
+                placeholder="Search"
+                aria-label="Search a shortcut"
+              />
             </label>
           </div>
           <div className="cf-shortcuts__cols" id="ssc" />

@@ -40,7 +40,7 @@ export function Table() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Table" ref={root}>
       <div style={{ padding: "24px 28px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "18px" }}>
           <h2 className="cf-h2" style={{ marginRight: "auto" }}>Customers</h2>
@@ -59,9 +59,15 @@ export function Table() {
               <circle cx="11" cy="11" r="6.5" />
               <path d="m20 20-4-4" />
             </svg>
-            <input className="cf-input" placeholder="Search" style={{ height: "32px" }} />
+            <input
+              data-part="search"
+              className="cf-input"
+              aria-label="Search"
+              placeholder="Search"
+              style={{ height: "32px" }}
+            />
           </label>
-          <button className="cf-ib" data-tip="Filter" aria-label="Filter">
+          <button data-part="filter" className="cf-ib" data-tip="Filter" aria-label="Filter">
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -77,6 +83,7 @@ export function Table() {
             </svg>
           </button>
           <button
+            data-part="export"
             className="cf-ib"
             data-tip="Export"
             aria-label="Export"

@@ -17,7 +17,7 @@ export function FunnelChart() {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) draw(1); else { var t0; requestAnimationFrame(function go(t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / 1100); draw(1 - Math.pow(1 - k, 4)); if (k < 1) requestAnimationFrame(go); }); }
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FunnelChart" ref={root}>
       <div className="x-fc" id="x-fc">
         <div className="x-fc__g" />
         <p aria-live="polite" />

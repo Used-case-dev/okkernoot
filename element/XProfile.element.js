@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "XProfile.css");
 
 const HTML = `
   <section class="cf-k cf-kd x-xf">
-    <div class="x-xf__p">The clay comes from <span style="white-space: nowrap"><button class="x-xf__l" type="button" aria-expanded="true" aria-controls="x-xf">@noordklei</button>,</span> twenty minutes by bike from the studio. <div class="x-xf__c is-open" id="x-xf" role="group" aria-label="Noordklei on X">
+    <div class="x-xf__p">The clay comes from <span style="white-space: nowrap"><button data-part="profile" class="x-xf__l" type="button" aria-expanded="true" aria-controls="x-xf">@noordklei</button>,</span> twenty minutes by bike from the studio. <div class="x-xf__c is-open" id="x-xf" role="group" aria-label="Noordklei on X">
         <img class="x-xf__b" src="https://okkernoot.dev/lib/media/photos/ceramics.jpg" alt="">
         <div class="x-xf__i">
           <div class="x-xf__h">
@@ -16,7 +16,7 @@ const HTML = `
               width="72"
               height="72"
             >
-            <button type="button" aria-pressed="false">Follow</button>
+            <button data-part="follow" type="button" aria-pressed="false">Follow</button>
           </div>
           <div class="x-xf__n">Noordklei <svg viewBox="0 0 24 24" width="18" height="18" role="img" aria-label="Verified">
               <path
@@ -47,6 +47,7 @@ const HTML = `
 customElements.define("okk-x-profile", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "XProfile";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

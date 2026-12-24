@@ -16,7 +16,7 @@ export function CookieConsent() {
     w.querySelector(".x-ck__a").onclick = function () { c.inert = false; c.style.animation = "none"; c.classList.remove("bye"); };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CookieConsent" ref={root}>
       <div className="x-ck" id="x-ck">
         <img src="https://okkernoot.dev/lib/media/photos/home-living.jpg" alt="" />
         <section className="x-ck__c" aria-label="Cookies">
@@ -25,25 +25,33 @@ export function CookieConsent() {
             <div>
               <label>
                 <span>Count visits<small>Without your name</small></span>
-                <button type="button" role="switch" aria-checked="false" />
+                <button data-part="switch" type="button" role="switch" aria-checked="false" />
               </label>
               <label>
                 <span>Remember what you looked at<small>To show it again next time</small></span>
-                <button type="button" role="switch" aria-checked="false" />
+                <button data-part="switch" type="button" role="switch" aria-checked="false" />
               </label>
               <label>
                 <span>Ads on other sites<small>Shared with Meta and Google</small></span>
-                <button type="button" role="switch" aria-checked="false" />
+                <button data-part="switch" type="button" role="switch" aria-checked="false" />
               </label>
             </div>
           </div>
           <div className="x-ck__b">
-            <button className="cf-b cf-b--soft" type="button" data-e="">No</button>
-            <button className="cf-b cf-b--soft" type="button" data-e="">Yes, all</button>
-            <button className="cf-b cf-b--text" type="button" data-c="" aria-expanded="false">Choose</button>
+            <button data-part="no" className="cf-b cf-b--soft" type="button" data-e="">No</button>
+            <button data-part="yes-all" className="cf-b cf-b--soft" type="button" data-e="">Yes, all</button>
+            <button
+              data-part="choose"
+              className="cf-b cf-b--text"
+              type="button"
+              data-c=""
+              aria-expanded="false"
+            >
+              Choose
+            </button>
           </div>
         </section>
-        <button className="x-ck__a" type="button">Cookies</button>
+        <button data-part="cookies" className="x-ck__a" type="button">Cookies</button>
       </div>
     </div>
   );

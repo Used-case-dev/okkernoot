@@ -55,7 +55,7 @@ export function ResizablePanels() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ResizablePanels" ref={root}>
       <div className="max-[480px]:p-0! max-[480px]:h-140!" style={{ padding: "20px", height: "420px" }}>
         <div
           className="flex h-full overflow-hidden rounded-(--radius-xl) bg-(--surface-sunk) max-[480px]:rounded-none max-[480px]:flex-col"
@@ -114,6 +114,8 @@ export function ResizablePanels() {
           </div>
           <div
             className="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-[5px] max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-[3px] hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-[3px] [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
+            data-part="edge"
+            data-drag=""
             role="separator"
             aria-orientation="vertical"
             tabIndex={0}
@@ -135,6 +137,8 @@ export function ResizablePanels() {
           </div>
           <div
             className="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-[5px] max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-[3px] hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-[3px] [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
+            data-part="edge"
+            data-drag=""
             role="separator"
             aria-orientation="vertical"
             tabIndex={0}

@@ -32,7 +32,7 @@ export function ProviderPicker() {
       e.innerHTML = D[k]
         .map(function (d) {
           return (
-            '<button type="button" role="' +
+            '<button data-part=provider type="button" role="' +
             (k ? "radio" : "checkbox") +
             '" aria-checked="' +
             !!d[2] +
@@ -67,7 +67,7 @@ export function ProviderPicker() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ProviderPicker" ref={root}>
       <div className="cf-pg">
         <div className="cf-prov" id="pv">
           <div>
@@ -79,7 +79,9 @@ export function ProviderPicker() {
             <div className="cf-prov__g" role="radiogroup" aria-label="Calendar" />
           </div>
         </div>
-        <div className="cf-row2" style={{ marginTop: "28px" }}><button className="cf-lbtn" type="button">Connect 2</button></div>
+        <div className="cf-row2" style={{ marginTop: "28px" }}>
+          <button data-part="connect" className="cf-lbtn" type="button">Connect 2</button>
+        </div>
       </div>
     </div>
   );

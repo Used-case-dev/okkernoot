@@ -2,11 +2,17 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="MiniAgenda.css">
 
-<div class="okk" id="okk-miniagenda">
+<div class="okk" data-okk="MiniAgenda" id="okk-miniagenda">
   <div class="cf-mag" id="ma">
     <header>
       <b></b>
-      <button class="cf-b cf-b--i" type="button" aria-label="Plan something" data-do="toast:A new appointment">
+      <button
+        data-part="plan-something"
+        class="cf-b cf-b--i"
+        type="button"
+        aria-label="Plan something"
+        data-do="toast:A new appointment"
+      >
         <svg
           viewBox="0 0 24 24"
           width="20"
@@ -53,7 +59,7 @@
       ];
     d.innerHTML = D.map(function (n, i) {
       return (
-        '<button type="button" data-d="' +
+        '<button data-part=day type="button" data-d="' +
         i +
         '" aria-label="' +
         n +
@@ -82,7 +88,7 @@
         E[k]
           .map(function (e, i) {
             return (
-              '<div class="cf-ecd cf-t' +
+              '<div data-part=event class="cf-ecd cf-t' +
               e[2] +
               (e[4] ? " is-now" : "") +
               '" style="--i:' +

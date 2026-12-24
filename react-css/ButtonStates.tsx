@@ -33,9 +33,9 @@ export function ButtonStates() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ButtonStates" ref={root}>
       <div className="x-bs" id="bs">
-        <button type="button" data-k="send">
+        <button data-part="send-invoice" type="button" data-k="send">
           <span>
             <svg
               className="ok-send"
@@ -59,7 +59,7 @@ export function ButtonStates() {
             </svg>Send invoice
           </span>
         </button>{" "}
-        <button type="button" data-k="load" className="bar">
+        <button data-part="download" type="button" data-k="load" className="bar">
           <span>
             <svg
               className="ok-download"
@@ -80,8 +80,8 @@ export function ButtonStates() {
             </svg>Download, 48 MB
           </span>
         </button>{" "}
-        <button type="button" data-k="pay"><span>Pay $24.00</span></button>{" "}
-        <button type="button" data-k="sub" className="bar" style={{ "--p": "0" }}>
+        <button data-part="pay" type="button" data-k="pay"><span>Pay $24.00</span></button>{" "}
+        <button data-part="tell-me-when" type="button" data-k="sub" className="bar" style={{ "--p": "0" }}>
           <span>
             <svg
               className="ok-bell"

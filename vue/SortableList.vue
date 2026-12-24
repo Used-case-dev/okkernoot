@@ -20,7 +20,7 @@ onMounted(() => {
       '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><circle cx="9" cy="6" r="1.4"/><circle cx="15" cy="6" r="1.4"/><circle cx="9" cy="12" r="1.4"/><circle cx="15" cy="12" r="1.4"/><circle cx="9" cy="18" r="1.4"/><circle cx="15" cy="18" r="1.4"/></svg>';
     L.innerHTML = I.map(function (x) {
       return (
-        '<div class="cf-sortitem flex items-center gap-2.5 h-12 py-0 pr-2.5 pl-1.5 rounded-(--radius-md) bg-(--surface-sunk) text-[14px]/[20px] font-normal text-(--ink-strong) select-none [transition:box-shadow_var(--dur-fast),background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px] [&_small]:text-(--ink-faint) [&.is-drag]:relative [&.is-drag]:z-2 [&.is-drag]:bg-(--surface-raised) [&.is-drag]:shadow-(--shadow-pop) [&>span:not(.cf-sortitem-n)]:flex-1"><button class="cf-sortitem-h grid items-center justify-items-center w-6 h-8 rounded-[6px] border-0 bg-transparent bg-none text-(--ink-faint) cursor-grab touch-none hover:text-(--ink-strong) hover:bg-(--surface-hover) [.cf-sortitem.is-drag_&]:cursor-grabbing" type="button" aria-label="' +
+        '<div class="cf-sortitem flex items-center gap-2.5 h-12 py-0 pr-2.5 pl-1.5 rounded-(--radius-md) bg-(--surface-sunk) text-[14px]/[20px] font-normal text-(--ink-strong) select-none [transition:box-shadow_var(--dur-fast),background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px] [&_small]:text-(--ink-faint) [&.is-drag]:relative [&.is-drag]:z-2 [&.is-drag]:bg-(--surface-raised) [&.is-drag]:shadow-(--shadow-pop) [&>span:not(.cf-sortitem-n)]:flex-1"><button data-part=move class="cf-sortitem-h grid items-center justify-items-center w-6 h-8 rounded-[6px] border-0 bg-transparent bg-none text-(--ink-faint) cursor-grab touch-none hover:text-(--ink-strong) hover:bg-(--surface-hover) [.cf-sortitem.is-drag_&]:cursor-grabbing" type="button" aria-label="' +
         x[0] +
         ' move">' +
         H +
@@ -124,7 +124,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="SortableList" ref="root">
     <div style="padding: 22px 28px; width: 100%; max-width: 496px; margin: 0 auto; box-sizing: border-box">
       <div
         class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"

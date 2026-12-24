@@ -79,11 +79,12 @@ export function ActivityFeed() {
     })();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ActivityFeed" ref={root}>
       <div className="cf-act" id="af">
         <header>
           <h2>What happened</h2>
           <button
+            data-part="everything"
             className="cf-b cf-b--soft cf-b--s"
             type="button"
             data-do="menu:Everything|Only people|Only money"

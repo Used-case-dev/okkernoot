@@ -2,13 +2,21 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Gauge.css">
 
-<div class="okk" id="okk-gauge">
+<div class="okk" data-okk="Gauge" id="okk-gauge">
   <div class="cf-mid" style="min-height: 480px">
     <div class="cf-dial" id="ga">
       <svg viewBox="0 0 400 210" aria-hidden="true"></svg>
       <strong>0</strong>
       <span></span>
-      <input class="cf-slider" type="range" min="0" max="100" value="64" aria-label="How full it is">
+      <input
+        data-part="how-full"
+        class="cf-slider"
+        type="range"
+        min="0"
+        max="100"
+        value="64"
+        aria-label="How full it is"
+      >
     </div>
   </div>
 </div>

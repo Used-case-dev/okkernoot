@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-accordion",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Accordion" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 16px 28px; width: 100%; max-width: 679px; margin: 0 auto; box-sizing: border-box">
@@ -16,7 +16,7 @@ import { mount } from "./okkernoot.js";
         id="acc"
       >
         <details class="shadow-[inset_0_-1px_0_var(--line)]" open>
-          <summary>
+          <summary data-part="question">
             <span class="flex-1">What do I bring to class?</span>
             <svg
               class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -39,7 +39,7 @@ import { mount } from "./okkernoot.js";
           </div>
         </details>
         <details class="shadow-[inset_0_-1px_0_var(--line)]">
-          <summary>
+          <summary data-part="question">
             <span class="flex-1">Can I cancel a class?</span>
             <svg
               class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -62,7 +62,7 @@ import { mount } from "./okkernoot.js";
           </div>
         </details>
         <details class="shadow-[inset_0_-1px_0_var(--line)]">
-          <summary>
+          <summary data-part="question">
             <span class="flex-1">Can I get in with a wheelchair?</span>
             <svg
               class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -85,7 +85,7 @@ import { mount } from "./okkernoot.js";
           </div>
         </details>
         <details class="shadow-[inset_0_-1px_0_var(--line)]">
-          <summary>
+          <summary data-part="question">
             <span class="flex-1">Where can I park?</span>
             <svg
               class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"

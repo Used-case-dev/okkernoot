@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-text-loaders",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TextLoaders" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div class="w-full max-w-215 my-0 mx-auto p-6">
@@ -198,7 +198,7 @@ export class TextLoaders {
         Object.keys(X).forEach(function (q) {
           if (k !== "All" && k !== q) return;
           X[q].forEach(function (x) {
-            var b = document.createElement("button");
+            var b = document.createElement("button"); b.dataset.part = "copy";
             b.type = "button";
             b.setAttribute("aria-label", "Copy " + x[0]);
             b.innerHTML = '<pre aria-hidden="true"></pre><span>' + x[0] + "</span>";
@@ -224,7 +224,7 @@ export class TextLoaders {
         N += X[q].length;
       });
       ["All"].concat(Object.keys(X)).forEach(function (k) {
-        var b = document.createElement("button");
+        var b = document.createElement("button"); b.dataset.part = "group";
         b.type = "button";
         b.setAttribute("role", "radio");
         b.dataset.k = k;

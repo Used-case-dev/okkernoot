@@ -14,6 +14,7 @@ const HTML = `
 customElements.define("okk-funnel-chart", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "FunnelChart";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

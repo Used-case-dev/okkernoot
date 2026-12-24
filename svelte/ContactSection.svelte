@@ -14,13 +14,14 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ContactSection" use:start>
   <section
     class="x-cs w-full max-w-225 my-0 mx-auto py-16 px-8 text-[16px]/[25px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-10 max-[600px]:px-5 [&_form]:text-[length:clamp(26px,4.3vw,44px)]/[1.52] [&_form]:font-normal [&_form]:tracking-[-.048em] [&_form]:text-(--ink-strong) [&_label>*]:[grid-area:1_/_1] [&_input]:py-0 [&_input]:px-[.32em] [&_input]:rounded-[.34em] [&_input]:border-0 [&_input]:w-full [&_input]:min-w-0 [&_input]:outline-none [&_input]:bg-(--surface-chip) [&_input]:[font-size:inherit] [&_input]:[font-weight:inherit] [&_input]:[font-family:inherit] [&_input]:leading-[1.26] [&_input]:[letter-spacing:inherit] [&_input]:text-(--ink-strong) [&_input]:transition-[background-color] [&_input]:duration-200 [&_input]:ease-[ease] [&_input]:placeholder:text-(--ink-faint) [&_input]:placeholder:opacity-100 [&_form_p]:m-0 [&_input:hover]:bg-(--surface-hover) [&_input:focus]:bg-(--surface-hover) [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:2px]"
     id="x-cs"
   >
-    <form>
+    <form data-part="form">
       <p>Hi, I am <label class="relative inline-grid my-0 mx-[.05em] align-baseline"><span class="min-w-[1.4em] py-0 px-[.32em] whitespace-pre leading-[1.26] invisible"></span><input
+            data-part="name"
             size="1"
             name="name"
             autocomplete="name"
@@ -33,11 +34,12 @@
           role="group"
           aria-label="What it is about"
         >
-          <button type="button" aria-pressed="true">see it</button>
-          <button type="button" aria-pressed="false">ask something</button>
-          <button type="button" aria-pressed="false">work with you</button>
+          <button data-part="what-about" type="button" aria-pressed="true">see it</button>
+          <button data-part="what-about" type="button" aria-pressed="false">ask something</button>
+          <button data-part="what-about" type="button" aria-pressed="false">work with you</button>
         </span></p>
       <p>Write back to <label class="relative inline-grid my-0 mx-[.05em] align-baseline"><span class="min-w-[1.4em] py-0 px-[.32em] whitespace-pre leading-[1.26] invisible"></span><input
+            data-part="mail"
             size="1"
             name="mail"
             type="email"
@@ -49,8 +51,9 @@
       <div
         class="flex items-center justify-between gap-5 mt-9.5 text-[16px]/[25px] font-normal tracking-normal text-(--ink-muted) max-[600px]:flex-col-reverse max-[600px]:items-start"
       >
-        <span>Or call <a class="text-(--ink-strong) no-underline font-medium" href="tel:+12025550148">202 555 0148</a>, until five</span>
+        <span>Or call <a class="text-(--ink-strong) no-underline font-medium" data-part="link" href="tel:+12025550148">202 555 0148</a>, until five</span>
         <button
+          data-part="send"
           class="relative inline-flex items-center justify-center gap-[9px] h-12.5 py-0 px-5.5 rounded-[16px] border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
           type="submit"
         >Send it</button>

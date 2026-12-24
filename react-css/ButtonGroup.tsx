@@ -67,15 +67,21 @@ export function ButtonGroup() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ButtonGroup" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", flexDirection: "column", gap: "24px", alignItems: "flex-start", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
           <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Split</span>
           <div className="cf-splitbtn" id="sb">
-            <button type="button"><span>Publish</span></button>
-            <button type="button" aria-label="More options" aria-haspopup="menu" aria-expanded="false">
+            <button data-part="publish" type="button"><span>Publish</span></button>
+            <button
+              data-part="more-options"
+              type="button"
+              aria-label="More options"
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -91,7 +97,7 @@ export function ButtonGroup() {
               </svg>
             </button>
             <div className="cf-menu" hidden style={{ width: "230px" }}>
-              <div className="cf-menu__item" data-a="Publish">
+              <div data-part="menu-item" className="cf-menu__item" data-a="Publish">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -106,7 +112,7 @@ export function ButtonGroup() {
                   <path d="M12 19V5M6 11l6-6 6 6" />
                 </svg>Publish now
               </div>
-              <div className="cf-menu__item" data-a="Schedule">
+              <div data-part="menu-item" className="cf-menu__item" data-a="Schedule">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -122,7 +128,7 @@ export function ButtonGroup() {
                   <path d="M12 7.5V12l3 2" />
                 </svg>Schedule
               </div>
-              <div className="cf-menu__item" data-a="Save draft">
+              <div data-part="menu-item" className="cf-menu__item" data-a="Save draft">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -144,7 +150,13 @@ export function ButtonGroup() {
         <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
           <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Together</span>
           <div className="cf-btngroup" id="bg">
-            <button className="cf-ib" type="button" aria-label="Previous week" data-d="-7">
+            <button
+              data-part="previous-week"
+              className="cf-ib"
+              type="button"
+              aria-label="Previous week"
+              data-d="-7"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -159,8 +171,8 @@ export function ButtonGroup() {
                 <path d="m14 6-6 6 6 6" />
               </svg>
             </button>
-            <button type="button" data-d="0">Today</button>
-            <button className="cf-ib" type="button" aria-label="Next week" data-d="7">
+            <button data-part="today" type="button" data-d="0">Today</button>
+            <button data-part="next-week" className="cf-ib" type="button" aria-label="Next week" data-d="7">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -180,7 +192,12 @@ export function ButtonGroup() {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "clamp(12px, 3.5vw, 16px)" }}>
           <span className="cf-meta" style={{ width: "clamp(60px, 18vw, 90px)" }}>Copy</span>
-          <button className="cf-btn cf-btn--soft cf-copybtn" type="button" id="cpb">
+          <button
+            data-part="copy-link-copied"
+            className="cf-btn cf-btn--soft cf-copybtn"
+            type="button"
+            id="cpb"
+          >
             <span>
               <svg
                 viewBox="0 0 24 24"

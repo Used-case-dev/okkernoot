@@ -48,7 +48,7 @@ export function TeamSwitcher() {
       p.innerHTML =
         T.map(function (t, i) {
           return (
-            '<button type="button" role="menuitem" data-i="' +
+            '<button data-part=menu-item type="button" role="menuitem" data-i="' +
             i +
             '"><img src="https://okkernoot.dev/lib/media/photos/' +
             t[1] +
@@ -63,7 +63,7 @@ export function TeamSwitcher() {
             "</button>"
           );
         }).join("") +
-        '<button type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
+        '<button data-part=new-company type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
       w.appendChild(p);
       at = k;
       if (f) {
@@ -107,8 +107,8 @@ export function TeamSwitcher() {
     open(1);
   }), []);
   return (
-    <div className="okk" ref={root}>
-      <div className="cf-tsw" id="ts"><button type="button" aria-haspopup="menu" aria-expanded="true" /></div>
+    <div className="okk" data-okk="TeamSwitcher" ref={root}>
+      <div className="cf-tsw" id="ts"><button data-part="open" type="button" aria-haspopup="menu" aria-expanded="true" /></div>
     </div>
   );
 }

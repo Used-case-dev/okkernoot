@@ -21,7 +21,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="BarChart" ref="root">
     <div
       class="x-bc w-full max-w-180 my-0 mx-auto py-9 px-7 text-[15px]/[22px] font-normal text-(--ink-muted) select-none [font-feature-settings:normal] max-[600px]:py-7 max-[600px]:px-4.5 [&_b]:text-[56px]/[62px] [&_b]:block [&_b]:font-normal [&_b]:tracking-[-.06em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_p]:mt-1 [&_p]:mr-0 [&_p]:mb-0 [&_p]:ml-0.5 [&_p]:min-h-5.5 motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
       id="x-bc"
@@ -29,6 +29,7 @@ onBeforeUnmount(() => stop?.());
       <b></b>
       <p aria-live="polite"></p>
       <div
+        data-part="bar"
         class="x-bc-c relative flex items-end gap-[7px] h-59 mt-7.5 touch-pan-y cursor-ew-resize outline-none max-[600px]:gap-[5px] [&_div]:text-[13px]/[18px] [&_div]:flex-1 [&_div]:flex [&_div]:flex-col [&_div]:justify-end [&_div]:h-full [&_div]:text-center [&_div]:transition-[color] [&_div]:duration-250 [&_div]:ease-[ease] [&_i]:rounded-[13px] [&_i]:block [&_i]:h-[calc(var(--h)_*_204px)] [&_i]:mb-[9px] [&_i]:bg-(--surface-hover) [&_i]:origin-[50%_100%] [&_i]:[transition:background-color_.3s,height_.7s_var(--spring)] [&_i]:animate-[x-bc-in_.9s_var(--spring)_both] [&_i]:[animation-delay:calc(var(--i)_*_34ms)] max-[600px]:[&&_i]:rounded-[9px] max-[600px]:[&&_div]:text-[12px] [&_.on]:text-(--ink-strong) focus-visible:rounded-[16px] focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         tabindex="0"
         role="slider"

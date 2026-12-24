@@ -10,6 +10,7 @@ import "./okkernoot.css";
     style="--l: 0.7; --c: #ffb45c"
   >
     <div
+      data-part="brightness"
       class="cf-mdl-r relative h-85 mx-2 mt-2 mb-0 overflow-hidden rounded-[27px] bg-[#0c0a08] cursor-ns-resize touch-none [outline-offset:3px] before:inset-0 before:absolute before:z-1 before:pointer-events-none after:inset-0 after:absolute after:z-1 after:pointer-events-none before:[background:var(--c)] before:mix-blend-soft-light before:opacity-[calc(.35_+_var(--l)_*_.5)] before:[transition:background-color_.4s,opacity_.25s] after:bg-[radial-gradient(ellipse_60%_70%_at_62%_34%,var(--c),transparent_70%)] after:mix-blend-screen after:opacity-[calc(var(--l)_*_.42)] after:transition-opacity after:duration-250 after:ease-[ease] [&_b]:text-[64px]/[66px] [&_b]:absolute [&_b]:z-2 [&_b]:left-5.5 [&_b]:bottom-4 [&_b]:font-normal [&_b]:tracking-[-.065em] [&_b]:text-white [&_b]:tabular-nums"
       role="slider"
       tabindex="0"
@@ -30,6 +31,7 @@ import "./okkernoot.css";
     <header class="flex items-center pt-4.5 pr-5 pb-3 pl-6">
       <h2 class="my-0 mr-auto ml-0 text-[19px]/[25px] font-medium tracking-[-.025em] text-(--ink-strong)">Living room<small class="block text-[15px]/[21px] font-normal tracking-normal text-(--ink-muted)"></small></h2>
       <button
+        data-part="lamp"
         class="cf-mdl-s relative w-14.5 h-8.5 p-0 rounded-[17px] border-0 bg-(--surface-hover) cursor-pointer transition-[background-color] duration-300 ease-[ease] before:size-7 before:rounded-full before:absolute before:left-[3px] before:top-[3px] before:bg-white before:shadow-[0_2px_5px_rgba(10,10,11,.25)] before:transition-[left] before:duration-350 before:ease-(--spring) aria-checked:bg-[#1f8a55] aria-checked:before:left-[27px]"
         type="button"
         role="switch"
@@ -67,7 +69,7 @@ import "./okkernoot.css";
       raf;
     p.innerHTML = M.map(function (m, i) {
       return (
-        '<button type="button" data-m="' +
+        '<button data-part=mood type="button" data-m="' +
         i +
         '" style="--k:' +
         m[2] +

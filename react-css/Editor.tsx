@@ -87,13 +87,15 @@ export function Editor() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Editor" ref={root}>
       <div className="cf-wrt" id="ed">
         <div className="cf-wrt__b" role="toolbar" aria-label="Text" hidden>
-          <button type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
-          <button type="button" data-c="italic" aria-label="Italic"><i style={{ fontFamily: "Georgia, serif" }}>I</i></button>
-          <button type="button" data-c="h2" aria-label="Heading">H</button>
-          <button type="button" data-c="mark" aria-label="Mark">
+          <button data-part="bold" type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
+          <button data-part="italic" type="button" data-c="italic" aria-label="Italic">
+            <i style={{ fontFamily: "Georgia, serif" }}>I</i>
+          </button>
+          <button data-part="heading" type="button" data-c="h2" aria-label="Heading">H</button>
+          <button data-part="mark" type="button" data-c="mark" aria-label="Mark">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -109,7 +111,7 @@ export function Editor() {
               <path d="m14 7 3 3" />
             </svg>
           </button>
-          <button type="button" data-c="link" aria-label="Link">
+          <button data-part="link" type="button" data-c="link" aria-label="Link">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -127,6 +129,7 @@ export function Editor() {
           </button>
         </div>
         <div
+          data-part="your-text"
           className="cf-wrt__t"
           contentEditable suppressContentEditableWarning
           spellCheck="false"

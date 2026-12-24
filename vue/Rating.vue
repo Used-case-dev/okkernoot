@@ -18,7 +18,7 @@ onMounted(() => {
     for (var i = 1; i <= 5; i++)
       st.insertAdjacentHTML(
         "beforeend",
-        '<button type="button" role="radio" aria-label="' + i + ' out of 5" data-n="' + i + '">' + S + "</button>",
+        '<button data-part=option type="button" role="radio" aria-label="' + i + ' out of 5" data-n="' + i + '">' + S + "</button>",
       );
     var bs = st.querySelectorAll("button");
     function show(n) {
@@ -47,7 +47,7 @@ onMounted(() => {
     for (var k = 0; k <= 10; k++)
       n.insertAdjacentHTML(
         "beforeend",
-        '<button type="button" role="radio" aria-checked="' + (k === 8) + '">' + k + "</button>",
+        '<button data-part=option type="button" role="radio" aria-checked="' + (k === 8) + '">' + k + "</button>",
       );
     n.addEventListener("click", function (e) {
       var b = e.target.closest("button");
@@ -62,7 +62,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Rating" ref="root">
     <div
       style="
     padding: 28px;

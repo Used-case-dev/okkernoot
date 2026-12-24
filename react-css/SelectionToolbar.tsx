@@ -70,41 +70,41 @@ export function SelectionToolbar() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SelectionToolbar" ref={root}>
       <div
         style={{ position: "relative", height: "400px", padding: "22px 28px", width: "100%", maxWidth: "704px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-h1" style={{ marginBottom: "10px" }}>Invoices</div>
         <div className="cf-checkrows" id="st" style={{ maxWidth: "640px" }}>
           <label>
-            <span className="cf-check"><input type="checkbox" defaultChecked /></span>
+            <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked /></span>
             <span>2026-118{" "}<small>Light Room</small></span>
             <small>$640</small>
           </label>
           <label>
-            <span className="cf-check"><input type="checkbox" /></span>
+            <span className="cf-check"><input data-part="option" type="checkbox" /></span>
             <span>2026-117{" "}<small>Garden Works Hoorn</small></span>
             <small>$1,210</small>
           </label>
           <label>
-            <span className="cf-check"><input type="checkbox" defaultChecked /></span>
+            <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked /></span>
             <span>2026-116{" "}<small>Smith Bakery</small></span>
             <small>$320</small>
           </label>
           <label>
-            <span className="cf-check"><input type="checkbox" /></span>
+            <span className="cf-check"><input data-part="option" type="checkbox" /></span>
             <span>2026-115{" "}<small>Clay Atelier</small></span>
             <small>$95</small>
           </label>
           <label>
-            <span className="cf-check"><input type="checkbox" /></span>
+            <span className="cf-check"><input data-part="option" type="checkbox" /></span>
             <span>2026-114{" "}<small>Jansen Bikes</small></span>
             <small>$410</small>
           </label>
         </div>
         <div className="cf-seltool" id="stb" role="toolbar" aria-label="Selection">
           <b />
-          <button className="cf-btn" type="button">
+          <button data-part="export" className="cf-btn" type="button">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -120,7 +120,7 @@ export function SelectionToolbar() {
             </svg>
             <span className="cf-seltool__l" data-a="e">Export</span>
           </button>
-          <button className="cf-btn" type="button">
+          <button data-part="label" className="cf-btn" type="button">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -137,7 +137,7 @@ export function SelectionToolbar() {
             </svg>
             <span className="cf-seltool__l" data-a="l">Label</span>
           </button>
-          <button className="cf-btn" type="button" style={{ color: "var(--danger)" }}>
+          <button data-part="delete" className="cf-btn" type="button" style={{ color: "var(--danger)" }}>
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -155,6 +155,7 @@ export function SelectionToolbar() {
           </button>
           <i />
           <button
+            data-part="clear-selection"
             className="cf-ib"
             type="button"
             data-tip="Clear selection"

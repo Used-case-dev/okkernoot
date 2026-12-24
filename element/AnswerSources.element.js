@@ -7,11 +7,11 @@ const ready = styles(import.meta.url, "okkernoot.css", "AnswerSources.css");
 const HTML = `
   <div class="cf-cite" id="ax">
     <h2>Can we put a table on the sidewalk?</h2>
-    <p><span data-s="1">Yes, if at least 1.5 meters stay free for people who walk past.</span><button type="button" data-n="1" aria-label="Source 1">1</button> You need a permit for it. <span data-s="2">That takes about eight weeks and costs $96 a year for one table.</span><button type="button" data-n="2" aria-label="Source 2">2</button> <span data-s="3">Between November and March you have to take it inside at night.</span><button type="button" data-n="3" aria-label="Source 3">3</button></p>
+    <p><span data-s="1">Yes, if at least 1.5 meters stay free for people who walk past.</span><button data-part="source" type="button" data-n="1" aria-label="Source 1">1</button> You need a permit for it. <span data-s="2">That takes about eight weeks and costs $96 a year for one table.</span><button data-part="source" type="button" data-n="2" aria-label="Source 2">2</button> <span data-s="3">Between November and March you have to take it inside at night.</span><button data-part="source" type="button" data-n="3" aria-label="Source 3">3</button></p>
     <div class="cf-cite__l">
-      <a href="#ax" data-n="1"><b>Sidewalks and terraces</b>City rules, article 4<br>Changed in May</a>
-      <a href="#ax" data-n="2"><b>Apply for a terrace</b>City counter<br>Read today</a>
-      <a href="#ax" data-n="3"><b>Winter rules</b>Letter to shops<br>October 2026</a>
+      <a data-part="source" href="#ax" data-n="1"><b>Sidewalks and terraces</b>City rules, article 4<br>Changed in May</a>
+      <a data-part="source" href="#ax" data-n="2"><b>Apply for a terrace</b>City counter<br>Read today</a>
+      <a data-part="source" href="#ax" data-n="3"><b>Winter rules</b>Letter to shops<br>October 2026</a>
     </div>
   </div>
 `;
@@ -19,6 +19,7 @@ const HTML = `
 customElements.define("okk-answer-sources", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "AnswerSources";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

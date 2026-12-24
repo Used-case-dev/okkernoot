@@ -139,7 +139,7 @@ export function EmojiOnboarding() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiOnboarding" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <article className="cf-ec cf-ec--dawn cf-ec--flow s7" data-em-state="1">
@@ -151,7 +151,7 @@ export function EmojiOnboarding() {
             <div data-when="1">
               <h3>What do you want to do first?</h3>
               <div className="cf-ec__tiles" role="radiogroup" aria-label="First goal" data-em-group="">
-                <button type="button" role="radio" aria-checked="true">
+                <button data-part="goal" type="button" role="radio" aria-checked="true">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/shopping-bag.webp"
@@ -163,7 +163,7 @@ export function EmojiOnboarding() {
                   />
                   <span>Sell</span>
                 </button>
-                <button type="button" role="radio" aria-checked="false">
+                <button data-part="goal" type="button" role="radio" aria-checked="false">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/calendar.webp"
@@ -175,7 +175,7 @@ export function EmojiOnboarding() {
                   />
                   <span>Plan</span>
                 </button>
-                <button type="button" role="radio" aria-checked="false">
+                <button data-part="goal" type="button" role="radio" aria-checked="false">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -187,7 +187,7 @@ export function EmojiOnboarding() {
                   />
                   <span>Promote</span>
                 </button>
-                <button type="button" role="radio" aria-checked="false">
+                <button data-part="goal" type="button" role="radio" aria-checked="false">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/graduation-cap.webp"
@@ -201,7 +201,14 @@ export function EmojiOnboarding() {
                 </button>
               </div>
               <div className="cf-ec__acts">
-                <button className="cf-btn cf-btn--primary" type="button" data-em-to="2">Choose your team</button>
+                <button
+                  data-part="choose-your-team"
+                  className="cf-btn cf-btn--primary"
+                  type="button"
+                  data-em-to="2"
+                >
+                  Choose your team
+                </button>
               </div>
             </div>
             <div data-when="2" hidden>
@@ -212,7 +219,7 @@ export function EmojiOnboarding() {
                 aria-label="Team"
                 data-em-group=""
               >
-                <button type="button" role="radio" aria-checked="false">
+                <button data-part="team" type="button" role="radio" aria-checked="false">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/armchair.webp"
@@ -224,7 +231,7 @@ export function EmojiOnboarding() {
                   />
                   <span>On my own</span>
                 </button>
-                <button type="button" role="radio" aria-checked="true">
+                <button data-part="team" type="button" role="radio" aria-checked="true">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/building-blocks.webp"
@@ -236,7 +243,7 @@ export function EmojiOnboarding() {
                   />
                   <span>Small team</span>
                 </button>
-                <button type="button" role="radio" aria-checked="false">
+                <button data-part="team" type="button" role="radio" aria-checked="false">
                   <img
                     className="cf-em"
                     src="https://okkernoot.dev/lib/media/emoji3d/glass/storefront.webp"
@@ -250,8 +257,16 @@ export function EmojiOnboarding() {
                 </button>
               </div>
               <div className="cf-ec__acts">
-                <button className="cf-btn cf-btn--primary" type="button" data-em-to="3" data-em-busy="">Make workspace</button>
-                <button className="cf-ec__link" type="button" data-em-to="1">Back</button>
+                <button
+                  data-part="make-workspace"
+                  className="cf-btn cf-btn--primary"
+                  type="button"
+                  data-em-to="3"
+                  data-em-busy=""
+                >
+                  Make workspace
+                </button>
+                <button data-part="back" className="cf-ec__link" type="button" data-em-to="1">Back</button>
               </div>
             </div>
             <div data-when="3" hidden className="cf-ec__fin">
@@ -265,7 +280,9 @@ export function EmojiOnboarding() {
                 draggable="false"
               />
               <h3>Your workspace is ready</h3>
-              <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="1">See it again</button></div>
+              <div className="cf-ec__acts">
+                <button data-part="see-it-again" className="cf-ec__link" type="button" data-em-to="1">See it again</button>
+              </div>
             </div>
           </article>
           <article className="cf-ec cf-ec--plain s5" data-em-list="">
@@ -275,7 +292,7 @@ export function EmojiOnboarding() {
             </div>
             <div className="cf-ec__bar"><i style={{ width: "40%" }} data-em-bar="" /></div>
             <div className="cf-ek">
-              <button type="button" role="checkbox" aria-checked="true" data-em-check="">
+              <button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check="">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/key.webp"
@@ -302,7 +319,7 @@ export function EmojiOnboarding() {
                   </svg>
                 </i>
               </button>{" "}
-              <button type="button" role="checkbox" aria-checked="true" data-em-check="">
+              <button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check="">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/instant-photo.webp"
@@ -329,7 +346,7 @@ export function EmojiOnboarding() {
                   </svg>
                 </i>
               </button>{" "}
-              <button type="button" role="checkbox" aria-checked="false" data-em-check="">
+              <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check="">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/envelope.webp"
@@ -356,7 +373,7 @@ export function EmojiOnboarding() {
                   </svg>
                 </i>
               </button>{" "}
-              <button type="button" role="checkbox" aria-checked="false" data-em-check="">
+              <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check="">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/paint-palette.webp"
@@ -383,7 +400,7 @@ export function EmojiOnboarding() {
                   </svg>
                 </i>
               </button>{" "}
-              <button type="button" role="checkbox" aria-checked="false" data-em-check="">
+              <button data-part="option" type="button" role="checkbox" aria-checked="false" data-em-check="">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/megaphone.webp"
@@ -453,9 +470,9 @@ export function EmojiOnboarding() {
               <p>Press{" "}<kbd>O</kbd>{" "}to sort.</p>
             </div>
             <div className="cf-ec__dots" role="group" aria-label="Tips">
-              <button type="button" aria-label="Tip 1" data-em-to="1" />
-              <button type="button" aria-label="Tip 2" data-em-to="2" />
-              <button type="button" aria-label="Tip 3" data-em-to="3" />
+              <button data-part="tip" type="button" aria-label="Tip 1" data-em-to="1" />
+              <button data-part="tip" type="button" aria-label="Tip 2" data-em-to="2" />
+              <button data-part="tip" type="button" aria-label="Tip 3" data-em-to="3" />
             </div>
           </article>
           <article className="cf-ec cf-ec--plain s7">
@@ -466,7 +483,7 @@ export function EmojiOnboarding() {
               aria-label="Plan"
               data-em-group=""
             >
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="plan" type="button" role="radio" aria-checked="false">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/bicycle.webp"
@@ -479,7 +496,7 @@ export function EmojiOnboarding() {
                 <span>Solo</span>
                 <b>$9</b>
               </button>
-              <button type="button" role="radio" aria-checked="true">
+              <button data-part="plan" type="button" role="radio" aria-checked="true">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/car.webp"
@@ -492,7 +509,7 @@ export function EmojiOnboarding() {
                 <span>Team</span>
                 <b>$29</b>
               </button>
-              <button type="button" role="radio" aria-checked="false">
+              <button data-part="plan" type="button" role="radio" aria-checked="false">
                 <img
                   className="cf-em"
                   src="https://okkernoot.dev/lib/media/emoji3d/glass/rocket.webp"

@@ -53,7 +53,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="MetricTicker" ref="root">
     <div
       class="grid justify-items-center gap-3 text-[16px]/[24px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal]"
       id="mk"

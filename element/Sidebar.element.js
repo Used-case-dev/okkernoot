@@ -128,6 +128,7 @@ const HTML = `
           transform="rotate(330 50 50)"
         ></line>
       </svg>Time<button
+        data-part="collapse-sidebar"
         class="cf-ib"
         data-tip="Collapse sidebar"
         data-tip-side="bottom"
@@ -162,8 +163,14 @@ const HTML = `
       >
         <circle cx="11" cy="11" r="6.5"></circle>
         <path d="m20 20-4-4"></path>
-      </svg><input class="cf-input" placeholder="Search" style="height: 32px; font-size: 13.5px"></label>
-    <a class="cf-nav" aria-current="page"><svg
+      </svg><input
+        data-part="search"
+        class="cf-input"
+        aria-label="Search"
+        placeholder="Search"
+        style="height: 32px; font-size: 13.5px"
+      ></label>
+    <a data-part="dashboard" class="cf-nav" aria-current="page"><svg
         viewBox="0 0 24 24"
         width="17"
         height="17"
@@ -176,7 +183,7 @@ const HTML = `
       >
         <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"></path>
       </svg>Dashboard</a>
-    <a class="cf-nav"><svg
+    <a data-part="inbox" class="cf-nav"><svg
         viewBox="0 0 24 24"
         width="17"
         height="17"
@@ -189,7 +196,7 @@ const HTML = `
       >
         <path d="M4 13h4l1.5 2.5h5L16 13h4M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z"></path>
       </svg>Inbox<span class="cf-nav__n">4</span></a>
-    <a class="cf-nav"><svg
+    <a data-part="tasks" class="cf-nav"><svg
         viewBox="0 0 24 24"
         width="17"
         height="17"
@@ -202,7 +209,7 @@ const HTML = `
       >
         <path d="m4 7 2 2 3-3M4 15l2 2 3-3M12 8h8M12 16h8"></path>
       </svg>Tasks<span class="cf-nav__n">12</span></a>
-    <a class="cf-nav"><svg
+    <a data-part="analytics" class="cf-nav"><svg
         viewBox="0 0 24 24"
         width="17"
         height="17"
@@ -215,7 +222,7 @@ const HTML = `
       >
         <path d="M5 20v-8M10 20V5M15 20v-6M20 20V9"></path>
       </svg>Analytics</a>
-    <a class="cf-nav"><svg
+    <a data-part="documents" class="cf-nav"><svg
         viewBox="0 0 24 24"
         width="17"
         height="17"
@@ -229,17 +236,17 @@ const HTML = `
         <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"></path>
       </svg>Documents</a>
     <div class="cf-sidebar__label">Projects</div>
-    <a class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
+    <a data-part="project" class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
         <i style="width: 6px; height: 6px; border-radius: 50%; background: var(--ink-faint)"></i>
       </span>Opening in March</a>
-    <a class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
+    <a data-part="project" class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
         <i style="width: 6px; height: 6px; border-radius: 50%; background: var(--ink-faint)"></i>
       </span>Harbor Bikes</a>
-    <a class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
+    <a data-part="project" class="cf-nav"><span style="width: 17px; display: grid; place-items: center">
         <i style="width: 6px; height: 6px; border-radius: 50%; background: var(--ink-faint)"></i>
       </span>Time</a>
     <div class="cf-sidebar__foot">
-      <a class="cf-nav"><svg
+      <a data-part="settings" class="cf-nav"><svg
           viewBox="0 0 24 24"
           width="17"
           height="17"
@@ -255,7 +262,7 @@ const HTML = `
             d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"
           ></path>
         </svg>Settings</a>
-      <div class="cf-profile">
+      <div data-part="profile" class="cf-profile">
         <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>
         <div>
           <div class="cf-profile__name">Nora</div>
@@ -282,6 +289,7 @@ const HTML = `
 customElements.define("okk-sidebar", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Sidebar";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

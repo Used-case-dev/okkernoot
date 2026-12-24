@@ -41,14 +41,14 @@ export function BillingToggle() {
     place();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BillingToggle" ref={root}>
       <div style={{ padding: "32px 28px" }} className="flex flex-col items-center gap-4.5" id="bil">
         <div
           className="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
           role="group"
         >
-          <button aria-pressed="true" data-p="m">Monthly</button>
-          <button aria-pressed="false" data-p="y">Yearly</button>
+          <button data-part="monthly" aria-pressed="true" data-p="m">Monthly</button>
+          <button data-part="yearly" aria-pressed="false" data-p="y">Yearly</button>
         </div>
         <div
           className="flex items-baseline gap-2 [&_span]:text-[14px]/[20px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&_b.is-out]:animate-[cf-num-out_180ms_var(--ease-out)_forwards] [&&_b.is-in]:animate-[cf-num-in_360ms_var(--ease-out)_backwards]"

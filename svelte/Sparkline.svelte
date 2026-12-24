@@ -62,7 +62,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Sparkline" use:start>
   <div style="padding: 22px 28px; width: 100%; max-width: 676px; margin: 0 auto; box-sizing: border-box">
     <div
       class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"

@@ -18,49 +18,49 @@ const HTML = `
         <tr>
           <td>A class gets booked</td>
           <td>
-            <span class="cf-check"><input type="checkbox" aria-label="Mail"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" aria-label="Mail"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="Phone"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="Phone"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="In the app"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="In the app"></span>
           </td>
         </tr>
         <tr>
           <td>Someone cancels</td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="Mail"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="Mail"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="Phone"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="Phone"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="In the app"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="In the app"></span>
           </td>
         </tr>
         <tr>
           <td>A payment fails</td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="Mail"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="Mail"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" aria-label="Phone"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" aria-label="Phone"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="In the app"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="In the app"></span>
           </td>
         </tr>
         <tr>
           <td>Someone mentions you</td>
           <td>
-            <span class="cf-check"><input type="checkbox" aria-label="Mail"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" aria-label="Mail"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="Phone"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="Phone"></span>
           </td>
           <td>
-            <span class="cf-check"><input type="checkbox" checked aria-label="In the app"></span>
+            <span class="cf-check"><input data-part="option" type="checkbox" checked aria-label="In the app"></span>
           </td>
         </tr>
       </tbody>
@@ -68,14 +68,21 @@ const HTML = `
     <div style="margin-top: 18px">
       <div class="cf-setrow">
         <div><b>Quiet hours</b><small>No notifications on your phone between 22:00 and 07:00</small></div>
-        <button class="cf-toggle" type="button" role="switch" aria-checked="true" aria-label="Quiet hours"></button>
+        <button
+          data-part="quiet-hours"
+          class="cf-toggle"
+          type="button"
+          role="switch"
+          aria-checked="true"
+          aria-label="Quiet hours"
+        ></button>
       </div>
       <div class="cf-setrow">
         <div><b>Overview by mail</b><small id="npd">Every Monday at 08:00</small></div>
         <div class="cf-seg" role="group" id="nps">
-          <button aria-pressed="false" data-t="Every morning at 08:00">Daily</button>
-          <button aria-pressed="true" data-t="Every Monday at 08:00">Weekly</button>
-          <button aria-pressed="false" data-t="No overview">Off</button>
+          <button data-part="option" aria-pressed="false" data-t="Every morning at 08:00">Daily</button>
+          <button data-part="option" aria-pressed="true" data-t="Every Monday at 08:00">Weekly</button>
+          <button data-part="option" aria-pressed="false" data-t="No overview">Off</button>
         </div>
       </div>
     </div>
@@ -85,6 +92,7 @@ const HTML = `
 customElements.define("okk-notification-prefs", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "NotificationPrefs";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

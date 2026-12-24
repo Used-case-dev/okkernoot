@@ -3,7 +3,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="Avatar">
   <div
     class="grid gap-8.5 w-[min(860px,100%)] my-0 mx-auto py-9 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
   >

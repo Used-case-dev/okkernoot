@@ -18,21 +18,21 @@ export function Notifications() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Notifications" ref={root}>
       <div
         className="cf-col"
         style={{ gap: "0", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", alignItems: "center", marginBottom: "8px" }}>
           <span className="cf-h2" style={{ marginRight: "auto" }}>Notifications</span>
-          <button className="cf-btn" style={{ height: "30px", fontSize: "13px" }}>Mark all read</button>
+          <button data-part="mark-all-read" className="cf-btn" style={{ height: "30px", fontSize: "13px" }}>Mark all read</button>
         </div>
-        <div className="cf-note">
+        <div data-part="message" className="cf-note">
           <span className="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" /></span>
           <div><b>Mila</b>{" "}commented on{" "}<b>Opening in March</b><time>2 hours ago</time></div>
           <span className="cf-unread" />
         </div>
-        <div className="cf-note">
+        <div data-part="message" className="cf-note">
           <svg
             className="cf-logo"
             viewBox="0 0 24 24"
@@ -48,7 +48,7 @@ export function Notifications() {
           <div><b>GitHub</b>: pull request #42 was merged<time>4 hours ago</time></div>
           <span className="cf-unread" />
         </div>
-        <div className="cf-note">
+        <div data-part="message" className="cf-note">
           <svg
             className="cf-logo"
             viewBox="0 0 24 24"
@@ -63,7 +63,7 @@ export function Notifications() {
           </svg>
           <div><b>Stripe</b>: new payment of $29<time>yesterday</time></div>
         </div>
-        <div className="cf-note">
+        <div data-part="message" className="cf-note">
           <span className="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="" /></span>
           <div><b>Studio</b>{" "}invited you to{" "}<b>Harbor Bikes</b><time>Nov 28</time></div>
         </div>

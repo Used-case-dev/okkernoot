@@ -23,13 +23,13 @@ onMounted(() => {
       n = W.length,
       cur = 1;
     W.forEach(function (x, i) {
-      var f = document.createElement("figure");
+      var f = document.createElement("figure"); f.dataset.part = "photo";
       f.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="' + x[1] + '" draggable="false">';
       f.onclick = function () {
         if (f.dataset.p !== "0") go(i);
       };
       s.appendChild(f);
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "photo";
       b.type = "button";
       b.setAttribute("aria-label", x[1]);
       b.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="">';
@@ -77,7 +77,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Lightbox" ref="root">
     <div
       class="relative flex flex-col w-full h-160 overflow-hidden bg-[#0b0b0c] text-[14px]/[20px] text-white font-normal [font-feature-settings:normal]"
       id="lb"
@@ -93,6 +93,7 @@ onBeforeUnmount(() => stop?.());
       >
         <div class="flex-1" aria-live="polite"><b></b><span class="text-[rgba(255,255,255,.55)] tabular-nums"></span></div>
         <button
+          data-part="previous"
           class="cf-rbn grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
           type="button"
           aria-label="Previous"
@@ -112,6 +113,7 @@ onBeforeUnmount(() => stop?.());
           </svg>
         </button>
         <button
+          data-part="next"
           class="cf-rbn grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
           type="button"
           aria-label="Next"

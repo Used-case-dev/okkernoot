@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-progress",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Progress" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

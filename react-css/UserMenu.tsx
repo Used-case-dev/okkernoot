@@ -49,12 +49,12 @@ export function UserMenu() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="UserMenu" ref={root}>
       <div className="cf-umenu" style={{ minHeight: "460px", padding: "20px", boxSizing: "border-box" }}>
         <div id="um">
           <div className="cf-umenu__p" role="menu">
             <small>Workspaces</small>
-            <button type="button" role="menuitemradio" aria-checked="true">
+            <button data-part="team" type="button" role="menuitemradio" aria-checked="true">
               <img src="https://okkernoot.dev/lib/media/art/dune.jpg" alt="" />Studio North<svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -69,11 +69,11 @@ export function UserMenu() {
                 <path d="m5 12.5 4.5 4.500L19 7.5" />
               </svg>
             </button>
-            <button type="button" role="menuitemradio" aria-checked="false">
+            <button data-part="team" type="button" role="menuitemradio" aria-checked="false">
               <img src="https://okkernoot.dev/lib/media/art/field.jpg" alt="" />Light Room
             </button>
             <hr />
-            <button type="button" role="menuitem" data-do="toast:Opens your profile">
+            <button data-part="profile" type="button" role="menuitem" data-do="toast:Opens your profile">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -89,7 +89,7 @@ export function UserMenu() {
                 <path d="M5 20c.8-3.7 3.5-5.5 7-5.500s6.2 1.8 7 5.5" />
               </svg>Profile
             </button>
-            <button type="button" role="menuitem" data-do="toast:Opens settings">
+            <button data-part="settings" type="button" role="menuitem" data-do="toast:Opens settings">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -107,7 +107,7 @@ export function UserMenu() {
                 />
               </svg>Settings<kbd>⌘ ,</kbd>
             </button>
-            <button type="button" role="menuitem" data-do="toast:Opens the shortcuts">
+            <button data-part="shortcuts" type="button" role="menuitem" data-do="toast:Opens the shortcuts">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -126,7 +126,7 @@ export function UserMenu() {
               </svg>Shortcuts<kbd>?</kbd>
             </button>
             <hr />
-            <button type="button" role="menuitem" data-do="toast:You are signed out">
+            <button data-part="sign-out" type="button" role="menuitem" data-do="toast:You are signed out">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -142,7 +142,13 @@ export function UserMenu() {
               </svg>Sign out
             </button>
           </div>
-          <button className="cf-umenu__t" type="button" aria-haspopup="menu" aria-expanded="true">
+          <button
+            data-part="open"
+            className="cf-umenu__t"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="true"
+          >
             <img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="" />
             <span>
               <b>Sanne Visser</b>

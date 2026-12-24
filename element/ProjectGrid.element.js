@@ -9,39 +9,39 @@ const HTML = `
     <div class="cf-pg__h">
       <h2>Selected work</h2>
       <div class="cf-segs" id="pf" role="radiogroup" aria-label="Kind of work">
-        <button type="button" role="radio" aria-checked="true" data-f>All</button>
-        <button type="button" role="radio" aria-checked="false" data-f="product">Product</button>
-        <button type="button" role="radio" aria-checked="false" data-f="site">Website</button>
-        <button type="button" role="radio" aria-checked="false" data-f="print">Print</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="true" data-f>All</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="product">Product</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="site">Website</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="print">Print</button>
       </div>
     </div>
     <div class="cf-proj" id="pj">
-      <a href="#" data-k="product">
+      <a data-part="project" href="#" data-k="product">
         <div><img src="https://okkernoot.dev/lib/media/work/schedule.jpg" alt="Schedule for a home care team"></div>
         <span><b>Home Care West</b>2026</span>
         <p>Schedule for a team of twelve</p>
       </a>
-      <a href="#" data-k="product">
+      <a data-part="project" href="#" data-k="product">
         <div><img src="https://okkernoot.dev/lib/media/work/wallet.jpg" alt="Wallet app"></div>
         <span><b>North</b>2026</span>
         <p>Wallet app for iPhone</p>
       </a>
-      <a href="#" data-k="print">
+      <a data-part="project" href="#" data-k="print">
         <div><img src="https://okkernoot.dev/lib/media/art/halftone.jpg" alt="Poster"></div>
         <span><b>Sunday</b>2025</span>
         <p>Poster series</p>
       </a>
-      <a href="#" data-k="site">
+      <a data-part="project" href="#" data-k="site">
         <div><img src="https://okkernoot.dev/lib/media/work/shop.jpg" alt="Online store"></div>
         <span><b>Globe Lamps</b>2025</span>
         <p>Store with 40 products</p>
       </a>
-      <a href="#" data-k="product">
+      <a data-part="project" href="#" data-k="product">
         <div><img src="https://okkernoot.dev/lib/media/work/pass.jpg" alt="Boarding passes"></div>
         <span><b>Sol Air</b>2025</span>
         <p>Boarding passes in one folder</p>
       </a>
-      <a href="#" data-k="site">
+      <a data-part="project" href="#" data-k="site">
         <div><img src="https://okkernoot.dev/lib/media/work/globe.jpg" alt="Sales on a globe"></div>
         <span><b>Harbor</b>2024</span>
         <p>Live sales on a globe</p>
@@ -53,6 +53,7 @@ const HTML = `
 customElements.define("okk-project-grid", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ProjectGrid";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

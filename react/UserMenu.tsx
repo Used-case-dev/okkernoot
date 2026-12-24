@@ -48,7 +48,7 @@ export function UserMenu() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="UserMenu" ref={root}>
       <div
         className="flex justify-center items-end"
         style={{ minHeight: "460px", padding: "20px", boxSizing: "border-box" }}
@@ -63,7 +63,7 @@ export function UserMenu() {
             >
               Workspaces
             </small>
-            <button type="button" role="menuitemradio" aria-checked="true">
+            <button data-part="team" type="button" role="menuitemradio" aria-checked="true">
               <img
                 className="flex-none size-7 -my-1 -ml-1 mr-0 rounded-[9px] object-cover"
                 src="https://okkernoot.dev/lib/media/art/dune.jpg"
@@ -82,7 +82,7 @@ export function UserMenu() {
                 <path d="m5 12.5 4.5 4.500L19 7.5" />
               </svg>
             </button>
-            <button type="button" role="menuitemradio" aria-checked="false">
+            <button data-part="team" type="button" role="menuitemradio" aria-checked="false">
               <img
                 className="flex-none size-7 -my-1 -ml-1 mr-0 rounded-[9px] object-cover"
                 src="https://okkernoot.dev/lib/media/art/field.jpg"
@@ -90,7 +90,7 @@ export function UserMenu() {
               />Light Room
             </button>
             <hr className="h-px my-2 mx-3 border-0 [background:var(--line)]" />
-            <button type="button" role="menuitem" data-do="toast:Opens your profile">
+            <button data-part="profile" type="button" role="menuitem" data-do="toast:Opens your profile">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -106,7 +106,7 @@ export function UserMenu() {
                 <path d="M5 20c.8-3.7 3.5-5.5 7-5.500s6.2 1.8 7 5.5" />
               </svg>Profile
             </button>
-            <button type="button" role="menuitem" data-do="toast:Opens settings">
+            <button data-part="settings" type="button" role="menuitem" data-do="toast:Opens settings">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -128,7 +128,7 @@ export function UserMenu() {
                 ⌘ ,
               </kbd>
             </button>
-            <button type="button" role="menuitem" data-do="toast:Opens the shortcuts">
+            <button data-part="shortcuts" type="button" role="menuitem" data-do="toast:Opens the shortcuts">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -151,7 +151,7 @@ export function UserMenu() {
               </kbd>
             </button>
             <hr className="h-px my-2 mx-3 border-0 [background:var(--line)]" />
-            <button type="button" role="menuitem" data-do="toast:You are signed out">
+            <button data-part="sign-out" type="button" role="menuitem" data-do="toast:You are signed out">
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -168,6 +168,7 @@ export function UserMenu() {
             </button>
           </div>
           <button
+            data-part="open"
             className="flex items-center gap-3 w-full p-2.5 rounded-[22px] border-0 bg-(--surface-sunk) text-[14px]/[19px] font-normal text-(--ink-muted) text-left cursor-pointer transition-[background-color] duration-200 ease-[ease] [font-feature-settings:normal] [&_svg]:ml-auto [&_svg]:mr-1.5 hover:bg-(--surface-hover) aria-expanded:bg-(--surface-hover)"
             type="button"
             aria-haspopup="menu"

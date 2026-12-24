@@ -24,12 +24,12 @@ export function Upload() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Upload" ref={root}>
       <div
         className="cf-col"
         style={{ width: "100%", maxWidth: "440px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="cf-drop">
+        <div data-part="drop-file" className="cf-drop">
           <svg
             viewBox="0 0 24 24"
             width="22"
@@ -44,7 +44,9 @@ export function Upload() {
             <path d="M12 16V5M8 9l4-4 4 4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" />
           </svg>
           <div style={{ font: "500 14px/20px var(--font-sans)", color: "var(--ink-strong)" }}>Drop files here</div>
-          <div className="cf-sub" style={{ fontSize: "13px" }}>or{" "}<a className="cf-link">choose from your computer</a></div>
+          <div className="cf-sub" style={{ fontSize: "13px" }}>
+            or{" "}<a data-part="choose-computer" className="cf-link">choose from your computer</a>
+          </div>
         </div>
         <div className="cf-list">
           <div className="cf-file">
@@ -85,6 +87,7 @@ export function Upload() {
               <div className="cf-item__s">2.4 MB</div>
             </div>
             <button
+              data-part="delete"
               className="cf-ib"
               data-tip="Delete"
               aria-label="Delete"

@@ -24,7 +24,7 @@ export function StepBars() {
       var h = (d[1] / 650) * M,
         n = D[i + 1] ? (D[i + 1][1] / 650) * M : h;
       return (
-        '<button class="cf-gbtn m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]" type="button" data-i="' +
+        '<button data-part=step class="cf-gbtn m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]" type="button" data-i="' +
         i +
         '" style="--h:' +
         h +
@@ -65,7 +65,7 @@ export function StepBars() {
     say(0);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="StepBars" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "460px", padding: "28px 20px" }}

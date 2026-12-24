@@ -13,18 +13,18 @@ export function EmptyState() {
     C[0][0] = "photos/gym.jpg";
     w.querySelector("button").onclick = function () {
       w.classList.add("is-on"); u = document.createElement("ul");
-      u.innerHTML = C.map(function (c, i) { return '<li style="--i:' + (i + 1) + '"><img src="https://okkernoot.dev/lib/media/' + c[0] + '" alt=""><div><b>' + c[1] + "</b><span>" + c[2] + "</span></div><span>" + c[3] + "</span></li>"; }).join("") + '<button class="cf-b cf-b--text" type="button">Start over</button>';
+      u.innerHTML = C.map(function (c, i) { return '<li style="--i:' + (i + 1) + '"><img src="https://okkernoot.dev/lib/media/' + c[0] + '" alt=""><div><b>' + c[1] + "</b><span>" + c[2] + "</span></div><span>" + c[3] + "</span></li>"; }).join("") + '<button data-part=start-over class="cf-b cf-b--text" type="button">Start over</button>';
       w.append(u); u.querySelector("button").onclick = function () { u.remove(); w.classList.remove("is-on"); w.querySelector("button").focus({ preventScroll: true }); };
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmptyState" ref={root}>
       <div className="x-es" id="x-es">
         <div>
           <span className="x-es__o"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/yoga-mat.webp" alt="" /></span>
           <h2>The floor is still empty</h2>
           <p>Plan your first class. People can book it right away.</p>
-          <button className="cf-b cf-b--main" type="button">Plan a class</button>
+          <button data-part="plan-class" className="cf-b cf-b--main" type="button">Plan a class</button>
         </div>
       </div>
     </div>

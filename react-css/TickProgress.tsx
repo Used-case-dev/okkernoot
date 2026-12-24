@@ -56,7 +56,7 @@ export function TickProgress() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TickProgress" ref={root}>
       <div className="cf-mid" style={{ minHeight: "340px" }}>
         <div className="cf-tprog" id="tp">
           <div className="cf-tprog__d">
@@ -76,6 +76,7 @@ export function TickProgress() {
               <dd id="tpe" />
             </dl>
             <button
+              data-part="pause"
               className="cf-btn"
               type="button"
               id="tpb"

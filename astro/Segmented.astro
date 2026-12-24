@@ -13,24 +13,24 @@ import "./Segmented.css";
       class="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
       role="group"
     >
-      <button aria-pressed="true">Log in</button>
-      <button aria-pressed="false">Sign up</button>
+      <button data-part="option" aria-pressed="true">Log in</button>
+      <button data-part="option" aria-pressed="false">Sign up</button>
     </div>
     <div
       class="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
       role="group"
     >
-      <button aria-pressed="false">List</button>
-      <button aria-pressed="true">Cards</button>
-      <button aria-pressed="false">Timeline</button>
+      <button data-part="option" aria-pressed="false">List</button>
+      <button data-part="option" aria-pressed="true">Cards</button>
+      <button data-part="option" aria-pressed="false">Timeline</button>
     </div>
     <div
-      class="cf-tabs flex gap-(--space-6) [&_button]:p-0 [&_button]:border-0 [&_button]:text-[13px]/[18px] [&_button]:font-medium [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_button:hover]:text-(--ink-strong) [&_button[aria-pressed=true]]:text-(--accent-ink)"
+      class="cf-tabs flex gap-(--space-6) [&_button]:p-0 [&_button]:border-0 [&_button]:text-[13px]/[18px] [&_button]:relative [&_button]:font-medium [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_button]:before:inset-y-[-13px] [&_button]:before:inset-x-[-11px] [&_button]:before:absolute [&_button:hover]:text-(--ink-strong) [&_button[aria-pressed=true]]:text-(--accent-ink)"
       role="group"
     >
-      <button aria-pressed="false">Day</button>
-      <button aria-pressed="false">Week</button>
-      <button aria-pressed="true">Month</button>
+      <button data-part="option" aria-pressed="false">Day</button>
+      <button data-part="option" aria-pressed="false">Week</button>
+      <button data-part="option" aria-pressed="true">Month</button>
     </div>
   </div>
 </div>

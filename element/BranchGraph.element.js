@@ -7,13 +7,14 @@ const ready = styles(import.meta.url, "okkernoot.css", "BranchGraph.css");
 const HTML = `
   <div class="cf-ill" id="bg">
     <div class="cf-brg"></div>
-    <div class="cf-ill__b"><button class="cf-b cf-b--main" type="button">Bring it together</button></div>
+    <div class="cf-ill__b"><button data-part="bring-it-together" class="cf-b cf-b--main" type="button">Bring it together</button></div>
   </div>
 `;
 
 customElements.define("okk-branch-graph", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "BranchGraph";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-todo",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Todo" },
   styleUrls: ["./okkernoot.css", "./Todo.css"],
   template: `
     <div
@@ -17,6 +17,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
         class="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
       ><input
           class="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+          data-part="option"
           type="checkbox"
           checked
         ><span
@@ -26,6 +27,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
         class="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
       ><input
           class="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+          data-part="option"
           type="checkbox"
         ><span
           class="[.cf-todo_input:checked+&]:text-(--ink-faint) [.cf-todo_input:checked+&]:[text-decoration:line-through] [.cf-todo_input:checked+&&]:[text-decoration-color:var(--ink-faint)]"
@@ -34,6 +36,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
         class="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
       ><input
           class="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+          data-part="option"
           type="checkbox"
         ><span
           class="[.cf-todo_input:checked+&]:text-(--ink-faint) [.cf-todo_input:checked+&]:[text-decoration:line-through] [.cf-todo_input:checked+&&]:[text-decoration-color:var(--ink-faint)]"

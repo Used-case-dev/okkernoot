@@ -63,13 +63,17 @@ const HTML = `
                 <span>Product</span>
                 <span>Prices</span>
                 <span>Customers</span>
-                <button class="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
+                <button data-part="try-for-free" class="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
               </div>
               <div class="cf-site__hero">
                 <div>
                   <h4>Light that moves along with your day</h4>
                   <p>Set up your home once. After that Lumen does it by itself, from morning to night.</p>
-                  <button class="cf-btn cf-btn--primary" data-do="toast:Opens the collection">See the lamps</button>
+                  <button
+                    data-part="see-the-lamps"
+                    class="cf-btn cf-btn--primary"
+                    data-do="toast:Opens the collection"
+                  >See the lamps</button>
                 </div>
                 <div
                   class="cf-site__img"
@@ -98,7 +102,7 @@ const HTML = `
                   style="display: flex; align-items: center; justify-content: space-between; margin-top: 16px"
                 >
                   <b style="font: 500 18px/20px var(--font-sans)">$139</b>
-                  <button class="cf-btn cf-btn--primary" data-do="busy:In your bag">Add to bag</button>
+                  <button data-part="add-to-bag" class="cf-btn cf-btn--primary" data-do="busy:In your bag">Add to bag</button>
                 </div>
               </div>
             </div>
@@ -161,7 +165,7 @@ const HTML = `
                 <span>Living</span>
                 <span>Audio</span>
                 <span>Bags</span>
-                <button class="cf-btn cf-btn--white" data-do="toast:Your bag has 2 lamps">Bag</button>
+                <button data-part="bag" class="cf-btn cf-btn--white" data-do="toast:Your bag has 2 lamps">Bag</button>
               </div>
               <div class="cf-site__grid">
                 <div>
@@ -238,13 +242,17 @@ const HTML = `
                 <span>Product</span>
                 <span>Prices</span>
                 <span>Customers</span>
-                <button class="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
+                <button data-part="try-for-free" class="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
               </div>
               <div class="cf-site__hero">
                 <div>
                   <h4>Light that moves along with your day</h4>
                   <p>Set up your home once. After that Lumen does it by itself, from morning to night.</p>
-                  <button class="cf-btn cf-btn--primary" data-do="toast:Opens the collection">See the lamps</button>
+                  <button
+                    data-part="see-the-lamps"
+                    class="cf-btn cf-btn--primary"
+                    data-do="toast:Opens the collection"
+                  >See the lamps</button>
                 </div>
                 <div
                   class="cf-site__img"
@@ -313,7 +321,7 @@ const HTML = `
               <span>Living</span>
               <span>Audio</span>
               <span>Bags</span>
-              <button class="cf-btn cf-btn--primary" data-do="toast:Your bag has 2 lamps">Bag</button>
+              <button data-part="bag" class="cf-btn cf-btn--primary" data-do="toast:Your bag has 2 lamps">Bag</button>
             </div>
             <div class="cf-site__grid">
               <div>
@@ -339,6 +347,7 @@ const HTML = `
 customElements.define("okk-dummy-browser", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DummyBrowser";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

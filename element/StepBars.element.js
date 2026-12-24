@@ -17,6 +17,7 @@ const HTML = `
 customElements.define("okk-step-bars", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "StepBars";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -38,7 +39,7 @@ customElements.define("okk-step-bars", class extends HTMLElement {
         var h = (d[1] / 650) * M,
           n = D[i + 1] ? (D[i + 1][1] / 650) * M : h;
         return (
-          '<button class="cf-gbtn" type="button" data-i="' +
+          '<button data-part=step class="cf-gbtn" type="button" data-i="' +
           i +
           '" style="--h:' +
           h +

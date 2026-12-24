@@ -109,7 +109,7 @@ export function XPost() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="XPost" ref={root}>
       <section className="cf-k cf-kd x-xp grid items-center justify-items-center w-full py-7 px-4">
         <article
           className="w-[min(500px,100%)] px-5 pt-5 pb-3 rounded-[28px] bg-(--surface-raised) text-[16px]/[23px] font-normal text-(--ink-strong) shadow-[0_1px_2px_#0a0a0b0a,0_24px_60px_-28px_#0a0a0b38] [font-feature-settings:normal]"
@@ -140,6 +140,7 @@ export function XPost() {
               </b>{" "}
               <small>
                 <span>@sanneverhoef</span>·<button
+                  data-part="follow"
                   className="x-xp-f font-medium! text-[#1277c4]! aria-pressed:text-(--ink-muted)! [:is(.dark,[data-theme=dark])_&]:text-[#5cb8f7]!"
                   type="button"
                   aria-pressed="false"
@@ -161,7 +162,13 @@ export function XPost() {
             </svg>
           </header>
           <p className="mx-0 mt-3.5 mb-0 text-pretty">
-            Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip,{" "}<a className="text-[#1277c4] [:is(.dark,[data-theme=dark])_&]:text-[#5cb8f7]!" href="#joris">@jorisbakker</a>.
+            Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip,{" "}<a
+              className="text-[#1277c4] [:is(.dark,[data-theme=dark])_&]:text-[#5cb8f7]!"
+              data-part="profile"
+              href="#joris"
+            >
+              @jorisbakker
+            </a>.
           </p>
           <img
             className="block w-full aspect-[16/10] mt-3.5 rounded-[18px] object-cover object-[50%_62%]"
@@ -176,7 +183,14 @@ export function XPost() {
           <div
             className="x-xp-a flex justify-between my-0 mx-[-9px] [&_button]:py-0 [&_button]:gap-[5px] [&_button]:rounded-full [&_button]:text-[13.5px]/[18px] [&_button]:[--c:29_155_240] [&_button]:relative [&_button]:flex [&_button]:items-center [&_button]:h-10 [&_button]:pr-2.5 [&_button]:pl-[9px] [&_button]:tabular-nums [&_button]:text-(--ink-muted) [&_button]:transition-[color,background-color] [&_button]:duration-200 [&_button]:ease-[ease] [&_svg]:overflow-visible [&_svg]:size-5 [&_svg]:fill-none [&_svg]:stroke-current [&_svg]:[stroke-width:1.7] [&_svg]:[stroke-linecap:round] [&_svg]:[stroke-linejoin:round] [&_i]:-m-0.5 [&_i]:size-1 [&_i]:rounded-full [&_i]:absolute [&_i]:left-[19px] [&_i]:top-5 [&_i]:bg-[rgb(var(--c))] [&_i]:pointer-events-none [&_span]:overflow-hidden [&_span]:inline-block [&_span]:h-4.5 [&_span_em]:block [&_span_em]:not-italic [&_[data-a=repost]]:[--c:0_150_100] [&_[data-a=like]]:[--c:224_36_94] [&_button:hover]:bg-[rgb(var(--c)_/_0.1)] [&_button:hover]:text-[rgb(var(--c))] [&_button[aria-pressed=true]]:text-[rgb(var(--c))]"
           >
-            <button type="button" data-a="reply" data-n="38" aria-expanded="false" aria-label="Reply">
+            <button
+              data-part="reply"
+              type="button"
+              data-a="reply"
+              data-n="38"
+              aria-expanded="false"
+              aria-label="Reply"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   className="[[aria-pressed=true][data-a=like]_&]:fill-current [[aria-pressed=true][data-a=save]_&]:fill-current"
@@ -185,7 +199,14 @@ export function XPost() {
               </svg>
               <span><em>38</em></span>
             </button>{" "}
-            <button type="button" data-a="repost" data-n="112" aria-pressed="false" aria-label="Repost">
+            <button
+              data-part="repost"
+              type="button"
+              data-a="repost"
+              data-n="112"
+              aria-pressed="false"
+              aria-label="Repost"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   className="[[aria-pressed=true][data-a=like]_&]:fill-current [[aria-pressed=true][data-a=save]_&]:fill-current"
@@ -194,7 +215,14 @@ export function XPost() {
               </svg>
               <span><em>112</em></span>
             </button>{" "}
-            <button type="button" data-a="like" data-n="1904" aria-pressed="false" aria-label="Like">
+            <button
+              data-part="like"
+              type="button"
+              data-a="like"
+              data-n="1904"
+              aria-pressed="false"
+              aria-label="Like"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   className="[[aria-pressed=true][data-a=like]_&]:fill-current [[aria-pressed=true][data-a=save]_&]:fill-current"
@@ -203,7 +231,14 @@ export function XPost() {
               </svg>
               <span><em>1,904</em></span>
             </button>{" "}
-            <button type="button" data-a="save" data-n="86" aria-pressed="false" aria-label="Bookmark">
+            <button
+              data-part="bookmark"
+              type="button"
+              data-a="save"
+              data-n="86"
+              aria-pressed="false"
+              aria-label="Bookmark"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   className="[[aria-pressed=true][data-a=like]_&]:fill-current [[aria-pressed=true][data-a=save]_&]:fill-current"
@@ -213,6 +248,7 @@ export function XPost() {
               <span><em>86</em></span>
             </button>{" "}
             <button
+              data-part="copy-link"
               type="button"
               data-a="share"
               data-do="copy:https://x.com/sanneverhoef/status/1"
@@ -230,15 +266,16 @@ export function XPost() {
             className="x-xp-r grid grid-rows-[0fr] transition-[grid-template-rows] duration-360 ease-(--ease-out) [&>div]:py-0 [&>div]:px-1 [&>div]:my-0 [&>div]:-mx-1 [&>div]:overflow-hidden [&>div]:min-h-0 [&_form]:py-[5px] [&_form]:my-2 [&_form]:mx-0 [&_form]:gap-2.5 [&_form]:rounded-full [&_form]:flex [&_form]:items-center [&_form]:pr-[5px] [&_form]:pl-4 [&_form]:bg-(--surface-sunk) [&_input]:border-0 [&_input]:text-[15px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-9 [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-muted) [&_form_button]:py-0 [&_form_button]:px-4 [&_form_button]:rounded-full [&_form_button]:h-9 [&_form_button]:bg-(--action) [&_form_button]:text-[14px] [&_form_button]:font-medium [&_form_button]:text-(--on-action) [&_form_button]:transition-opacity [&_form_button]:duration-200 [&_form_button]:ease-[ease] [&.is-open]:grid-rows-[1fr] [&_form_button:disabled]:opacity-35 [&_form_button:disabled]:cursor-default"
           >
             <div>
-              <form>
+              <form data-part="form">
                 <input
+                  data-part="your-reply"
                   type="text"
                   aria-label="Your reply"
                   placeholder="Post your reply"
                   maxLength={280}
                   autoComplete="off"
                 />
-                <button type="submit" disabled>Reply</button>
+                <button data-part="reply" type="submit" disabled>Reply</button>
               </form>
             </div>
           </div>

@@ -27,7 +27,7 @@ export function MoodLight() {
       raf;
     p.innerHTML = M.map(function (m, i) {
       return (
-        '<button type="button" data-m="' +
+        '<button data-part=mood type="button" data-m="' +
         i +
         '" style="--k:' +
         m[2] +
@@ -105,9 +105,10 @@ export function MoodLight() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MoodLight" ref={root}>
       <div className="cf-mdl" id="ml" style={{ "--l": "0.7", "--c": "#ffb45c" }}>
         <div
+          data-part="brightness"
           className="cf-mdl__r"
           role="slider"
           tabIndex={0}
@@ -121,7 +122,14 @@ export function MoodLight() {
         </div>
         <header>
           <h2>Living room<small /></h2>
-          <button className="cf-mdl__s" type="button" role="switch" aria-checked="true" aria-label="Lamp" />
+          <button
+            data-part="lamp"
+            className="cf-mdl__s"
+            type="button"
+            role="switch"
+            aria-checked="true"
+            aria-label="Lamp"
+          />
         </header>
         <div className="cf-mdl__p" role="group" aria-label="Moments" />
       </div>

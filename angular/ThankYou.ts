@@ -7,7 +7,7 @@ import "./okkernoot.js";
   selector: "okk-thank-you",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ThankYou" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -47,11 +47,13 @@ import "./okkernoot.js";
           <dd class="m-0 text-right text-(--ink-strong)">December 22, 2027</dd>
         </dl>
         <button
+          data-part="open-your-studio"
           class="relative inline-flex items-center justify-center gap-[9px] h-11.5 w-auto py-0 px-7 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
           type="button"
           data-do="toast:Opens your studio"
         >Open your studio</button>
         <button
+          data-part="download-receipt"
           class="relative inline-flex items-center justify-center gap-[9px] h-11.5 w-full py-0 px-2 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
           type="button"
           style="margin-top: 4px"

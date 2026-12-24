@@ -14,7 +14,7 @@ const HTML = `
       <div style="padding: 22px 20px">
         <div style="display: flex; align-items: center; margin-bottom: 14px">
           <div class="cf-h1" style="margin-right: auto">Classes</div>
-          <button class="cf-btn cf-btn--soft" type="button" id="drwo">Filters</button>
+          <button data-part="filters" class="cf-btn cf-btn--soft" type="button" id="drwo">Filters</button>
         </div>
         <div class="cf-rows">
           <div class="cf-item">
@@ -39,31 +39,37 @@ const HTML = `
       </div>
       <div class="cf-scrim"></div>
       <div class="cf-drawer__sheet" role="dialog" aria-label="Filters">
-        <div class="cf-drawer__handle"></div>
+        <div class="cf-drawer__handle" data-part="drawer" data-drag></div>
         <div class="cf-drawer__body">
           <div class="cf-h2" style="margin-bottom: 16px">Filters</div>
           <div class="cf-meta" style="margin-bottom: 8px">Kind of class</div>
           <div class="cf-chips" data-chips style="margin-bottom: 18px">
-            <button class="cf-filter" type="button" aria-pressed="true">Vinyasa</button>
-            <button class="cf-filter" type="button" aria-pressed="false">Yin</button>
-            <button class="cf-filter" type="button" aria-pressed="true">Hatha</button>
-            <button class="cf-filter" type="button" aria-pressed="false">Meditation</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="true">Vinyasa</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Yin</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="true">Hatha</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Meditation</button>
           </div>
           <div class="cf-meta" style="margin-bottom: 8px">Time of day</div>
           <div class="cf-chips" data-chips style="margin-bottom: 18px">
-            <button class="cf-filter" type="button" aria-pressed="true">Morning</button>
-            <button class="cf-filter" type="button" aria-pressed="false">Afternoon</button>
-            <button class="cf-filter" type="button" aria-pressed="false">Evening</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="true">Morning</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Afternoon</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Evening</button>
           </div>
           <div class="cf-meta" style="margin-bottom: 8px">Level</div>
           <div class="cf-chips" data-chips>
-            <button class="cf-filter" type="button" aria-pressed="false">Beginner</button>
-            <button class="cf-filter" type="button" aria-pressed="false">Advanced</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Beginner</button>
+            <button data-part="filter" class="cf-filter" type="button" aria-pressed="false">Advanced</button>
           </div>
         </div>
         <div class="cf-drawer__foot">
-          <button class="cf-btn cf-btn--text" type="button" id="drwx" style="margin-right: auto">Clear</button>
-          <button class="cf-btn cf-btn--primary" type="button" id="drwb">Show 14 classes</button>
+          <button
+            data-part="clear"
+            class="cf-btn cf-btn--text"
+            type="button"
+            id="drwx"
+            style="margin-right: auto"
+          >Clear</button>
+          <button data-part="show-classes" class="cf-btn cf-btn--primary" type="button" id="drwb">Show 14 classes</button>
         </div>
       </div>
     </div>
@@ -73,6 +79,7 @@ const HTML = `
 customElements.define("okk-drawer", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Drawer";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

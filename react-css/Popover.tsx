@@ -53,22 +53,28 @@ export function Popover() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Popover" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "540px", margin: "0 auto", boxSizing: "border-box", minHeight: "344px" }}
       >
         <div className="cf-rows" id="pv">
           <div className="cf-taskrow">
-            <label className="cf-check"><input type="checkbox" aria-label="Ready" /></label>
+            <label className="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready" /></label>
             <span>Check the homepage texts</span>
             <small className="cf-due">Today</small>
           </div>
           <div className="cf-taskrow">
-            <label className="cf-check"><input type="checkbox" aria-label="Ready" /></label>
+            <label className="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready" /></label>
             <span>Send the December invoice</span>
             <small className="cf-due" />
             <div className="cf-dd" style={{ width: "auto", maxWidth: "none" }}>
-              <button className="cf-ib" type="button" aria-expanded="true" aria-label="Pick a deadline">
+              <button
+                data-part="pick-deadline"
+                className="cf-ib"
+                type="button"
+                aria-expanded="true"
+                aria-label="Pick a deadline"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   width="17"
@@ -90,6 +96,7 @@ export function Popover() {
               >
                 <div className="cf-pop__h">
                   Deadline<button
+                    data-part="clear"
                     className="cf-btn cf-btn--text"
                     type="button"
                     data-d=""
@@ -99,7 +106,7 @@ export function Popover() {
                   </button>
                 </div>
                 <div className="cf-quick">
-                  <button type="button" data-d="Today">
+                  <button data-part="quick-day" type="button" data-d="Today">
                     <svg
                       viewBox="0 0 24 24"
                       width="16"
@@ -117,7 +124,7 @@ export function Popover() {
                       />
                     </svg>Today{" "}<span>Mon</span>
                   </button>
-                  <button type="button" data-d="Tomorrow">
+                  <button data-part="quick-day" type="button" data-d="Tomorrow">
                     <svg
                       viewBox="0 0 24 24"
                       width="16"
@@ -133,7 +140,7 @@ export function Popover() {
                       <circle cx="12" cy="12" r="8.5" />
                     </svg>Tomorrow{" "}<span>Tue Dec 22</span>
                   </button>
-                  <button type="button" data-d="28 dec">
+                  <button data-part="quick-day" type="button" data-d="28 dec">
                     <svg
                       viewBox="0 0 24 24"
                       width="16"
@@ -149,12 +156,13 @@ export function Popover() {
                     </svg>Next week{" "}<span>Mon Dec 28</span>
                   </button>
                   <input
+                    data-part="date"
                     type="date"
                     min="2026-12-21"
                     aria-label="Date"
                     style={{ position: "absolute", opacity: "0", pointerEvents: "none", width: "1px", height: "1px", right: "20px", bottom: "10px" }}
                   />
-                  <button type="button" data-d="pick">
+                  <button data-part="pick-date" type="button" data-d="pick">
                     <svg
                       viewBox="0 0 24 24"
                       width="16"
@@ -175,7 +183,7 @@ export function Popover() {
             </div>
           </div>
           <div className="cf-taskrow">
-            <label className="cf-check"><input type="checkbox" aria-label="Ready" /></label>
+            <label className="cf-check"><input data-part="ready" type="checkbox" aria-label="Ready" /></label>
             <span>Share the January schedule</span>
             <small className="cf-due">Jan 2</small>
           </div>

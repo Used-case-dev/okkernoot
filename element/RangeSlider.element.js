@@ -14,16 +14,22 @@ const HTML = `
     <div class="cf-range" id="rg">
       <div class="cf-range__track"></div>
       <div class="cf-range__fill"></div>
-      <input type="range" min="0" max="300" step="5" value="60" aria-label="Minimum">
-      <input type="range" min="0" max="300" step="5" value="180" aria-label="Maximum">
+      <input data-part="minimum" type="range" min="0" max="300" step="5" value="60" aria-label="Minimum">
+      <input data-part="maximum" type="range" min="0" max="300" step="5" value="180" aria-label="Maximum">
     </div>
     <div style="display: flex; justify-content: space-between; margin-top: 6px" class="cf-meta">
       <span>$0</span>
       <span>$300 or more</span>
     </div>
     <div style="display: flex; align-items: center; gap: 16px; margin-top: 22px">
-      <button class="cf-btn cf-btn--text" type="button" id="rgx" style="margin-right: auto">Clear</button>
-      <button class="cf-btn cf-btn--primary" type="button" id="rgb" data-do="toast:Shows the stays"></button>
+      <button data-part="clear" class="cf-btn cf-btn--text" type="button" id="rgx" style="margin-right: auto">Clear</button>
+      <button
+        data-part="show"
+        class="cf-btn cf-btn--primary"
+        type="button"
+        id="rgb"
+        data-do="toast:Shows the stays"
+      ></button>
     </div>
   </div>
 `;
@@ -31,6 +37,7 @@ const HTML = `
 customElements.define("okk-range-slider", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "RangeSlider";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

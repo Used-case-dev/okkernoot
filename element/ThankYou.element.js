@@ -28,8 +28,14 @@ const HTML = `
         <dt>Renews on</dt>
         <dd>December 22, 2027</dd>
       </dl>
-      <button class="cf-b cf-b--main" type="button" data-do="toast:Opens your studio">Open your studio</button>
       <button
+        data-part="open-your-studio"
+        class="cf-b cf-b--main"
+        type="button"
+        data-do="toast:Opens your studio"
+      >Open your studio</button>
+      <button
+        data-part="download-receipt"
         class="cf-b cf-b--text"
         type="button"
         style="margin-top: 4px"
@@ -42,6 +48,7 @@ const HTML = `
 customElements.define("okk-thank-you", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ThankYou";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

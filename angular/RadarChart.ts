@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-radar-chart",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "RadarChart" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -37,7 +37,7 @@ export class RadarChart {
       /* Six springs, one per corner, each a little later than the one before. */
       function go(t) { var d = Math.min(32, t - last) / 1000, busy = false; last = t; now.forEach(function (x, i) { v[i] += ((to[i] - x) * (150 - i * 9) - v[i] * 15) * d; now[i] = x + v[i] * d; if (Math.abs(to[i] - now[i]) > .1 || Math.abs(v[i]) > .5) busy = true; }); if (!busy) now = to.slice(); put(); if (busy) raf = requestAnimationFrame(go); }
       function pick(i) { to = P[i][2]; h.textContent = P[i][1]; s.setAttribute("aria-label", K.map(function (k, n) { return k + " " + to[n]; }).join(", ")); [].forEach.call(g.children, function (b, k) { b.setAttribute("aria-pressed", k === i); }); cancelAnimationFrame(raf); if (matchMedia("(prefers-reduced-motion: reduce)").matches) { now = to.slice(); put(); return; } last = performance.now(); raf = requestAnimationFrame(go); }
-      P.forEach(function (p, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", p[1]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt="">'; b.onclick = function () { pick(i); }; g.append(b); }); pick(0);
+      P.forEach(function (p, i) { var b = document.createElement("button"); b.dataset.part = "player"; b.type = "button"; b.setAttribute("aria-label", p[1]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt="">'; b.onclick = function () { pick(i); }; g.append(b); }); pick(0);
     });
   }
 

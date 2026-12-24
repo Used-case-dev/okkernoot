@@ -31,7 +31,7 @@ export function MiniAgenda() {
       ];
     d.innerHTML = D.map(function (n, i) {
       return (
-        '<button type="button" data-d="' +
+        '<button data-part=day type="button" data-d="' +
         i +
         '" aria-label="' +
         n +
@@ -60,7 +60,7 @@ export function MiniAgenda() {
         E[k]
           .map(function (e, i) {
             return (
-              '<div class="cf-ecd cf-t' +
+              '<div data-part=event class="cf-ecd cf-t' +
               e[2] +
               (e[4] ? " is-now" : "") +
               '" style="--i:' +
@@ -88,11 +88,12 @@ export function MiniAgenda() {
     go(1);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MiniAgenda" ref={root}>
       <div className="cf-mag" id="ma">
         <header>
           <b />
           <button
+            data-part="plan-something"
             className="cf-b cf-b--i"
             type="button"
             aria-label="Plan something"

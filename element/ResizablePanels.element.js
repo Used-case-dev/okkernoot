@@ -22,6 +22,8 @@ const HTML = `
       </div>
       <div
         class="cf-resize__h"
+        data-part="edge"
+        data-drag
         role="separator"
         aria-orientation="vertical"
         tabindex="0"
@@ -38,6 +40,8 @@ const HTML = `
       </div>
       <div
         class="cf-resize__h"
+        data-part="edge"
+        data-drag
         role="separator"
         aria-orientation="vertical"
         tabindex="0"
@@ -74,6 +78,7 @@ const HTML = `
 customElements.define("okk-resizable-panels", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ResizablePanels";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -7,35 +7,35 @@ const ready = styles(import.meta.url, "okkernoot.css", "Dock.css");
 const HTML = `
   <div class="cf-mid" style="min-height: 300px; align-content: end">
     <nav class="cf-dock" id="dk" aria-label="Apps">
-      <button class="cf-gbtn is-open" type="button">
+      <button data-part="app" class="cf-gbtn is-open" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/notion.svg" width="28" height="28" alt="">
         <span>Notion</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/slack.svg" width="28" height="28" alt="">
         <span>Slack</span>
       </button>
-      <button class="cf-gbtn is-open" type="button">
+      <button data-part="app" class="cf-gbtn is-open" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/figma.svg" width="28" height="28" alt="">
         <span>Figma</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/linear.svg" width="28" height="28" alt="">
         <span>Linear</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/github.svg" width="28" height="28" alt="">
         <span>GitHub</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/gmail.svg" width="28" height="28" alt="">
         <span>Gmail</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/stripe.svg" width="28" height="28" alt="">
         <span>Stripe</span>
       </button>
-      <button class="cf-gbtn" type="button">
+      <button data-part="app" class="cf-gbtn" type="button">
         <img src="https://okkernoot.dev/lib/media/brands/zoom.svg" width="28" height="28" alt="">
         <span>Zoom</span>
       </button>
@@ -46,6 +46,7 @@ const HTML = `
 customElements.define("okk-dock", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Dock";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

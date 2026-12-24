@@ -41,3 +41,6 @@
   .cf-seg__pill--k, .cf-tabline__bar--k, .cf-toaster .cf-toast {transition: none !important;}
 }
 :is(.cf-btn, .cf-kbtn, .cf-b):active {transition-duration: .09s;}
+@media (max-width: 480px) {
+  .cf-tcard {padding-inline: 10px; letter-spacing: -.02em;}
+}

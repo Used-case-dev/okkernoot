@@ -28,7 +28,7 @@ export function OnboardingChecklist() {
     requestAnimationFrame(draw);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OnboardingChecklist" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "436px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -53,6 +53,7 @@ export function OnboardingChecklist() {
               />
             </div>
             <button
+              data-part="hide"
               className="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
               type="button"
               data-tip="Hide"
@@ -77,6 +78,7 @@ export function OnboardingChecklist() {
             className="cf-checklist-item is-done flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
           >
             <button
+              data-part="ready"
               className="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
               type="button"
               aria-label="Ready"
@@ -106,6 +108,7 @@ export function OnboardingChecklist() {
             className="cf-checklist-item is-done flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
           >
             <button
+              data-part="ready"
               className="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
               type="button"
               aria-label="Ready"
@@ -131,6 +134,7 @@ export function OnboardingChecklist() {
               Add your first class
             </span>
             <button
+              data-part="add"
               className="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
               type="button"
             >
@@ -141,6 +145,7 @@ export function OnboardingChecklist() {
             className="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
           >
             <button
+              data-part="ready"
               className="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
               type="button"
               aria-label="Ready"
@@ -166,6 +171,7 @@ export function OnboardingChecklist() {
               Fill in the schedule
             </span>
             <button
+              data-part="fill"
               className="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
               type="button"
             >
@@ -176,6 +182,7 @@ export function OnboardingChecklist() {
             className="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
           >
             <button
+              data-part="ready"
               className="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
               type="button"
               aria-label="Ready"
@@ -201,6 +208,7 @@ export function OnboardingChecklist() {
               Turn on payments
             </span>
             <button
+              data-part="turn"
               className="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
               type="button"
             >
@@ -211,6 +219,7 @@ export function OnboardingChecklist() {
             className="cf-checklist-item flex items-center gap-3 min-h-12 my-0 -mx-2 py-1.5 px-2 rounded-(--radius-md) [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover)"
           >
             <button
+              data-part="ready"
               className="dot flex-none grid items-center justify-items-center size-5 p-0 rounded-full border-0 bg-transparent bg-none text-(--on-action) shadow-[inset_0_0_0_1px_var(--ink-faint)] [transition:background-color_var(--dur-base),box-shadow_var(--dur-base)] cursor-pointer [.cf-checklist-item.is-done_&]:bg-(--action) [.cf-checklist-item.is-done_&]:shadow-none"
               type="button"
               aria-label="Ready"
@@ -236,6 +245,7 @@ export function OnboardingChecklist() {
               Invite a colleague
             </span>
             <button
+              data-part="invite"
               className="cf-btn inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [.cf-checklist-item.is-done_&]:hidden"
               type="button"
             >

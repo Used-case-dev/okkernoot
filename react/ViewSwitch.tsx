@@ -26,7 +26,7 @@ export function ViewSwitch() {
       g.dataset.v = v;
       g.innerHTML = D.map(function (d, i) {
         return (
-          '<button type="button" data-n="' +
+          '<button data-part=item type="button" data-n="' +
           d[4] +
           '" class="[.cf-vsw-g[data-v=stack]>&.top:is(button)>span]:opacity-100 ' +
           (i ? "" : "top") +
@@ -87,7 +87,7 @@ export function ViewSwitch() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ViewSwitch" ref={root}>
       <div
         className="w-[min(860px,100%)] min-h-160 my-0 mx-auto p-6 text-[15px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[640px]:p-4"
         id="vs"
@@ -99,7 +99,14 @@ export function ViewSwitch() {
             role="radiogroup"
             aria-label="View"
           >
-            <button type="button" role="radio" data-v="cards" aria-checked="true" aria-label="Cards">
+            <button
+              data-part="cards"
+              type="button"
+              role="radio"
+              data-v="cards"
+              aria-checked="true"
+              aria-label="Cards"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -117,7 +124,14 @@ export function ViewSwitch() {
                 <rect x="13.5" y="13.5" width="6" height="6" rx="1.5" />
               </svg>Cards
             </button>
-            <button type="button" role="radio" data-v="list" aria-checked="false" aria-label="List">
+            <button
+              data-part="list"
+              type="button"
+              role="radio"
+              data-v="list"
+              aria-checked="false"
+              aria-label="List"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -132,7 +146,14 @@ export function ViewSwitch() {
                 <path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" />
               </svg>List
             </button>
-            <button type="button" role="radio" data-v="stack" aria-checked="false" aria-label="Pile">
+            <button
+              data-part="pile"
+              type="button"
+              role="radio"
+              data-v="stack"
+              aria-checked="false"
+              aria-label="Pile"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="17"

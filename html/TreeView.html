@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="TreeView.css">
 
-<div class="okk" id="okk-treeview">
+<div class="okk" data-okk="TreeView" id="okk-treeview">
   <div style="padding: 22px 28px; width: 100%; max-width: 360px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-meta" style="margin-bottom: 10px">Files</div>
     <div class="cf-tree" id="tv" role="tree" aria-label="Files"></div>
@@ -38,7 +38,7 @@
     function li(n) {
       var kids = n[2];
       return (
-        '<li role="treeitem"' +
+        '<li data-part=row role="treeitem"' +
         (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
         '><div class="cf-tree__r' +
         (n[0] === "january.md" ? " is-sel" : "") +

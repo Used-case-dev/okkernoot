@@ -139,7 +139,7 @@ export function EmojiWarning() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiWarning" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <article className="cf-ec cf-ec--rose cf-ec--mid s4" role="alert" data-em-state="open">
@@ -156,7 +156,15 @@ export function EmojiWarning() {
               <h3>Payment failed</h3>
               <p>Your card expired on November 30.</p>
               <div className="cf-ec__acts">
-                <button className="cf-btn" type="button" data-em-to="done" data-em-busy="">Renew card</button>
+                <button
+                  data-part="renew-card"
+                  className="cf-btn"
+                  type="button"
+                  data-em-to="done"
+                  data-em-busy=""
+                >
+                  Renew card
+                </button>
               </div>
             </div>
             <div data-when="done" hidden>
@@ -171,7 +179,9 @@ export function EmojiWarning() {
               />
               <h3>Paid again</h3>
               <p>The invoice is in your mail.</p>
-              <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="open">Back</button></div>
+              <div className="cf-ec__acts">
+                <button data-part="back" className="cf-ec__link" type="button" data-em-to="open">Back</button>
+              </div>
             </div>
           </article>
           <article className="cf-ec cf-ec--sky cf-ec--mid s4" role="alert" data-em-state="open">
@@ -188,8 +198,8 @@ export function EmojiWarning() {
               <h3>Is this you?</h3>
               <p>Signed in from Utrecht at 9:41.</p>
               <div className="cf-ec__acts">
-                <button className="cf-btn" type="button" data-em-to="yes">That was me</button>
-                <button className="cf-ec__link" type="button" data-em-to="no">Block</button>
+                <button data-part="that-was-me" className="cf-btn" type="button" data-em-to="yes">That was me</button>
+                <button data-part="block" className="cf-ec__link" type="button" data-em-to="no">Block</button>
               </div>
             </div>
             <div data-when="yes" hidden>
@@ -204,7 +214,9 @@ export function EmojiWarning() {
               />
               <h3>Noted</h3>
               <p>This device can come in from now on.</p>
-              <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
+              <div className="cf-ec__acts">
+                <button data-part="undo" className="cf-ec__link" type="button" data-em-to="open">Undo</button>
+              </div>
             </div>
             <div data-when="no" hidden>
               <img
@@ -218,7 +230,9 @@ export function EmojiWarning() {
               />
               <h3>Locked</h3>
               <p>Choose a new password now.</p>
-              <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
+              <div className="cf-ec__acts">
+                <button data-part="undo" className="cf-ec__link" type="button" data-em-to="open">Undo</button>
+              </div>
             </div>
           </article>
           <article className="cf-ec cf-ec--sun cf-ec--mid s4">
@@ -259,6 +273,7 @@ export function EmojiWarning() {
               />
               <h3>Maintenance tonight from 2:00 to 3:00</h3>
               <button
+                data-part="close"
                 className="cf-ib"
                 type="button"
                 aria-label="Close"
@@ -282,7 +297,7 @@ export function EmojiWarning() {
               </button>
             </div>
             <div data-when="closed" hidden>
-              <button className="cf-ec__link" type="button" data-em-to="open">Bring it back</button>
+              <button data-part="bring-it-back" className="cf-ec__link" type="button" data-em-to="open">Bring it back</button>
             </div>
           </article>
           <article className="cf-ec cf-ec--plain cf-ec--side s6" data-em-state="open">
@@ -300,8 +315,16 @@ export function EmojiWarning() {
                 <h3>Delete this project?</h3>
                 <p>You can undo this for thirty days.</p>
                 <div className="cf-ec__acts">
-                  <button className="cf-btn" type="button" data-em-to="gone">Delete</button>
-                  <button className="cf-ec__link" type="button" data-em-to="open" data-em-nudge="">Keep</button>
+                  <button data-part="delete" className="cf-btn" type="button" data-em-to="gone">Delete</button>
+                  <button
+                    data-part="keep"
+                    className="cf-ec__link"
+                    type="button"
+                    data-em-to="open"
+                    data-em-nudge=""
+                  >
+                    Keep
+                  </button>
                 </div>
               </div>
             </div>
@@ -319,7 +342,7 @@ export function EmojiWarning() {
                 <h3>Deleted</h3>
                 <p>You can get it back until January 20.</p>
                 <div className="cf-ec__acts">
-                  <button className="cf-ec__link" type="button" data-em-to="open">Get it back</button>
+                  <button data-part="get-it-back" className="cf-ec__link" type="button" data-em-to="open">Get it back</button>
                 </div>
               </div>
             </div>

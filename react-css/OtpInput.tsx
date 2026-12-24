@@ -18,7 +18,7 @@ export function OtpInput() {
     draw();})();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OtpInput" ref={root}>
       <div
         style={{ padding: "32px 28px", width: "100%", maxWidth: "378px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -26,6 +26,7 @@ export function OtpInput() {
         <p className="cf-sub" style={{ fontSize: "14px", margin: "4px 0 20px" }}>We sent six digits to nora@studionorth.com</p>
         <div className="cf-otp" id="otp">
           <input
+            data-part="six-digit-code"
             inputMode="numeric"
             autoComplete="one-time-code"
             maxLength={6}
@@ -41,7 +42,7 @@ export function OtpInput() {
           <span className="cf-otp__c" />
         </div>
         <p className="cf-item__s" id="otpm" style={{ margin: "16px 0 0" }}>
-          No mail yet?{" "}<button className="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button>
+          No mail yet?{" "}<button data-part="send-again" className="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button>
         </p>
       </div>
     </div>

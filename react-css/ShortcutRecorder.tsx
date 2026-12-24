@@ -90,14 +90,14 @@ export function ShortcutRecorder() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ShortcutRecorder" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-list" id="scl">
           <div className="cf-shortcut">
             <span className="cf-shortcut__t">New task</span>
-            <button className="cf-shortcut__rec" type="button">
+            <button data-part="record" className="cf-shortcut__rec" type="button">
               <span className="cf-keys">
                 <span className="cf-key-c">⌘</span>
                 <span className="cf-key-c">N</span>
@@ -106,7 +106,7 @@ export function ShortcutRecorder() {
           </div>
           <div className="cf-shortcut">
             <span className="cf-shortcut__t">Search</span>
-            <button className="cf-shortcut__rec" type="button">
+            <button data-part="record" className="cf-shortcut__rec" type="button">
               <span className="cf-keys">
                 <span className="cf-key-c">⌘</span>
                 <span className="cf-key-c">K</span>
@@ -115,7 +115,7 @@ export function ShortcutRecorder() {
           </div>
           <div className="cf-shortcut">
             <span className="cf-shortcut__t">Start timer</span>
-            <button className="cf-shortcut__rec" type="button">Click to record</button>
+            <button data-part="record" className="cf-shortcut__rec" type="button">Click to record</button>
           </div>
         </div>
         <p className="cf-item__s" id="scm" style={{ margin: "10px 0 0", minHeight: "18px" }} />

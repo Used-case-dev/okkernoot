@@ -51,30 +51,30 @@ export function Timeline() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Timeline" ref={root}>
       <div
         style={{ padding: "16px 28px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", alignItems: "center", marginBottom: "8px" }}>
           <h2 className="cf-h1" style={{ marginRight: "auto" }}>Timeline</h2>
           <div className="cf-seg" role="group">
-            <button aria-pressed="true">Day</button>
-            <button aria-pressed="false">Week</button>
-            <button aria-pressed="false">Month</button>
+            <button data-part="option" aria-pressed="true">Day</button>
+            <button data-part="option" aria-pressed="false">Week</button>
+            <button data-part="option" aria-pressed="false">Month</button>
           </div>
         </div>
         <div className="cf-tl">
           <div className="cf-tl__day">Today</div>
-          <div className="cf-tl__item">Store images for Time made<time>16:40</time></div>
-          <div className="cf-tl__item">Sign in animation finished<time>14:12</time></div>
-          <div className="cf-tl__item">okkernoot v2 published<time>13:36</time></div>
+          <div data-part="event" className="cf-tl__item">Store images for Time made<time>16:40</time></div>
+          <div data-part="event" className="cf-tl__item">Sign in animation finished<time>14:12</time></div>
+          <div data-part="event" className="cf-tl__item">okkernoot v2 published<time>13:36</time></div>
           <div className="cf-tl__day">Yesterday</div>
-          <div className="cf-tl__item on">Research into Composio connections<time>18:05</time></div>
-          <div className="cf-tl__item">Demo prepared for Studio North<time>11:20</time></div>
-          <div className="cf-tl__item">Widget for GitHub built<time>09:48</time></div>
+          <div data-part="event" className="cf-tl__item on">Research into Composio connections<time>18:05</time></div>
+          <div data-part="event" className="cf-tl__item">Demo prepared for Studio North<time>11:20</time></div>
+          <div data-part="event" className="cf-tl__item">Widget for GitHub built<time>09:48</time></div>
           <div className="cf-tl__day">November 29, 2026</div>
-          <div className="cf-tl__item">Voice-over recorded with ElevenLabs<time>15:30</time></div>
-          <div className="cf-tl__item">Pinterest button in the extension<time>10:02</time></div>
+          <div data-part="event" className="cf-tl__item">Voice-over recorded with ElevenLabs<time>15:30</time></div>
+          <div data-part="event" className="cf-tl__item">Pinterest button in the extension<time>10:02</time></div>
         </div>
       </div>
     </div>

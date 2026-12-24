@@ -178,7 +178,7 @@ export function TextLoaders() {
       Object.keys(X).forEach(function (q) {
         if (k !== "All" && k !== q) return;
         X[q].forEach(function (x) {
-          var b = document.createElement("button");
+          var b = document.createElement("button"); b.dataset.part = "copy";
           b.type = "button";
           b.setAttribute("aria-label", "Copy " + x[0]);
           b.innerHTML = '<pre aria-hidden="true"></pre><span>' + x[0] + "</span>";
@@ -204,7 +204,7 @@ export function TextLoaders() {
       N += X[q].length;
     });
     ["All"].concat(Object.keys(X)).forEach(function (k) {
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "group";
       b.type = "button";
       b.setAttribute("role", "radio");
       b.dataset.k = k;
@@ -219,7 +219,7 @@ export function TextLoaders() {
     draw("All");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TextLoaders" ref={root}>
       <div className="cf-spins">
         <div className="cf-spins__f"><div className="cf-segs" role="radiogroup" aria-label="Kind" /></div>
         <div className="cf-spins__g" />

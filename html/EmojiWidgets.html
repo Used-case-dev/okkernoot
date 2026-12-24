@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="EmojiWidgets.css">
 
-<div class="okk" id="okk-emojiwidgets">
+<div class="okk" data-okk="EmojiWidgets" id="okk-emojiwidgets">
   <div style="padding: 24px">
     <div class="cf-eg">
       <article class="cf-ec cf-ec--rain cf-ec--mid s4">
@@ -204,6 +204,7 @@
               <i style="height: 18px; animation-delay: -1170ms"></i>
             </div>
             <button
+              data-part="play"
               class="cf-ec__go cf-ec__go--in"
               type="button"
               aria-pressed="false"
@@ -259,8 +260,8 @@
           <div>
             <h3>One cookie to count visits</h3>
             <div class="cf-ec__acts">
-              <button class="cf-btn" type="button" data-em-to="yes">Fine</button>
-              <button class="cf-ec__link" type="button" data-em-to="no">Rather not</button>
+              <button data-part="fine" class="cf-btn" type="button" data-em-to="yes">Fine</button>
+              <button data-part="rather-not" class="cf-ec__link" type="button" data-em-to="no">Rather not</button>
             </div>
           </div>
         </div>
@@ -276,7 +277,7 @@
           >
           <div>
             <h3>Kept for a year</h3>
-            <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+            <div class="cf-ec__acts"><button data-part="change" class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
           </div>
         </div>
         <div data-when="no" hidden>
@@ -291,7 +292,7 @@
           >
           <div>
             <h3>The tin stays closed</h3>
-            <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+            <div class="cf-ec__acts"><button data-part="change" class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
           </div>
         </div>
       </article>
@@ -309,7 +310,7 @@
           <div>
             <h3>20% off your first order</h3>
             <div class="cf-ec__acts">
-              <button class="cf-btn cf-ec__code" type="button" data-em-copy="WINTER20">
+              <button data-part="season" class="cf-btn cf-ec__code" type="button" data-em-copy="WINTER20">
                 <span>WINTER20</span>
                 <svg
                   viewBox="0 0 24 24"

@@ -62,7 +62,7 @@ export function Sparkline() {
     }).join("");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Sparkline" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "676px", margin: "0 auto", boxSizing: "border-box" }}
       >

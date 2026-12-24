@@ -6,7 +6,7 @@ import "./Todo.css";
 
 export function Todo() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Todo">
       <div
         className="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
         style={{ width: "100%", maxWidth: "294px", margin: "0 auto", boxSizing: "border-box" }}
@@ -16,6 +16,7 @@ export function Todo() {
         >
           <input
             className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            data-part="option"
             type="checkbox"
             defaultChecked
           />
@@ -30,6 +31,7 @@ export function Todo() {
         >
           <input
             className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            data-part="option"
             type="checkbox"
           />
           <span
@@ -43,6 +45,7 @@ export function Todo() {
         >
           <input
             className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            data-part="option"
             type="checkbox"
           />
           <span

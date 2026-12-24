@@ -26,11 +26,11 @@ export function AiInput() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AiInput" ref={root}>
       <div style={{ padding: "32px 28px", maxWidth: "720px", margin: "0 auto" }} className="cf-aihome">
         <h2>How can I help, Nora?</h2>
         <div className="cf-aibar">
-          <button className="cf-aibar__plus" aria-expanded="true" aria-label="Add">
+          <button data-part="add" className="cf-aibar__plus" aria-expanded="true" aria-label="Add">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -45,8 +45,8 @@ export function AiInput() {
               <path d="M12 5v14M5 12h14" />
             </svg>
           </button>
-          <input placeholder="Ask a question" />
-          <button className="cf-aibar__opt" aria-pressed="false">
+          <input data-part="ask-question" placeholder="Ask a question" />
+          <button data-part="think-longer" className="cf-aibar__opt" aria-pressed="false">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -65,7 +65,13 @@ export function AiInput() {
             </svg>
             <span>Think longer</span>
           </button>
-          <button className="cf-ib" data-tip="Dictate" aria-label="Dictate" data-do="press">
+          <button
+            data-part="dictate"
+            className="cf-ib"
+            data-tip="Dictate"
+            aria-label="Dictate"
+            data-do="press"
+          >
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -81,7 +87,7 @@ export function AiInput() {
               <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
             </svg>
           </button>
-          <button className="cf-aibar__voice" aria-label="Voice" data-do="press">
+          <button data-part="voice" className="cf-aibar__voice" aria-label="Voice" data-do="press">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -99,7 +105,7 @@ export function AiInput() {
         </div>
         <div className="cf-aimenu">
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -118,7 +124,7 @@ export function AiInput() {
             </div>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -135,7 +141,7 @@ export function AiInput() {
             </div>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -154,7 +160,7 @@ export function AiInput() {
             </div>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -172,7 +178,7 @@ export function AiInput() {
             </div>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -192,7 +198,7 @@ export function AiInput() {
             </div>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 className="cf-logo"
                 viewBox="0 0 24 24"
@@ -206,10 +212,10 @@ export function AiInput() {
                 />
               </svg>Gmail<span>Read and manage your mail</span>
             </div>
-            <button className="cf-btn" data-do="busy:Connected">Connect</button>
+            <button data-part="connect" className="cf-btn" data-do="busy:Connected">Connect</button>
           </div>
           <div className="cf-aimenu__row">
-            <div className="cf-aimenu__item">
+            <div data-part="menu-item" className="cf-aimenu__item">
               <svg
                 className="cf-logo"
                 viewBox="0 0 24 24"
@@ -223,7 +229,7 @@ export function AiInput() {
                 />
               </svg>GitHub<span>Repositories and pull requests</span>
             </div>
-            <button className="cf-btn" data-do="busy:Connected">Connect</button>
+            <button data-part="connect" className="cf-btn" data-do="busy:Connected">Connect</button>
           </div>
         </div>
       </div>

@@ -10,7 +10,7 @@ const HTML = `
     <div class="cf-lookp">
       <h2>Your first lesson is on us</h2>
       <p>Come on Thursday, bring nothing.</p>
-      <button type="button" data-do="toast:See you on Thursday">Save my place</button>
+      <button data-part="save-my-place" type="button" data-do="toast:See you on Thursday">Save my place</button>
     </div>
   </div>
 `;
@@ -18,6 +18,7 @@ const HTML = `
 customElements.define("okk-style-chooser", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "StyleChooser";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -100,7 +101,7 @@ customElements.define("okk-style-chooser", class extends HTMLElement {
       }
       g.innerHTML = D.map(function (d, i) {
         return (
-          '<button type="button" role="radio" aria-checked="' +
+          '<button data-part=time type="button" role="radio" aria-checked="' +
           !i +
           '" style="' +
           vars(d).replace(/"/g, "") +

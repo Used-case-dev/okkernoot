@@ -7,11 +7,12 @@ import { mount } from "./okkernoot.js";
   selector: "okk-image-compare",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ImageCompare" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding:24px 28px;width:100%;max-width:720px;margin:0 auto;box-sizing:border-box">
       <div
+        data-part="compare-before-after"
         class="relative overflow-hidden rounded-(--radius-lg) bg-(--surface-sunk) select-none touch-none cursor-ew-resize"
         id="cmp"
         style="height:400px"

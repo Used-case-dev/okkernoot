@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-expandable-text",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ExpandableText" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 28px; width: 100%; max-width: 609px; margin: 0 auto; box-sizing: border-box">
@@ -24,6 +24,7 @@ import { mount } from "./okkernoot.js";
           <p class="mx-0 mt-0 mb-3">After class there is tea in the hall. Your class card stays valid for a year.</p>
         </div>
         <button
+          data-part="read-more"
           class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           aria-expanded="false"

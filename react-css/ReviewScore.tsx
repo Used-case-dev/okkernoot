@@ -6,7 +6,7 @@ import "./ReviewScore.css";
 
 export function ReviewScore() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="ReviewScore">
       <section className="cf-score3">
         <div className="cf-score3__b">
           <img src="https://okkernoot.dev/lib/media/emoji3d/realistic/medal.webp" alt="" />

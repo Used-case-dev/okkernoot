@@ -82,7 +82,7 @@ export function SlideToConfirm() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SlideToConfirm" ref={root}>
       <div className="cf-mid" style={{ minHeight: "360px" }}>
         <div style={{ display: "grid", gap: "20px", justifyItems: "center", width: "100%" }}>
           <div className="cf-s2c" data-s2c="">
@@ -91,7 +91,12 @@ export function SlideToConfirm() {
               <span>Slide to send $120</span>
               <span>Sent to Maya</span>
             </div>
-            <button className="cf-s2c__k" type="button" aria-label="Slide to send $120">
+            <button
+              data-part="slide-to-send"
+              className="cf-s2c__k"
+              type="button"
+              aria-label="Slide to send $120"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="22"
@@ -126,7 +131,12 @@ export function SlideToConfirm() {
               <span>Slide to unlock</span>
               <span>Welcome back</span>
             </div>
-            <button className="cf-s2c__k" type="button" aria-label="Slide to unlock">
+            <button
+              data-part="slide-to-unlock"
+              className="cf-s2c__k"
+              type="button"
+              aria-label="Slide to unlock"
+            >
               <canvas />
               <svg
                 viewBox="0 0 24 24"

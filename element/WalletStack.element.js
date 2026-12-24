@@ -8,7 +8,7 @@ const HTML = `
   <div class="cf-mid" style="min-height: 720px">
     <div class="cf-wst" id="ws">
       <div class="cf-wst__c">
-        <button type="button" class="d">
+        <button data-part="account" type="button" class="d">
           <img src="https://okkernoot.dev/lib/media/art/dune.jpg" alt="">
           <span>Savings<svg
               viewBox="0 0 24 24"
@@ -26,7 +26,7 @@ const HTML = `
             </svg></span>
           <span><small>9812</small><small>04/30</small></span>
         </button>
-        <button type="button">
+        <button data-part="account" type="button">
           <img src="https://okkernoot.dev/lib/media/art/field.jpg" alt="">
           <span>Travel<svg
               viewBox="0 0 24 24"
@@ -44,7 +44,7 @@ const HTML = `
             </svg></span>
           <span><small>1880</small><small>11/28</small></span>
         </button>
-        <button type="button">
+        <button data-part="account" type="button">
           <img src="https://okkernoot.dev/lib/media/art/ridge.jpg" alt="">
           <span>Everyday<svg
               viewBox="0 0 24 24"
@@ -72,6 +72,7 @@ const HTML = `
 customElements.define("okk-wallet-stack", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "WalletStack";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

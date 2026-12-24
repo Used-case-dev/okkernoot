@@ -51,15 +51,15 @@ export function DeployList() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DeployList" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", alignItems: "center", marginBottom: "6px" }}>
           <h2 className="cf-h2" style={{ marginRight: "auto" }}>Deploys</h2>
           <div className="cf-seg" role="group">
-            <button aria-pressed="true">Production</button>
-            <button aria-pressed="false">Preview</button>
+            <button data-part="production" aria-pressed="true">Production</button>
+            <button data-part="preview" aria-pressed="false">Preview</button>
           </div>
         </div>
         <div className="cf-list">
@@ -99,7 +99,7 @@ export function DeployList() {
         <div className="cf-meta" style={{ marginTop: "22px" }}>API key</div>
         <div className="cf-key">
           <code>sk_live_••••••••••••3f9a</code>
-          <button className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:code">
+          <button data-part="copy" className="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:code">
             <svg
               viewBox="0 0 24 24"
               width="16"

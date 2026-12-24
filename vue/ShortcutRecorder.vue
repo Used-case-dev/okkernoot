@@ -93,7 +93,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ShortcutRecorder" ref="root">
     <div style="padding: 20px 28px; width: 100%; max-width: 560px; margin: 0 auto; box-sizing: border-box">
       <div class="[&>*+*]:shadow-[0_-1px_0_var(--line)]" id="scl">
         <div class="cf-shortcut flex items-center justify-between gap-3 min-h-13">
@@ -101,6 +101,7 @@ onBeforeUnmount(() => stop?.());
             class="cf-shortcut-t text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) [font-feature-settings:normal]"
           >New task</span>
           <button
+            data-part="record"
             class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >
@@ -116,6 +117,7 @@ onBeforeUnmount(() => stop?.());
             class="cf-shortcut-t text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) [font-feature-settings:normal]"
           >Search</span>
           <button
+            data-part="record"
             class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >
@@ -131,6 +133,7 @@ onBeforeUnmount(() => stop?.());
             class="cf-shortcut-t text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) [font-feature-settings:normal]"
           >Start timer</span>
           <button
+            data-part="record"
             class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >Click to record</button>

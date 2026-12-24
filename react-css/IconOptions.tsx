@@ -18,13 +18,13 @@ export function IconOptions() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="IconOptions" ref={root}>
       <div
         className="cf-row"
         style={{ paddingTop: "56px", gap: "24px", width: "100%", maxWidth: "506px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-toolbar">
-          <button className="cf-ib is-tip" data-tip="Bold  ⌘B" aria-label="Bold">
+          <button data-part="bold" className="cf-ib is-tip" data-tip="Bold  ⌘B" aria-label="Bold">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -39,7 +39,7 @@ export function IconOptions() {
               <path d="M7 5h6a3.5 3.5 0 0 1 0 7H7zM7 12h7a3.5 3.5 0 0 1 0 7H7z" />
             </svg>
           </button>
-          <button className="cf-ib" data-tip="Italic  ⌘I" aria-label="Italic">
+          <button data-part="italic" className="cf-ib" data-tip="Italic  ⌘I" aria-label="Italic">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -54,7 +54,12 @@ export function IconOptions() {
               <path d="M14 5h-4M14 19h-4M14 5l-4 14" />
             </svg>
           </button>
-          <button className="cf-ib" data-tip="Strikethrough" aria-label="Strikethrough">
+          <button
+            data-part="strikethrough"
+            className="cf-ib"
+            data-tip="Strikethrough"
+            aria-label="Strikethrough"
+          >
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -72,7 +77,7 @@ export function IconOptions() {
             </svg>
           </button>
           <hr />
-          <button className="cf-ib" data-tip="Heading" aria-label="Heading">
+          <button data-part="heading" className="cf-ib" data-tip="Heading" aria-label="Heading">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -87,7 +92,7 @@ export function IconOptions() {
               <path d="M5 6v12M13 6v12M5 12h8M17 10l2-1.5V18" />
             </svg>
           </button>
-          <button className="cf-ib" data-tip="List" aria-label="List">
+          <button data-part="list" className="cf-ib" data-tip="List" aria-label="List">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -105,7 +110,7 @@ export function IconOptions() {
               <circle cx="4.5" cy="17" r=".8" fill="currentColor" />
             </svg>
           </button>
-          <button className="cf-ib" data-tip="Quote" aria-label="Quote">
+          <button data-part="quote" className="cf-ib" data-tip="Quote" aria-label="Quote">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -121,7 +126,7 @@ export function IconOptions() {
             </svg>
           </button>
           <hr />
-          <button className="cf-ib" data-tip="Link  ⌘K" aria-label="Link">
+          <button data-part="link" className="cf-ib" data-tip="Link  ⌘K" aria-label="Link">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -138,7 +143,7 @@ export function IconOptions() {
               />
             </svg>
           </button>
-          <button className="cf-ib" data-tip="Code" aria-label="Code">
+          <button data-part="code" className="cf-ib" data-tip="Code" aria-label="Code">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -155,7 +160,7 @@ export function IconOptions() {
           </button>
         </div>
         <div className="cf-tools">
-          <button className="cf-ib" data-tip="Share" aria-label="Share">
+          <button data-part="share" className="cf-ib" data-tip="Share" aria-label="Share">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -170,7 +175,13 @@ export function IconOptions() {
               <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" />
             </svg>
           </button>{" "}
-          <button className="cf-ib" data-tip="Favorite" aria-label="Favorite" aria-pressed="true">
+          <button
+            data-part="favorite"
+            className="cf-ib"
+            data-tip="Favorite"
+            aria-label="Favorite"
+            aria-pressed="true"
+          >
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -185,7 +196,7 @@ export function IconOptions() {
               <path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z" />
             </svg>
           </button>{" "}
-          <button className="cf-ib" data-tip="Download" aria-label="Download">
+          <button data-part="download" className="cf-ib" data-tip="Download" aria-label="Download">
             <svg
               viewBox="0 0 24 24"
               width="18"
@@ -200,7 +211,7 @@ export function IconOptions() {
               <path d="M12 4v11M8 11l4 4 4-4M5 19h14" />
             </svg>
           </button>{" "}
-          <button className="cf-ib" data-tip="More" aria-label="More">
+          <button data-part="more" className="cf-ib" data-tip="More" aria-label="More">
             <svg
               viewBox="0 0 24 24"
               width="18"

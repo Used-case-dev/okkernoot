@@ -37,14 +37,14 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Accordion" use:start>
   <div style="padding: 16px 28px; width: 100%; max-width: 679px; margin: 0 auto; box-sizing: border-box">
     <div
       class="cf-accordion max-w-155 [&_summary]:py-4 [&_summary]:px-0 [&_summary]:gap-3 [&_summary]:text-[15.5px]/[22px] [&_summary]:list-none [&_summary]:flex [&_summary]:items-center [&_summary]:cursor-pointer [&_summary]:font-normal [&_summary]:text-(--ink-strong) [&_summary]:[font-feature-settings:normal] [&_summary::-webkit-details-marker]:hidden"
       id="acc"
     >
       <details class="shadow-[inset_0_-1px_0_var(--line)]" open>
-        <summary>
+        <summary data-part="question">
           <span class="flex-1">What do I bring to class?</span>
           <svg
             class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -67,7 +67,7 @@
         </div>
       </details>
       <details class="shadow-[inset_0_-1px_0_var(--line)]">
-        <summary>
+        <summary data-part="question">
           <span class="flex-1">Can I cancel a class?</span>
           <svg
             class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -90,7 +90,7 @@
         </div>
       </details>
       <details class="shadow-[inset_0_-1px_0_var(--line)]">
-        <summary>
+        <summary data-part="question">
           <span class="flex-1">Can I get in with a wheelchair?</span>
           <svg
             class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -113,7 +113,7 @@
         </div>
       </details>
       <details class="shadow-[inset_0_-1px_0_var(--line)]">
-        <summary>
+        <summary data-part="question">
           <span class="flex-1">Where can I park?</span>
           <svg
             class="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"

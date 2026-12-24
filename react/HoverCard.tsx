@@ -41,7 +41,7 @@ export function HoverCard() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="HoverCard" ref={root}>
       <div
         style={{ padding: "30px 28px", width: "100%", maxWidth: "600px", margin: "0 auto", boxSizing: "border-box", minHeight: "287px" }}
       >
@@ -49,6 +49,7 @@ export function HoverCard() {
           The new intake was written by{" "}<span className="cf-hc is-open relative inline">
             <a
               className="text-(--ink-strong) font-medium [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [&&]:[text-decoration-color:var(--line)]"
+              data-part="person"
               tabIndex={0}
             >
               Sanne Visser
@@ -108,6 +109,7 @@ export function HoverCard() {
               </span>
               <span className="flex gap-1.5 mt-3.5">
                 <button
+                  data-part="send-message"
                   className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                   type="button"
                 >

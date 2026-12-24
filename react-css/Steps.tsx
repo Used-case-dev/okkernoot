@@ -6,7 +6,7 @@ import "./Steps.css";
 
 export function Steps() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Steps">
       <div
         className="cf-col"
         style={{ width: "100%", maxWidth: "420px", margin: "0 auto", boxSizing: "border-box" }}

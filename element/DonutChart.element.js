@@ -17,6 +17,7 @@ const HTML = `
 customElements.define("okk-donut-chart", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DonutChart";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

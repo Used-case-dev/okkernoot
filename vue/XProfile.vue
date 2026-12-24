@@ -62,11 +62,12 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="XProfile" ref="root">
     <section
       class="cf-k cf-kd x-xf grid items-start justify-items-center w-full min-h-125 px-4 pt-8 pb-10 text-[15px]/[21px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
     >
       <div class="relative w-[min(420px,100%)] m-0 text-[19px]/[30px] tracking-[-0.015em]">The clay comes from <span style="white-space: nowrap"><button
+            data-part="profile"
             class="x-xf-l inline! rounded-[6px] text-[#1277c4]! [:is(.dark,[data-theme=dark])_&]:text-[#5cb8f7]!"
             type="button"
             aria-expanded="true"
@@ -93,6 +94,7 @@ onBeforeUnmount(() => stop?.());
               >
               <button
                 class="h-9 min-w-24.5 py-0 px-4.5 rounded-full bg-(--action) text-[14px]/[20px] font-medium text-center text-(--on-action) [transition:background-color_0.2s,color_0.2s,scale_0.3s_var(--spring)] active:scale-95 aria-pressed:bg-(--surface-chip) aria-pressed:text-(--ink-strong) hover:aria-pressed:bg-[#d9304f1f] hover:aria-pressed:text-[#c0253f]"
+                data-part="follow"
                 type="button"
                 aria-pressed="false"
               >Follow</button>

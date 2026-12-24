@@ -79,7 +79,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ActivityFeed" use:start>
   <div
     class="w-full max-w-150 my-0 mx-auto py-0 px-3.5 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_h3]:mx-0 [&_h3]:text-[14.5px]/[20px] [&_h3]:mt-4.5 [&_h3]:mb-0.5 [&_h3]:font-medium [&_h3]:text-(--ink-muted)"
     id="af"
@@ -87,6 +87,7 @@
     <header class="flex items-center justify-between gap-3 mb-3">
       <h2 class="m-0 text-[32px]/[38px] font-normal tracking-[-.055em] text-(--ink-strong)">What happened</h2>
       <button
+        data-part="everything"
         class="relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
         type="button"
         data-do="menu:Everything|Only people|Only money"

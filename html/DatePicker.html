@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="DatePicker.css">
 
-<div class="okk" id="okk-datepicker">
+<div class="okk" data-okk="DatePicker" id="okk-datepicker">
   <div style="padding: 24px; width: 100%; max-width: 314px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-menu" id="dp" style="width: auto; display: inline-block; padding: 14px">
       <div style="display: flex; align-items: center; margin-bottom: 8px">
@@ -15,7 +15,13 @@
           padding-left: 6px;
         "
         ></span>
-        <button class="cf-ib" data-tip="Previous month" aria-label="Previous month" data-d="-1">
+        <button
+          data-part="previous-month"
+          class="cf-ib"
+          data-tip="Previous month"
+          aria-label="Previous month"
+          data-d="-1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -30,7 +36,7 @@
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button class="cf-ib" data-tip="Next month" aria-label="Next month" data-d="1">
+        <button data-part="next-month" class="cf-ib" data-tip="Next month" aria-label="Next month" data-d="1">
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -109,7 +115,7 @@
           if (d > a && d < b) c.push("in");
         } else if (a && same(d, a)) c.push("start", "end");
         h +=
-          '<span class="' + c.join(" ") + '"><button data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
+          '<span class="' + c.join(" ") + '"><button data-part=day data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
       }
       G.innerHTML = h;
       S.innerHTML =

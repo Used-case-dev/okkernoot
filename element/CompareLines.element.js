@@ -31,6 +31,7 @@ const HTML = `
 customElements.define("okk-compare-lines", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CompareLines";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

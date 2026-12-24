@@ -7,10 +7,10 @@ const ready = styles(import.meta.url, "okkernoot.css", "Editor.css");
 const HTML = `
   <div class="cf-wrt" id="ed">
     <div class="cf-wrt__b" role="toolbar" aria-label="Text" hidden>
-      <button type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
-      <button type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
-      <button type="button" data-c="h2" aria-label="Heading">H</button>
-      <button type="button" data-c="mark" aria-label="Mark">
+      <button data-part="bold" type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
+      <button data-part="italic" type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
+      <button data-part="heading" type="button" data-c="h2" aria-label="Heading">H</button>
+      <button data-part="mark" type="button" data-c="mark" aria-label="Mark">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -26,7 +26,7 @@ const HTML = `
           <path d="m14 7 3 3"></path>
         </svg>
       </button>
-      <button type="button" data-c="link" aria-label="Link">
+      <button data-part="link" type="button" data-c="link" aria-label="Link">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -44,6 +44,7 @@ const HTML = `
       </button>
     </div>
     <div
+      data-part="your-text"
       class="cf-wrt__t"
       contenteditable="true"
       spellcheck="false"
@@ -69,6 +70,7 @@ const HTML = `
 customElements.define("okk-editor", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Editor";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

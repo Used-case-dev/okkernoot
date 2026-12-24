@@ -117,7 +117,7 @@ export function DictationButton() {
       }, 900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DictationButton" ref={root}>
       <div className="cf-dct" id="di">
         <p aria-live="polite">
           <span><s>Press and tell what has to happen</s></span>
@@ -125,7 +125,7 @@ export function DictationButton() {
         <div className="cf-dct__b">
           <canvas width="340" height="80" aria-hidden="true" />
           <time>0:00</time>
-          <button type="button" aria-label="Start talking">
+          <button data-part="start-talking" type="button" aria-label="Start talking">
             <svg
               viewBox="0 0 24 24"
               width="25"

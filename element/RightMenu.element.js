@@ -15,7 +15,7 @@ const HTML = `
       <div class="cf-rmenu__p"><div class="cf-rmenu__in"></div></div>
       <nav class="cf-rmenu__r" aria-label="Right menu">
         <span class="cf-rmenu__on" aria-hidden="true"></span>
-        <button type="button" data-v="info" aria-expanded="true" aria-label="Details">
+        <button data-part="details" type="button" data-v="info" aria-expanded="true" aria-label="Details">
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -30,7 +30,7 @@ const HTML = `
             <path d="M5 7h14M5 12h9M5 17h11"></path>
           </svg>
         </button>
-        <button type="button" data-v="log" aria-expanded="false" aria-label="Activity">
+        <button data-part="activity" type="button" data-v="log" aria-expanded="false" aria-label="Activity">
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -46,7 +46,13 @@ const HTML = `
             <path d="M12 8v4l2.500 2"></path>
           </svg>
         </button>
-        <button type="button" data-v="say" aria-expanded="false" aria-label="Conversation">
+        <button
+          data-part="conversation"
+          type="button"
+          data-v="say"
+          aria-expanded="false"
+          aria-label="Conversation"
+        >
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -64,7 +70,7 @@ const HTML = `
           </svg>
           <u></u>
         </button>
-        <button type="button" data-v="set" aria-expanded="false" aria-label="Settings">
+        <button data-part="settings" type="button" data-v="set" aria-expanded="false" aria-label="Settings">
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -89,6 +95,7 @@ const HTML = `
 customElements.define("okk-right-menu", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "RightMenu";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -101,7 +108,7 @@ customElements.define("okk-right-menu", class extends HTMLElement {
         E = "https://okkernoot.dev/lib/media/emoji3d/frosted/";
       var file = function (e, t, s) {
         return (
-          '<button class="cf-rfile" type="button"><img src="' +
+          '<button data-part=file class="cf-rfile" type="button"><img src="' +
           E +
           e +
           '.webp" alt=""><span><b>' +
@@ -120,7 +127,7 @@ customElements.define("okk-right-menu", class extends HTMLElement {
           t +
           "<small>" +
           s +
-          '</small></span><button class="cf-toggle" type="button" role="switch" aria-checked="' +
+          '</small></span><button data-part=toggle class="cf-toggle" type="button" role="switch" aria-checked="' +
           v +
           '" aria-label="' +
           t +
@@ -161,7 +168,7 @@ customElements.define("okk-right-menu", class extends HTMLElement {
                 return '<p class="' + x[0] + '">' + x[1] + "</p>";
               })
               .join("") +
-            '<form><input placeholder="Write to Sanne" aria-label="Write to Sanne"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V6M7 11l5-5 5 5"/></svg></button></form></div>'
+            '<form data-part=form><input data-part=message placeholder="Write to Sanne" aria-label="Write to Sanne"><button data-part=send type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V6M7 11l5-5 5 5"/></svg></button></form></div>'
           );
         },
         set: function () {

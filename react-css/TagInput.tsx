@@ -24,7 +24,7 @@ export function TagInput() {
         var c = document.createElement("span");
         c.className = "cf-chipx" + (armed && k === tags.length - 1 ? " is-mark" : "");
         c.textContent = t;
-        var b = document.createElement("button");
+        var b = document.createElement("button"); b.dataset.part = "take-away";
         b.type = "button";
         b.setAttribute("aria-label", t + " remove");
         b.innerHTML = X;
@@ -68,15 +68,17 @@ export function TagInput() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TagInput" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "440px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-field">
           <label htmlFor="tgi">Keywords</label>
-          <div className="cf-taginput" id="tgw"><input id="tgi" placeholder="Type and press Enter" autoComplete="off" /></div>
+          <div className="cf-taginput" id="tgw">
+            <input data-part="keywords" id="tgi" placeholder="Type and press Enter" autoComplete="off" />
+          </div>
           <div className="cf-suggest" id="tgs">
-            Used often{" "}<button className="cf-filter" type="button">beginners</button><button className="cf-filter" type="button">meditation</button><button className="cf-filter" type="button">breathwork</button>
+            Used often{" "}<button data-part="suggestion" className="cf-filter" type="button">beginners</button><button data-part="suggestion" className="cf-filter" type="button">meditation</button><button data-part="suggestion" className="cf-filter" type="button">breathwork</button>
           </div>
         </div>
       </div>

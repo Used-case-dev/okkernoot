@@ -81,7 +81,7 @@ export function ColorPicker() {
     SW.forEach(function (c) {
       sw.insertAdjacentHTML(
         "beforeend",
-        '<button type="button" role="radio" aria-label="#' +
+        '<button data-part=option type="button" role="radio" aria-label="#' +
           c +
           '" data-c="' +
           c +
@@ -132,14 +132,20 @@ export function ColorPicker() {
     paint();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ColorPicker" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "330px", margin: "0 auto", boxSizing: "border-box", minHeight: "404px" }}
       >
         <div className="cf-field" style={{ width: "274px" }}>
           <label id="cpl">Accent color</label>
           <div className="cf-dd" style={{ maxWidth: "none" }}>
-            <button className="cf-select" type="button" aria-expanded="true" aria-labelledby="cpl">
+            <button
+              data-part="select"
+              className="cf-select"
+              type="button"
+              aria-expanded="true"
+              aria-labelledby="cpl"
+            >
               <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                 <i id="cpi" style={{ width: "16px", height: "16px", borderRadius: "5px" }} />
                 <b style={{ fontWeight: "400" }} id="cpt" />
@@ -160,15 +166,27 @@ export function ColorPicker() {
             </button>
             <div className="cf-pop" style={{ padding: "12px" }}>
               <div className="cf-cpick">
-                <div className="cf-cpick__sv" id="cpsv" aria-label="Saturation and brightness">
+                <div
+                  className="cf-cpick__sv"
+                  data-part="shade"
+                  data-drag=""
+                  id="cpsv"
+                  aria-label="Saturation and brightness"
+                >
                   <span className="cf-cpick__knob" />
                 </div>
-                <div className="cf-cpick__hue" id="cphu" aria-label="Hue"><span className="cf-cpick__knob" /></div>
+                <div data-part="hue" className="cf-cpick__hue" id="cphu" aria-label="Hue"><span className="cf-cpick__knob" /></div>
                 <div className="cf-swatchrow" id="cpsw" role="radiogroup" aria-label="Fixed colors" />
                 <div className="cf-cpick__hex">
                   <div className="cf-affix" style={{ flex: "1" }}>
                     <span>#</span>
-                    <input id="cphex" maxLength={6} aria-label="Hex code" autoComplete="off" />
+                    <input
+                      data-part="hex-code"
+                      id="cphex"
+                      maxLength={6}
+                      aria-label="Hex code"
+                      autoComplete="off"
+                    />
                   </div>
                 </div>
               </div>

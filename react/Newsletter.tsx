@@ -14,7 +14,7 @@ export function Newsletter() {
     f.onsubmit = function (e) { e.preventDefault(); var p = document.createElement("p"); p.className = "x-nl-y flex items-center min-h-13.5 m-0 text-(--ink-strong)"; p.setAttribute("role", "status"); p.textContent = "The next one comes on the first of January."; f.replaceWith(p); };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Newsletter" ref={root}>
       <section
         className="x-nl grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-center gap-16 w-full max-w-260 my-0 mx-auto py-12 px-9 text-[16px]/[26px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-9 max-[800px]:px-5 max-[800px]:gap-9 max-[800px]:grid-cols-[minmax(0,1fr)] [&_form]:relative [&_form]:max-w-95 [&_form]:h-13.5 motion-reduce:[&_*]:animate-none!"
         id="x-nl"
@@ -26,9 +26,10 @@ export function Newsletter() {
             One letter a month, about one house
           </h2>
           <p>What it cost, what went wrong and what we would do again.</p>
-          <form>
+          <form data-part="form">
             <input
               className="size-full py-0 pr-15.5 pl-5 rounded-[18px] border-0 bg-(--surface-chip) text-[16px]/[24px] font-normal tracking-[-.01em] text-(--ink-strong) outline-none placeholder:text-(--ink-muted)"
+              data-part="your-mail-address"
               type="email"
               autoComplete="email"
               placeholder="Your mail address"
@@ -37,6 +38,7 @@ export function Newsletter() {
             />
             <button
               className="absolute right-[7px] top-[7px] grid items-center justify-items-center size-10 p-0 rounded-[13px] border-0 bg-(--action) text-(--on-action) cursor-pointer opacity-28 [transition:opacity_.3s,scale_.4s_var(--spring)] [form:has(input:valid)_&]:opacity-100"
+              data-part="send-me-letter"
               type="submit"
               aria-label="Send me the letter"
             >
@@ -69,6 +71,7 @@ export function Newsletter() {
             <div>
               <button
                 className="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+                data-part="older-letter"
                 type="button"
                 aria-label="Older letter"
               >
@@ -87,6 +90,7 @@ export function Newsletter() {
               </button>
               <button
                 className="grid items-center justify-items-center size-9 p-0 rounded-[11px] border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer transition-[background-color,opacity] duration-200 ease-[ease] hover:bg-(--surface-chip) disabled:opacity-25 disabled:bg-transparent disabled:bg-none disabled:cursor-default"
+                data-part="newer-letter"
                 type="button"
                 aria-label="Newer letter"
               >

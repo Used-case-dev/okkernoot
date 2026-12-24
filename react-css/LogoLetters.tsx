@@ -198,16 +198,16 @@ export function LogoLetters() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="LogoLetters" ref={root}>
       <section className="x-ll">
         <h2 aria-label="Works with everything you use">
           <span aria-hidden="true">Works with</span>
           <span aria-hidden="true">everything you use</span>
         </h2>
         <div className="cf-seg" role="group" aria-label="What the letters turn into">
-          <button type="button" aria-pressed="true" data-s="logos">Logos</button>
-          <button type="button" aria-pressed="false" data-s="emoji">Emoji</button>
-          <button type="button" aria-pressed="false" data-s="heads">Heads</button>
+          <button data-part="word" type="button" aria-pressed="true" data-s="logos">Logos</button>
+          <button data-part="word" type="button" aria-pressed="false" data-s="emoji">Emoji</button>
+          <button data-part="word" type="button" aria-pressed="false" data-s="heads">Heads</button>
         </div>
       </section>
     </div>

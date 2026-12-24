@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-funnel-chart",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "FunnelChart" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

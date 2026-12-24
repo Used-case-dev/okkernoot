@@ -139,12 +139,13 @@ export function EmojiGradient() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiGradient" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <article className="cf-ec cf-ec--ember cf-ec--tall s7">
             <h3>Order today, at your door tomorrow</h3>
             <button
+              data-part="see-delivery-times"
               className="cf-ec__go"
               type="button"
               aria-label="See the delivery times"

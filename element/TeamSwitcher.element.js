@@ -5,12 +5,13 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "TeamSwitcher.css");
 
 const HTML = `
-  <div class="cf-tsw" id="ts"><button type="button" aria-haspopup="menu" aria-expanded="true"></button></div>
+  <div class="cf-tsw" id="ts"><button data-part="open" type="button" aria-haspopup="menu" aria-expanded="true"></button></div>
 `;
 
 customElements.define("okk-team-switcher", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TeamSwitcher";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -55,7 +56,7 @@ customElements.define("okk-team-switcher", class extends HTMLElement {
         p.innerHTML =
           T.map(function (t, i) {
             return (
-              '<button type="button" role="menuitem" data-i="' +
+              '<button data-part=menu-item type="button" role="menuitem" data-i="' +
               i +
               '"><img src="https://okkernoot.dev/lib/media/photos/' +
               t[1] +
@@ -70,7 +71,7 @@ customElements.define("okk-team-switcher", class extends HTMLElement {
               "</button>"
             );
           }).join("") +
-          '<button type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
+          '<button data-part=new-company type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
         w.appendChild(p);
         at = k;
         if (f) {

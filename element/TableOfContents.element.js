@@ -73,11 +73,11 @@ const HTML = `
     <nav class="cf-toc" id="toc" aria-label="Contents">
       <div class="cf-meta">Contents</div>
       <span class="cf-toc__bar"></span>
-      <a href="#t1">Make an upload link</a>
-      <a href="#t2">What the client sees</a>
-      <a href="#t3">Files and sizes</a>
-      <a href="#t4">Lining up the ads</a>
-      <a href="#t5">Cancelling</a>
+      <a data-part="chapter" href="#t1">Make an upload link</a>
+      <a data-part="chapter" href="#t2">What the client sees</a>
+      <a data-part="chapter" href="#t3">Files and sizes</a>
+      <a data-part="chapter" href="#t4">Lining up the ads</a>
+      <a data-part="chapter" href="#t5">Cancelling</a>
     </nav>
   </div>
 `;
@@ -85,6 +85,7 @@ const HTML = `
 customElements.define("okk-table-of-contents", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TableOfContents";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

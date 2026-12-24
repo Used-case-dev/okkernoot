@@ -59,7 +59,7 @@
               ? esc(p.slice(0, k)) + "<mark>" + esc(p.slice(k, k + q.length)) + "</mark>" + esc(p.slice(k + q.length))
               : esc(p);
             return (
-              '<button class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)' +
+              '<button data-part=option class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)' +
               (i === ai ? " is-active" : "") +
               '" role="option" aria-selected="false" data-v="' +
               p +
@@ -123,7 +123,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Combobox" use:start>
   <div
     style="padding: 28px; width: 100%; max-width: 340px; margin: 0 auto; box-sizing: border-box; min-height: 294px"
   >
@@ -151,6 +151,7 @@
           <path d="m20 20-4-4"></path>
         </svg>
         <input
+          data-part="search-city"
           class="cf-input w-full h-(--control-height) py-0 pr-(--space-3) pl-8.5 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
           id="cbi"
           role="combobox"

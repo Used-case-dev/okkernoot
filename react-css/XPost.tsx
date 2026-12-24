@@ -110,7 +110,7 @@ export function XPost() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="XPost" ref={root}>
       <section className="cf-k cf-kd x-xp">
         <article className="x-xp__c" aria-label="Post on X by Sanne Verhoef">
           <header className="x-xp__h">
@@ -132,7 +132,9 @@ export function XPost() {
                   />
                 </svg>
               </b>{" "}
-              <small><span>@sanneverhoef</span>·<button className="x-xp__f" type="button" aria-pressed="false">Follow</button></small>
+              <small>
+                <span>@sanneverhoef</span>·<button data-part="follow" className="x-xp__f" type="button" aria-pressed="false">Follow</button>
+              </small>
             </div>
             <svg className="x-xp__logo" viewBox="0 0 24 24" role="img" aria-label="X">
               <path
@@ -142,7 +144,7 @@ export function XPost() {
             </svg>
           </header>
           <p className="x-xp__t">
-            Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip,{" "}<a href="#joris">@jorisbakker</a>.
+            Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip,{" "}<a data-part="profile" href="#joris">@jorisbakker</a>.
           </p>
           <img
             className="x-xp__m"
@@ -151,7 +153,14 @@ export function XPost() {
           />
           <p className="x-xp__d"><time dateTime="2026-11-12T16:24">4:24 PM · Nov 12, 2026</time>·<span><b>48.2K</b>{" "}views</span></p>
           <div className="x-xp__a">
-            <button type="button" data-a="reply" data-n="38" aria-expanded="false" aria-label="Reply">
+            <button
+              data-part="reply"
+              type="button"
+              data-a="reply"
+              data-n="38"
+              aria-expanded="false"
+              aria-label="Reply"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M12 4c4.700 0 8.500 3.200 8.500 7.300s-3.800 7.300-8.500 7.300c-.7 0-1.400-.1-2-.2L5.500 21v-4.300c-1.300-1.300-2-3.200-2-5.400C3.500 7.200 7.300 4 12 4z"
@@ -159,7 +168,14 @@ export function XPost() {
               </svg>
               <span><em>38</em></span>
             </button>{" "}
-            <button type="button" data-a="repost" data-n="112" aria-pressed="false" aria-label="Repost">
+            <button
+              data-part="repost"
+              type="button"
+              data-a="repost"
+              data-n="112"
+              aria-pressed="false"
+              aria-label="Repost"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M3.500 9.500 7 6l3.500 3.500M7 6.500V15a3 3 0 0 0 3 3h3.500M20.500 14.500 17 18l-3.500-3.500M17 17.500V9a3 3 0 0 0-3-3h-3.500"
@@ -167,7 +183,14 @@ export function XPost() {
               </svg>
               <span><em>112</em></span>
             </button>{" "}
-            <button type="button" data-a="like" data-n="1904" aria-pressed="false" aria-label="Like">
+            <button
+              data-part="like"
+              type="button"
+              data-a="like"
+              data-n="1904"
+              aria-pressed="false"
+              aria-label="Like"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M12 20S4 15.300 4 9.700A4.300 4.300 0 0 1 12 7.400a4.300 4.300 0 0 1 8 2.300C20 15.300 12 20 12 20z"
@@ -175,11 +198,19 @@ export function XPost() {
               </svg>
               <span><em>1,904</em></span>
             </button>{" "}
-            <button type="button" data-a="save" data-n="86" aria-pressed="false" aria-label="Bookmark">
+            <button
+              data-part="bookmark"
+              type="button"
+              data-a="save"
+              data-n="86"
+              aria-pressed="false"
+              aria-label="Bookmark"
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4.500h11V20L12 16l-5.500 4z" /></svg>
               <span><em>86</em></span>
             </button>{" "}
             <button
+              data-part="copy-link"
               type="button"
               data-a="share"
               data-do="copy:https://x.com/sanneverhoef/status/1"
@@ -194,15 +225,16 @@ export function XPost() {
           </div>
           <div className="x-xp__r">
             <div>
-              <form>
+              <form data-part="form">
                 <input
+                  data-part="your-reply"
                   type="text"
                   aria-label="Your reply"
                   placeholder="Post your reply"
                   maxLength={280}
                   autoComplete="off"
                 />
-                <button type="submit" disabled>Reply</button>
+                <button data-part="reply" type="submit" disabled>Reply</button>
               </form>
             </div>
           </div>

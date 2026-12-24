@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-tag-input",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TagInput" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 28px; width: 100%; max-width: 440px; margin: 0 auto; box-sizing: border-box">
@@ -22,6 +22,7 @@ import { mount } from "./okkernoot.js";
         >
           <input
             class="flex-1 min-w-22.5 h-7 py-0 px-1.5 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) outline-none [font-feature-settings:normal] placeholder:text-(--ink-faint)"
+            data-part="keywords"
             id="tgi"
             placeholder="Type and press Enter"
             autocomplete="off"
@@ -31,12 +32,15 @@ import { mount } from "./okkernoot.js";
           class="flex flex-wrap items-center gap-1.5 mt-2.5 text-[13px]/[18px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
           id="tgs"
         >Used often <button
+            data-part="suggestion"
             class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
             type="button"
           >beginners</button><button
+            data-part="suggestion"
             class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
             type="button"
           >meditation</button><button
+            data-part="suggestion"
             class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
             type="button"
           >breathwork</button></div>
@@ -64,7 +68,7 @@ export class TagInput {
           var c = document.createElement("span");
           c.className = "cf-chipx inline-flex items-center gap-1 h-6.5 py-0 pr-1 pl-2 rounded-(--radius-sm) bg-(--surface-raised) text-[13px]/[18px] font-normal text-(--ink-strong) shadow-[0_1px_2px_rgba(10,10,11,.06)] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [&_button]:p-0 [&_button]:size-4.5 [&_button]:rounded-[4px] [&_button]:border-0 [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button:hover]:bg-(--surface-hover) [&_button:hover]:text-(--ink-strong) [.cf-taginput:focus-within_&]:bg-(--surface-chip) [.cf-taginput:focus-within_&]:shadow-none [.cf-taginput_&&.is-mark]:bg-(--surface-hover)" + (armed && k === tags.length - 1 ? " is-mark" : "");
           c.textContent = t;
-          var b = document.createElement("button");
+          var b = document.createElement("button"); b.dataset.part = "take-away";
           b.type = "button";
           b.setAttribute("aria-label", t + " remove");
           b.innerHTML = X;

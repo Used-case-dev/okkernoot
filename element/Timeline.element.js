@@ -9,23 +9,23 @@ const HTML = `
     <div style="display: flex; align-items: center; margin-bottom: 8px">
       <h2 class="cf-h1" style="margin-right: auto">Timeline</h2>
       <div class="cf-seg" role="group">
-        <button aria-pressed="true">Day</button>
-        <button aria-pressed="false">Week</button>
-        <button aria-pressed="false">Month</button>
+        <button data-part="option" aria-pressed="true">Day</button>
+        <button data-part="option" aria-pressed="false">Week</button>
+        <button data-part="option" aria-pressed="false">Month</button>
       </div>
     </div>
     <div class="cf-tl">
       <div class="cf-tl__day">Today</div>
-      <div class="cf-tl__item">Store images for Time made<time>16:40</time></div>
-      <div class="cf-tl__item">Sign in animation finished<time>14:12</time></div>
-      <div class="cf-tl__item">okkernoot v2 published<time>13:36</time></div>
+      <div data-part="event" class="cf-tl__item">Store images for Time made<time>16:40</time></div>
+      <div data-part="event" class="cf-tl__item">Sign in animation finished<time>14:12</time></div>
+      <div data-part="event" class="cf-tl__item">okkernoot v2 published<time>13:36</time></div>
       <div class="cf-tl__day">Yesterday</div>
-      <div class="cf-tl__item on">Research into Composio connections<time>18:05</time></div>
-      <div class="cf-tl__item">Demo prepared for Studio North<time>11:20</time></div>
-      <div class="cf-tl__item">Widget for GitHub built<time>09:48</time></div>
+      <div data-part="event" class="cf-tl__item on">Research into Composio connections<time>18:05</time></div>
+      <div data-part="event" class="cf-tl__item">Demo prepared for Studio North<time>11:20</time></div>
+      <div data-part="event" class="cf-tl__item">Widget for GitHub built<time>09:48</time></div>
       <div class="cf-tl__day">November 29, 2026</div>
-      <div class="cf-tl__item">Voice-over recorded with ElevenLabs<time>15:30</time></div>
-      <div class="cf-tl__item">Pinterest button in the extension<time>10:02</time></div>
+      <div data-part="event" class="cf-tl__item">Voice-over recorded with ElevenLabs<time>15:30</time></div>
+      <div data-part="event" class="cf-tl__item">Pinterest button in the extension<time>10:02</time></div>
     </div>
   </div>
 `;
@@ -33,6 +33,7 @@ const HTML = `
 customElements.define("okk-timeline", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Timeline";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

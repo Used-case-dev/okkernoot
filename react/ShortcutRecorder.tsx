@@ -89,7 +89,7 @@ export function ShortcutRecorder() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ShortcutRecorder" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -101,6 +101,7 @@ export function ShortcutRecorder() {
               New task
             </span>
             <button
+              data-part="record"
               className="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
               type="button"
             >
@@ -125,6 +126,7 @@ export function ShortcutRecorder() {
               Search
             </span>
             <button
+              data-part="record"
               className="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
               type="button"
             >
@@ -149,6 +151,7 @@ export function ShortcutRecorder() {
               Start timer
             </span>
             <button
+              data-part="record"
               className="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
               type="button"
             >

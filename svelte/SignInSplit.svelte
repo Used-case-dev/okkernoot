@@ -17,7 +17,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="SignInSplit" use:start>
   <div
     class="grid grid-cols-[1fr_1fr] min-h-160 bg-(--surface) max-[760px]:grid-cols-[1fr] [&_h1]:mx-0 [&_h1]:text-[32px]/[38px] [&_h1]:mt-0 [&_h1]:mb-1.5 [&_h1]:font-normal [&_h1]:tracking-[-.042em] [&_h1]:text-(--ink-strong) [&_h1]:[font-feature-settings:normal]"
   >
@@ -29,9 +29,10 @@
       <p>The rent is paid, the class is full and it is only ten o'clock.</p>
     </div>
     <div class="grid py-10 px-6 [place-content:center]">
-      <form class="grid gap-2.5 w-80 max-w-[calc(100vw_-_48px)]" id="a2">
+      <form class="grid gap-2.5 w-80 max-w-[calc(100vw_-_48px)]" data-part="form" id="a2">
         <h1>Sign in</h1>
         <button
+          data-part="continue-with-google"
           class="inline-flex items-center justify-center gap-(--space-2) h-11 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           data-do="busy:Signed in"
@@ -43,6 +44,7 @@
             alt=""
           >Continue with Google</button>
         <button
+          data-part="continue-with-github"
           class="inline-flex items-center justify-center gap-(--space-2) h-11 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           data-do="busy:Signed in"
@@ -57,6 +59,7 @@
           class="py-1.5 px-0 text-[13px]/[18px] text-center font-normal text-(--ink-faint) [font-feature-settings:normal]"
         >or with your mail</div>
         <input
+          data-part="mail-address"
           class="cf-input w-full h-11 py-0 px-(--space-3) rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
           type="email"
           placeholder="you@studio.com"
@@ -65,6 +68,7 @@
           required
         >
         <button
+          data-part="send-me-link"
           class="inline-flex items-center justify-center justify-self-start gap-(--space-2) h-11 py-0 px-6! rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="submit"
         >Send me a link</button>

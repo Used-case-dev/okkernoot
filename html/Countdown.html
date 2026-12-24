@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Countdown.css">
 
-<div class="okk" id="okk-countdown">
+<div class="okk" data-okk="Countdown" id="okk-countdown">
   <div style="padding: 28px; width: 100%; max-width: 451px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-meta" style="margin-bottom: 14px">The class in the Vondelpark starts in</div>
     <div class="cf-countdown" id="cd">
@@ -28,7 +28,12 @@
     </div>
     <div style="display: flex; align-items: center; gap: 16px; margin-top: 22px">
       <span class="cf-item__s">Saturday January 9, 10:00 Amsterdam</span>
-      <button class="cf-btn cf-btn--soft" type="button" data-do="busy:In your calendar">Add to calendar</button>
+      <button
+        data-part="add-to-calendar"
+        class="cf-btn cf-btn--soft"
+        type="button"
+        data-do="busy:In your calendar"
+      >Add to calendar</button>
     </div>
   </div>
 </div>

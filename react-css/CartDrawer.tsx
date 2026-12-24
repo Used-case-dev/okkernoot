@@ -37,17 +37,17 @@ export function CartDrawer() {
             eur(x[3] * x[4]) +
             "</span></b><small>" +
             x[1] +
-            '</small><div class="cf-cartitem__q"><div class="cf-stepper"><button type="button" aria-label="Less" data-i="' +
+            '</small><div class="cf-cartitem__q"><div class="cf-stepper"><button data-part=less type="button" aria-label="Less" data-i="' +
             i +
             '" data-d="-1">' +
             M +
             "</button><span>" +
             x[4] +
-            '</span><button type="button" aria-label="More" data-i="' +
+            '</span><button data-part=more type="button" aria-label="More" data-i="' +
             i +
             '" data-d="1">' +
             P +
-            '</button></div><button class="cf-btn cf-btn--text" type="button" style="font-weight:400;color:var(--ink-muted)" data-rm="' +
+            '</button></div><button data-part=remove class="cf-btn cf-btn--text" type="button" style="font-weight:400;color:var(--ink-muted)" data-rm="' +
             i +
             '">Remove</button></div></div></div>'
           );
@@ -97,20 +97,29 @@ export function CartDrawer() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CartDrawer" ref={root}>
       <div
         style={{ position: "relative", minHeight: "max(600px, 100vh)", overflow: "hidden", background: "var(--surface-sunk)" }}
       >
         <div style={{ padding: "28px", maxWidth: "520px" }}>
           <div className="cf-title" style={{ fontSize: "32px", lineHeight: "38px" }}>Oak chair</div>
           <p className="cf-sub" style={{ marginTop: "6px" }}>$289</p>
-          <button className="cf-btn cf-btn--primary" type="button" id="cdo" style={{ marginTop: "16px" }}>Open bag</button>
+          <button
+            data-part="open-bag"
+            className="cf-btn cf-btn--primary"
+            type="button"
+            id="cdo"
+            style={{ marginTop: "16px" }}
+          >
+            Open bag
+          </button>
         </div>
         <div className="cf-cart__scrim" id="cdm" />
         <aside className="cf-cart" aria-label="Bag">
           <div className="cf-cart__h">
             <div className="cf-h2">Bag</div>
             <button
+              data-part="close"
               className="cf-ib"
               type="button"
               data-tip="Close"
@@ -137,7 +146,14 @@ export function CartDrawer() {
           <div className="cf-cart__list" id="cdl" />
           <div className="cf-cart__foot">
             <div className="cf-cart__sum">Total<b id="cdt" /></div>
-            <button className="cf-btn cf-btn--primary" type="button" data-do="busy:To payment">Check out</button>
+            <button
+              data-part="check-out"
+              className="cf-btn cf-btn--primary"
+              type="button"
+              data-do="busy:To payment"
+            >
+              Check out
+            </button>
             <small>Shipping $4.95, free from $400. Return within 30 days.</small>
           </div>
         </aside>

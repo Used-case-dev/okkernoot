@@ -28,7 +28,7 @@ export function FloatingActions() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FloatingActions" ref={root}>
       <div style={{ padding: "20px" }}>
         <div
           style={{ position: "relative", height: "380px", borderRadius: "var(--radius-xl)", background: "var(--surface-sunk)", overflow: "hidden" }}
@@ -58,7 +58,7 @@ export function FloatingActions() {
           </div>
           <div className="cf-fab is-open" id="fab">
             <div className="cf-fab__acts">
-              <button type="button">
+              <button data-part="upload-photo" type="button">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -75,7 +75,7 @@ export function FloatingActions() {
                   <path d="m20 16-4.5-4.5L7 19" />
                 </svg>Upload photo
               </button>
-              <button type="button">
+              <button data-part="plan-class" type="button">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -91,7 +91,7 @@ export function FloatingActions() {
                   <path d="M8 3v4M16 3v4M4 10h16" />
                 </svg>Plan a class
               </button>
-              <button type="button">
+              <button data-part="note" type="button">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -106,7 +106,7 @@ export function FloatingActions() {
                   <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3" />
                 </svg>Note
               </button>
-              <button type="button">
+              <button data-part="task" type="button">
                 <svg
                   viewBox="0 0 24 24"
                   width="16"
@@ -122,7 +122,13 @@ export function FloatingActions() {
                 </svg>Task
               </button>
             </div>
-            <button className="cf-fab__main" type="button" aria-label="Add" aria-expanded="true">
+            <button
+              data-part="add"
+              className="cf-fab__main"
+              type="button"
+              aria-label="Add"
+              aria-expanded="true"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="22"

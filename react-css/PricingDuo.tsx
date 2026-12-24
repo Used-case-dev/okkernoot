@@ -6,7 +6,7 @@ import "./PricingDuo.css";
 
 export function PricingDuo() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="PricingDuo">
       <section className="cf-k cf-kd x-p2">
         <article>
           <h3>Business</h3>
@@ -20,7 +20,7 @@ export function PricingDuo() {
           </ul>
           <div className="x-p2__o">
             <b>€39<small>per month</small></b>
-            <a className="cf-kbtn cf-kbtn--ink" href="#choose">
+            <a data-part="choose" className="cf-kbtn cf-kbtn--ink" href="#choose">
               Choose<svg className="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>
@@ -40,7 +40,7 @@ export function PricingDuo() {
           </ul>
           <div className="x-p2__o">
             <b>€59<small>per month</small></b>
-            <a className="cf-kbtn cf-kbtn--white" href="#choose">
+            <a data-part="choose" className="cf-kbtn cf-kbtn--white" href="#choose">
               Choose<svg className="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>

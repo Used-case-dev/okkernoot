@@ -20,7 +20,7 @@ export function StatusTiles() {
         c.querySelector("p").textContent = say[s] || (s === 0 ? "Everything goes by itself" : first ? first[2] : s === 1 ? "Nothing to decide" : "Nothing went wrong");
       });
     }
-    A.forEach(function (a, i) { var b = document.createElement("button"); b.type = "button"; b.style.setProperty("--i", i); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/thumbs/realistic/' + a[0] + '.webp" alt="">'; a.el = b; place(a); w.children[a[1]].querySelector(".x-st-d").append(b);
+    A.forEach(function (a, i) { var b = document.createElement("button"); b.dataset.part = "status"; b.type = "button"; b.style.setProperty("--i", i); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/thumbs/realistic/' + a[0] + '.webp" alt="">'; a.el = b; place(a); w.children[a[1]].querySelector(".x-st-d").append(b);
       b.onclick = function () { if (a[1] === 0) return; go(a); };
       b.onpointerenter = b.onfocus = function () { if (a[1] && a[2]) w.children[a[1]].querySelector("p").textContent = a[2]; }; });
     function place(a) { a.el.dataset.s = a[1]; a.el.setAttribute("aria-label", a[1] === 0 ? a[0].replace("-", " ") + ", busy" : (a[1] === 1 ? "Say yes: " : "Try again: ") + a[2]); }
@@ -33,7 +33,7 @@ export function StatusTiles() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="StatusTiles" ref={root}>
       <div
         className="x-st grid grid-cols-3 gap-3 w-full max-w-190 my-0 mx-auto py-10 px-6 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[620px]:py-6 max-[620px]:px-5 max-[620px]:grid-cols-[minmax(0,1fr)] [&_p]:mx-0 [&_p]:mt-4 [&_p]:mb-0 [&_p]:min-h-11 max-[620px]:[&&_p]:min-h-0 motion-reduce:[&_*]:animate-none!"
         id="x-st"

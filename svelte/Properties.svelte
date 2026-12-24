@@ -3,7 +3,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="Properties">
   <div style="padding: 24px; width: 100%; max-width: 319px; margin: 0 auto; box-sizing: border-box">
     <div class="grid grid-cols-[160px_1fr] items-center gap-y-1.5 gap-x-(--space-4)">
       <div

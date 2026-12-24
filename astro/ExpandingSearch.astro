@@ -17,7 +17,7 @@ import "./okkernoot.css";
           class="cf-xsearch inline-flex items-center size-8.5 overflow-hidden rounded-(--radius-pill) bg-transparent [transition:width_360ms_var(--ease-out),background-color_var(--dur-base)] [&>button]:size-8.5 [&>button]:rounded-full [&>button]:border-0 [&>button]:flex-none [&>button]:grid [&>button]:items-center [&>button]:justify-items-center [&>button]:bg-transparent [&>button]:bg-none [&>button]:text-(--ink-muted) [&>button]:cursor-pointer [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:font-(family-name:--font-sans) [&_input]:text-(--ink-strong) [&_input]:opacity-0 [&_input]:[transition:opacity_var(--dur-fast)] [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-faint) [&.is-open]:w-70 [&.is-open]:max-w-full [&.is-open]:bg-(--surface-chip) [&>button:hover]:text-(--ink-strong) [&.is-open_input]:opacity-100 [&.is-open_input]:[transition-delay:120ms]"
           id="xs"
         >
-          <button type="button" aria-label="Search" aria-expanded="false">
+          <button data-part="search" type="button" aria-label="Search" aria-expanded="false">
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -33,12 +33,13 @@ import "./okkernoot.css";
               <path d="m20 20-4-4"></path>
             </svg>
           </button>
-          <input placeholder="Search by name or city" tabindex="-1" aria-label="Search">
+          <input data-part="search" placeholder="Search by name or city" tabindex="-1" aria-label="Search">
           <span
             class="pr-3 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint) [font-feature-settings:normal] opacity-0 [transition:opacity_var(--dur-fast)] [.cf-xsearch.is-open_&]:opacity-100 [.cf-xsearch.is-open_&]:[transition-delay:120ms]"
           >⌘K</span>
         </div>
         <button
+          data-part="filter"
           class="relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:font-(family-name:--font-sans) data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
           data-tip="Filter"
           aria-label="Filter"
@@ -58,6 +59,7 @@ import "./okkernoot.css";
           </svg>
         </button>
         <button
+          data-part="add-customer"
           class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
         >Add customer</button>

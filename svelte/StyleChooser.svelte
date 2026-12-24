@@ -83,7 +83,7 @@
       }
       g.innerHTML = D.map(function (d, i) {
         return (
-          '<button type="button" role="radio" aria-checked="' +
+          '<button data-part=time type="button" role="radio" aria-checked="' +
           !i +
           '" style="' +
           vars(d).replace(/"/g, "") +
@@ -110,7 +110,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="StyleChooser" use:start>
   <div
     class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
     id="sc"
@@ -125,7 +125,7 @@
     >
       <h2 class="max-w-130 mx-0! mt-0! mb-2.5! text-balance tracking-(--l)! text-inherit! [font:var(--t2)]!">Your first lesson is on us</h2>
       <p class="mx-0 mt-0 mb-6 text-pretty opacity-70">Come on Thursday, bring nothing.</p>
-      <button type="button" data-do="toast:See you on Thursday">Save my place</button>
+      <button data-part="save-my-place" type="button" data-do="toast:See you on Thursday">Save my place</button>
     </div>
   </div>
 </div>

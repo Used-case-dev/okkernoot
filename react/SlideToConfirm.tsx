@@ -81,7 +81,7 @@ export function SlideToConfirm() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SlideToConfirm" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "360px" }}
@@ -109,6 +109,7 @@ export function SlideToConfirm() {
               </span>
             </div>
             <button
+              data-part="slide-to-send"
               className="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
               type="button"
               aria-label="Slide to send $120"
@@ -165,6 +166,7 @@ export function SlideToConfirm() {
               </span>
             </div>
             <button
+              data-part="slide-to-unlock"
               className="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
               type="button"
               aria-label="Slide to unlock"

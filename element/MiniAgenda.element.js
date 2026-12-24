@@ -8,7 +8,13 @@ const HTML = `
   <div class="cf-mag" id="ma">
     <header>
       <b></b>
-      <button class="cf-b cf-b--i" type="button" aria-label="Plan something" data-do="toast:A new appointment">
+      <button
+        data-part="plan-something"
+        class="cf-b cf-b--i"
+        type="button"
+        aria-label="Plan something"
+        data-do="toast:A new appointment"
+      >
         <svg
           viewBox="0 0 24 24"
           width="20"
@@ -32,6 +38,7 @@ const HTML = `
 customElements.define("okk-mini-agenda", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "MiniAgenda";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -59,7 +66,7 @@ customElements.define("okk-mini-agenda", class extends HTMLElement {
         ];
       d.innerHTML = D.map(function (n, i) {
         return (
-          '<button type="button" data-d="' +
+          '<button data-part=day type="button" data-d="' +
           i +
           '" aria-label="' +
           n +
@@ -88,7 +95,7 @@ customElements.define("okk-mini-agenda", class extends HTMLElement {
           E[k]
             .map(function (e, i) {
               return (
-                '<div class="cf-ecd cf-t' +
+                '<div data-part=event class="cf-ecd cf-t' +
                 e[2] +
                 (e[4] ? " is-now" : "") +
                 '" style="--i:' +

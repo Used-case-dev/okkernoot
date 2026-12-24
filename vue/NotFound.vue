@@ -13,9 +13,9 @@ onMounted(() => {
     function dist(a, b) { var r = []; for (var x = 0; x <= a.length; x++) { r[x] = [x]; for (var y = 1; y <= b.length; y++) r[x][y] = !x ? y : Math.min(r[x - 1][y] + 1, r[x][y - 1] + 1, r[x - 1][y - 1] + (a[x - 1] === b[y - 1] ? 0 : 1)); } return r[a.length][b.length]; }
     function mark(a, b) { var o = "", k = 0; for (var y = 0; y < b.length; y++) { if (a[k] === b[y]) { o += b[y]; k++; } else { o += "<mark>" + b[y] + "</mark>"; if (a[k + 1] === b[y + 1]) k++; } } return o; }
     function look() {
-      var v = i.value.trim().toLowerCase().replace(/^\/+/, ""); i.style.setProperty("--n", Math.max(4, i.value.length + 1)); if (!v) { s.innerHTML = "<span>Everything we have: " + P.slice(0, 5).map(function (p) { return '<button type="button" data-p="' + p + '">' + p + "</button>"; }).join(", ") + "</span>"; best = ""; return; }
+      var v = i.value.trim().toLowerCase().replace(/^\/+/, ""); i.style.setProperty("--n", Math.max(4, i.value.length + 1)); if (!v) { s.innerHTML = "<span>Everything we have: " + P.slice(0, 5).map(function (p) { return '<button data-part=page type="button" data-p="' + p + '">' + p + "</button>"; }).join(", ") + "</span>"; best = ""; return; }
       var L = P.map(function (p) { return [p.indexOf(v) === 0 ? .4 : dist(v, p), p]; }).sort(function (a, b) { return a[0] - b[0]; }); best = L[0][0] <= Math.max(2, L[0][1].length * .45) ? L[0][1] : "";
-      var t = v === best ? "<span>That one exists.</span>" : best ? '<span>Did you mean <button type="button" data-p="' + best + '">' + mark(v, best) + "</button>?</span>" : "<span>Nothing looks like that.</span>"; if (s.innerHTML !== t) s.innerHTML = t;
+      var t = v === best ? "<span>That one exists.</span>" : best ? '<span>Did you mean <button data-part=page type="button" data-p="' + best + '">' + mark(v, best) + "</button>?</span>" : "<span>Nothing looks like that.</span>"; if (s.innerHTML !== t) s.innerHTML = t;
     }
     s.onclick = function (e) { var b = e.target.closest("button"); if (b) { i.value = b.dataset.p; look(); i.focus(); } }; i.oninput = look; w.querySelector("form").onsubmit = function (e) { e.preventDefault(); if (best) { i.value = best; look(); s.innerHTML = "<span>On our way.</span>"; } }; look();
   });
@@ -24,7 +24,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="NotFound" ref="root">
     <section
       class="x-nf grid grid-cols-[minmax(0,1fr)] content-center w-full max-w-215 min-h-120 my-0 mx-auto py-12 px-8 text-[17px]/[27px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 motion-reduce:[&_*]:animate-none!"
       id="x-nf"
@@ -33,10 +33,12 @@ onBeforeUnmount(() => stop?.());
         class="m-0 font-normal tracking-[-.06em] text-(--ink-strong) text-balance text-[length:clamp(38px,6.4vw,64px)]/[1.06]"
       >This page is not here</h1>
       <form
+        data-part="form"
         class="flex items-center w-fit max-w-full h-16 mt-8.5 mr-0 mb-0 -ml-5 py-0 pr-2 pl-5 rounded-[22px] border-0 bg-(--surface-chip) font-normal tracking-[-.02em] text-(--ink-muted) text-[length:clamp(17px,2.6vw,21px)]/[28px] max-[600px]:ml-0 max-[600px]:w-full [&_input]:p-0 [&_input]:border-0 [&_input]:[font:inherit] [&_input]:w-[calc(var(--n)_*_1ch)] [&_input]:min-w-[3ch] [&_input]:max-w-[42vw] [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:[letter-spacing:inherit] [&_input]:text-(--ink-strong) [&_button]:ml-3.5 max-[600px]:[&_input]:flex-1 max-[600px]:[&&_input]:w-0 max-[600px]:[&&_input]:min-w-0 max-[600px]:[&&_input]:max-w-none"
       >
         <span>halfway.app/</span>
         <input
+          data-part="the-rest-address"
           value="pricng"
           aria-label="The rest of the address"
           autocapitalize="off"
@@ -44,6 +46,7 @@ onBeforeUnmount(() => stop?.());
           spellcheck="false"
         >
         <button
+          data-part="go-there"
           class="relative inline-flex items-center justify-center gap-[9px] h-12 py-0 px-5.5 rounded-[15px] border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] max-[600px]:py-0 max-[600px]:px-[15px] [&&]:max-[600px]:ml-1.5"
           type="submit"
         >Go there</button>

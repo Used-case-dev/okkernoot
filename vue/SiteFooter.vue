@@ -9,8 +9,8 @@ let stop;
 onMounted(() => {
   stop = mount(root.value, ({ query }) => {
     var w = query("#x-sf"), g = w.firstElementChild, s = w.querySelector(".x-sf-b div"), small = matchMedia("(max-width: 760px)");
-    [["Product", ["Bookings", "Payments", "Classes", "What is new"]], ["For", ["Yoga", "Music lessons", "Workshops", "Gyms"]], ["Help", ["Questions", "Move from another app", "Talk to us"]], ["Halfway", ["Our story", "Prices", "Privacy", "Terms"]]].forEach(function (c) { var d = document.createElement("details"); d.innerHTML = '<summary><h3>' + c[0] + '</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul>' + c[1].map(function (x) { return '<li><a href="#">' + x + "</a></li>"; }).join("") + "</ul>"; g.append(d); });
-    [["instagram", "Instagram"], ["linkedin", "LinkedIn"], ["x", "X"], ["github", "GitHub"]].forEach(function (x) { s.innerHTML += '<a href="#" aria-label="' + x[1] + '" title="' + x[1] + '"><i style="--m:url(https://okkernoot.dev/lib/media/brands/' + x[0] + '.svg)"></i></a>'; });
+    [["Product", ["Bookings", "Payments", "Classes", "What is new"]], ["For", ["Yoga", "Music lessons", "Workshops", "Gyms"]], ["Help", ["Questions", "Move from another app", "Talk to us"]], ["Halfway", ["Our story", "Prices", "Privacy", "Terms"]]].forEach(function (c) { var d = document.createElement("details"); d.innerHTML = '<summary data-part=question><h3>' + c[0] + '</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul>' + c[1].map(function (x) { return '<li><a data-part=link href="#">' + x + "</a></li>"; }).join("") + "</ul>"; g.append(d); });
+    [["instagram", "Instagram"], ["linkedin", "LinkedIn"], ["x", "X"], ["github", "GitHub"]].forEach(function (x) { s.innerHTML += '<a data-part=link href="#" aria-label="' + x[1] + '" title="' + x[1] + '"><i style="--m:url(https://okkernoot.dev/lib/media/brands/' + x[0] + '.svg)"></i></a>'; });
     function fit() { [].forEach.call(g.querySelectorAll("details"), function (d) { d.open = !small.matches; }); } fit(); small.addEventListener("change", fit);
   });
 });
@@ -18,7 +18,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="SiteFooter" ref="root">
     <footer
       class="x-sf w-full max-w-285 my-0 mx-auto px-9 pt-18 pb-8 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:px-5 max-[760px]:pt-11 max-[760px]:pb-6 [&_h3]:mx-0 [&_h3]:text-[15px]/[24px] [&_h3]:mt-0 [&_h3]:mb-3 [&_h3]:font-medium [&_h3]:tracking-[-.01em] [&_h3]:text-(--ink-strong) [&_ul]:p-0 [&_ul]:m-0 [&_ul]:gap-2 [&_ul]:grid [&_ul]:justify-items-start [&_ul]:list-none [&_a]:text-inherit [&_a]:no-underline [&_a]:transition-[color] [&_a]:duration-200 [&_a]:ease-[ease] [&_summary]:list-none min-[761px]:[&_summary]:pointer-events-none max-[760px]:[&_summary]:flex max-[760px]:[&_summary]:items-center max-[760px]:[&_summary]:justify-between max-[760px]:[&_summary]:cursor-pointer max-[760px]:[&_h3]:py-3 max-[760px]:[&_h3]:px-0 max-[760px]:[&&_h3]:m-0 max-[760px]:[&&_h3]:text-[17px] max-[760px]:[&&_ul]:gap-3 max-[760px]:[&&_ul]:pb-3.5 max-[760px]:[&_ul]:text-[16px] [&_summary::-webkit-details-marker]:hidden min-[761px]:[&_summary_svg]:hidden min-[761px]:[&_details::details-content]:[content-visibility:visible] min-[761px]:[&_details::details-content]:h-auto max-[760px]:[&_summary_svg]:w-5 max-[760px]:[&_summary_svg]:text-(--ink-faint) max-[760px]:[&_summary_svg]:transition-[transform] max-[760px]:[&_summary_svg]:duration-450 max-[760px]:[&_summary_svg]:ease-(--spring) [&_a:hover]:text-(--ink-strong) max-[760px]:[&_details[open]_summary_svg]:transform-[rotate(135deg)]"
       id="x-sf"

@@ -18,7 +18,7 @@ export function Waitlist() {
         return;
       }
       w.innerHTML =
-        '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:13px"><button class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
+        '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input data-part=your-link readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:13px"><button data-part=copy class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
       query("#wlc").onclick = function () {
         try {
           navigator.clipboard.writeText("https://testlist.app/w/nora-7k2");
@@ -28,7 +28,7 @@ export function Waitlist() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Waitlist" ref={root}>
       <div className="cf-wait">
         <div>
           <span className="cf-tag">Opens in February</span>
@@ -37,15 +37,16 @@ export function Waitlist() {
             Put your idea or half finished app online. Testers sign up and you get feedback per screen.
           </p>
           <div id="wl">
-            <form>
+            <form data-part="form">
               <input
+                data-part="mail-address"
                 className="cf-input"
                 type="email"
                 placeholder="you@example.com"
                 aria-label="Mail address"
                 autoComplete="email"
               />
-              <button className="cf-btn cf-btn--primary" type="submit">Put me on the list</button>
+              <button data-part="put-me-list" className="cf-btn cf-btn--primary" type="submit">Put me on the list</button>
             </form>
             <div className="cf-wait__people">
               <span className="cf-avs">

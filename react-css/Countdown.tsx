@@ -29,7 +29,7 @@ export function Countdown() {
     repeat(tick, 1000);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Countdown" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "451px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -57,7 +57,14 @@ export function Countdown() {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "16px", marginTop: "22px" }}>
           <span className="cf-item__s">Saturday January 9, 10:00 Amsterdam</span>
-          <button className="cf-btn cf-btn--soft" type="button" data-do="busy:In your calendar">Add to calendar</button>
+          <button
+            data-part="add-to-calendar"
+            className="cf-btn cf-btn--soft"
+            type="button"
+            data-do="busy:In your calendar"
+          >
+            Add to calendar
+          </button>
         </div>
       </div>
     </div>

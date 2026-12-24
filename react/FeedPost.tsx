@@ -18,7 +18,7 @@ export function FeedPost() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FeedPost" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "640px" }}
@@ -38,6 +38,7 @@ export function FeedPost() {
               <small className="text-[13px]/[18px] font-normal text-(--ink-muted)">2 hours ago</small>
             </div>
             <button
+              data-part="more"
               className="relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
               type="button"
               aria-label="More"
@@ -87,6 +88,7 @@ export function FeedPost() {
           <div className="flex gap-1 -mx-2.5 mt-2.5 mb-0">
             <button
               className="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+              data-part="like"
               type="button"
               aria-pressed="false"
               aria-label="Like"
@@ -112,6 +114,7 @@ export function FeedPost() {
             </button>
             <button
               className="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+              data-part="comments"
               type="button"
               data-do="toast:Opens the comments"
             >
@@ -134,6 +137,7 @@ export function FeedPost() {
             </button>
             <button
               className="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+              data-part="share"
               type="button"
               data-do="copy:https://example.com/p/118"
             >
@@ -154,6 +158,7 @@ export function FeedPost() {
             </button>
             <button
               className="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+              data-part="save"
               type="button"
               aria-pressed="false"
               aria-label="Save"

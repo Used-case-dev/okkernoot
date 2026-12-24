@@ -18,6 +18,7 @@ const HTML = `
 customElements.define("okk-scatter-chart", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ScatterChart";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -72,7 +72,7 @@ export function DonutChart() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DonutChart" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "488px", margin: "0 auto", boxSizing: "border-box" }}
       >

@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Rings() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Rings">
       <div
         className="flex flex-wrap items-center gap-(--space-2) p-(--space-6)"
         style={{ gap: "clamp(12px, 3vw, 36px)", padding: "32px clamp(16px, 5vw, 32px)", width: "100%", maxWidth: "424px", margin: "0 auto", boxSizing: "border-box" }}

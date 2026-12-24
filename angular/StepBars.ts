@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-step-bars",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "StepBars" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -48,7 +48,7 @@ export class StepBars {
         var h = (d[1] / 650) * M,
           n = D[i + 1] ? (D[i + 1][1] / 650) * M : h;
         return (
-          '<button class="cf-gbtn m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]" type="button" data-i="' +
+          '<button data-part=step class="cf-gbtn m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]" type="button" data-i="' +
           i +
           '" style="--h:' +
           h +

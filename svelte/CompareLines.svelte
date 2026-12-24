@@ -58,7 +58,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="CompareLines" use:start>
   <div
     class="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
     style="min-height: 440px; padding: 28px 20px"

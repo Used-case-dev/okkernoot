@@ -19,15 +19,16 @@ const HTML = `
       >
         <circle cx="11" cy="11" r="6.5"></circle>
         <path d="m20 20-4-4"></path>
-      </svg><input class="cf-input" placeholder="Search"></label>
-    <input class="cf-input" placeholder="Mail">
-    <input class="cf-input" value="Nora">
+      </svg><input data-part="search" class="cf-input" aria-label="Search" placeholder="Search"></label>
+    <input data-part="mail" class="cf-input" placeholder="Mail">
+    <input data-part="input" class="cf-input" value="Nora">
   </div>
 `;
 
 customElements.define("okk-input", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Input";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

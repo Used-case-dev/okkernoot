@@ -2,14 +2,14 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ReferralCard.css">
 
-<div class="okk" id="okk-referralcard">
+<div class="okk" data-okk="ReferralCard" id="okk-referralcard">
   <div class="cf-sbx cf-refc" id="rf" style="max-width: 640px">
     <div>
       <h2>A month for them, a month for you</h2>
       <p aria-live="polite">Lina and Joris came through you. That is two months free.</p>
       <div class="cf-refl">
-        <input readonly value="okkernoot.dev/with/emma" aria-label="Your link">
-        <button class="cf-b cf-b--main" type="button">Copy</button>
+        <input data-part="your-link" readonly value="okkernoot.dev/with/emma" aria-label="Your link">
+        <button data-part="copy" class="cf-b cf-b--main" type="button">Copy</button>
       </div>
     </div>
     <div aria-hidden="true">

@@ -8,10 +8,10 @@ const HTML = `
   <header class="cf-k x-waai">
     <nav>
       <b>Atelier Roos</b>
-      <a href="#art">Art</a>
-      <a href="#makers">Makers</a>
-      <a href="#sell">Sell</a>
-      <a href="#log-in">Log in</a>
+      <a data-part="art" href="#art">Art</a>
+      <a data-part="makers" href="#makers">Makers</a>
+      <a data-part="sell" href="#sell">Sell</a>
+      <a data-part="log" href="#log-in">Log in</a>
     </nav>
     <h1>A place for<br>your best work</h1>
     <div class="x-waai__w">
@@ -22,13 +22,14 @@ const HTML = `
       >Teun</span>
     </div>
     <p>Makers hang their work, buyers take it home. You keep 90 percent.</p>
-    <div><a class="cf-kbtn cf-kbtn--ink" href="#hang-your-work">Hang your work</a></div>
+    <div><a data-part="hang-your-work" class="cf-kbtn cf-kbtn--ink" href="#hang-your-work">Hang your work</a></div>
   </header>
 `;
 
 customElements.define("okk-hero-fan", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "HeroFan";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

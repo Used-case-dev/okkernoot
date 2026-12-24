@@ -17,7 +17,7 @@ export function SignInSplit() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SignInSplit" ref={root}>
       <div className="cf-auth2">
         <div
           className="cf-auth2__i"
@@ -27,16 +27,27 @@ export function SignInSplit() {
           <p>The rent is paid, the class is full and it is only ten o'clock.</p>
         </div>
         <div className="cf-auth2__f">
-          <form id="a2">
+          <form data-part="form" id="a2">
             <h1>Sign in</h1>
-            <button className="cf-btn cf-btn--soft" type="button" data-do="busy:Signed in">
+            <button
+              data-part="continue-with-google"
+              className="cf-btn cf-btn--soft"
+              type="button"
+              data-do="busy:Signed in"
+            >
               <img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="18" height="18" alt="" />Continue with Google
             </button>
-            <button className="cf-btn cf-btn--soft" type="button" data-do="busy:Signed in">
+            <button
+              data-part="continue-with-github"
+              className="cf-btn cf-btn--soft"
+              type="button"
+              data-do="busy:Signed in"
+            >
               <img src="https://okkernoot.dev/lib/media/brands/github.svg" width="18" height="18" alt="" />Continue with GitHub
             </button>
             <div className="cf-auth2__o">or with your mail</div>
             <input
+              data-part="mail-address"
               className="cf-input"
               type="email"
               placeholder="you@studio.com"
@@ -44,7 +55,7 @@ export function SignInSplit() {
               autoComplete="email"
               required
             />
-            <button className="cf-btn cf-btn--primary" type="submit">Send me a link</button>
+            <button data-part="send-me-link" className="cf-btn cf-btn--primary" type="submit">Send me a link</button>
             <p className="cf-auth2__s">New here? You can use the same link to start.</p>
           </form>
         </div>

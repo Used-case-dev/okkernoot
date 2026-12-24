@@ -42,13 +42,13 @@ export function HoverCard() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="HoverCard" ref={root}>
       <div
         style={{ padding: "30px 28px", width: "100%", maxWidth: "600px", margin: "0 auto", boxSizing: "border-box", minHeight: "287px" }}
       >
         <p style={{ margin: "0", font: "400 15px/27px var(--font-sans)", color: "var(--ink)" }}>
           The new intake was written by{" "}<span className="cf-hc is-open">
-            <a tabIndex={0}>Sanne Visser</a>
+            <a data-part="person" tabIndex={0}>Sanne Visser</a>
             <span className="cf-hc__card" role="tooltip">
               <span className="cf-hc__top">
                 <span className="cf-av cf-av--lg"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="" /></span>
@@ -89,7 +89,9 @@ export function HoverCard() {
                   </svg>Utrecht
                 </span>
               </span>
-              <span className="cf-hc__acts"><button className="cf-btn cf-btn--soft" type="button">Send a message</button></span>
+              <span className="cf-hc__acts">
+                <button data-part="send-message" className="cf-btn cf-btn--soft" type="button">Send a message</button>
+              </span>
             </span>
           </span>{" "}and checked by Joris. Please send feedback before Friday.
         </p>

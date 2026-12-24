@@ -81,7 +81,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="SlideToConfirm" use:start>
   <div
     class="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
     style="min-height: 360px"
@@ -102,6 +102,7 @@
             class="[grid-area:1_/_1] [transition:opacity_.3s,filter_.3s,translate_.5s_var(--spring)] first:opacity-[calc(1_-_var(--p,0)_*_1.6)] first:[background:linear-gradient(100deg,var(--ink-muted)_40%,var(--surface-raised)_50%,var(--ink-muted)_60%)_0_0_/_250%_100%] [&&]:first:bg-clip-text first:text-transparent first:animate-[cfS2c_2.6s_linear_infinite] last:opacity-0 last:blur-[6px] last:[translate:0_8px] last:text-(--on-action) [.cf-s2c.is-done_&:first-child]:opacity-0 [.cf-s2c.is-done_&:last-child]:opacity-100 [.cf-s2c.is-done_&:last-child]:[filter:none] [.cf-s2c.is-done_&:last-child]:[translate:0_0]"
           >Sent to Maya</span></div>
         <button
+          data-part="slide-to-send"
           class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
           type="button"
           aria-label="Slide to send $120"
@@ -151,6 +152,7 @@
             class="[grid-area:1_/_1] [transition:opacity_.3s,filter_.3s,translate_.5s_var(--spring)] first:opacity-[calc(1_-_var(--p,0)_*_1.6)] first:[background:linear-gradient(100deg,var(--ink-muted)_40%,var(--surface-raised)_50%,var(--ink-muted)_60%)_0_0_/_250%_100%] [&&]:first:bg-clip-text first:text-transparent first:animate-[cfS2c_2.6s_linear_infinite] last:opacity-0 last:blur-[6px] last:[translate:0_8px] [&&]:first:bg-[linear-gradient(100deg,rgba(255,255,255,.45)_40%,#fff_50%,rgba(255,255,255,.45)_60%)] last:text-white [.cf-s2c.is-done_&:first-child]:opacity-0 [.cf-s2c.is-done_&:last-child]:opacity-100 [.cf-s2c.is-done_&:last-child]:[filter:none] [.cf-s2c.is-done_&:last-child]:[translate:0_0]"
           >Welcome back</span></div>
         <button
+          data-part="slide-to-unlock"
           class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
           type="button"
           aria-label="Slide to unlock"

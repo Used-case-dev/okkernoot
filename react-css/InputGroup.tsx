@@ -44,7 +44,7 @@ export function InputGroup() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="InputGroup" ref={root}>
       <div
         style={{ padding: "20px 28px", display: "flex", flexDirection: "column", gap: "18px", width: "100%", maxWidth: "520px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -52,15 +52,15 @@ export function InputGroup() {
           <label htmlFor="igs">Address of your page</label>
           <div className="cf-affix">
             <span>https://</span>
-            <input id="igs" defaultValue="lightroom" autoComplete="off" />
+            <input data-part="size" id="igs" defaultValue="lightroom" autoComplete="off" />
             <span>.okkernoot.dev</span>
           </div>
         </div>
         <div className="cf-field">
           <label htmlFor="ige">Invite a colleague</label>
           <div className="cf-affix">
-            <input id="ige" type="email" placeholder="name@company.com" />
-            <button className="cf-btn cf-btn--soft" type="button" id="igb">Invite</button>
+            <input data-part="invite-colleague" id="ige" type="email" placeholder="name@company.com" />
+            <button data-part="invite" className="cf-btn cf-btn--soft" type="button" id="igb">Invite</button>
           </div>
           <small id="igm">They get a mail with a link that works for 7 days.</small>
         </div>
@@ -68,12 +68,14 @@ export function InputGroup() {
           <label htmlFor="igk">Public key</label>
           <div className="cf-affix">
             <input
+              data-part="public-key"
               id="igk"
               readOnly
               defaultValue="pk_live_51Hx8sQ2eZvKYlo2C"
               style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "var(--ink-muted)" }}
             />
             <button
+              data-part="copy"
               className="cf-ib"
               type="button"
               data-tip="Copy"

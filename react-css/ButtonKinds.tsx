@@ -6,17 +6,17 @@ import "./ButtonKinds.css";
 
 export function ButtonKinds() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="ButtonKinds">
       <div className="x-bk">
-        <button type="button">Save changes</button>{" "}
-        <button type="button" className="soft">Preview</button>{" "}
-        <button type="button" className="line">Share</button>{" "}
-        <button type="button" className="text">Read the rest</button>{" "}
-        <button type="button" className="key">Press me</button>{" "}
-        <button type="button" className="rim">Turn it on</button>{" "}
-        <button type="button" className="sq">Order now</button>{" "}
-        <button type="button" className="cut">Get a ticket</button>{" "}
-        <button type="button" className="ico">
+        <button data-part="save-changes" type="button">Save changes</button>{" "}
+        <button data-part="preview" type="button" className="soft">Preview</button>{" "}
+        <button data-part="share" type="button" className="line">Share</button>{" "}
+        <button data-part="read-the-rest" type="button" className="text">Read the rest</button>{" "}
+        <button data-part="press-me" type="button" className="key">Press me</button>{" "}
+        <button data-part="turn" type="button" className="rim">Turn it on</button>{" "}
+        <button data-part="order-now" type="button" className="sq">Order now</button>{" "}
+        <button data-part="get-ticket" type="button" className="cut">Get a ticket</button>{" "}
+        <button data-part="start" type="button" className="ico">
           Start<i>
             <svg
               className="ok-arrow-right"
@@ -36,9 +36,11 @@ export function ButtonKinds() {
             </svg>
           </i>
         </button>{" "}
-        <button type="button" className="two">Book a table<small>Tonight at 19:30</small></button>{" "}
-        <button type="button" className="face"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" />Call Emma</button>{" "}
-        <button type="button" className="big">Begin</button>
+        <button data-part="book-table-tonight" type="button" className="two">Book a table<small>Tonight at 19:30</small></button>{" "}
+        <button data-part="call" type="button" className="face">
+          <img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" />Call Emma
+        </button>{" "}
+        <button data-part="begin" type="button" className="big">Begin</button>
       </div>
     </div>
   );

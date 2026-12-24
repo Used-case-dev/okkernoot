@@ -61,7 +61,7 @@ export function Combobox() {
             ? esc(p.slice(0, k)) + "<mark>" + esc(p.slice(k, k + q.length)) + "</mark>" + esc(p.slice(k + q.length))
             : esc(p);
           return (
-            '<button class="cf-listbox__o' +
+            '<button data-part=option class="cf-listbox__o' +
             (i === ai ? " is-active" : "") +
             '" role="option" aria-selected="false" data-v="' +
             p +
@@ -123,7 +123,7 @@ export function Combobox() {
     render();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Combobox" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "340px", margin: "0 auto", boxSizing: "border-box", minHeight: "294px" }}
       >
@@ -145,6 +145,7 @@ export function Combobox() {
               <path d="m20 20-4-4" />
             </svg>
             <input
+              data-part="search-city"
               className="cf-input"
               id="cbi"
               role="combobox"

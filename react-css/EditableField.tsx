@@ -54,7 +54,7 @@ export function EditableField() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EditableField" ref={root}>
       <div
         className="cf-edits"
         style={{ padding: "28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
@@ -63,8 +63,14 @@ export function EditableField() {
           <span className="cf-meta">Name</span>
           <div className="cf-edit__row">
             <span className="cf-edit__value" data-empty="Still empty">Light Room</span>
-            <input className="cf-input cf-edit__field" type="text" aria-label="Name" />
-            <button type="button" className="cf-ib cf-edit__pen" data-tip="Edit" aria-label="Edit name">
+            <input data-part="name" className="cf-input cf-edit__field" type="text" aria-label="Name" />
+            <button
+              data-part="edit-name"
+              type="button"
+              className="cf-ib cf-edit__pen"
+              data-tip="Edit"
+              aria-label="Edit name"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -100,8 +106,14 @@ export function EditableField() {
           <span className="cf-meta">Mail</span>
           <div className="cf-edit__row">
             <span className="cf-edit__value" data-empty="Still empty">hello@lightroom.com</span>
-            <input className="cf-input cf-edit__field" type="email" aria-label="Mail" />
-            <button type="button" className="cf-ib cf-edit__pen" data-tip="Edit" aria-label="Edit mail">
+            <input data-part="mail" className="cf-input cf-edit__field" type="email" aria-label="Mail" />
+            <button
+              data-part="edit-mail"
+              type="button"
+              className="cf-ib cf-edit__pen"
+              data-tip="Edit"
+              aria-label="Edit mail"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -139,8 +151,14 @@ export function EditableField() {
             <span className="cf-edit__value" data-empty="Still empty">
               Yoga and meditation in Utrecht. Classes in the morning and the evening.
             </span>
-            <textarea className="cf-input cf-edit__field" aria-label="About the studio" rows={3} />
+            <textarea
+              data-part="about-the-studio"
+              className="cf-input cf-edit__field"
+              aria-label="About the studio"
+              rows={3}
+            />
             <button
+              data-part="edit-about-studio"
               type="button"
               className="cf-ib cf-edit__pen"
               data-tip="Edit"

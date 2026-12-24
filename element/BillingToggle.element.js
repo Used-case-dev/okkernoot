@@ -7,8 +7,8 @@ const ready = styles(import.meta.url, "okkernoot.css", "BillingToggle.css");
 const HTML = `
   <div style="padding: 32px 28px" class="cf-billing" id="bil">
     <div class="cf-seg" role="group">
-      <button aria-pressed="true" data-p="m">Monthly</button>
-      <button aria-pressed="false" data-p="y">Yearly</button>
+      <button data-part="monthly" aria-pressed="true" data-p="m">Monthly</button>
+      <button data-part="yearly" aria-pressed="false" data-p="y">Yearly</button>
     </div>
     <div class="cf-billing__price"><b id="bilp">$24</b><span>per month</span></div>
     <p class="cf-item__s" id="bils" style="margin: 0">Cancel any month</p>
@@ -18,6 +18,7 @@ const HTML = `
 customElements.define("okk-billing-toggle", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "BillingToggle";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

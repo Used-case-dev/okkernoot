@@ -42,7 +42,7 @@ onMounted(() => {
               f[0] +
               " is</span><b>" +
               f[1] +
-              '</b><button type="button" aria-label="Remove filter" data-rm="' +
+              '</b><button data-part=remove-filter type="button" aria-label="Remove filter" data-rm="' +
               i +
               '">' +
               X +
@@ -50,9 +50,9 @@ onMounted(() => {
             );
           })
           .join("") +
-        '<span class="cf-dd relative w-full max-w-75 [.cf-fbar_&]:w-auto [.cf-fbar_&]:max-w-none"><button class="cf-fadd inline-flex items-center gap-1.5 h-7.5 py-0 px-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button" data-add><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Filter</button><div class="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]" hidden style="min-width:200px"></div></span>' +
+        '<span class="cf-dd relative w-full max-w-75 [.cf-fbar_&]:w-auto [.cf-fbar_&]:max-w-none"><button data-part=filter class="cf-fadd inline-flex items-center gap-1.5 h-7.5 py-0 px-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button" data-add><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Filter</button><div class="cf-pop absolute left-0 top-[calc(100%_+_6px)] z-20 min-w-full p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]" hidden style="min-width:200px"></div></span>' +
         (on.length
-          ? '<button class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]" type="button" data-clear style="margin-left:auto;font-weight:400;color:var(--ink-muted)">Clear</button>'
+          ? '<button data-part=clear class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]" type="button" data-clear style="margin-left:auto;font-weight:400;color:var(--ink-muted)">Clear</button>'
           : "");
       var hits = D.filter(function (d) {
         return on.every(function (f) {
@@ -92,7 +92,7 @@ onMounted(() => {
         p.innerHTML =
           '<div class="cf-listbox__g px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium text-(--ink-faint) [font-feature-settings:normal]">Filter by</div>' +
           F.map(function (f) {
-            return '<button class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)" type="button" data-field="' + f[0] + '">' + f[0] + "</button>";
+            return '<button data-part=option class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)" type="button" data-field="' + f[0] + '">' + f[0] + "</button>";
           }).join("");
       } else {
         var f = F.filter(function (x) {
@@ -105,7 +105,7 @@ onMounted(() => {
           f[2]
             .map(function (v) {
               return (
-                '<button class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)" type="button" data-val="' +
+                '<button data-part=option class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)" type="button" data-val="' +
                 v +
                 '" data-f="' +
                 step +
@@ -148,7 +148,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="FilterBar" ref="root">
     <div style="padding: 22px 28px; width: 100%; max-width: 720px; margin: 0 auto; box-sizing: border-box">
       <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px">
         <div

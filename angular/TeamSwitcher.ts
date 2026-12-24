@@ -7,14 +7,14 @@ import { mount } from "./okkernoot.js";
   selector: "okk-team-switcher",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TeamSwitcher" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
       class="relative w-75 h-110 my-0 mx-auto text-[14px]/[19px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&>button]:py-2 [&>button]:gap-3 [&>button]:rounded-[22px] [&>button]:border-0 [&>button]:[font:inherit] [&>button]:grid [&>button]:grid-cols-[40px_minmax(0,1fr)_auto] [&>button]:items-center [&>button]:w-full [&>button]:pr-3.5 [&>button]:pl-2 [&>button]:bg-(--surface-sunk) [&>button]:text-inherit [&>button]:text-left [&>button]:cursor-pointer [&>button]:transition-[background-color] [&>button]:duration-200 [&>button]:ease-[ease] [&_b]:text-[15.5px]/[21px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_img]:size-10 [&_img]:rounded-[14px] [&_img]:block [&_img]:object-cover [&_kbd]:text-[13px]/[18px] [&_kbd]:font-medium [&_kbd]:font-(family-name:--font-sans) [&_kbd]:text-(--ink-muted) [&_svg]:text-(--ink-strong) [&>button:hover]:bg-(--surface-chip)"
       id="ts"
     >
-      <button type="button" aria-haspopup="menu" aria-expanded="true"></button>
+      <button data-part="open" type="button" aria-haspopup="menu" aria-expanded="true"></button>
     </div>
   `,
 })
@@ -62,7 +62,7 @@ export class TeamSwitcher {
         p.innerHTML =
           T.map(function (t, i) {
             return (
-              '<button type="button" role="menuitem" data-i="' +
+              '<button data-part=menu-item type="button" role="menuitem" data-i="' +
               i +
               '"><img src="https://okkernoot.dev/lib/media/photos/' +
               t[1] +
@@ -77,7 +77,7 @@ export class TeamSwitcher {
               "</button>"
             );
           }).join("") +
-          '<button type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
+          '<button data-part=new-company type="button" role="menuitem" data-n><span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span><b>A new company</b></span></button>';
         w.appendChild(p);
         at = k;
         if (f) {

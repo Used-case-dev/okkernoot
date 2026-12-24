@@ -7,7 +7,7 @@ import "./DummyBrowser.css";
 
 export function DummyBrowser() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="DummyBrowser">
       <div
         style={{ padding: "clamp(16px, 3vw, 28px)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "24px" }}
       >
@@ -72,13 +72,25 @@ export function DummyBrowser() {
                     <span>Product</span>
                     <span>Prices</span>
                     <span>Customers</span>
-                    <button className="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
+                    <button
+                      data-part="try-for-free"
+                      className="cf-btn cf-btn--primary"
+                      data-do="busy:Trial started"
+                    >
+                      Try for free
+                    </button>
                   </div>
                   <div className="cf-site__hero">
                     <div>
                       <h4>Light that moves along with your day</h4>
                       <p>Set up your home once. After that Lumen does it by itself, from morning to night.</p>
-                      <button className="cf-btn cf-btn--primary" data-do="toast:Opens the collection">See the lamps</button>
+                      <button
+                        data-part="see-the-lamps"
+                        className="cf-btn cf-btn--primary"
+                        data-do="toast:Opens the collection"
+                      >
+                        See the lamps
+                      </button>
                     </div>
                     <div
                       className="cf-site__img"
@@ -111,7 +123,13 @@ export function DummyBrowser() {
                       style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: "16px" }}
                     >
                       <b style={{ font: "500 18px/20px var(--font-sans)" }}>$139</b>
-                      <button className="cf-btn cf-btn--primary" data-do="busy:In your bag">Add to bag</button>
+                      <button
+                        data-part="add-to-bag"
+                        className="cf-btn cf-btn--primary"
+                        data-do="busy:In your bag"
+                      >
+                        Add to bag
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -180,7 +198,13 @@ export function DummyBrowser() {
                     <span>Living</span>
                     <span>Audio</span>
                     <span>Bags</span>
-                    <button className="cf-btn cf-btn--white" data-do="toast:Your bag has 2 lamps">Bag</button>
+                    <button
+                      data-part="bag"
+                      className="cf-btn cf-btn--white"
+                      data-do="toast:Your bag has 2 lamps"
+                    >
+                      Bag
+                    </button>
                   </div>
                   <div className="cf-site__grid">
                     <div>
@@ -278,13 +302,25 @@ export function DummyBrowser() {
                     <span>Product</span>
                     <span>Prices</span>
                     <span>Customers</span>
-                    <button className="cf-btn cf-btn--primary" data-do="busy:Trial started">Try for free</button>
+                    <button
+                      data-part="try-for-free"
+                      className="cf-btn cf-btn--primary"
+                      data-do="busy:Trial started"
+                    >
+                      Try for free
+                    </button>
                   </div>
                   <div className="cf-site__hero">
                     <div>
                       <h4>Light that moves along with your day</h4>
                       <p>Set up your home once. After that Lumen does it by itself, from morning to night.</p>
-                      <button className="cf-btn cf-btn--primary" data-do="toast:Opens the collection">See the lamps</button>
+                      <button
+                        data-part="see-the-lamps"
+                        className="cf-btn cf-btn--primary"
+                        data-do="toast:Opens the collection"
+                      >
+                        See the lamps
+                      </button>
                     </div>
                     <div
                       className="cf-site__img"
@@ -359,7 +395,13 @@ export function DummyBrowser() {
                   <span>Living</span>
                   <span>Audio</span>
                   <span>Bags</span>
-                  <button className="cf-btn cf-btn--primary" data-do="toast:Your bag has 2 lamps">Bag</button>
+                  <button
+                    data-part="bag"
+                    className="cf-btn cf-btn--primary"
+                    data-do="toast:Your bag has 2 lamps"
+                  >
+                    Bag
+                  </button>
                 </div>
                 <div className="cf-site__grid">
                   <div>

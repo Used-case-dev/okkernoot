@@ -79,7 +79,7 @@
       SW.forEach(function (c) {
         sw.insertAdjacentHTML(
           "beforeend",
-          '<button type="button" role="radio" aria-label="#' +
+          '<button data-part=option type="button" role="radio" aria-label="#' +
             c +
             '" data-c="' +
             c +
@@ -132,7 +132,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ColorPicker" use:start>
   <div
     style="padding: 28px; width: 100%; max-width: 330px; margin: 0 auto; box-sizing: border-box; min-height: 404px"
   >
@@ -143,6 +143,7 @@
       >Accent color</label>
       <div class="relative w-full max-w-75" style="max-width: none">
         <button
+          data-part="select"
           class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
           type="button"
           aria-expanded="true"
@@ -174,6 +175,8 @@
           <div class="w-62">
             <div
               class="relative h-37.5 rounded-(--radius-md) cursor-crosshair touch-none [background:linear-gradient(to_top,#000,transparent),linear-gradient(to_right,#fff,transparent),linear-gradient(var(--hue,#2f5fe0),var(--hue,#2f5fe0))]"
+              data-part="shade"
+              data-drag
               id="cpsv"
               aria-label="Saturation and brightness"
             >
@@ -182,6 +185,7 @@
               ></span>
             </div>
             <div
+              data-part="hue"
               class="relative h-3 mt-3 rounded-[6px] bg-[linear-gradient(to_right,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)] cursor-pointer touch-none"
               id="cphu"
               aria-label="Hue"
@@ -204,7 +208,7 @@
                 <span
                   class="py-0 pr-0 pl-3 text-[14px]/[20px] font-normal text-(--ink-muted) whitespace-nowrap [font-feature-settings:normal] last:py-0 last:pr-3 last:pl-0"
                 >#</span>
-                <input id="cphex" maxlength="6" aria-label="Hex code" autocomplete="off">
+                <input data-part="hex-code" id="cphex" maxlength="6" aria-label="Hex code" autocomplete="off">
               </div>
             </div>
           </div>

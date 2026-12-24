@@ -2,13 +2,13 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="StyleChooser.css">
 
-<div class="okk" id="okk-stylechooser">
+<div class="okk" data-okk="StyleChooser" id="okk-stylechooser">
   <div class="cf-pg" id="sc">
     <div class="cf-look" role="radiogroup" aria-label="Look"></div>
     <div class="cf-lookp">
       <h2>Your first lesson is on us</h2>
       <p>Come on Thursday, bring nothing.</p>
-      <button type="button" data-do="toast:See you on Thursday">Save my place</button>
+      <button data-part="save-my-place" type="button" data-do="toast:See you on Thursday">Save my place</button>
     </div>
   </div>
 </div>
@@ -94,7 +94,7 @@
     }
     g.innerHTML = D.map(function (d, i) {
       return (
-        '<button type="button" role="radio" aria-checked="' +
+        '<button data-part=time type="button" role="radio" aria-checked="' +
         !i +
         '" style="' +
         vars(d).replace(/"/g, "") +

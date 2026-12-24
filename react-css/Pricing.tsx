@@ -13,7 +13,7 @@ export function Pricing() {
       P = [["bicycle", "On your own", "For your first customers", 9, 7, ["20 orders a week", "One address to send from", "Help by mail"], "Start on your own"], ["cargo-bike", "With a few", "When you no longer do it alone", 29, 24, ["400 orders a week", "Three addresses", "Everyone sees the same list", "Help within a day"], "Start with a few"], ["delivery-van", "The whole shop", "For shops with their own stock", 79, 66, ["As many orders as you like", "All your addresses", "Your own labels", "Someone you can call"], "Start with the shop"]];
     var roll = "<i>" + [0,1,2,3,4,5,6,7,8,9].map(function (n) { return "<u>" + n + "</u>"; }).join("") + "</i>";
     P.forEach(function (p, i) {
-      var a = document.createElement("article"); a.className = "x-pr__p"; a.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/realistic/' + p[0] + '.webp" alt=""><h3>' + p[1] + "</h3><p>" + p[2] + '</p><div class="x-pr__m"><b aria-hidden="true">$' + (p[3] > 9 ? "<span>" + roll + "</span>" : "") + "<span>" + roll + "</span></b>a month</div><small></small><ul>" + p[5].map(function (x) { return "<li>" + x + "</li>"; }).join("") + '</ul><button class="cf-b" type="button">' + p[6] + "</button>";
+      var a = document.createElement("article"); a.dataset.part = "plan"; a.className = "x-pr__p"; a.innerHTML = '<img src="https://okkernoot.dev/lib/media/emoji3d/realistic/' + p[0] + '.webp" alt=""><h3>' + p[1] + "</h3><p>" + p[2] + '</p><div class="x-pr__m"><b aria-hidden="true">$' + (p[3] > 9 ? "<span>" + roll + "</span>" : "") + "<span>" + roll + "</span></b>a month</div><small></small><ul>" + p[5].map(function (x) { return "<li>" + x + "</li>"; }).join("") + '</ul><button data-part=choose class="cf-b" type="button">' + p[6] + "</button>";
       a.onclick = function () { pick(i); }; a.querySelector("button").onfocus = function () { pick(i); }; g.append(a); p.el = a;
     });
     function pick(i) { at = i; P.forEach(function (p, k) { p.el.classList.toggle("is-on", k === i); }); g.style.setProperty("--at", i); g.style.setProperty("--y", P[i].el.offsetTop + "px"); g.style.setProperty("--h", P[i].el.offsetHeight + "px"); }
@@ -25,14 +25,14 @@ export function Pricing() {
     pick(1); price(); onPage(window, "resize", function () { pick(at); price(); }); if (document.fonts) document.fonts.ready.then(function () { pick(at); price(); });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Pricing" ref={root}>
       <section className="x-pr" id="x-pr">
         <div className="x-pr__top">
           <h2>Pay for what you carry</h2>
           <div className="x-pr__s">
             <i />
-            <button type="button" aria-pressed="false">Per month</button>
-            <button type="button" aria-pressed="true">Per year</button>
+            <button data-part="per-month" type="button" aria-pressed="false">Per month</button>
+            <button data-part="per-year" type="button" aria-pressed="true">Per year</button>
           </div>
         </div>
         <div className="x-pr__g" style={{ "--at": "1" }}><i /></div>

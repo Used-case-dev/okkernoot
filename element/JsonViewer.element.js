@@ -8,7 +8,14 @@ const HTML = `
   <div style="padding: 22px 28px; width: 100%; max-width: 640px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-meta" style="margin-bottom: 8px">booking.created</div>
     <div class="cf-json" id="jv">
-      <button class="cf-ib" type="button" data-tip="Copy" data-tip-align="end" aria-label="Copy">
+      <button
+        data-part="copy"
+        class="cf-ib"
+        type="button"
+        data-tip="Copy"
+        data-tip-align="end"
+        aria-label="Copy"
+      >
         <svg
           viewBox="0 0 24 24"
           width="15"
@@ -32,6 +39,7 @@ const HTML = `
 customElements.define("okk-json-viewer", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "JsonViewer";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -73,7 +81,7 @@ customElements.define("okk-json-viewer", class extends HTMLElement {
           op = arr ? "[" : "{",
           cl = arr ? "]" : "}";
         return (
-          '<button class="tg" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
+          '<button data-part=expand-or-collapse class="tg" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
           op +
           '<span class="dots"> ' +
           ks.length +

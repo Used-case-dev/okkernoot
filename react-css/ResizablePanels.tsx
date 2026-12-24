@@ -56,7 +56,7 @@ export function ResizablePanels() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ResizablePanels" ref={root}>
       <div className="cf-resizebox" style={{ padding: "20px", height: "420px" }}>
         <div className="cf-resize" id="rz">
           <div className="cf-resize__p" style={{ flexBasis: "220px" }}>
@@ -74,6 +74,8 @@ export function ResizablePanels() {
           </div>
           <div
             className="cf-resize__h"
+            data-part="edge"
+            data-drag=""
             role="separator"
             aria-orientation="vertical"
             tabIndex={0}
@@ -87,6 +89,8 @@ export function ResizablePanels() {
           </div>
           <div
             className="cf-resize__h"
+            data-part="edge"
+            data-drag=""
             role="separator"
             aria-orientation="vertical"
             tabIndex={0}

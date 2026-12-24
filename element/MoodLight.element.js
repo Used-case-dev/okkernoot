@@ -7,6 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "MoodLight.css");
 const HTML = `
   <div class="cf-mdl" id="ml" style="--l: 0.7; --c: #ffb45c">
     <div
+      data-part="brightness"
       class="cf-mdl__r"
       role="slider"
       tabindex="0"
@@ -20,7 +21,14 @@ const HTML = `
     </div>
     <header>
       <h2>Living room<small></small></h2>
-      <button class="cf-mdl__s" type="button" role="switch" aria-checked="true" aria-label="Lamp"></button>
+      <button
+        data-part="lamp"
+        class="cf-mdl__s"
+        type="button"
+        role="switch"
+        aria-checked="true"
+        aria-label="Lamp"
+      ></button>
     </header>
     <div class="cf-mdl__p" role="group" aria-label="Moments"></div>
   </div>
@@ -29,6 +37,7 @@ const HTML = `
 customElements.define("okk-mood-light", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "MoodLight";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -52,7 +61,7 @@ customElements.define("okk-mood-light", class extends HTMLElement {
         raf;
       p.innerHTML = M.map(function (m, i) {
         return (
-          '<button type="button" data-m="' +
+          '<button data-part=mood type="button" data-m="' +
           i +
           '" style="--k:' +
           m[2] +

@@ -49,7 +49,7 @@ export function MetricTicker() {
     }, 1900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MetricTicker" ref={root}>
       <div
         className="grid justify-items-center gap-3 text-[16px]/[24px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal]"
         id="mk"

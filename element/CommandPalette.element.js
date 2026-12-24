@@ -22,12 +22,12 @@ const HTML = `
           <circle cx="11" cy="11" r="6.5"></circle>
           <path d="m20 20-4-4"></path>
         </svg>
-        <input placeholder="Search or type a command" value="pro">
+        <input data-part="search-type-command" placeholder="Search or type a command" value="pro">
         <span class="cf-kbd">esc</span>
       </div>
       <div class="cf-palette__list">
         <div class="cf-menu__label">Projects</div>
-        <div class="cf-menu__item on"><svg
+        <div data-part="menu-item" class="cf-menu__item on"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -40,7 +40,7 @@ const HTML = `
           >
             <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
           </svg>Opening in March<span class="cf-kbd">↵</span></div>
-        <div class="cf-menu__item"><svg
+        <div data-part="menu-item" class="cf-menu__item"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -54,7 +54,7 @@ const HTML = `
             <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
           </svg>Harbor Bikes</div>
         <div class="cf-menu__label">Actions</div>
-        <div class="cf-menu__item"><svg
+        <div data-part="menu-item" class="cf-menu__item"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -67,7 +67,7 @@ const HTML = `
           >
             <path d="M12 5v14M5 12h14"></path>
           </svg>New project<span class="cf-kbd">⌘N</span></div>
-        <div class="cf-menu__item"><svg
+        <div data-part="menu-item" class="cf-menu__item"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -81,7 +81,7 @@ const HTML = `
             <circle cx="10" cy="8" r="3.5"></circle>
             <path d="M4 20c.8-3.6 3.2-5.5 6-5.5 1.5 0 2.9.5 4 1.5M18 13v6M15 16h6"></path>
           </svg>Invite someone</div>
-        <div class="cf-menu__item"><svg
+        <div data-part="menu-item" class="cf-menu__item"><svg
             viewBox="0 0 24 24"
             width="16"
             height="16"
@@ -105,6 +105,7 @@ const HTML = `
 customElements.define("okk-command-palette", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CommandPalette";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

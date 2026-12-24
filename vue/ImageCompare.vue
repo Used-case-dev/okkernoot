@@ -19,9 +19,10 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ImageCompare" ref="root">
     <div style="padding:24px 28px;width:100%;max-width:720px;margin:0 auto;box-sizing:border-box">
       <div
+        data-part="compare-before-after"
         class="relative overflow-hidden rounded-(--radius-lg) bg-(--surface-sunk) select-none touch-none cursor-ew-resize"
         id="cmp"
         style="height:400px"

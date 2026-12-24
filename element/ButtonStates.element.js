@@ -5,7 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "ButtonStates.css");
 
 const HTML = `
-  <div class="x-bs" id="bs"><button type="button" data-k="send">
+  <div class="x-bs" id="bs"><button data-part="send-invoice" type="button" data-k="send">
       <span><svg
           class="ok-send"
           xmlns="http://www.w3.org/2000/svg"
@@ -22,7 +22,7 @@ const HTML = `
         >
           <path d="M20.5 3.5 10 14M20.5 3.5 14 20.5l-4-6.5-6.5-4z" class="o" style="--m:2px -2px"></path>
         </svg>Send invoice</span>
-    </button> <button type="button" data-k="load" class="bar">
+    </button> <button data-part="download" type="button" data-k="load" class="bar">
       <span><svg
           class="ok-download"
           xmlns="http://www.w3.org/2000/svg"
@@ -40,7 +40,7 @@ const HTML = `
           <path d="M12 4v11M7.5 10.5 12 15l4.5-4.5" class="o" style="--m:0 2.4px"></path>
           <path d="M4.5 16v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"></path>
         </svg>Download, 48 MB</span>
-    </button> <button type="button" data-k="pay"><span>Pay $24.00</span></button> <button type="button" data-k="sub" class="bar" style="--p: 0">
+    </button> <button data-part="pay" type="button" data-k="pay"><span>Pay $24.00</span></button> <button data-part="tell-me-when" type="button" data-k="sub" class="bar" style="--p: 0">
       <span><svg
           class="ok-bell"
           xmlns="http://www.w3.org/2000/svg"
@@ -65,6 +65,7 @@ const HTML = `
 customElements.define("okk-button-states", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ButtonStates";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

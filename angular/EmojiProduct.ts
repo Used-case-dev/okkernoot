@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-emoji-product",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "EmojiProduct" },
   styleUrls: ["./okkernoot.css", "./EmojiProduct.css"],
   template: `
     <div style="padding: 24px">
@@ -28,6 +28,7 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <button
+              data-part="option"
               class="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
               type="button"
               aria-pressed="true"
@@ -87,6 +88,7 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <button
+              data-part="option"
               class="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
               type="button"
               aria-pressed="true"
@@ -146,6 +148,7 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <button
+              data-part="option"
               class="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
               type="button"
               aria-pressed="false"
@@ -205,6 +208,7 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <button
+              data-part="option"
               class="absolute right-3 bottom-3 grid items-center justify-items-center size-10.5 m-0 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
               type="button"
               aria-pressed="false"
@@ -266,6 +270,7 @@ import { mount } from "./okkernoot.js";
               data-em-group
             >
               <button
+                data-part="color"
                 type="button"
                 role="radio"
                 aria-checked="true"
@@ -275,6 +280,7 @@ import { mount } from "./okkernoot.js";
                 style="--c: #f2a35c"
               ></button>
               <button
+                data-part="color"
                 type="button"
                 role="radio"
                 aria-checked="false"
@@ -284,6 +290,7 @@ import { mount } from "./okkernoot.js";
                 style="--c: #5cc99a"
               ></button>
               <button
+                data-part="color"
                 type="button"
                 role="radio"
                 aria-checked="false"
@@ -293,6 +300,7 @@ import { mount } from "./okkernoot.js";
                 style="--c: #6aa6f2"
               ></button>
               <button
+                data-part="color"
                 type="button"
                 role="radio"
                 aria-checked="false"

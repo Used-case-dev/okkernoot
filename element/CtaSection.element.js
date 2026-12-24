@@ -8,7 +8,7 @@ const HTML = `
   <section class="x-ct" id="x-ct">
     <h2>Your shop <span class="s"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt=""></span> can be open in four minutes <span class="c"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/alarm-clock.webp" alt=""></span> and the key <span class="k"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/key.webp" alt=""></span> is yours</h2>
     <div>
-      <button class="cf-b cf-b--main" type="button">Open my shop</button>
+      <button data-part="open-my-shop" class="cf-b cf-b--main" type="button">Open my shop</button>
       <span>Free until your tenth order</span>
     </div>
   </section>
@@ -17,6 +17,7 @@ const HTML = `
 customElements.define("okk-cta-section", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CtaSection";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

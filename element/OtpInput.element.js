@@ -9,19 +9,21 @@ const HTML = `
     <h2 class="cf-h2">Enter the code</h2>
     <p class="cf-sub" style="font-size:14px;margin:4px 0 20px">We sent six digits to nora@studionorth.com</p>
     <div class="cf-otp" id="otp"><input
+        data-part="six-digit-code"
         inputmode="numeric"
         autocomplete="one-time-code"
         maxlength="6"
         aria-label="Six digit code"
         value="481"
       ><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__gap"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span></div>
-    <p class="cf-item__s" id="otpm" style="margin:16px 0 0">No mail yet? <button class="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button></p>
+    <p class="cf-item__s" id="otpm" style="margin:16px 0 0">No mail yet? <button data-part="send-again" class="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button></p>
   </div>
 `;
 
 customElements.define("okk-otp-input", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "OtpInput";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

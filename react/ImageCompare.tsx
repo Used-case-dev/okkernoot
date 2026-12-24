@@ -15,11 +15,12 @@ export function ImageCompare() {
     var t0=performance.now();(function intro(t){var k=(t-t0)/1600;if(k>1)return;set(50+Math.sin(k*Math.PI*2)*14);requestAnimationFrame(intro)})(t0);})();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ImageCompare" ref={root}>
       <div
         style={{ padding: "24px 28px", width: "100%", maxWidth: "720px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
+          data-part="compare-before-after"
           className="relative overflow-hidden rounded-(--radius-lg) bg-(--surface-sunk) select-none touch-none cursor-ew-resize"
           id="cmp"
           style={{ height: "400px" }}

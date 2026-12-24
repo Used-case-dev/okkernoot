@@ -17,7 +17,7 @@ const HTML = `
         </div>
         <span class="cf-item__s">used yesterday</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
+          <button data-part="revoke" class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -41,7 +41,7 @@ const HTML = `
         </div>
         <span class="cf-item__s">never used</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" aria-label="Revoke" aria-expanded="true">
+          <button data-part="revoke" class="cf-ib" type="button" aria-label="Revoke" aria-expanded="true">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -57,8 +57,8 @@ const HTML = `
             </svg>
           </button>
           <div class="cf-confirm" role="alertdialog"><b>Revoke this key?</b>Whatever uses it stops right away. <div class="cf-confirm__acts">
-              <button class="cf-btn" type="button" data-no>Cancel</button>
-              <button class="cf-btn cf-btn--quietdanger" type="button" data-yes>Revoke</button>
+              <button data-part="cancel" class="cf-btn" type="button" data-no>Cancel</button>
+              <button data-part="revoke" class="cf-btn cf-btn--quietdanger" type="button" data-yes>Revoke</button>
             </div></div>
         </div>
       </div>
@@ -69,7 +69,7 @@ const HTML = `
         </div>
         <span class="cf-item__s">3 days ago</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
+          <button data-part="revoke" class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -93,6 +93,7 @@ const HTML = `
 customElements.define("okk-confirm-popover", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ConfirmPopover";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

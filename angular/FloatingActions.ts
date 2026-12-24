@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-floating-actions",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "FloatingActions" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 20px">
@@ -54,6 +54,7 @@ import { mount } from "./okkernoot.js";
           <div class="cf-fab-acts flex flex-col items-end gap-2">
             <button
               class="inline-flex items-center gap-2.5 h-10 py-0 pr-4 pl-3.5 rounded-(--radius-pill) border-0 bg-(--surface-raised) text-[13.5px]/[20px] font-medium text-(--ink-strong) shadow-(--shadow-pop) cursor-pointer opacity-0 transform-[translateY(10px)_scale(.96)] pointer-events-none [transition:opacity_220ms_var(--ease-out),transform_320ms_var(--ease-out)] [font-feature-settings:normal] [.cf-fab.is-open_&]:opacity-100 [.cf-fab.is-open_&]:transform-none [.cf-fab.is-open_&]:pointer-events-auto [.cf-fab.is-open_&:nth-last-child(2)]:[transition-delay:40ms] [.cf-fab.is-open_&:nth-last-child(3)]:[transition-delay:80ms] [.cf-fab.is-open_&:nth-last-child(4)]:[transition-delay:120ms]"
+              data-part="upload-photo"
               type="button"
             ><svg
                 class="text-(--ink-muted)"
@@ -73,6 +74,7 @@ import { mount } from "./okkernoot.js";
               </svg>Upload photo</button>
             <button
               class="inline-flex items-center gap-2.5 h-10 py-0 pr-4 pl-3.5 rounded-(--radius-pill) border-0 bg-(--surface-raised) text-[13.5px]/[20px] font-medium text-(--ink-strong) shadow-(--shadow-pop) cursor-pointer opacity-0 transform-[translateY(10px)_scale(.96)] pointer-events-none [transition:opacity_220ms_var(--ease-out),transform_320ms_var(--ease-out)] [font-feature-settings:normal] [.cf-fab.is-open_&]:opacity-100 [.cf-fab.is-open_&]:transform-none [.cf-fab.is-open_&]:pointer-events-auto [.cf-fab.is-open_&:nth-last-child(2)]:[transition-delay:40ms] [.cf-fab.is-open_&:nth-last-child(3)]:[transition-delay:80ms] [.cf-fab.is-open_&:nth-last-child(4)]:[transition-delay:120ms]"
+              data-part="plan-class"
               type="button"
             ><svg
                 class="text-(--ink-muted)"
@@ -91,6 +93,7 @@ import { mount } from "./okkernoot.js";
               </svg>Plan a class</button>
             <button
               class="inline-flex items-center gap-2.5 h-10 py-0 pr-4 pl-3.5 rounded-(--radius-pill) border-0 bg-(--surface-raised) text-[13.5px]/[20px] font-medium text-(--ink-strong) shadow-(--shadow-pop) cursor-pointer opacity-0 transform-[translateY(10px)_scale(.96)] pointer-events-none [transition:opacity_220ms_var(--ease-out),transform_320ms_var(--ease-out)] [font-feature-settings:normal] [.cf-fab.is-open_&]:opacity-100 [.cf-fab.is-open_&]:transform-none [.cf-fab.is-open_&]:pointer-events-auto [.cf-fab.is-open_&:nth-last-child(2)]:[transition-delay:40ms] [.cf-fab.is-open_&:nth-last-child(3)]:[transition-delay:80ms] [.cf-fab.is-open_&:nth-last-child(4)]:[transition-delay:120ms]"
+              data-part="note"
               type="button"
             ><svg
                 class="text-(--ink-muted)"
@@ -108,6 +111,7 @@ import { mount } from "./okkernoot.js";
               </svg>Note</button>
             <button
               class="inline-flex items-center gap-2.5 h-10 py-0 pr-4 pl-3.5 rounded-(--radius-pill) border-0 bg-(--surface-raised) text-[13.5px]/[20px] font-medium text-(--ink-strong) shadow-(--shadow-pop) cursor-pointer opacity-0 transform-[translateY(10px)_scale(.96)] pointer-events-none [transition:opacity_220ms_var(--ease-out),transform_320ms_var(--ease-out)] [font-feature-settings:normal] [.cf-fab.is-open_&]:opacity-100 [.cf-fab.is-open_&]:transform-none [.cf-fab.is-open_&]:pointer-events-auto [.cf-fab.is-open_&:nth-last-child(2)]:[transition-delay:40ms] [.cf-fab.is-open_&:nth-last-child(3)]:[transition-delay:80ms] [.cf-fab.is-open_&:nth-last-child(4)]:[transition-delay:120ms]"
+              data-part="task"
               type="button"
             ><svg
                 class="text-(--ink-muted)"
@@ -125,6 +129,7 @@ import { mount } from "./okkernoot.js";
               </svg>Task</button>
           </div>
           <button
+            data-part="add"
             class="cf-fab-main grid items-center justify-items-center size-13 rounded-full border-0 bg-(--action) text-(--on-action) shadow-[0_8px_24px_rgba(10,10,11,.22)] cursor-pointer transition-[transform] duration-320 ease-(--ease-spring)"
             type="button"
             aria-label="Add"

@@ -52,7 +52,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="UserMenu" ref="root">
     <div
       class="flex justify-center items-end"
       style="min-height: 460px; padding: 20px; box-sizing: border-box"
@@ -65,7 +65,7 @@ onBeforeUnmount(() => stop?.());
           <small
             class="block px-3 pt-2 pb-1 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >Workspaces</small>
-          <button type="button" role="menuitemradio" aria-checked="true"><img
+          <button data-part="team" type="button" role="menuitemradio" aria-checked="true"><img
               class="flex-none size-7 -my-1 -ml-1 mr-0 rounded-[9px] object-cover"
               src="https://okkernoot.dev/lib/media/art/dune.jpg"
               alt=""
@@ -82,13 +82,13 @@ onBeforeUnmount(() => stop?.());
             >
               <path d="m5 12.5 4.5 4.500L19 7.5"></path>
             </svg></button>
-          <button type="button" role="menuitemradio" aria-checked="false"><img
+          <button data-part="team" type="button" role="menuitemradio" aria-checked="false"><img
               class="flex-none size-7 -my-1 -ml-1 mr-0 rounded-[9px] object-cover"
               src="https://okkernoot.dev/lib/media/art/field.jpg"
               alt=""
             >Light Room</button>
           <hr class="h-px my-2 mx-3 border-0 [background:var(--line)]">
-          <button type="button" role="menuitem" data-do="toast:Opens your profile"><svg
+          <button data-part="profile" type="button" role="menuitem" data-do="toast:Opens your profile"><svg
               viewBox="0 0 24 24"
               width="20"
               height="20"
@@ -102,7 +102,7 @@ onBeforeUnmount(() => stop?.());
               <circle cx="12" cy="8.5" r="3.5"></circle>
               <path d="M5 20c.8-3.7 3.5-5.5 7-5.500s6.2 1.8 7 5.5"></path>
             </svg>Profile</button>
-          <button type="button" role="menuitem" data-do="toast:Opens settings"><svg
+          <button data-part="settings" type="button" role="menuitem" data-do="toast:Opens settings"><svg
               viewBox="0 0 24 24"
               width="20"
               height="20"
@@ -120,7 +120,7 @@ onBeforeUnmount(() => stop?.());
             </svg>Settings<kbd
               class="ml-auto text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
             >⌘ ,</kbd></button>
-          <button type="button" role="menuitem" data-do="toast:Opens the shortcuts"><svg
+          <button data-part="shortcuts" type="button" role="menuitem" data-do="toast:Opens the shortcuts"><svg
               viewBox="0 0 24 24"
               width="20"
               height="20"
@@ -139,7 +139,7 @@ onBeforeUnmount(() => stop?.());
               class="ml-auto text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
             >?</kbd></button>
           <hr class="h-px my-2 mx-3 border-0 [background:var(--line)]">
-          <button type="button" role="menuitem" data-do="toast:You are signed out"><svg
+          <button data-part="sign-out" type="button" role="menuitem" data-do="toast:You are signed out"><svg
               viewBox="0 0 24 24"
               width="20"
               height="20"
@@ -154,6 +154,7 @@ onBeforeUnmount(() => stop?.());
             </svg>Sign out</button>
         </div>
         <button
+          data-part="open"
           class="flex items-center gap-3 w-full p-2.5 rounded-[22px] border-0 bg-(--surface-sunk) text-[14px]/[19px] font-normal text-(--ink-muted) text-left cursor-pointer transition-[background-color] duration-200 ease-[ease] [font-feature-settings:normal] [&_svg]:ml-auto [&_svg]:mr-1.5 hover:bg-(--surface-hover) aria-expanded:bg-(--surface-hover)"
           type="button"
           aria-haspopup="menu"

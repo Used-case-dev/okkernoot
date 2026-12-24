@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-directory-footer",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "DirectoryFooter" },
   styleUrls: ["./okkernoot.css", "./DirectoryFooter.css"],
   template: `
     <footer
@@ -33,11 +33,12 @@ import { mount } from "./okkernoot.js";
         >
           <span>© 2026 noor, made in Haarlem</span>
           <nav class="flex flex-wrap gap-y-0.5 gap-x-4.5" aria-label="Legal">
-            <a href="#privacy">Privacy</a>
-            <a href="#terms">Terms</a>
-            <a href="#cookies">Cookies</a>
+            <a data-part="privacy" href="#privacy">Privacy</a>
+            <a data-part="terms" href="#terms">Terms</a>
+            <a data-part="cookies" href="#cookies">Cookies</a>
           </nav>
           <button
+            data-part="country"
             type="button"
             data-do="menu:Netherlands, €|Belgium, €|United Kingdom, £|United States, $"
             data-set
@@ -66,7 +67,7 @@ export class DirectoryFooter {
         g = root.querySelector(".x-df-g");
       g.innerHTML = D.map(
         ([t, ...l]) =>
-          `<div><h3>${t}<button type="button" aria-expanded="false">${t}<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button></h3><div class="x-df-l max-[720px]:grid max-[720px]:grid-rows-[0fr] max-[720px]:transition-[grid-template-rows] max-[720px]:duration-420 max-[720px]:ease-[cubic-bezier(0.32,0.72,0,1)] max-[720px]:[&&_ul]:m-0 max-[720px]:[&_ul]:overflow-hidden max-[720px]:[&_ul]:min-h-0 max-[720px]:[&_li:last-child]:pb-3 max-[720px]:[.x-df_.on_&]:grid-rows-[1fr]"><ul>${l.map((x) => `<li><a href="#${x.toLowerCase().replace(/[^a-z]+/g, "-")}">${x}</a></li>`).join("")}</ul></div></div>`,
+          `<div><h3>${t}<button data-part=group type="button" aria-expanded="false">${t}<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button></h3><div class="x-df-l max-[720px]:grid max-[720px]:grid-rows-[0fr] max-[720px]:transition-[grid-template-rows] max-[720px]:duration-420 max-[720px]:ease-[cubic-bezier(0.32,0.72,0,1)] max-[720px]:[&&_ul]:m-0 max-[720px]:[&_ul]:overflow-hidden max-[720px]:[&_ul]:min-h-0 max-[720px]:[&_li:last-child]:pb-3 max-[720px]:[.x-df_.on_&]:grid-rows-[1fr]"><ul>${l.map((x) => `<li><a data-part=link href="#${x.toLowerCase().replace(/[^a-z]+/g, "-")}">${x}</a></li>`).join("")}</ul></div></div>`,
       ).join("");
       /* On a phone the columns are drawers. A closed drawer is skipped by the Tab key. */
       const small = matchMedia("(max-width: 720px)"),

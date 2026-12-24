@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-quote-cards",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "QuoteCards" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section class="cf-k cf-kd x-qc py-14 px-0 bg-(--surface) text-white">
@@ -16,6 +16,7 @@ import { mount } from "./okkernoot.js";
       >
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img
@@ -37,6 +38,7 @@ import { mount } from "./okkernoot.js";
         </button>
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img
@@ -58,6 +60,7 @@ import { mount } from "./okkernoot.js";
         </button>
         <button
           class="relative flex-[1_0_300px] h-127 overflow-hidden rounded-[26px] text-left snap-start isolate before:inset-0 before:absolute before:-z-1 before:bg-[linear-gradient(#0000004d,#0000_26%,#0000_46%,#000000b3)]"
+          data-part="quote"
           aria-expanded="false"
         >
           <img

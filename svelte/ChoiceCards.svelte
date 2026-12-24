@@ -11,7 +11,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ChoiceCards" use:start>
   <fieldset
     class="w-full max-w-130 my-0 mx-auto py-9 px-6 text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_input]:absolute [&_input]:opacity-0"
     id="x-cc"
@@ -24,7 +24,7 @@
         class="absolute inset-x-0 top-0 h-21 rounded-[26px] bg-(--surface-raised) shadow-(--shadow-pop) transform-[translateY(calc(var(--at)_*_84px))] transition-[transform] duration-550 ease-(--spring) motion-reduce:transition-none!"
       ></i> <label
         class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
-      ><input class="motion-reduce:transition-none!" type="radio" name="how"><img
+      ><input class="motion-reduce:transition-none!" data-part="option" type="radio" name="how"><img
           class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
           src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp"
           alt=""
@@ -36,7 +36,7 @@
           class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
       >$6</span></label> <label
         class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
-      ><input class="motion-reduce:transition-none!" type="radio" name="how" checked><img
+      ><input class="motion-reduce:transition-none!" data-part="option" type="radio" name="how" checked><img
           class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
           src="https://okkernoot.dev/lib/media/emoji3d/realistic/delivery-van.webp"
           alt=""
@@ -48,7 +48,7 @@
           class="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
       >$3</span></label> <label
         class="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
-      ><input class="motion-reduce:transition-none!" type="radio" name="how"><img
+      ><input class="motion-reduce:transition-none!" data-part="option" type="radio" name="how"><img
           class="size-13.5 object-contain transition-[scale] duration-600 ease-(--spring) [label:has(:checked)_&]:scale-114 [label:active_&&]:scale-95 motion-reduce:transition-none!"
           src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp"
           alt=""

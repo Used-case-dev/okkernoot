@@ -19,7 +19,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Breadcrumb" ref="root">
     <div
       style="padding:24px 28px;display:flex;flex-direction:column;gap:22px;width:100%;max-width:508px;margin:0 auto;box-sizing:border-box"
     >
@@ -29,6 +29,7 @@ onBeforeUnmount(() => stop?.());
       >
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           href="#"
         >Projects</a>
         <span
@@ -36,6 +37,7 @@ onBeforeUnmount(() => stop?.());
         >/</span>
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           href="#"
         >Light Room</a>
         <span
@@ -43,6 +45,7 @@ onBeforeUnmount(() => stop?.());
         >/</span>
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           aria-current="page"
         >Schedule January</a>
       </nav>
@@ -52,6 +55,7 @@ onBeforeUnmount(() => stop?.());
       >
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           href="#"
         >Studio North</a>
         <span
@@ -63,6 +67,7 @@ onBeforeUnmount(() => stop?.());
         >
           <button
             class="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="more-levels"
             type="button"
             aria-label="More levels"
             aria-expanded="false"
@@ -73,10 +78,12 @@ onBeforeUnmount(() => stop?.());
             style="min-width:180px"
           >
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
             >Customers</button>
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
             >Garden Works Hoorn</button>
@@ -87,6 +94,7 @@ onBeforeUnmount(() => stop?.());
         >/</span>
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           href="#"
         >Campaigns</a>
         <span
@@ -94,6 +102,7 @@ onBeforeUnmount(() => stop?.());
         >/</span>
         <a
           class="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+          data-part="level"
           aria-current="page"
         >Spring 2027</a>
       </nav>
@@ -107,6 +116,7 @@ onBeforeUnmount(() => stop?.());
         >
           <button
             class="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             type="button"
             aria-expanded="false"
           ><span
@@ -140,6 +150,7 @@ onBeforeUnmount(() => stop?.());
             style="min-width:200px"
           >
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
               aria-selected="true"
@@ -159,6 +170,7 @@ onBeforeUnmount(() => stop?.());
                 ></path>
               </svg>Studio North</button>
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
               aria-selected="false"
@@ -188,6 +200,7 @@ onBeforeUnmount(() => stop?.());
         >
           <button
             class="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             type="button"
             aria-expanded="false"
             aria-current="page"
@@ -215,6 +228,7 @@ onBeforeUnmount(() => stop?.());
             style="min-width:200px"
           >
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
               aria-selected="true"
@@ -234,6 +248,7 @@ onBeforeUnmount(() => stop?.());
                 ></path>
               </svg>Website</button>
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
               aria-selected="false"
@@ -253,6 +268,7 @@ onBeforeUnmount(() => stop?.());
                 ></path>
               </svg>Schedule</button>
             <button
+              data-part="level"
               class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
               type="button"
               aria-selected="false"

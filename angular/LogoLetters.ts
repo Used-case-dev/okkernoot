@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-logo-letters",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "LogoLetters" },
   styleUrls: ["./okkernoot.css", "./LogoLetters.css"],
   template: `
     <section
@@ -22,9 +22,9 @@ import { mount } from "./okkernoot.js";
         role="group"
         aria-label="What the letters turn into"
       >
-        <button type="button" aria-pressed="true" data-s="logos">Logos</button>
-        <button type="button" aria-pressed="false" data-s="emoji">Emoji</button>
-        <button type="button" aria-pressed="false" data-s="heads">Heads</button>
+        <button data-part="word" type="button" aria-pressed="true" data-s="logos">Logos</button>
+        <button data-part="word" type="button" aria-pressed="false" data-s="emoji">Emoji</button>
+        <button data-part="word" type="button" aria-pressed="false" data-s="heads">Heads</button>
       </div>
     </section>
   `,

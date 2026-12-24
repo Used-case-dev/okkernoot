@@ -9,7 +9,7 @@ const HTML = `
     <div class="cf-lbx__s"></div>
     <div class="cf-lbx__b">
       <div aria-live="polite"><b></b><span></span></div>
-      <button class="cf-rbn" type="button" aria-label="Previous">
+      <button data-part="previous" class="cf-rbn" type="button" aria-label="Previous">
         <svg
           viewBox="0 0 24 24"
           width="20"
@@ -24,7 +24,7 @@ const HTML = `
           <path d="m14 6-6 6 6 6"></path>
         </svg>
       </button>
-      <button class="cf-rbn" type="button" aria-label="Next">
+      <button data-part="next" class="cf-rbn" type="button" aria-label="Next">
         <svg
           viewBox="0 0 24 24"
           width="20"
@@ -47,6 +47,7 @@ const HTML = `
 customElements.define("okk-lightbox", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Lightbox";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -67,13 +68,13 @@ customElements.define("okk-lightbox", class extends HTMLElement {
         n = W.length,
         cur = 1;
       W.forEach(function (x, i) {
-        var f = document.createElement("figure");
+        var f = document.createElement("figure"); f.dataset.part = "photo";
         f.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="' + x[1] + '" draggable="false">';
         f.onclick = function () {
           if (f.dataset.p !== "0") go(i);
         };
         s.appendChild(f);
-        var b = document.createElement("button");
+        var b = document.createElement("button"); b.dataset.part = "photo";
         b.type = "button";
         b.setAttribute("aria-label", x[1]);
         b.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="">';

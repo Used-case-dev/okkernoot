@@ -60,7 +60,7 @@ export function DataTable() {
           return (
             '<tr class="' +
             (sel[id] ? "is-sel" : "") +
-            '"><td><span class="cf-check"><input type="checkbox" aria-label="' +
+            '"><td><span class="cf-check"><input data-part=option type="checkbox" aria-label="' +
             id +
             ' select" data-id="' +
             id +
@@ -145,17 +145,33 @@ export function DataTable() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DataTable" ref={root}>
       <div style={{ padding: "22px 28px" }}>
         <div
           style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "12px", flexWrap: "wrap" }}
         >
           <div className="cf-h1" style={{ marginRight: "auto" }}>Members</div>
           <div className="cf-filters" style={{ margin: "0" }} id="dtf">
-            <button className="cf-filter" type="button" aria-pressed="true" data-f="">All</button>
-            <button className="cf-filter" type="button" aria-pressed="false" data-f="Active">Active</button>
-            <button className="cf-filter" type="button" aria-pressed="false" data-f="Trial">Trial</button>
-            <button className="cf-filter" type="button" aria-pressed="false" data-f="Cancelled">Cancelled</button>
+            <button data-part="filter" className="cf-filter" type="button" aria-pressed="true" data-f="">All</button>
+            <button
+              data-part="filter"
+              className="cf-filter"
+              type="button"
+              aria-pressed="false"
+              data-f="Active"
+            >
+              Active
+            </button>
+            <button data-part="filter" className="cf-filter" type="button" aria-pressed="false" data-f="Trial">Trial</button>
+            <button
+              data-part="filter"
+              className="cf-filter"
+              type="button"
+              aria-pressed="false"
+              data-f="Cancelled"
+            >
+              Cancelled
+            </button>
           </div>
         </div>
         <div className="cf-dtable-wrap">
@@ -163,10 +179,10 @@ export function DataTable() {
             <thead>
               <tr>
                 <th>
-                  <span className="cf-check"><input type="checkbox" aria-label="Select all" id="dta" /></span>
+                  <span className="cf-check"><input data-part="select-all" type="checkbox" aria-label="Select all" id="dta" /></span>
                 </th>
                 <th data-k="0">
-                  <button type="button">
+                  <button data-part="name" type="button">
                     Name<svg
                       viewBox="0 0 24 24"
                       width="13"
@@ -183,7 +199,7 @@ export function DataTable() {
                   </button>
                 </th>
                 <th data-k="1">
-                  <button type="button">
+                  <button data-part="city" type="button">
                     City<svg
                       viewBox="0 0 24 24"
                       width="13"
@@ -201,7 +217,7 @@ export function DataTable() {
                 </th>
                 <th>Status</th>
                 <th data-k="3" className="r">
-                  <button type="button">
+                  <button data-part="classes" type="button">
                     Classes<svg
                       viewBox="0 0 24 24"
                       width="13"
@@ -218,7 +234,7 @@ export function DataTable() {
                   </button>
                 </th>
                 <th data-k="4" className="r" aria-sort="descending">
-                  <button type="button">
+                  <button data-part="revenue" type="button">
                     Revenue<svg
                       viewBox="0 0 24 24"
                       width="13"
@@ -235,7 +251,7 @@ export function DataTable() {
                   </button>
                 </th>
                 <th data-k="5">
-                  <button type="button">
+                  <button data-part="latest" type="button">
                     Latest<svg
                       viewBox="0 0 24 24"
                       width="13"
@@ -258,7 +274,14 @@ export function DataTable() {
         </div>
         <div className="cf-pager" id="dtp" style={{ marginTop: "10px" }}>
           <span className="cf-pager__info" />
-          <button className="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+          <button
+            data-part="previous"
+            className="cf-ib"
+            type="button"
+            data-tip="Previous"
+            aria-label="Previous"
+            data-m="-1"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -274,6 +297,7 @@ export function DataTable() {
             </svg>
           </button>
           <button
+            data-part="next"
             className="cf-ib"
             type="button"
             data-tip="Next"

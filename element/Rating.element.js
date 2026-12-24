@@ -34,6 +34,7 @@ const HTML = `
 customElements.define("okk-rating", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Rating";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -48,7 +49,7 @@ customElements.define("okk-rating", class extends HTMLElement {
       for (var i = 1; i <= 5; i++)
         st.insertAdjacentHTML(
           "beforeend",
-          '<button type="button" role="radio" aria-label="' + i + ' out of 5" data-n="' + i + '">' + S + "</button>",
+          '<button data-part=option type="button" role="radio" aria-label="' + i + ' out of 5" data-n="' + i + '">' + S + "</button>",
         );
       var bs = st.querySelectorAll("button");
       function show(n) {
@@ -77,7 +78,7 @@ customElements.define("okk-rating", class extends HTMLElement {
       for (var k = 0; k <= 10; k++)
         n.insertAdjacentHTML(
           "beforeend",
-          '<button type="button" role="radio" aria-checked="' + (k === 8) + '">' + k + "</button>",
+          '<button data-part=option type="button" role="radio" aria-checked="' + (k === 8) + '">' + k + "</button>",
         );
       n.addEventListener("click", function (e) {
         var b = e.target.closest("button");

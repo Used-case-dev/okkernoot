@@ -9,7 +9,7 @@ const HTML = `
     <div class="cf-numrow">
       <label>Places per class</label>
       <div class="cf-stepper" id="stp">
-        <button type="button" aria-label="Less" data-d="-1">
+        <button data-part="less" type="button" aria-label="Less" data-d="-1">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -24,7 +24,7 @@ const HTML = `
           </svg>
         </button>
         <span aria-live="polite">12</span>
-        <button type="button" aria-label="More" data-d="1">
+        <button data-part="more" type="button" aria-label="More" data-d="1">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -44,25 +44,26 @@ const HTML = `
       <label for="nmo">Price per class</label>
       <div class="cf-affix" style="max-width: 220px">
         <span>$</span>
-        <input id="nmo" inputmode="decimal" value="18.50">
+        <input data-part="digit" id="nmo" inputmode="decimal" value="18.50">
         <span>incl. VAT</span>
       </div>
     </div>
     <div class="cf-numrow">
       <label for="ntel">Phone</label>
       <div class="cf-affix" style="max-width: 260px">
-        <select aria-label="Country code">
+        <select data-part="country-code" aria-label="Country code">
           <option>+31</option>
           <option>+32</option>
           <option>+49</option>
           <option>+44</option>
         </select>
-        <input id="ntel" type="tel" inputmode="tel" value="6 12 34 56 78">
+        <input data-part="phone" id="ntel" type="tel" inputmode="tel" value="6 12 34 56 78">
       </div>
     </div>
     <div class="cf-numrow">
       <label>Length</label>
       <div
+        data-part="length-in-minutes"
         class="cf-scrubv"
         id="scr"
         role="slider"
@@ -94,6 +95,7 @@ const HTML = `
 customElements.define("okk-number-field", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "NumberField";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

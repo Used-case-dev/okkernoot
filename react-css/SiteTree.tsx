@@ -23,7 +23,7 @@ export function SiteTree() {
       shut = {},
       E = [];
     function node(t, k) {
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "page";
       b.type = "button";
       b.className = "cf-gbtn cf-stree__n" + (k === 0 ? " cf-stree__n--root" : "");
       b.innerHTML = t;
@@ -120,7 +120,7 @@ export function SiteTree() {
     (document.fonts ? document.fonts.ready : Promise.resolve()).then(lay);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="SiteTree" ref={root}>
       <div className="cf-stree">
         <div className="cf-stree__w" id="sx"><svg /></div>
       </div>

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-pagination",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Pagination" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -25,6 +25,7 @@ import { mount } from "./okkernoot.js";
       ></div>
       <div class="flex-col gap-3.5">
         <button
+          data-part="show-more"
           class="relative min-w-58 h-12.5 overflow-hidden rounded-[25px] before:inset-0 before:absolute before:bg-(--surface-hover) before:origin-[0_50%] before:transform-[scaleX(var(--p,.08))] before:transition-[transform] before:duration-800 before:ease-(--spring) [&_span]:relative [&&]:py-0 [&&]:px-6.5 [&&]:bg-(--surface-chip) [&&]:text-(--ink-strong)"
           type="button"
         >
@@ -40,11 +41,11 @@ export class Pagination {
 
   ngAfterViewInit() {
     this.stop = mount(this.root, ({ query, showAs }) => {
-      var w = query("#x-pg"), n = w.children[0], d = w.children[1], m = w.children[2], L = '<path d="m14.500 6-6 6 6 6"/>', R = '<path d="m9.500 6 6 6-6 6"/>', A = function (p, t) { return '<button class="a [.x-pg_&&]:size-10.5 [.x-pg_&]:rounded-full [.x-pg_&]:grid [.x-pg_&]:items-center [.x-pg_&]:justify-items-center [.x-pg_&:hover:not(:disabled)]:bg-(--surface-chip)" type="button" aria-label="' + t + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">' + p + "</svg></button>"; }, T = 13, p = 6;
+      var w = query("#x-pg"), n = w.children[0], d = w.children[1], m = w.children[2], L = '<path d="m14.500 6-6 6 6 6"/>', R = '<path d="m9.500 6 6 6-6 6"/>', A = function (p, t) { return '<button data-part=previous-or-next class="a [.x-pg_&&]:size-10.5 [.x-pg_&]:rounded-full [.x-pg_&]:grid [.x-pg_&]:items-center [.x-pg_&]:justify-items-center [.x-pg_&:hover:not(:disabled)]:bg-(--surface-chip)" type="button" aria-label="' + t + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">' + p + "</svg></button>"; }, T = 13, p = 6;
       n.innerHTML = A(L, "Previous page") + "<b></b><i></i>" + A(R, "Next page");
       function one() {
         var s = [1, 2, 3, 4, 5]; if (p > 3 && p < T - 2) s = [1, "", p - 1, p, p + 1, "", T]; else if (p <= 3) s = [1, 2, 3, 4, 5, "", T]; else s = [1, "", T - 4, T - 3, T - 2, T - 1, T];
-        n.children[1].innerHTML = s.map(function (x) { return x === "" ? "<span>…</span>" : '<button type="button" data-p="' + x + '"' + (x === p ? ' aria-current="page"' : "") + ' aria-label="Page ' + x + '">' + x + "</button>"; }).join("");
+        n.children[1].innerHTML = s.map(function (x) { return x === "" ? "<span>…</span>" : '<button data-part=page type="button" data-p="' + x + '"' + (x === p ? ' aria-current="page"' : "") + ' aria-label="Page ' + x + '">' + x + "</button>"; }).join("");
         var c = n.querySelector("[aria-current]"); n.children[2].style.transform = "translateX(" + (n.children[1].offsetLeft + c.offsetLeft - (c.offsetParent === n ? n.children[1].offsetLeft : 0)) + "px)"; n.children[0].disabled = p === 1; n.children[3].disabled = p === T;
       }
       n.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; p = b.dataset.p ? +b.dataset.p : Math.max(1, Math.min(T, p + (b === n.children[0] ? -1 : 1))); one(); }; one();

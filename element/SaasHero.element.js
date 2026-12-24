@@ -8,15 +8,26 @@ const HTML = `
   <section class="cf-hro">
     <nav class="cf-hro__n">
       <b>Studio North</b>
-      <a href="#" data-do="toast:Product">Product</a>
-      <a href="#" data-do="toast:Prices">Prices</a>
-      <a href="#" data-do="toast:Customers">Customers</a>
-      <button class="cf-lbtn" type="button" data-do="toast:Your free studio is ready">Start for free</button>
+      <a data-part="product" href="#" data-do="toast:Product">Product</a>
+      <a data-part="prices" href="#" data-do="toast:Prices">Prices</a>
+      <a data-part="customers" href="#" data-do="toast:Customers">Customers</a>
+      <button
+        data-part="start-for-free"
+        class="cf-lbtn"
+        type="button"
+        data-do="toast:Your free studio is ready"
+      >Start for free</button>
     </nav>
     <div class="cf-hro__t">
       <h1>Your whole team on one schedule</h1>
       <p style="--i: 1">Drag a visit to someone who has time. Their phone knows it before you let go.</p>
-      <button class="cf-lbtn" style="--i: 2" type="button" data-do="toast:Your free studio is ready">Try it for free</button>
+      <button
+        data-part="try-free"
+        class="cf-lbtn"
+        style="--i: 2"
+        type="button"
+        data-do="toast:Your free studio is ready"
+      >Try it for free</button>
     </div>
     <div class="cf-hro__s" id="hs">
       <picture>
@@ -37,6 +48,7 @@ const HTML = `
 customElements.define("okk-saas-hero", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SaasHero";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

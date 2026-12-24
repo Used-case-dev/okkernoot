@@ -9,8 +9,8 @@ const HTML = `
     <div style="display: flex; align-items: center; margin-bottom: 6px">
       <h2 class="cf-h2" style="margin-right: auto">Deploys</h2>
       <div class="cf-seg" role="group">
-        <button aria-pressed="true">Production</button>
-        <button aria-pressed="false">Preview</button>
+        <button data-part="production" aria-pressed="true">Production</button>
+        <button data-part="preview" aria-pressed="false">Preview</button>
       </div>
     </div>
     <div class="cf-list">
@@ -50,7 +50,7 @@ const HTML = `
     <div class="cf-meta" style="margin-top: 22px">API key</div>
     <div class="cf-key">
       <code>sk_live_••••••••••••3f9a</code>
-      <button class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:code">
+      <button data-part="copy" class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:code">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -74,6 +74,7 @@ const HTML = `
 customElements.define("okk-deploy-list", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DeployList";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

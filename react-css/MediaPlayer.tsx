@@ -183,7 +183,7 @@ export function MediaPlayer() {
     vs();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MediaPlayer" ref={root}>
       <div className="cf-mid" style={{ minHeight: "720px" }}>
         <div
           style={{ display: "flex", flexWrap: "wrap", gap: "40px", alignItems: "center", justifyContent: "center", width: "100%" }}
@@ -196,6 +196,7 @@ export function MediaPlayer() {
                 <span />
               </div>
               <button
+                data-part="keep"
                 className="cf-rbn"
                 type="button"
                 aria-label="Keep"
@@ -220,6 +221,7 @@ export function MediaPlayer() {
               </button>
             </div>
             <div
+              data-part="place-song"
               className="cf-tune__w"
               role="slider"
               tabIndex={0}
@@ -231,7 +233,7 @@ export function MediaPlayer() {
               <span />
             </div>
             <div className="cf-tune__b">
-              <button className="cf-rbn" type="button" aria-label="Previous">
+              <button data-part="previous" className="cf-rbn" type="button" aria-label="Previous">
                 <svg
                   viewBox="0 0 24 24"
                   width="24"
@@ -246,8 +248,8 @@ export function MediaPlayer() {
                   <path d="M18 6v12l-8-6zM6 6v12" />
                 </svg>
               </button>
-              <button className="cf-rbn cf-tune__p" type="button" aria-label="Play" />
-              <button className="cf-rbn" type="button" aria-label="Next">
+              <button data-part="play" className="cf-rbn cf-tune__p" type="button" aria-label="Play" />
+              <button data-part="next" className="cf-rbn" type="button" aria-label="Next">
                 <svg
                   viewBox="0 0 24 24"
                   width="24"
@@ -273,10 +275,17 @@ export function MediaPlayer() {
               playsInline
             />
             <div>
-              <button type="button" aria-label="Play" />
+              <button data-part="play" type="button" aria-label="Play" />
               <span>0:00</span>
-              <input type="range" min="0" max="1000" defaultValue="0" aria-label="Place in the video" />
-              <button type="button" aria-label="Full screen">
+              <input
+                data-part="place-video"
+                type="range"
+                min="0"
+                max="1000"
+                defaultValue="0"
+                aria-label="Place in the video"
+              />
+              <button data-part="full-screen" type="button" aria-label="Full screen">
                 <svg
                   viewBox="0 0 24 24"
                   width="19"

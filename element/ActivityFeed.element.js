@@ -8,7 +8,12 @@ const HTML = `
   <div class="cf-act" id="af">
     <header>
       <h2>What happened</h2>
-      <button class="cf-b cf-b--soft cf-b--s" type="button" data-do="menu:Everything|Only people|Only money">Everything</button>
+      <button
+        data-part="everything"
+        class="cf-b cf-b--soft cf-b--s"
+        type="button"
+        data-do="menu:Everything|Only people|Only money"
+      >Everything</button>
     </header>
     <div data-l></div>
   </div>
@@ -17,6 +22,7 @@ const HTML = `
 customElements.define("okk-activity-feed", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ActivityFeed";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

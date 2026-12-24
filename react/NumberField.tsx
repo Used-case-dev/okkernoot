@@ -71,7 +71,7 @@ export function NumberField() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="NumberField" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -83,7 +83,7 @@ export function NumberField() {
             className="inline-flex items-center gap-0.5 p-[3px] rounded-(--radius-md) bg-(--surface-chip) [&_span]:text-[15px]/[20px] [&_span]:min-w-11 [&_span]:text-center [&_span]:font-normal [&_span]:text-(--ink-strong) [&_span]:tabular-nums [&_span]:[font-feature-settings:normal] [&_button:not(.cf-ib)]:size-7.5 [&_button:not(.cf-ib)]:rounded-[7px] [&_button:not(.cf-ib)]:border-0 [&_button:not(.cf-ib)]:grid [&_button:not(.cf-ib)]:items-center [&_button:not(.cf-ib)]:justify-items-center [&_button:not(.cf-ib)]:bg-transparent [&_button:not(.cf-ib)]:bg-none [&_button:not(.cf-ib)]:text-(--ink-muted) [&_button:not(.cf-ib)]:cursor-pointer [&_button:not(.cf-ib)]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button:not(.cf-ib):hover]:bg-(--surface-raised) [&_button:not(.cf-ib):hover]:text-(--ink-strong) [&_button:not(.cf-ib):disabled]:opacity-35 [&_button:not(.cf-ib):disabled]:pointer-events-none"
             id="stp"
           >
-            <button type="button" aria-label="Less" data-d="-1">
+            <button data-part="less" type="button" aria-label="Less" data-d="-1">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -98,7 +98,7 @@ export function NumberField() {
               </svg>
             </button>
             <span aria-live="polite">12</span>
-            <button type="button" aria-label="More" data-d="1">
+            <button data-part="more" type="button" aria-label="More" data-d="1">
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -128,7 +128,7 @@ export function NumberField() {
             style={{ maxWidth: "220px" }}
           >
             <span>$</span>
-            <input id="nmo" inputMode="decimal" defaultValue="18.50" />
+            <input data-part="digit" id="nmo" inputMode="decimal" defaultValue="18.50" />
             <span>incl. VAT</span>
           </div>
         </div>
@@ -147,6 +147,7 @@ export function NumberField() {
           >
             <select
               className="flex-none h-full py-0 pr-4.5 pl-3 rounded-none border-0 text-[14px]/[20px] font-normal text-(--ink-strong) appearance-none outline-none cursor-pointer [font-feature-settings:normal]"
+              data-part="country-code"
               aria-label="Country code"
             >
               <option>+31</option>
@@ -154,7 +155,7 @@ export function NumberField() {
               <option>+49</option>
               <option>+44</option>
             </select>
-            <input id="ntel" type="tel" inputMode="tel" defaultValue="6 12 34 56 78" />
+            <input data-part="phone" id="ntel" type="tel" inputMode="tel" defaultValue="6 12 34 56 78" />
           </div>
         </div>
         <div
@@ -162,6 +163,7 @@ export function NumberField() {
         >
           <label className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
           <div
+            data-part="length-in-minutes"
             className="inline-flex items-center gap-2.5 h-(--control-height) py-0 px-3 rounded-(--radius-md) bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink-strong) tabular-nums cursor-ew-resize select-none touch-none [font-feature-settings:normal] [&.is-drag]:bg-(--surface-hover)"
             id="scr"
             role="slider"

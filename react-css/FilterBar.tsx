@@ -42,7 +42,7 @@ export function FilterBar() {
               f[0] +
               " is</span><b>" +
               f[1] +
-              '</b><button type="button" aria-label="Remove filter" data-rm="' +
+              '</b><button data-part=remove-filter type="button" aria-label="Remove filter" data-rm="' +
               i +
               '">' +
               X +
@@ -50,9 +50,9 @@ export function FilterBar() {
             );
           })
           .join("") +
-        '<span class="cf-dd"><button class="cf-fadd" type="button" data-add><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Filter</button><div class="cf-pop" hidden style="min-width:200px"></div></span>' +
+        '<span class="cf-dd"><button data-part=filter class="cf-fadd" type="button" data-add><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Filter</button><div class="cf-pop" hidden style="min-width:200px"></div></span>' +
         (on.length
-          ? '<button class="cf-btn cf-btn--text" type="button" data-clear style="margin-left:auto;font-weight:400;color:var(--ink-muted)">Clear</button>'
+          ? '<button data-part=clear class="cf-btn cf-btn--text" type="button" data-clear style="margin-left:auto;font-weight:400;color:var(--ink-muted)">Clear</button>'
           : "");
       var hits = D.filter(function (d) {
         return on.every(function (f) {
@@ -92,7 +92,7 @@ export function FilterBar() {
         p.innerHTML =
           '<div class="cf-listbox__g">Filter by</div>' +
           F.map(function (f) {
-            return '<button class="cf-listbox__o" type="button" data-field="' + f[0] + '">' + f[0] + "</button>";
+            return '<button data-part=option class="cf-listbox__o" type="button" data-field="' + f[0] + '">' + f[0] + "</button>";
           }).join("");
       } else {
         var f = F.filter(function (x) {
@@ -105,7 +105,7 @@ export function FilterBar() {
           f[2]
             .map(function (v) {
               return (
-                '<button class="cf-listbox__o" type="button" data-val="' +
+                '<button data-part=option class="cf-listbox__o" type="button" data-val="' +
                 v +
                 '" data-f="' +
                 step +
@@ -144,7 +144,7 @@ export function FilterBar() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FilterBar" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "720px", margin: "0 auto", boxSizing: "border-box" }}
       >

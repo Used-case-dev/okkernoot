@@ -39,13 +39,15 @@ export function GradientOrbs() {
     size(); onPage(window, "resize", function () { size(); draw(); }); new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (seen && !raf) { last = performance.now(); raf = requestAnimationFrame(go); } }).observe(s);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="GradientOrbs" ref={root}>
       <div
         className="x-go w-full max-w-225 my-0 mx-auto py-8 px-6 max-[600px]:py-5 max-[600px]:px-2"
         id="x-go"
       >
         <div
           className="x-go-s relative w-full aspect-[3/2] touch-pan-y cursor-grab max-[600px]:aspect-[2/3] active:cursor-grabbing"
+          data-part="marble"
+          data-drag=""
           role="img"
           aria-label="Six glass marbles. Drag to roll one."
         >

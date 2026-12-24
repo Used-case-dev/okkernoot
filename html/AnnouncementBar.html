@@ -2,11 +2,11 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="AnnouncementBar.css">
 
-<div class="okk" id="okk-announcementbar">
+<div class="okk" data-okk="AnnouncementBar" id="okk-announcementbar">
   <div class="cf-announce" id="an">
     <span class="cf-announce__new">New</span>
     <span>Connect your own Claude to your workspace.</span>
-    <a href="#an" data-do="toast:Opens the article">See how<svg
+    <a data-part="see-how" href="#an" data-do="toast:Opens the article">See how<svg
         viewBox="0 0 24 24"
         width="14"
         height="14"
@@ -20,6 +20,7 @@
         <path d="M5 12h14M13 6l6 6-6 6"></path>
       </svg></a>
     <button
+      data-part="close"
       class="cf-ib"
       type="button"
       data-tip="Close"
@@ -43,10 +44,10 @@
   </div>
   <div class="cf-navbar">
     <span class="cf-navbar__brand"><span class="cf-wordmark" style="margin: 0"><b>northlight</b><i></i></span></span>
-    <div class="cf-navbar__links"><a>Product</a><a>Library</a><a>Price</a></div>
+    <div class="cf-navbar__links"><a data-part="product">Product</a><a data-part="library">Library</a><a data-part="price">Price</a></div>
     <div class="cf-navbar__end">
-      <button class="cf-btn" type="button" data-do="toast:Opens sign in">Sign in</button>
-      <button class="cf-btn cf-btn--primary" type="button" data-do="toast:Opens the maker">Make your package</button>
+      <button data-part="sign" class="cf-btn" type="button" data-do="toast:Opens sign in">Sign in</button>
+      <button data-part="start" class="cf-btn cf-btn--primary" type="button" data-do="toast:Opens the maker">Make your package</button>
     </div>
   </div>
 </div>

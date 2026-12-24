@@ -9,15 +9,16 @@ const HTML = `
     <div class="x-nl__l">
       <h2>One letter a month, about one house</h2>
       <p>What it cost, what went wrong and what we would do again.</p>
-      <form>
+      <form data-part="form">
         <input
+          data-part="your-mail-address"
           type="email"
           autocomplete="email"
           placeholder="Your mail address"
           aria-label="Your mail address"
           required
         >
-        <button type="submit" aria-label="Send me the letter">
+        <button data-part="send-me-letter" type="submit" aria-label="Send me the letter">
           <svg
             viewBox="0 0 24 24"
             width="19"
@@ -38,7 +39,7 @@ const HTML = `
         <img src="https://okkernoot.dev/lib/media/photos/head-lina.jpg" alt="">
         <span><b>Lina de Wit</b><span class="t"></span></span>
         <div>
-          <button type="button" aria-label="Older letter">
+          <button data-part="older-letter" type="button" aria-label="Older letter">
             <svg
               viewBox="0 0 24 24"
               width="19"
@@ -52,7 +53,7 @@ const HTML = `
               <path d="m14.500 6-6 6 6 6"></path>
             </svg>
           </button>
-          <button type="button" aria-label="Newer letter">
+          <button data-part="newer-letter" type="button" aria-label="Newer letter">
             <svg
               viewBox="0 0 24 24"
               width="19"
@@ -76,6 +77,7 @@ const HTML = `
 customElements.define("okk-newsletter", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Newsletter";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -16,14 +16,14 @@ onMounted(() => {
     /* Six springs, one per corner, each a little later than the one before. */
     function go(t) { var d = Math.min(32, t - last) / 1000, busy = false; last = t; now.forEach(function (x, i) { v[i] += ((to[i] - x) * (150 - i * 9) - v[i] * 15) * d; now[i] = x + v[i] * d; if (Math.abs(to[i] - now[i]) > .1 || Math.abs(v[i]) > .5) busy = true; }); if (!busy) now = to.slice(); put(); if (busy) raf = requestAnimationFrame(go); }
     function pick(i) { to = P[i][2]; h.textContent = P[i][1]; s.setAttribute("aria-label", K.map(function (k, n) { return k + " " + to[n]; }).join(", ")); [].forEach.call(g.children, function (b, k) { b.setAttribute("aria-pressed", k === i); }); cancelAnimationFrame(raf); if (matchMedia("(prefers-reduced-motion: reduce)").matches) { now = to.slice(); put(); return; } last = performance.now(); raf = requestAnimationFrame(go); }
-    P.forEach(function (p, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", p[1]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt="">'; b.onclick = function () { pick(i); }; g.append(b); }); pick(0);
+    P.forEach(function (p, i) { var b = document.createElement("button"); b.dataset.part = "player"; b.type = "button"; b.setAttribute("aria-label", p[1]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-' + p[0] + '.jpg" alt="">'; b.onclick = function () { pick(i); }; g.append(b); }); pick(0);
   });
 });
 onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="RadarChart" ref="root">
     <div
       class="x-rc grid justify-items-center w-full max-w-130 my-0 mx-auto py-7 px-5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_h3]:mx-0 [&_h3]:text-[25px]/[32px] [&_h3]:mt-2 [&_h3]:mb-0 [&_h3]:font-normal [&_h3]:tracking-[-.044em] [&_h3]:text-(--ink-strong) [&_h3]:text-center [&_svg]:overflow-visible [&_svg]:block [&_svg]:w-full [&_svg]:max-w-107.5 [&_svg]:mt-1 [&_circle]:fill-(--ink-strong) [&_circle]:stroke-(--surface) [&_circle]:[stroke-width:2.5] [&_text]:text-[14px] [&_text]:leading-[normal] [&_text]:font-normal [&_text]:fill-(--ink-muted) [&_text_tspan]:fill-(--ink-strong) [&_text_tspan]:font-medium [&_text_tspan]:tabular-nums"
       id="x-rc"

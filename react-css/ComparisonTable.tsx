@@ -67,7 +67,7 @@ export function ComparisonTable() {
       "</tbody>";
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ComparisonTable" ref={root}>
       <section className="cf-versus" style={{ padding: "44px 20px" }}>
         <h2>How we compare</h2>
         <p className="cf-versus__p">What each is good at, and where to watch out.</p>

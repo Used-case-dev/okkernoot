@@ -7,6 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "ImageCompare.css");
 const HTML = `
   <div style="padding:24px 28px;width:100%;max-width:720px;margin:0 auto;box-sizing:border-box">
     <div
+      data-part="compare-before-after"
       class="cf-compare"
       id="cmp"
       style="height:400px"
@@ -51,6 +52,7 @@ const HTML = `
 customElements.define("okk-image-compare", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ImageCompare";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

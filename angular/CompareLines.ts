@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-compare-lines",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "CompareLines" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

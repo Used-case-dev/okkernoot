@@ -16,7 +16,7 @@ export function FunnelChart() {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) draw(1); else { var t0; requestAnimationFrame(function go(t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / 1100); draw(1 - Math.pow(1 - k, 4)); if (k < 1) requestAnimationFrame(go); }); }
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="FunnelChart" ref={root}>
       <div
         className="x-fc w-full max-w-215 my-0 mx-auto py-9 px-6 text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-7 max-[600px]:px-4 [&_b]:text-[length:clamp(24px,3.6vw,36px)]/[1.24] [&_b]:block [&_b]:font-normal [&_b]:tracking-[-.052em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:transition-opacity [&_b]:duration-300 [&_b]:ease-[ease] [&_span]:transition-opacity [&_span]:duration-300 [&_span]:ease-[ease] [&_svg]:overflow-visible [&_svg]:absolute [&_svg]:left-0 [&_svg]:bottom-0 [&_svg]:w-full [&_svg]:h-55 [&_svg]:pointer-events-none [&_path]:fill-(--surface-hover) [&_path]:transition-[fill] [&_path]:duration-350 [&_path]:ease-[ease] max-[600px]:[&&_svg]:h-42.5 [&_path.on]:fill-(--ink-strong)"
         id="x-fc"

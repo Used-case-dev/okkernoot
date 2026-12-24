@@ -6,13 +6,14 @@ const ready = styles(import.meta.url, "okkernoot.css", "TextShimmer.css");
 
 const HTML = `
   <div class="x-wp" id="x-wp">
-    <p>A small <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt=""></i>house in the dunes</button> with a <span style="white-space: nowrap"><button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt=""></i>long table</button>,</span> <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt=""></i>bread</button> at eight and a <button type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt=""></i>bike</button> by the door.</p>
+    <p>A small <button data-part="photo" type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/dune-house.jpg" alt=""></i>house in the dunes</button> with a <span style="white-space: nowrap"><button data-part="photo" type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/table.jpg" alt=""></i>long table</button>,</span> <button data-part="photo" type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt=""></i>bread</button> at eight and a <button data-part="photo" type="button" aria-expanded="false"><i><img src="https://okkernoot.dev/lib/media/photos/bike-shop.jpg" alt=""></i>bike</button> by the door.</p>
   </div>
 `;
 
 customElements.define("okk-text-shimmer", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TextShimmer";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

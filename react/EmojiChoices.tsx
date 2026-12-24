@@ -139,7 +139,7 @@ export function EmojiChoices() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiChoices" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
           <div
@@ -148,7 +148,7 @@ export function EmojiChoices() {
             aria-label="Category"
             data-em-group=""
           >
-            <button type="button" role="radio" aria-checked="true">
+            <button data-part="category" type="button" role="radio" aria-checked="true">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/house.webp"
@@ -160,7 +160,7 @@ export function EmojiChoices() {
               />
               <span>Homes</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/bed.webp"
@@ -172,7 +172,7 @@ export function EmojiChoices() {
               />
               <span>Rooms</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/sailboat.webp"
@@ -184,7 +184,7 @@ export function EmojiChoices() {
               />
               <span>Boats</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/bicycle.webp"
@@ -196,7 +196,7 @@ export function EmojiChoices() {
               />
               <span>Bikes</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="category" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/guitar.webp"
@@ -208,7 +208,7 @@ export function EmojiChoices() {
               />
               <span>Music</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/cake.webp"
@@ -220,7 +220,7 @@ export function EmojiChoices() {
               />
               <span>Party</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/camera.webp"
@@ -232,7 +232,7 @@ export function EmojiChoices() {
               />
               <span>Photo</span>
             </button>{" "}
-            <button type="button" role="radio" aria-checked="false">
+            <button data-part="option" type="button" role="radio" aria-checked="false">
               <img
                 className="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [[aria-checked=true]_&]:animate-[cf-em-hop_.5s_var(--ease-spring)] motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/realistic/coffee-cup.webp"
@@ -270,6 +270,7 @@ export function EmojiChoices() {
                 />
                 <span>Notifications</span>
                 <button
+                  data-part="toggle"
                   className="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                   type="button"
                   role="switch"
@@ -292,6 +293,7 @@ export function EmojiChoices() {
                 />
                 <span>Sign in with a code</span>
                 <button
+                  data-part="toggle"
                   className="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                   type="button"
                   role="switch"
@@ -314,6 +316,7 @@ export function EmojiChoices() {
                 />
                 <span>Backup every night</span>
                 <button
+                  data-part="toggle"
                   className="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                   type="button"
                   role="switch"

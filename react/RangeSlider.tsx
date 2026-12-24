@@ -61,7 +61,7 @@ export function RangeSlider() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="RangeSlider" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "460px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -89,8 +89,24 @@ export function RangeSlider() {
             className="absolute inset-x-0 top-[13px] h-1.5 rounded-[3px] bg-[color-mix(in_srgb,var(--ink-strong)_11%,transparent)]"
           />
           <div className="cf-range-fill absolute top-[13px] h-1.5 bg-(--ink-strong)" />
-          <input type="range" min="0" max="300" step="5" defaultValue="60" aria-label="Minimum" />
-          <input type="range" min="0" max="300" step="5" defaultValue="180" aria-label="Maximum" />
+          <input
+            data-part="minimum"
+            type="range"
+            min="0"
+            max="300"
+            step="5"
+            defaultValue="60"
+            aria-label="Minimum"
+          />
+          <input
+            data-part="maximum"
+            type="range"
+            min="0"
+            max="300"
+            step="5"
+            defaultValue="180"
+            aria-label="Maximum"
+          />
         </div>
         <div
           style={{ display: "flex", justifyContent: "space-between", marginTop: "6px" }}
@@ -101,6 +117,7 @@ export function RangeSlider() {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "16px", marginTop: "22px" }}>
           <button
+            data-part="clear"
             className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             id="rgx"
@@ -109,6 +126,7 @@ export function RangeSlider() {
             Clear
           </button>
           <button
+            data-part="show"
             className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             id="rgb"

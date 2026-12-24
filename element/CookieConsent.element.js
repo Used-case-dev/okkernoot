@@ -12,28 +12,29 @@ const HTML = `
       <div class="x-ck__m">
         <div><label>
             <span>Count visits<small>Without your name</small></span>
-            <button type="button" role="switch" aria-checked="false"></button>
+            <button data-part="switch" type="button" role="switch" aria-checked="false"></button>
           </label><label>
             <span>Remember what you looked at<small>To show it again next time</small></span>
-            <button type="button" role="switch" aria-checked="false"></button>
+            <button data-part="switch" type="button" role="switch" aria-checked="false"></button>
           </label><label>
             <span>Ads on other sites<small>Shared with Meta and Google</small></span>
-            <button type="button" role="switch" aria-checked="false"></button>
+            <button data-part="switch" type="button" role="switch" aria-checked="false"></button>
           </label></div>
       </div>
       <div class="x-ck__b">
-        <button class="cf-b cf-b--soft" type="button" data-e>No</button>
-        <button class="cf-b cf-b--soft" type="button" data-e>Yes, all</button>
-        <button class="cf-b cf-b--text" type="button" data-c aria-expanded="false">Choose</button>
+        <button data-part="no" class="cf-b cf-b--soft" type="button" data-e>No</button>
+        <button data-part="yes-all" class="cf-b cf-b--soft" type="button" data-e>Yes, all</button>
+        <button data-part="choose" class="cf-b cf-b--text" type="button" data-c aria-expanded="false">Choose</button>
       </div>
     </section>
-    <button class="x-ck__a" type="button">Cookies</button>
+    <button data-part="cookies" class="x-ck__a" type="button">Cookies</button>
   </div>
 `;
 
 customElements.define("okk-cookie-consent", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "CookieConsent";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

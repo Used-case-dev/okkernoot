@@ -7,18 +7,18 @@ const ready = styles(import.meta.url, "okkernoot.css", "Segmented.css");
 const HTML = `
   <div class="cf-col" style="width: 100%; max-width: 380px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-seg" role="group">
-      <button aria-pressed="true">Log in</button>
-      <button aria-pressed="false">Sign up</button>
+      <button data-part="option" aria-pressed="true">Log in</button>
+      <button data-part="option" aria-pressed="false">Sign up</button>
     </div>
     <div class="cf-seg" role="group">
-      <button aria-pressed="false">List</button>
-      <button aria-pressed="true">Cards</button>
-      <button aria-pressed="false">Timeline</button>
+      <button data-part="option" aria-pressed="false">List</button>
+      <button data-part="option" aria-pressed="true">Cards</button>
+      <button data-part="option" aria-pressed="false">Timeline</button>
     </div>
     <div class="cf-tabs" role="group">
-      <button aria-pressed="false">Day</button>
-      <button aria-pressed="false">Week</button>
-      <button aria-pressed="true">Month</button>
+      <button data-part="option" aria-pressed="false">Day</button>
+      <button data-part="option" aria-pressed="false">Week</button>
+      <button data-part="option" aria-pressed="true">Month</button>
     </div>
   </div>
 `;
@@ -26,6 +26,7 @@ const HTML = `
 customElements.define("okk-segmented", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Segmented";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

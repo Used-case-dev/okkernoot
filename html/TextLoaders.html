@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="TextLoaders.css">
 
-<div class="okk" id="okk-textloaders">
+<div class="okk" data-okk="TextLoaders" id="okk-textloaders">
   <div class="cf-spins">
     <div class="cf-spins__f"><div class="cf-segs" role="radiogroup" aria-label="Kind"></div></div>
     <div class="cf-spins__g"></div>
@@ -182,7 +182,7 @@
       Object.keys(X).forEach(function (q) {
         if (k !== "All" && k !== q) return;
         X[q].forEach(function (x) {
-          var b = document.createElement("button");
+          var b = document.createElement("button"); b.dataset.part = "copy";
           b.type = "button";
           b.setAttribute("aria-label", "Copy " + x[0]);
           b.innerHTML = '<pre aria-hidden="true"></pre><span>' + x[0] + "</span>";
@@ -208,7 +208,7 @@
       N += X[q].length;
     });
     ["All"].concat(Object.keys(X)).forEach(function (k) {
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "group";
       b.type = "button";
       b.setAttribute("role", "radio");
       b.dataset.k = k;

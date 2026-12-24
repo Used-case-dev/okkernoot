@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-editor",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Editor" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -20,10 +20,10 @@ import { mount } from "./okkernoot.js";
         aria-label="Text"
         hidden
       >
-        <button type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
-        <button type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
-        <button type="button" data-c="h2" aria-label="Heading">H</button>
-        <button type="button" data-c="mark" aria-label="Mark">
+        <button data-part="bold" type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
+        <button data-part="italic" type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
+        <button data-part="heading" type="button" data-c="h2" aria-label="Heading">H</button>
+        <button data-part="mark" type="button" data-c="mark" aria-label="Mark">
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -39,7 +39,7 @@ import { mount } from "./okkernoot.js";
             <path d="m14 7 3 3"></path>
           </svg>
         </button>
-        <button type="button" data-c="link" aria-label="Link">
+        <button data-part="link" type="button" data-c="link" aria-label="Link">
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -57,6 +57,7 @@ import { mount } from "./okkernoot.js";
         </button>
       </div>
       <div
+        data-part="your-text"
         class="cf-wrt-t text-[18px]/[30px] font-normal text-(--ink) outline-none [font-feature-settings:normal] [&_h2]:mx-0 [&_h2]:text-[22px]/[30px] [&_h2]:mt-8.5 [&_h2]:mb-1.5 [&_h2]:font-medium [&_h2]:tracking-[-.03em] [&_h2]:text-(--ink-strong) [&_h2]:[font-feature-settings:normal] [&_p]:mx-0 [&_p]:mt-0 [&_p]:mb-4.5 [&_mark]:py-px [&_mark]:px-[3px] [&_mark]:rounded-[5px] [&_mark]:bg-(--surface-chip) [&_mark]:text-inherit [&_a]:text-inherit [&_a]:[text-underline-offset:4px]"
         contenteditable="true"
         spellcheck="false"

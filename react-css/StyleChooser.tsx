@@ -86,7 +86,7 @@ export function StyleChooser() {
     }
     g.innerHTML = D.map(function (d, i) {
       return (
-        '<button type="button" role="radio" aria-checked="' +
+        '<button data-part=time type="button" role="radio" aria-checked="' +
         !i +
         '" style="' +
         vars(d).replace(/"/g, "") +
@@ -111,13 +111,13 @@ export function StyleChooser() {
     p.style.cssText = vars(D[0]);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="StyleChooser" ref={root}>
       <div className="cf-pg" id="sc">
         <div className="cf-look" role="radiogroup" aria-label="Look" />
         <div className="cf-lookp">
           <h2>Your first lesson is on us</h2>
           <p>Come on Thursday, bring nothing.</p>
-          <button type="button" data-do="toast:See you on Thursday">Save my place</button>
+          <button data-part="save-my-place" type="button" data-do="toast:See you on Thursday">Save my place</button>
         </div>
       </div>
     </div>

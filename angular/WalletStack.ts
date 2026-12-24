@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-wallet-stack",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "WalletStack" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -22,6 +22,7 @@ import { mount } from "./okkernoot.js";
           class="cf-wst-c relative h-93 [&_span]:flex [&_span]:justify-between [&_span]:items-center [&_small]:text-[14px]/[20px] [&_small]:font-normal [&_small]:font-(family-name:--font-mono) [&_small]:tracking-[.06em] [&_small]:[font-feature-settings:normal]"
         >
           <button
+            data-part="account"
             type="button"
             class="d absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-left font-medium font-(family-name:--font-sans) text-[#0a0a0b] cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
           >
@@ -49,6 +50,7 @@ import { mount } from "./okkernoot.js";
           </button>
           <button
             class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
+            data-part="account"
             type="button"
           >
             <img
@@ -75,6 +77,7 @@ import { mount } from "./okkernoot.js";
           </button>
           <button
             class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
+            data-part="account"
             type="button"
           >
             <img

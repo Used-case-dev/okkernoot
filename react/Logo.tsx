@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Logo() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Logo">
       <div
         style={{ padding: "clamp(20px, 6vw, 28px)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "28px" }}
       >

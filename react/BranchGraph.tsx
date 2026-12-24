@@ -123,7 +123,7 @@ export function BranchGraph() {
     draw(1);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BranchGraph" ref={root}>
       <div
         className="w-full max-w-245 my-0 mx-auto py-0 px-3.5 text-[14.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
         id="bg"
@@ -133,6 +133,7 @@ export function BranchGraph() {
         />
         <div className="flex flex-wrap justify-center gap-2 mt-3.5">
           <button
+            data-part="bring-it-together"
             className="relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
             type="button"
           >

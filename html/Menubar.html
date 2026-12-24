@@ -2,61 +2,61 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Menubar.css">
 
-<div class="okk" id="okk-menubar">
+<div class="okk" data-okk="Menubar" id="okk-menubar">
   <div
     style="padding: 18px 22px; width: 100%; max-width: 332px; margin: 0 auto; box-sizing: border-box; min-height: 313px"
   >
     <div class="cf-menubar" id="mb" role="menubar">
       <div>
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">File</button>
+        <button data-part="file" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">File</button>
         <div class="cf-menu" hidden>
-          <div class="cf-menu__item">New document<span class="cf-kbd">⌘N</span></div>
-          <div class="cf-menu__item">Open<span class="cf-kbd">⌘O</span></div>
-          <div class="cf-menu__item">Make a copy</div>
+          <div data-part="menu-item" class="cf-menu__item">New document<span class="cf-kbd">⌘N</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Open<span class="cf-kbd">⌘O</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Make a copy</div>
           <hr>
-          <div class="cf-menu__item">Export as PDF</div>
-          <div class="cf-menu__item">Print<span class="cf-kbd">⌘P</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Export as PDF</div>
+          <div data-part="menu-item" class="cf-menu__item">Print<span class="cf-kbd">⌘P</span></div>
         </div>
       </div>
       <div>
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="true">Edit</button>
+        <button data-part="edit" type="button" role="menuitem" aria-haspopup="true" aria-expanded="true">Edit</button>
         <div class="cf-menu">
-          <div class="cf-menu__item">Undo<span class="cf-kbd">⌘Z</span></div>
-          <div class="cf-menu__item" aria-disabled="true">Again<span class="cf-kbd">⇧⌘Z</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Undo<span class="cf-kbd">⌘Z</span></div>
+          <div data-part="menu-item" class="cf-menu__item" aria-disabled="true">Again<span class="cf-kbd">⇧⌘Z</span></div>
           <hr>
-          <div class="cf-menu__item">Cut<span class="cf-kbd">⌘X</span></div>
-          <div class="cf-menu__item on">Copy<span class="cf-kbd">⌘C</span></div>
-          <div class="cf-menu__item">Paste<span class="cf-kbd">⌘V</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Cut<span class="cf-kbd">⌘X</span></div>
+          <div data-part="menu-item" class="cf-menu__item on">Copy<span class="cf-kbd">⌘C</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Paste<span class="cf-kbd">⌘V</span></div>
           <hr>
-          <div class="cf-menu__item">Find and replace<span class="cf-kbd">⌘F</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Find and replace<span class="cf-kbd">⌘F</span></div>
         </div>
       </div>
       <div>
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">View</button>
+        <button data-part="view" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">View</button>
         <div class="cf-menu" hidden>
-          <div class="cf-menu__item" data-tick><span class="tick">✓</span>Sidebar<span class="cf-kbd">⌘\</span></div>
-          <div class="cf-menu__item" data-tick><span class="tick"></span>Count words</div>
-          <div class="cf-menu__item" data-tick><span class="tick">✓</span>Comments</div>
+          <div data-part="menu-item" class="cf-menu__item" data-tick><span class="tick">✓</span>Sidebar<span class="cf-kbd">⌘\</span></div>
+          <div data-part="menu-item" class="cf-menu__item" data-tick><span class="tick"></span>Count words</div>
+          <div data-part="menu-item" class="cf-menu__item" data-tick><span class="tick">✓</span>Comments</div>
           <hr>
-          <div class="cf-menu__item">Zoom in<span class="cf-kbd">⌘+</span></div>
-          <div class="cf-menu__item">Zoom out<span class="cf-kbd">⌘-</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Zoom in<span class="cf-kbd">⌘+</span></div>
+          <div data-part="menu-item" class="cf-menu__item">Zoom out<span class="cf-kbd">⌘-</span></div>
         </div>
       </div>
       <div>
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Insert</button>
+        <button data-part="insert" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Insert</button>
         <div class="cf-menu" hidden>
-          <div class="cf-menu__item">Image</div>
-          <div class="cf-menu__item">Table</div>
-          <div class="cf-menu__item">Task list</div>
-          <div class="cf-menu__item">Code</div>
+          <div data-part="menu-item" class="cf-menu__item">Image</div>
+          <div data-part="menu-item" class="cf-menu__item">Table</div>
+          <div data-part="menu-item" class="cf-menu__item">Task list</div>
+          <div data-part="menu-item" class="cf-menu__item">Code</div>
         </div>
       </div>
       <div>
-        <button type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Help</button>
+        <button data-part="help" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false">Help</button>
         <div class="cf-menu" hidden>
-          <div class="cf-menu__item">Shortcuts<span class="cf-kbd">?</span></div>
-          <div class="cf-menu__item">What is new</div>
-          <div class="cf-menu__item">Contact</div>
+          <div data-part="menu-item" class="cf-menu__item">Shortcuts<span class="cf-kbd">?</span></div>
+          <div data-part="menu-item" class="cf-menu__item">What is new</div>
+          <div data-part="menu-item" class="cf-menu__item">Contact</div>
         </div>
       </div>
     </div>

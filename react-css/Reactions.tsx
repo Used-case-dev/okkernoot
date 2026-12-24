@@ -39,7 +39,7 @@ export function Reactions() {
       w.innerHTML =
         R.map(function (r) {
           return (
-            '<button type="button" class="cf-tip' +
+            '<button data-part=reaction type="button" class="cf-tip' +
             (r[0] === pop ? " pop" : "") +
             '" data-k="' +
             r[0] +
@@ -57,11 +57,11 @@ export function Reactions() {
             "</button>"
           );
         }).join("") +
-        '<button class="cf-ib" type="button" data-add data-tip="React" aria-label="Add a reaction"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12.5A7.5 7.5 0 1 1 11.5 5"/><path d="M8.5 14a4 4 0 0 0 6 .8M9 9.5h.01M14 9.5h.01M19 3v5M16.5 5.5h5"/></svg></button><div class="cf-react__pick" hidden>' +
+        '<button data-part=add-reaction class="cf-ib" type="button" data-add data-tip="React" aria-label="Add a reaction"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12.5A7.5 7.5 0 1 1 11.5 5"/><path d="M8.5 14a4 4 0 0 0 6 .8M9 9.5h.01M14 9.5h.01M19 3v5M16.5 5.5h5"/></svg></button><div class="cf-react__pick" hidden>' +
         Object.keys(I)
           .map(function (k) {
             return (
-              '<button class="cf-ib" type="button" data-pick="' +
+              '<button data-part=pick class="cf-ib" type="button" data-pick="' +
               k +
               '" data-tip="' +
               N[k] +
@@ -116,7 +116,7 @@ export function Reactions() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Reactions" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "501px", margin: "0 auto", boxSizing: "border-box" }}
       >

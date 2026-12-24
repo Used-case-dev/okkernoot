@@ -2,18 +2,19 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="OtpInput.css">
 
-<div class="okk" id="okk-otpinput">
+<div class="okk" data-okk="OtpInput" id="okk-otpinput">
   <div style="padding:32px 28px;width:100%;max-width:378px;margin:0 auto;box-sizing:border-box">
     <h2 class="cf-h2">Enter the code</h2>
     <p class="cf-sub" style="font-size:14px;margin:4px 0 20px">We sent six digits to nora@studionorth.com</p>
     <div class="cf-otp" id="otp"><input
+        data-part="six-digit-code"
         inputmode="numeric"
         autocomplete="one-time-code"
         maxlength="6"
         aria-label="Six digit code"
         value="481"
       ><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__gap"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span><span class="cf-otp__c"></span></div>
-    <p class="cf-item__s" id="otpm" style="margin:16px 0 0">No mail yet? <button class="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button></p>
+    <p class="cf-item__s" id="otpm" style="margin:16px 0 0">No mail yet? <button data-part="send-again" class="cf-btn cf-btn--text" id="otpr" disabled>Send again in 0:24</button></p>
   </div>
 </div>
 

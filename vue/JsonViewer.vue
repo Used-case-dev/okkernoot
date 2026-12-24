@@ -44,7 +44,7 @@ onMounted(() => {
         op = arr ? "[" : "{",
         cl = arr ? "]" : "}";
       return (
-        '<button class="tg [.cf-json_&]:p-0 [.cf-json_&]:border-0 [.cf-json_&]:[font:inherit] [.cf-json_&]:inline-block [.cf-json_&]:mr-1 [.cf-json_&]:text-(--ink-faint) [.cf-json_&]:cursor-pointer [.cf-json_&]:bg-transparent [.cf-json_&]:bg-none [.cf-json_&]:[transition:transform_var(--dur-fast)] [.cf-json_&[aria-expanded=false]]:transform-[rotate(-90deg)] [.cf-json_&:hover]:text-(--ink-strong)" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
+        '<button data-part=expand-or-collapse class="tg [.cf-json_&]:p-0 [.cf-json_&]:border-0 [.cf-json_&]:[font:inherit] [.cf-json_&]:inline-block [.cf-json_&]:mr-1 [.cf-json_&]:text-(--ink-faint) [.cf-json_&]:cursor-pointer [.cf-json_&]:bg-transparent [.cf-json_&]:bg-none [.cf-json_&]:[transition:transform_var(--dur-fast)] [.cf-json_&[aria-expanded=false]]:transform-[rotate(-90deg)] [.cf-json_&:hover]:text-(--ink-strong)" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
         op +
         '<span class="dots [.cf-json_&]:hidden [.cf-json_&]:text-(--ink-faint)"> ' +
         ks.length +
@@ -99,7 +99,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="JsonViewer" ref="root">
     <div style="padding: 22px 28px; width: 100%; max-width: 640px; margin: 0 auto; box-sizing: border-box">
       <div
         class="text-[13px]/[18px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
@@ -110,6 +110,7 @@ onBeforeUnmount(() => stop?.());
         id="jv"
       >
         <button
+          data-part="copy"
           class="cf-ib absolute right-2 top-2 inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:font-(family-name:--font-sans) data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
           type="button"
           data-tip="Copy"

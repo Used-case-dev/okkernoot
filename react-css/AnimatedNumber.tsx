@@ -53,7 +53,7 @@ export function AnimatedNumber() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AnimatedNumber" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "271px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -63,8 +63,8 @@ export function AnimatedNumber() {
           <span className="cf-stat__delta" id="odd" style={{ whiteSpace: "nowrap" }} />
         </div>
         <div style={{ display: "flex", gap: "8px", marginTop: "20px" }}>
-          <button className="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
-          <button className="cf-btn" type="button" data-v="-95">Refund</button>
+          <button data-part="class-card-sold" className="cf-btn cf-btn--soft" type="button" data-v="240">Class card sold</button>
+          <button data-part="refund" className="cf-btn" type="button" data-v="-95">Refund</button>
         </div>
       </div>
     </div>

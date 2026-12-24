@@ -16,35 +16,35 @@ export function Breadcrumb() {
     queryAll('.cf-bc a[href]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Breadcrumb" ref={root}>
       <div
         style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "22px", width: "100%", maxWidth: "508px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <nav className="cf-bc" aria-label="Breadcrumb">
-          <a href="#">Projects</a>
+          <a data-part="level" href="#">Projects</a>
           <span className="cf-bc__sep">/</span>
-          <a href="#">Light Room</a>
+          <a data-part="level" href="#">Light Room</a>
           <span className="cf-bc__sep">/</span>
-          <a aria-current="page">Schedule January</a>
+          <a data-part="level" aria-current="page">Schedule January</a>
         </nav>
         <nav className="cf-bc" aria-label="Breadcrumb">
-          <a href="#">Studio North</a>
+          <a data-part="level" href="#">Studio North</a>
           <span className="cf-bc__sep">/</span>
           <span className="cf-dd" id="bcm">
-            <button type="button" aria-label="More levels" aria-expanded="false">…</button>
+            <button data-part="more-levels" type="button" aria-label="More levels" aria-expanded="false">…</button>
             <div className="cf-pop" hidden style={{ minWidth: "180px" }}>
-              <button className="cf-listbox__o" type="button">Customers</button>
-              <button className="cf-listbox__o" type="button">Garden Works Hoorn</button>
+              <button data-part="level" className="cf-listbox__o" type="button">Customers</button>
+              <button data-part="level" className="cf-listbox__o" type="button">Garden Works Hoorn</button>
             </div>
           </span>
           <span className="cf-bc__sep">/</span>
-          <a href="#">Campaigns</a>
+          <a data-part="level" href="#">Campaigns</a>
           <span className="cf-bc__sep">/</span>
-          <a aria-current="page">Spring 2027</a>
+          <a data-part="level" aria-current="page">Spring 2027</a>
         </nav>
         <nav className="cf-bc" aria-label="Breadcrumb">
           <span className="cf-dd" id="bcw">
-            <button type="button" aria-expanded="false">
+            <button data-part="level" type="button" aria-expanded="false">
               <span className="cf-bc__ws"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" /></span>Studio North<svg
                 viewBox="0 0 24 24"
                 width="13"
@@ -60,7 +60,7 @@ export function Breadcrumb() {
               </svg>
             </button>
             <div className="cf-pop" hidden style={{ minWidth: "200px" }}>
-              <button className="cf-listbox__o" type="button" aria-selected="true">
+              <button data-part="level" className="cf-listbox__o" type="button" aria-selected="true">
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -74,7 +74,7 @@ export function Breadcrumb() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Studio North
               </button>
-              <button className="cf-listbox__o" type="button" aria-selected="false">
+              <button data-part="level" className="cf-listbox__o" type="button" aria-selected="false">
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -93,6 +93,7 @@ export function Breadcrumb() {
           <span className="cf-bc__sep">/</span>
           <span className="cf-dd" id="bcp">
             <button
+              data-part="level"
               type="button"
               aria-expanded="false"
               aria-current="page"
@@ -113,7 +114,7 @@ export function Breadcrumb() {
               </svg>
             </button>
             <div className="cf-pop" hidden style={{ minWidth: "200px" }}>
-              <button className="cf-listbox__o" type="button" aria-selected="true">
+              <button data-part="level" className="cf-listbox__o" type="button" aria-selected="true">
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -127,7 +128,7 @@ export function Breadcrumb() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Website
               </button>
-              <button className="cf-listbox__o" type="button" aria-selected="false">
+              <button data-part="level" className="cf-listbox__o" type="button" aria-selected="false">
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -141,7 +142,7 @@ export function Breadcrumb() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Schedule
               </button>
-              <button className="cf-listbox__o" type="button" aria-selected="false">
+              <button data-part="level" className="cf-listbox__o" type="button" aria-selected="false">
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"

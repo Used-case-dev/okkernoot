@@ -6,8 +6,9 @@ const ready = styles(import.meta.url, "okkernoot.css", "ContactSection.css");
 
 const HTML = `
   <section class="x-cs" id="x-cs">
-    <form>
+    <form data-part="form">
       <p>Hi, I am <label><span></span><input
+            data-part="name"
             size="1"
             name="name"
             autocomplete="name"
@@ -16,11 +17,12 @@ const HTML = `
             required
         ></label></p>
       <p>I want to <span class="x-cs__w" role="group" aria-label="What it is about">
-          <button type="button" aria-pressed="true">see it</button>
-          <button type="button" aria-pressed="false">ask something</button>
-          <button type="button" aria-pressed="false">work with you</button>
+          <button data-part="what-about" type="button" aria-pressed="true">see it</button>
+          <button data-part="what-about" type="button" aria-pressed="false">ask something</button>
+          <button data-part="what-about" type="button" aria-pressed="false">work with you</button>
         </span></p>
       <p>Write back to <label><span></span><input
+            data-part="mail"
             size="1"
             name="mail"
             type="email"
@@ -30,8 +32,8 @@ const HTML = `
             required
         ></label></p>
       <div class="x-cs__f">
-        <span>Or call <a href="tel:+12025550148">202 555 0148</a>, until five</span>
-        <button class="cf-b cf-b--main" type="submit">Send it</button>
+        <span>Or call <a data-part="link" href="tel:+12025550148">202 555 0148</a>, until five</span>
+        <button data-part="send" class="cf-b cf-b--main" type="submit">Send it</button>
       </div>
     </form>
   </section>
@@ -40,6 +42,7 @@ const HTML = `
 customElements.define("okk-contact-section", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ContactSection";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

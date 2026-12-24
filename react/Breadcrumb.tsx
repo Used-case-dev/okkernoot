@@ -15,7 +15,7 @@ export function Breadcrumb() {
     queryAll('.cf-bc a[href]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Breadcrumb" ref={root}>
       <div
         style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "22px", width: "100%", maxWidth: "508px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -25,6 +25,7 @@ export function Breadcrumb() {
         >
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             href="#"
           >
             Projects
@@ -36,6 +37,7 @@ export function Breadcrumb() {
           </span>
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             href="#"
           >
             Light Room
@@ -47,6 +49,7 @@ export function Breadcrumb() {
           </span>
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             aria-current="page"
           >
             Schedule January
@@ -58,6 +61,7 @@ export function Breadcrumb() {
         >
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             href="#"
           >
             Studio North
@@ -73,6 +77,7 @@ export function Breadcrumb() {
           >
             <button
               className="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+              data-part="more-levels"
               type="button"
               aria-label="More levels"
               aria-expanded="false"
@@ -85,12 +90,14 @@ export function Breadcrumb() {
               style={{ minWidth: "180px" }}
             >
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
               >
                 Customers
               </button>
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
               >
@@ -105,6 +112,7 @@ export function Breadcrumb() {
           </span>
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             href="#"
           >
             Campaigns
@@ -116,6 +124,7 @@ export function Breadcrumb() {
           </span>
           <a
             className="inline-flex items-center gap-1.5 h-7 py-0 px-1.5 rounded-[6px] border-0 bg-transparent text-inherit no-underline [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+            data-part="level"
             aria-current="page"
           >
             Spring 2027
@@ -131,6 +140,7 @@ export function Breadcrumb() {
           >
             <button
               className="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+              data-part="level"
               type="button"
               aria-expanded="false"
             >
@@ -166,6 +176,7 @@ export function Breadcrumb() {
               style={{ minWidth: "200px" }}
             >
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
                 aria-selected="true"
@@ -187,6 +198,7 @@ export function Breadcrumb() {
                 </svg>Studio North
               </button>
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
                 aria-selected="false"
@@ -220,6 +232,7 @@ export function Breadcrumb() {
           >
             <button
               className="aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
+              data-part="level"
               type="button"
               aria-expanded="false"
               aria-current="page"
@@ -249,6 +262,7 @@ export function Breadcrumb() {
               style={{ minWidth: "200px" }}
             >
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
                 aria-selected="true"
@@ -270,6 +284,7 @@ export function Breadcrumb() {
                 </svg>Website
               </button>
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
                 aria-selected="false"
@@ -291,6 +306,7 @@ export function Breadcrumb() {
                 </svg>Schedule
               </button>
               <button
+                data-part="level"
                 className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-selected:text-(--ink-strong) aria-[current=page]:text-(--ink-strong) aria-[current=page]:cursor-default hover:aria-[current=page]:bg-transparent hover:aria-[current=page]:bg-none"
                 type="button"
                 aria-selected="false"

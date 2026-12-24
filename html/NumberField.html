@@ -2,12 +2,12 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="NumberField.css">
 
-<div class="okk" id="okk-numberfield">
+<div class="okk" data-okk="NumberField" id="okk-numberfield">
   <div style="padding: 20px 28px; width: 100%; max-width: 560px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-numrow">
       <label>Places per class</label>
       <div class="cf-stepper" id="stp">
-        <button type="button" aria-label="Less" data-d="-1">
+        <button data-part="less" type="button" aria-label="Less" data-d="-1">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -22,7 +22,7 @@
           </svg>
         </button>
         <span aria-live="polite">12</span>
-        <button type="button" aria-label="More" data-d="1">
+        <button data-part="more" type="button" aria-label="More" data-d="1">
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -42,25 +42,26 @@
       <label for="nmo">Price per class</label>
       <div class="cf-affix" style="max-width: 220px">
         <span>$</span>
-        <input id="nmo" inputmode="decimal" value="18.50">
+        <input data-part="digit" id="nmo" inputmode="decimal" value="18.50">
         <span>incl. VAT</span>
       </div>
     </div>
     <div class="cf-numrow">
       <label for="ntel">Phone</label>
       <div class="cf-affix" style="max-width: 260px">
-        <select aria-label="Country code">
+        <select data-part="country-code" aria-label="Country code">
           <option>+31</option>
           <option>+32</option>
           <option>+49</option>
           <option>+44</option>
         </select>
-        <input id="ntel" type="tel" inputmode="tel" value="6 12 34 56 78">
+        <input data-part="phone" id="ntel" type="tel" inputmode="tel" value="6 12 34 56 78">
       </div>
     </div>
     <div class="cf-numrow">
       <label>Length</label>
       <div
+        data-part="length-in-minutes"
         class="cf-scrubv"
         id="scr"
         role="slider"

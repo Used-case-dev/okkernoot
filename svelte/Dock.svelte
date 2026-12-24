@@ -50,7 +50,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="Dock" use:start>
   <div
     class="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
     style="min-height: 300px; align-content: end"
@@ -61,6 +61,7 @@
       aria-label="Apps"
     >
       <button
+        data-part="app"
         class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -76,6 +77,7 @@
         >Notion</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -91,6 +93,7 @@
         >Slack</span>
       </button>
       <button
+        data-part="app"
         class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -106,6 +109,7 @@
         >Figma</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -121,6 +125,7 @@
         >Linear</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -136,6 +141,7 @@
         >GitHub</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -151,6 +157,7 @@
         >Gmail</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
@@ -166,6 +173,7 @@
         >Stripe</span>
       </button>
       <button
+        data-part="app"
         class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >

@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="SiteTree.css">
 
-<div class="okk" id="okk-sitetree">
+<div class="okk" data-okk="SiteTree" id="okk-sitetree">
   <div class="cf-stree">
     <div class="cf-stree__w" id="sx"><svg></svg></div>
   </div>
@@ -26,7 +26,7 @@
       shut = {},
       E = [];
     function node(t, k) {
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "page";
       b.type = "button";
       b.className = "cf-gbtn cf-stree__n" + (k === 0 ? " cf-stree__n--root" : "");
       b.innerHTML = t;

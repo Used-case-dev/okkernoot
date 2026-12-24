@@ -10,7 +10,7 @@ const HTML = `
       <div class="cf-umsg">
         <div class="cf-umsg__b">Make a table of my campaigns this month</div>
         <div class="cf-acts2">
-          <button class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
+          <button data-part="copy" class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -26,7 +26,7 @@ const HTML = `
               <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Edit" aria-label="Edit">
+          <button data-part="edit" class="cf-ib" data-tip="Edit" aria-label="Edit">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -74,7 +74,7 @@ const HTML = `
           </tbody>
         </table>
         <div class="cf-acts2">
-          <button class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
+          <button data-part="copy" class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -90,7 +90,13 @@ const HTML = `
               <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Good answer" aria-label="Good answer" data-toggle>
+          <button
+            data-part="good-answer"
+            class="cf-ib"
+            data-tip="Good answer"
+            aria-label="Good answer"
+            data-toggle
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -108,7 +114,13 @@ const HTML = `
               ></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Bad answer" aria-label="Bad answer" data-toggle>
+          <button
+            data-part="bad-answer"
+            class="cf-ib"
+            data-tip="Bad answer"
+            aria-label="Bad answer"
+            data-toggle
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -128,7 +140,13 @@ const HTML = `
               </g>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Read aloud" aria-label="Read aloud" data-do="press">
+          <button
+            data-part="read-aloud"
+            class="cf-ib"
+            data-tip="Read aloud"
+            aria-label="Read aloud"
+            data-do="press"
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -145,6 +163,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="share"
             class="cf-ib"
             data-tip="Share"
             aria-label="Share"
@@ -164,7 +183,7 @@ const HTML = `
               <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Again" aria-label="Again" data-again>
+          <button data-part="again" class="cf-ib" data-tip="Again" aria-label="Again" data-again>
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -181,6 +200,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="more"
             class="cf-ib"
             data-tip="More"
             aria-label="More"
@@ -207,7 +227,7 @@ const HTML = `
       <div class="cf-umsg">
         <div class="cf-umsg__b">Which one should I scale up?</div>
         <div class="cf-acts2">
-          <button class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
+          <button data-part="copy" class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:.cf-umsg__b">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -223,7 +243,7 @@ const HTML = `
               <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Edit" aria-label="Edit">
+          <button data-part="edit" class="cf-ib" data-tip="Edit" aria-label="Edit">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -243,7 +263,7 @@ const HTML = `
       <div class="cf-amsg is-last">
         <p>Winter deal: it has the lowest cost per lead ($6.86) and conversion has gone up for three weeks. Raise the budget in steps of 20% and look again after four days.</p>
         <div class="cf-acts2">
-          <button class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
+          <button data-part="copy" class="cf-ib" data-tip="Copy" aria-label="Copy" data-do="copy:p">
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -259,7 +279,13 @@ const HTML = `
               <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Good answer" aria-label="Good answer" data-toggle>
+          <button
+            data-part="good-answer"
+            class="cf-ib"
+            data-tip="Good answer"
+            aria-label="Good answer"
+            data-toggle
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -277,7 +303,13 @@ const HTML = `
               ></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Bad answer" aria-label="Bad answer" data-toggle>
+          <button
+            data-part="bad-answer"
+            class="cf-ib"
+            data-tip="Bad answer"
+            aria-label="Bad answer"
+            data-toggle
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -297,7 +329,13 @@ const HTML = `
               </g>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Read aloud" aria-label="Read aloud" data-do="press">
+          <button
+            data-part="read-aloud"
+            class="cf-ib"
+            data-tip="Read aloud"
+            aria-label="Read aloud"
+            data-do="press"
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -314,6 +352,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="share"
             class="cf-ib"
             data-tip="Share"
             aria-label="Share"
@@ -333,7 +372,7 @@ const HTML = `
               <path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Again" aria-label="Again" data-again>
+          <button data-part="again" class="cf-ib" data-tip="Again" aria-label="Again" data-again>
             <svg
               viewBox="0 0 24 24"
               width="15"
@@ -350,6 +389,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="more"
             class="cf-ib"
             data-tip="More"
             aria-label="More"
@@ -380,6 +420,7 @@ const HTML = `
 customElements.define("okk-chat-bubbles", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ChatBubbles";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -412,7 +453,7 @@ customElements.define("okk-chat-bubbles", class extends HTMLElement {
         if (b) {
           var t = b.closest(".cf-umsg").querySelector(".cf-umsg__b"),
             on = t.contentEditable !== "true";
-          t.contentEditable = on;
+          t.contentEditable = on; t.dataset.part = "question";
           b.setAttribute("aria-pressed", on);
           if (on) {
             t.focus();

@@ -43,7 +43,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="StepStrip" ref="root">
     <section
       class="cf-k cf-kd x-strip py-11 px-6 bg-(--surface) text-(--ink-strong) max-[760px]:py-3.5 max-[760px]:px-3 [&_ol]:flex [&_ol]:h-full [&_ol]:transition-[transform] [&_ol]:duration-650 [&_ol]:ease-[cubic-bezier(0.3,0.9,0.2,1)] [&_ol]:transform-[translateX(calc(var(--n,0)_*_-100%_/_var(--c,3)))] [&_li]:px-5 [&_li]:flex-[0_0_calc(100%_/_var(--c,3))] [&_li]:pt-6.5 [&_li]:pb-19.5 [&_li]:flex [&_li]:flex-col [&_li]:shadow-[inset_1px_0_0_#00000012] max-[760px]:[&_ol]:flex-col max-[760px]:[&&_ol]:transform-none max-[760px]:[&&_li]:py-5.5 max-[760px]:[&&_li]:px-4.5 max-[760px]:[&&_li]:flex-none max-[760px]:[&&_li]:shadow-none [&_nav_b]:inset-x-0 [&_nav_b]:absolute [&_nav_b]:text-center [&_nav_b]:text-[23px] [&_nav_b]:font-medium [&_nav_b]:tracking-[-0.04em] [&_nav_b]:pointer-events-none [&_li_b]:block [&&_li_b]:text-[16px] [&_li_b]:font-medium [&_li_b]:mb-[9px] [&_li_p]:text-[14.5px]/[1.42] [&_li_p]:text-(--ink-muted) [&_li_img]:mx-auto [&_li_img]:mt-auto [&_li_img]:mb-0 [&_li_img]:w-full [&_li_img]:h-52.5 [&_li_img]:object-contain [&_li_img]:object-[50%_100%] max-[760px]:[&&_li_img]:h-47.5 max-[760px]:[&&_li_img]:mt-4.5 max-[760px]:[&&_li_img]:object-[50%_50%] max-[760px]:[&_nav_[data-w]]:hidden"
     >
@@ -53,10 +53,10 @@ onBeforeUnmount(() => stop?.());
         <nav
           class="flex col-span-full items-center gap-5 h-15 py-0 px-6 text-[14.5px] max-[760px]:py-0 max-[760px]:px-4.5"
         >
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-w>Shop</button>
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-w>Story</button>
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="shop" data-w>Shop</button>
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="story" data-w>Story</button>
           <b>jarful</b>
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-m>Basket<i
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="basket" data-m>Basket<i
               class="grid items-center justify-items-center min-w-5.5 h-5.5 rounded-[50%] bg-[#58d65c] not-italic text-[12.5px] font-medium"
             >0</i></button>
         </nav>
@@ -73,7 +73,7 @@ onBeforeUnmount(() => stop?.());
               >
                 <path d="M8 4h8v3H8ZM7 7h10v12.5H7ZM11 11l2.5 2-3 2 2 2"></path>
               </svg>
-              <button aria-label="Remove the note" title="Remove">
+              <button data-part="remove-the-note" aria-label="Remove the note" title="Remove">
                 <svg
                   class="flex-none size-[19px] fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round]"
                   viewBox="0 0 24 24"
@@ -91,6 +91,7 @@ onBeforeUnmount(() => stop?.());
         <div class="x-strip-p absolute right-4.5 bottom-4 flex gap-1.5 max-[760px]:hidden">
           <button
             class="grid items-center justify-items-center size-11.5 rounded-full bg-(--surface-sunk) [transition:opacity_0.3s,background_0.2s] hover:bg-(--surface-chip) disabled:opacity-35 disabled:pointer-events-none"
+            data-part="previous-step"
             aria-label="Previous step"
             disabled
           >
@@ -103,6 +104,7 @@ onBeforeUnmount(() => stop?.());
           </button>
           <button
             class="grid items-center justify-items-center size-11.5 rounded-full bg-(--surface-sunk) [transition:opacity_0.3s,background_0.2s] hover:bg-(--surface-chip) disabled:opacity-35 disabled:pointer-events-none"
+            data-part="next-step"
             aria-label="Next step"
           >
             <svg

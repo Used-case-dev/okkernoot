@@ -16,7 +16,7 @@ export function TextShimmer() {
     p.onpointerleave = function (e) { if (e.pointerType !== "touch") auto(1800); }; auto(700);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TextShimmer" ref={root}>
       <div
         className="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:focus-visible]:rounded-[10px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
         id="x-wp"
@@ -24,7 +24,12 @@ export function TextShimmer() {
         <p
           className="w-full max-w-225 m-0 font-normal tracking-[-.05em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,60px)]/[1.26] motion-reduce:transition-none!"
         >
-          A small{" "}<button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+          A small{" "}<button
+            className="motion-reduce:transition-none!"
+            data-part="photo"
+            type="button"
+            aria-expanded="false"
+          >
             <i
               className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
             >
@@ -35,7 +40,12 @@ export function TextShimmer() {
               />
             </i>house in the dunes
           </button>{" "}with a{" "}<span className="motion-reduce:transition-none!" style={{ whiteSpace: "nowrap" }}>
-            <button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+            <button
+              className="motion-reduce:transition-none!"
+              data-part="photo"
+              type="button"
+              aria-expanded="false"
+            >
               <i
                 className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
               >
@@ -47,7 +57,12 @@ export function TextShimmer() {
               </i>long table
             </button>,
           </span>{" "}
-          <button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+          <button
+            className="motion-reduce:transition-none!"
+            data-part="photo"
+            type="button"
+            aria-expanded="false"
+          >
             <i
               className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
             >
@@ -57,7 +72,12 @@ export function TextShimmer() {
                 alt=""
               />
             </i>bread
-          </button>{" "}at eight and a{" "}<button className="motion-reduce:transition-none!" type="button" aria-expanded="false">
+          </button>{" "}at eight and a{" "}<button
+            className="motion-reduce:transition-none!"
+            data-part="photo"
+            type="button"
+            aria-expanded="false"
+          >
             <i
               className="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
             >

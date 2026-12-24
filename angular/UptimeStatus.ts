@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-uptime-status",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "UptimeStatus" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 22px 28px; width: 100%; max-width: 820px; margin: 0 auto; box-sizing: border-box">
@@ -28,6 +28,7 @@ import { mount } from "./okkernoot.js";
           class="relative px-0 pt-3.5 pb-1.5 text-[15px]/[24px] font-medium text-(--ink-strong) [font-feature-settings:normal] before:size-[7px] before:rounded-full before:absolute before:-left-6 before:top-[23px] before:bg-(--ink-faint)"
         >December 12</div>
         <div
+          data-part="event"
           class="relative flex items-center gap-3 w-fit max-w-[calc(100%_+_10px)] -ml-2.5 py-[9px] px-2.5 rounded-(--radius-md) text-[14.5px]/[22px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] before:size-[5px] before:rounded-full before:absolute before:left-[-15px] before:top-1/2 before:mt-[-2.5px] before:bg-(--ink-faint) before:[transition:background-color_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:before:bg-(--ink-strong) hover:before:transform-[scale(1.5)]"
         >Bookings were slow for 14 minutes. Solved by clearing a full queue.<time class="ml-1 text-[12px]/[16px] font-normal text-(--ink-faint) tabular-nums">09:12</time></div>
       </div>

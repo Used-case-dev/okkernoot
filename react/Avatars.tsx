@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Avatars() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Avatars">
       <div className="grid gap-8 p-7">
         <section
           className="grid grid-cols-[170px_minmax(0,1fr)] items-start gap-5 max-[760px]:gap-3 max-[760px]:grid-cols-[minmax(0,1fr)]"

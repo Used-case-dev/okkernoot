@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Rings" v-pre>
     <div
       class="flex flex-wrap items-center gap-(--space-2) p-(--space-6)"
       style="gap: clamp(12px, 3vw, 36px); padding: 32px clamp(16px, 5vw, 32px); width: 100%; max-width: 424px; margin: 0 auto; box-sizing: border-box"

@@ -49,7 +49,7 @@ export function Tabs() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Tabs" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "312px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -59,6 +59,7 @@ export function Tabs() {
           />
           <button
             className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            data-part="tab"
             role="tab"
             aria-selected="true"
           >
@@ -66,6 +67,7 @@ export function Tabs() {
           </button>
           <button
             className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            data-part="tab"
             role="tab"
             aria-selected="false"
           >
@@ -73,6 +75,7 @@ export function Tabs() {
           </button>
           <button
             className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            data-part="tab"
             role="tab"
             aria-selected="false"
           >
@@ -80,6 +83,7 @@ export function Tabs() {
           </button>
           <button
             className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            data-part="tab"
             role="tab"
             aria-selected="false"
           >

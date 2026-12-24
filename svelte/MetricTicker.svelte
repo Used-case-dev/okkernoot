@@ -49,7 +49,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="MetricTicker" use:start>
   <div
     class="grid justify-items-center gap-3 text-[16px]/[24px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal]"
     id="mk"

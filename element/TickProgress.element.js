@@ -21,6 +21,7 @@ const HTML = `
           <dd id="tpe"></dd>
         </dl>
         <button
+          data-part="pause"
           class="cf-btn"
           type="button"
           id="tpb"
@@ -34,6 +35,7 @@ const HTML = `
 customElements.define("okk-tick-progress", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TickProgress";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -123,10 +123,12 @@ export function BranchGraph() {
     draw(1);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BranchGraph" ref={root}>
       <div className="cf-ill" id="bg">
         <div className="cf-brg" />
-        <div className="cf-ill__b"><button className="cf-b cf-b--main" type="button">Bring it together</button></div>
+        <div className="cf-ill__b">
+          <button data-part="bring-it-together" className="cf-b cf-b--main" type="button">Bring it together</button>
+        </div>
       </div>
     </div>
   );

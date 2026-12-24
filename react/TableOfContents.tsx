@@ -40,7 +40,7 @@ export function TableOfContents() {
     spy();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TableOfContents" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)_200px] gap-10 h-full max-[720px]:grid-cols-[1fr]"
         style={{ height: "460px" }}
@@ -138,11 +138,11 @@ export function TableOfContents() {
           <span
             className="cf-toc-bar absolute left-3.5 top-14 w-[1.5px] bg-(--ink-strong) transition-[height] duration-300 ease-(--ease-out)"
           />
-          <a href="#t1">Make an upload link</a>
-          <a href="#t2">What the client sees</a>
-          <a href="#t3">Files and sizes</a>
-          <a href="#t4">Lining up the ads</a>
-          <a href="#t5">Cancelling</a>
+          <a data-part="chapter" href="#t1">Make an upload link</a>
+          <a data-part="chapter" href="#t2">What the client sees</a>
+          <a data-part="chapter" href="#t3">Files and sizes</a>
+          <a data-part="chapter" href="#t4">Lining up the ads</a>
+          <a data-part="chapter" href="#t5">Cancelling</a>
         </nav>
       </div>
     </div>

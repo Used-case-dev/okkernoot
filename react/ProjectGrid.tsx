@@ -32,7 +32,7 @@ export function ProjectGrid() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ProjectGrid" ref={root}>
       <div
         className="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       >
@@ -48,10 +48,10 @@ export function ProjectGrid() {
             role="radiogroup"
             aria-label="Kind of work"
           >
-            <button type="button" role="radio" aria-checked="true" data-f="">All</button>
-            <button type="button" role="radio" aria-checked="false" data-f="product">Product</button>
-            <button type="button" role="radio" aria-checked="false" data-f="site">Website</button>
-            <button type="button" role="radio" aria-checked="false" data-f="print">Print</button>
+            <button data-part="kind-of-work" type="button" role="radio" aria-checked="true" data-f="">All</button>
+            <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="product">Product</button>
+            <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="site">Website</button>
+            <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="print">Print</button>
           </div>
         </div>
         <div
@@ -60,6 +60,7 @@ export function ProjectGrid() {
         >
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="product"
           >
@@ -75,6 +76,7 @@ export function ProjectGrid() {
           </a>
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="product"
           >
@@ -90,6 +92,7 @@ export function ProjectGrid() {
           </a>
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="print"
           >
@@ -105,6 +108,7 @@ export function ProjectGrid() {
           </a>
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="site"
           >
@@ -120,6 +124,7 @@ export function ProjectGrid() {
           </a>
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="product"
           >
@@ -135,6 +140,7 @@ export function ProjectGrid() {
           </a>
           <a
             className="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+            data-part="project"
             href="#"
             data-k="site"
           >

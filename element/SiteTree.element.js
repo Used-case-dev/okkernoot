@@ -13,6 +13,7 @@ const HTML = `
 customElements.define("okk-site-tree", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SiteTree";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -32,7 +33,7 @@ customElements.define("okk-site-tree", class extends HTMLElement {
         shut = {},
         E = [];
       function node(t, k) {
-        var b = document.createElement("button");
+        var b = document.createElement("button"); b.dataset.part = "page";
         b.type = "button";
         b.className = "cf-gbtn cf-stree__n" + (k === 0 ? " cf-stree__n--root" : "");
         b.innerHTML = t;

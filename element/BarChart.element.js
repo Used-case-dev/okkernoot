@@ -9,6 +9,7 @@ const HTML = `
     <b></b>
     <p aria-live="polite"></p>
     <div
+      data-part="bar"
       class="x-bc__c"
       tabindex="0"
       role="slider"
@@ -22,6 +23,7 @@ const HTML = `
 customElements.define("okk-bar-chart", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "BarChart";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

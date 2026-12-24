@@ -18,7 +18,7 @@ export function ActivityHeatmap() {
     g.onpointermove = g.onpointerdown = function (e) { var i = document.elementFromPoint(e.clientX, e.clientY); if (!i || i.tagName !== "I" || i.parentElement !== g || i === old) return; if (old) old.className = ""; old = i; i.className = "on"; b.textContent = i.x[1] || "Closed"; t.textContent = (i.x[1] ? "bookings on " : "on ") + i.x[0].toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); }; g.onpointerleave = rest; build(); onPage(window, "resize", build);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ActivityHeatmap" ref={root}>
       <div className="x-ah" id="x-ah">
         <div className="x-ah__h" aria-live="polite">
           <b />

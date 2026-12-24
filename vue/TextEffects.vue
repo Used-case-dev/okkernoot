@@ -52,7 +52,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="TextEffects" ref="root">
     <div style="padding: 16px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
       <div
         class="cf-fxrow grid grid-cols-[150px_1fr] items-center gap-4 min-h-16 [.cf-fxrow+&]:shadow-[0_-1px_0_var(--line)]"

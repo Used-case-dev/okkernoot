@@ -6,7 +6,7 @@ import "./Avatar.css";
 
 export function Avatar() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Avatar">
       <div className="cf-shw">
         <div className="cf-shw__r">
           Size{" "}<div>

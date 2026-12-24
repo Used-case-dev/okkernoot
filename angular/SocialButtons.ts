@@ -7,7 +7,7 @@ import "./okkernoot.js";
   selector: "okk-social-buttons",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "SocialButtons" },
   styleUrls: ["./okkernoot.css", "./SocialButtons.css"],
   template: `
     <div
@@ -15,6 +15,7 @@ import "./okkernoot.js";
     >
       <div class="grid gap-2"><button
           class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+          data-part="continue-with-google"
           type="button"
           data-do="toast:Google opens"
         ><img
@@ -22,6 +23,7 @@ import "./okkernoot.js";
             src="https://okkernoot.dev/lib/media/brands/google-color.svg"
             alt=""
         >Continue with Google</button> <button
+          data-part="continue-with-apple"
           type="button"
           class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-[#0a0a0b] text-[15.5px]/[20px] font-medium tracking-[-.01em] text-white cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] hover:bg-[#2c2c31]"
           data-do="toast:Apple opens"
@@ -30,6 +32,7 @@ import "./okkernoot.js";
             src="https://okkernoot.dev/lib/media/brands/apple.svg"
             alt=""
         >Continue with Apple</button> <button
+          data-part="continue-with-github"
           type="button"
           class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
           data-do="toast:GitHub opens"
@@ -39,6 +42,7 @@ import "./okkernoot.js";
             alt=""
         >Continue with GitHub</button> <button
           class="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+          data-part="use-passkey"
           type="button"
           data-do="toast:Your passkey opens"
         ><svg
@@ -70,6 +74,7 @@ import "./okkernoot.js";
         </svg>Use a passkey</button></div>
       <div class="grid grid-cols-[repeat(3,58px)] gap-2 max-[700px]:grid-cols-[repeat(3,1fr)]"><button
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+          data-part="google"
           type="button"
           aria-label="Google"
           data-tip="Google"
@@ -80,6 +85,7 @@ import "./okkernoot.js";
             alt=""
           >
         </button> <button
+          data-part="apple"
           type="button"
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
           aria-label="Apple"
@@ -91,6 +97,7 @@ import "./okkernoot.js";
             alt=""
           >
         </button> <button
+          data-part="github"
           type="button"
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
           aria-label="GitHub"
@@ -102,6 +109,7 @@ import "./okkernoot.js";
             alt=""
           >
         </button> <button
+          data-part="x"
           type="button"
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
           aria-label="X"
@@ -114,6 +122,7 @@ import "./okkernoot.js";
           >
         </button> <button
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+          data-part="slack"
           type="button"
           aria-label="Slack"
           data-tip="Slack"
@@ -121,6 +130,7 @@ import "./okkernoot.js";
           <img class="size-5.5 object-contain" src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="">
         </button> <button
           class="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+          data-part="email"
           type="button"
           aria-label="Email"
           data-tip="Email"

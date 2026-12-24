@@ -12,11 +12,11 @@ export function Toast() {
     query('.cf-toast button').addEventListener('click',function(){this.parentNode.firstChild.data='Task restored';this.remove()});
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Toast" ref={root}>
       <div
         style={{ padding: "32px 24px", display: "flex", gap: "12px", flexWrap: "wrap", width: "100%", maxWidth: "320px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="cf-toast">Task archived<button type="button">Undo</button></div>
+        <div className="cf-toast">Task archived<button data-part="undo" type="button">Undo</button></div>
         <div className="cf-toast" style={{ animationDelay: ".2s" }}>Link copied</div>
       </div>
     </div>

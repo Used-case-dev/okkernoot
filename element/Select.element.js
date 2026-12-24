@@ -23,6 +23,7 @@ const HTML = `
       <label id="sl1">Time zone</label>
       <div class="cf-dd" data-select>
         <button
+          data-part="city"
           class="cf-select"
           type="button"
           aria-haspopup="listbox"
@@ -47,7 +48,13 @@ const HTML = `
         <div class="cf-pop" role="listbox" hidden>
           <div class="cf-pop__scroll">
             <div class="cf-listbox__g">Europe</div>
-            <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Londen"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="false"
+              data-v="Londen"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -59,7 +66,13 @@ const HTML = `
               >
                 <path d="m5 12 4 4 10-10"></path>
               </svg>London <small>GMT</small></button>
-            <button class="cf-listbox__o" role="option" aria-selected="true" data-v="Amsterdam"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="true"
+              data-v="Amsterdam"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -71,7 +84,13 @@ const HTML = `
               >
                 <path d="m5 12 4 4 10-10"></path>
               </svg>Amsterdam <small>CET</small></button>
-            <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Berlijn"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="false"
+              data-v="Berlijn"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -83,7 +102,13 @@ const HTML = `
               >
                 <path d="m5 12 4 4 10-10"></path>
               </svg>Berlin <small>CET</small></button>
-            <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Helsinki"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="false"
+              data-v="Helsinki"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -96,7 +121,13 @@ const HTML = `
                 <path d="m5 12 4 4 10-10"></path>
               </svg>Helsinki <small>EET</small></button>
             <div class="cf-listbox__g">America</div>
-            <button class="cf-listbox__o" role="option" aria-selected="false" data-v="New York"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="false"
+              data-v="New York"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -108,7 +139,13 @@ const HTML = `
               >
                 <path d="m5 12 4 4 10-10"></path>
               </svg>New York <small>EST</small></button>
-            <button class="cf-listbox__o" role="option" aria-selected="false" data-v="San Francisco"><svg
+            <button
+              data-part="option"
+              class="cf-listbox__o"
+              role="option"
+              aria-selected="false"
+              data-v="San Francisco"
+            ><svg
                 class="ck"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -128,6 +165,7 @@ const HTML = `
       <label id="sl2">Role</label>
       <div class="cf-dd" data-select>
         <button
+          data-part="role"
           class="cf-select"
           type="button"
           aria-haspopup="listbox"
@@ -150,7 +188,13 @@ const HTML = `
           </svg>
         </button>
         <div class="cf-pop" role="listbox">
-          <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Eigenaar"><svg
+          <button
+            data-part="option"
+            class="cf-listbox__o"
+            role="option"
+            aria-selected="false"
+            data-v="Eigenaar"
+          ><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -162,7 +206,13 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Owner <small>payments too</small></button>
-          <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Beheerder"><svg
+          <button
+            data-part="option"
+            class="cf-listbox__o"
+            role="option"
+            aria-selected="false"
+            data-v="Beheerder"
+          ><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -174,7 +224,13 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Admin <small>members and settings</small></button>
-          <button class="cf-listbox__o" role="option" aria-selected="true" data-v="Bewerker"><svg
+          <button
+            data-part="option"
+            class="cf-listbox__o"
+            role="option"
+            aria-selected="true"
+            data-v="Bewerker"
+          ><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -186,7 +242,7 @@ const HTML = `
             >
               <path d="m5 12 4 4 10-10"></path>
             </svg>Editor <small>make and change</small></button>
-          <button class="cf-listbox__o" role="option" aria-selected="false" data-v="Lezer"><svg
+          <button data-part="option" class="cf-listbox__o" role="option" aria-selected="false" data-v="Lezer"><svg
               class="ck"
               viewBox="0 0 24 24"
               fill="none"
@@ -207,6 +263,7 @@ const HTML = `
 customElements.define("okk-select", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Select";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

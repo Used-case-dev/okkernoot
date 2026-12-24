@@ -4,7 +4,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="StackPicker">
   <section class="grid justify-items-center gap-11 py-14 px-5 text-center">
     <h2
       class="m-0 font-normal tracking-[-.042em] text-(--ink-strong) [font-feature-settings:normal] text-[length:clamp(34px,5vw,54px)]/[1.04]"
@@ -14,6 +14,7 @@
     >
       <a
         class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        data-part="work"
         href="#"
         data-do="toast:Opens the work"
       ><img
@@ -31,6 +32,7 @@
         >Work</a>
       <a
         class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        data-part="prints"
         href="#"
         data-do="toast:Opens the prints"
       ><img
@@ -48,6 +50,7 @@
         >Prints</a>
       <a
         class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        data-part="people"
         href="#"
         data-do="toast:Opens about us"
       ><img
@@ -65,6 +68,7 @@
         >People</a>
       <a
         class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+        data-part="clients"
         href="#"
         data-do="toast:Opens the clients"
       ><img
@@ -83,11 +87,13 @@
     </div>
     <div class="flex flex-wrap items-center gap-2.5">
       <button
+        data-part="plan-call"
         class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] hover:opacity-88 active:scale-97"
         type="button"
         data-do="toast:Opens the calendar"
       >Plan a call</button>
       <button
+        data-part="copy-mail-address"
         class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--ink-strong) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:opacity-100 hover:bg-(--surface-hover)"
         type="button"
         data-do="copy:hello@studionorth.com"

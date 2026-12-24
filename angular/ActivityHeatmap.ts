@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-activity-heatmap",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ActivityHeatmap" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

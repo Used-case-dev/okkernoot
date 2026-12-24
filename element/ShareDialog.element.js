@@ -20,8 +20,14 @@ const HTML = `
       <div class="cf-h2">Share the January schedule</div>
       <div class="cf-share__invite">
         <div class="cf-affix">
-          <input type="email" placeholder="Mail address" aria-label="Mail address" id="shi">
-          <button class="cf-rolebtn" type="button" data-role>Can edit<svg
+          <input
+            data-part="mail-address"
+            type="email"
+            placeholder="Mail address"
+            aria-label="Mail address"
+            id="shi"
+          >
+          <button data-part="can-edit" class="cf-rolebtn" type="button" data-role>Can edit<svg
               viewBox="0 0 24 24"
               width="13"
               height="13"
@@ -35,7 +41,7 @@ const HTML = `
               <path d="m6 9 6 6 6-6"></path>
             </svg></button>
         </div>
-        <button class="cf-btn cf-btn--primary" type="button" id="shb">Invite</button>
+        <button data-part="invite" class="cf-btn cf-btn--primary" type="button" id="shb">Invite</button>
       </div>
       <div class="cf-share__people" id="shp">
         <div class="cf-share__p">
@@ -46,7 +52,7 @@ const HTML = `
         <div class="cf-share__p">
           <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-joris.jpg" alt=""></span>
           <div><b>Joris de Vries</b><span>joris@studionorth.com</span></div>
-          <button class="cf-rolebtn" type="button" data-role>Can edit<svg
+          <button data-part="can-edit" class="cf-rolebtn" type="button" data-role>Can edit<svg
               viewBox="0 0 24 24"
               width="13"
               height="13"
@@ -63,7 +69,7 @@ const HTML = `
         <div class="cf-share__p">
           <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-lina.jpg" alt=""></span>
           <div><b>Lina Bakker</b><span>lina@studionorth.com</span></div>
-          <button class="cf-rolebtn" type="button" data-role>Can comment<svg
+          <button data-part="can-comment" class="cf-rolebtn" type="button" data-role>Can comment<svg
               viewBox="0 0 24 24"
               width="13"
               height="13"
@@ -83,7 +89,7 @@ const HTML = `
             <b style="color: var(--ink-muted); font-weight: 400">emma@lightroom.com</b>
             <span>Invited, 2 days ago</span>
           </div>
-          <button class="cf-rolebtn" type="button">Send again</button>
+          <button data-part="send-again" class="cf-rolebtn" type="button">Send again</button>
         </div>
       </div>
       <div class="cf-share__general">
@@ -107,7 +113,7 @@ const HTML = `
           <div class="cf-item__t" style="font-size: 13.5px">Everyone with the link</div>
           <div class="cf-item__s">Also without an account</div>
         </div>
-        <button class="cf-rolebtn" type="button" data-role>Can view<svg
+        <button data-part="can-view" class="cf-rolebtn" type="button" data-role>Can view<svg
             viewBox="0 0 24 24"
             width="13"
             height="13"
@@ -122,7 +128,7 @@ const HTML = `
           </svg></button>
       </div>
       <div class="cf-share__foot">
-        <button class="cf-btn cf-btn--soft" type="button" id="shl"><svg
+        <button data-part="copy-link" class="cf-btn cf-btn--soft" type="button" id="shl"><svg
             viewBox="0 0 24 24"
             width="15"
             height="15"
@@ -137,14 +143,14 @@ const HTML = `
               d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"
             ></path>
           </svg>Copy link</button>
-        <button class="cf-btn" type="button">Ready</button>
+        <button data-part="ready" class="cf-btn" type="button">Ready</button>
       </div>
       <div class="cf-menu" id="shm" hidden style="position: absolute; width: 190px; z-index: 30">
-        <div class="cf-menu__item" data-r="Can edit">Can edit</div>
-        <div class="cf-menu__item" data-r="Can comment">Can comment</div>
-        <div class="cf-menu__item" data-r="Can view">Can view</div>
+        <div data-part="menu-item" class="cf-menu__item" data-r="Can edit">Can edit</div>
+        <div data-part="menu-item" class="cf-menu__item" data-r="Can comment">Can comment</div>
+        <div data-part="menu-item" class="cf-menu__item" data-r="Can view">Can view</div>
         <hr>
-        <div class="cf-menu__item is-danger" data-r="x">Remove access</div>
+        <div data-part="menu-item" class="cf-menu__item is-danger" data-r="x">Remove access</div>
       </div>
     </div>
   </div>
@@ -153,6 +159,7 @@ const HTML = `
 customElements.define("okk-share-dialog", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ShareDialog";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -200,7 +207,7 @@ customElements.define("okk-share-dialog", class extends HTMLElement {
             "beforeend",
             '<div class="cf-share__p"><span class="cf-av cf-av--chrome"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
               i.value.replace(/</g, "&lt;") +
-              '</b><span>Invited, just now</span></div><button class="cf-rolebtn" type="button">Send again</button></div>',
+              '</b><span>Invited, just now</span></div><button data-part=send-again class="cf-rolebtn" type="button">Send again</button></div>',
           );
         i.value = "";
       };

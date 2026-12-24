@@ -65,7 +65,7 @@ export function ScoreRing() {
         x = C + R * Math.cos(m) - 9,
         y = C + R * Math.sin(m) - 9,
         h =
-          '<path data-i="' +
+          '<path data-part=part data-i="' +
           i +
           '" tabindex="0" role="button" aria-label="' +
           d[0] +
@@ -114,7 +114,7 @@ export function ScoreRing() {
     set(-1);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ScoreRing" ref={root}>
       <div className="cf-mid" style={{ minHeight: "460px", gap: "14px" }}>
         <div className="cf-hscore" id="hs">
           <svg viewBox="0 0 290 290" />
@@ -124,8 +124,16 @@ export function ScoreRing() {
           </div>
         </div>
         <div style={{ display: "flex", gap: "8px" }}>
-          <button className="cf-btn cf-btn--primary" type="button" data-do="busy:Planned for Monday">Plan a check-up</button>
           <button
+            data-part="plan-check-up"
+            className="cf-btn cf-btn--primary"
+            type="button"
+            data-do="busy:Planned for Monday"
+          >
+            Plan a check-up
+          </button>
+          <button
+            data-part="share"
             className="cf-ib"
             type="button"
             data-do="copy:https://score.example.com/sophie"

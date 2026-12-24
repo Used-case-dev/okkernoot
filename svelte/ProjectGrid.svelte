@@ -32,7 +32,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ProjectGrid" use:start>
   <div
     class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
   >
@@ -46,10 +46,10 @@
         role="radiogroup"
         aria-label="Kind of work"
       >
-        <button type="button" role="radio" aria-checked="true" data-f>All</button>
-        <button type="button" role="radio" aria-checked="false" data-f="product">Product</button>
-        <button type="button" role="radio" aria-checked="false" data-f="site">Website</button>
-        <button type="button" role="radio" aria-checked="false" data-f="print">Print</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="true" data-f>All</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="product">Product</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="site">Website</button>
+        <button data-part="kind-of-work" type="button" role="radio" aria-checked="false" data-f="print">Print</button>
       </div>
     </div>
     <div
@@ -58,6 +58,7 @@
     >
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="product"
       >
@@ -73,6 +74,7 @@
       </a>
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="product"
       >
@@ -88,6 +90,7 @@
       </a>
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="print"
       >
@@ -103,6 +106,7 @@
       </a>
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="site"
       >
@@ -118,6 +122,7 @@
       </a>
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="product"
       >
@@ -133,6 +138,7 @@
       </a>
       <a
         class="text-inherit no-underline [transition:opacity_.35s,scale_.6s_var(--spring)] [&[hidden]]:hidden"
+        data-part="project"
         href="#"
         data-k="site"
       >

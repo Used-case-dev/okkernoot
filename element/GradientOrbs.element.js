@@ -6,13 +6,22 @@ const ready = styles(import.meta.url, "okkernoot.css", "GradientOrbs.css");
 
 const HTML = `
   <div class="x-go" id="x-go">
-    <div class="x-go__s" role="img" aria-label="Six glass marbles. Drag to roll one."><canvas></canvas></div>
+    <div
+      class="x-go__s"
+      data-part="marble"
+      data-drag
+      role="img"
+      aria-label="Six glass marbles. Drag to roll one."
+    >
+      <canvas></canvas>
+    </div>
   </div>
 `;
 
 customElements.define("okk-gradient-orbs", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "GradientOrbs";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

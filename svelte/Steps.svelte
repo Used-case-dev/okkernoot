@@ -3,7 +3,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="Steps">
   <div
     class="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
     style="width: 100%; max-width: 420px; margin: 0 auto; box-sizing: border-box"

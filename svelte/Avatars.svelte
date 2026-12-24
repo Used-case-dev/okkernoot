@@ -3,7 +3,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="Avatars">
   <div class="grid gap-8 p-7">
     <section
       class="grid grid-cols-[170px_minmax(0,1fr)] items-start gap-5 max-[760px]:gap-3 max-[760px]:grid-cols-[minmax(0,1fr)]"

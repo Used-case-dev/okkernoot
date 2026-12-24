@@ -9,19 +9,19 @@ const HTML = `
     <div class="cf-list" id="scl">
       <div class="cf-shortcut">
         <span class="cf-shortcut__t">New task</span>
-        <button class="cf-shortcut__rec" type="button">
+        <button data-part="record" class="cf-shortcut__rec" type="button">
           <span class="cf-keys"><span class="cf-key-c">⌘</span><span class="cf-key-c">N</span></span>
         </button>
       </div>
       <div class="cf-shortcut">
         <span class="cf-shortcut__t">Search</span>
-        <button class="cf-shortcut__rec" type="button">
+        <button data-part="record" class="cf-shortcut__rec" type="button">
           <span class="cf-keys"><span class="cf-key-c">⌘</span><span class="cf-key-c">K</span></span>
         </button>
       </div>
       <div class="cf-shortcut">
         <span class="cf-shortcut__t">Start timer</span>
-        <button class="cf-shortcut__rec" type="button">Click to record</button>
+        <button data-part="record" class="cf-shortcut__rec" type="button">Click to record</button>
       </div>
     </div>
     <p class="cf-item__s" id="scm" style="margin: 10px 0 0; min-height: 18px"></p>
@@ -31,6 +31,7 @@ const HTML = `
 customElements.define("okk-shortcut-recorder", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ShortcutRecorder";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

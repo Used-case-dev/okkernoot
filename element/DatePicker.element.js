@@ -17,7 +17,13 @@ const HTML = `
           padding-left: 6px;
         "
         ></span>
-        <button class="cf-ib" data-tip="Previous month" aria-label="Previous month" data-d="-1">
+        <button
+          data-part="previous-month"
+          class="cf-ib"
+          data-tip="Previous month"
+          aria-label="Previous month"
+          data-d="-1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -32,7 +38,7 @@ const HTML = `
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button class="cf-ib" data-tip="Next month" aria-label="Next month" data-d="1">
+        <button data-part="next-month" class="cf-ib" data-tip="Next month" aria-label="Next month" data-d="1">
           <svg
             viewBox="0 0 24 24"
             width="16"
@@ -57,6 +63,7 @@ const HTML = `
 customElements.define("okk-date-picker", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DatePicker";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -115,7 +122,7 @@ customElements.define("okk-date-picker", class extends HTMLElement {
             if (d > a && d < b) c.push("in");
           } else if (a && same(d, a)) c.push("start", "end");
           h +=
-            '<span class="' + c.join(" ") + '"><button data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
+            '<span class="' + c.join(" ") + '"><button data-part=day data-t="' + d.getTime() + '">' + d.getDate() + "</button></span>";
         }
         G.innerHTML = h;
         S.innerHTML =

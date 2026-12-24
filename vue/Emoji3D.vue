@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Emoji3D" v-pre>
     <div style="padding: 24px">
       <div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 20px 12px">
         <img

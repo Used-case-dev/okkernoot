@@ -52,7 +52,7 @@ export function UptimeStatus() {
     }).join("");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="UptimeStatus" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "820px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -61,7 +61,9 @@ export function UptimeStatus() {
         <div className="cf-meta" style={{ margin: "22px 0 6px" }}>Last problem</div>
         <div className="cf-tl">
           <div className="cf-tl__day">December 12</div>
-          <div className="cf-tl__item">Bookings were slow for 14 minutes. Solved by clearing a full queue.<time>09:12</time></div>
+          <div data-part="event" className="cf-tl__item">
+            Bookings were slow for 14 minutes. Solved by clearing a full queue.<time>09:12</time>
+          </div>
         </div>
       </div>
     </div>

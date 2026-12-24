@@ -5,11 +5,16 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "SidePanel.css");
 
 const HTML = `
-  <div class="cf-sidepanel is-open" id="sp" style="min-height: max(560px, 100vh)">
+  <div class="cf-sidepanel" id="sp" style="min-height: max(560px, 100vh)">
     <div class="cf-sidepanel__main">
       <div style="display: flex; align-items: center; margin-bottom: 16px">
         <div class="cf-h1" style="margin-right: auto">Customers</div>
-        <button class="cf-btn cf-btn--primary" type="button" data-do="toast:Opens a new customer">Add customer</button>
+        <button
+          data-part="add-customer"
+          class="cf-btn cf-btn--primary"
+          type="button"
+          data-do="toast:Opens a new customer"
+        >Add customer</button>
       </div>
       <div class="cf-rows" id="spl"></div>
     </div>
@@ -22,6 +27,7 @@ const HTML = `
 customElements.define("okk-side-panel", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SidePanel";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -103,7 +109,7 @@ customElements.define("okk-side-panel", class extends HTMLElement {
       };
       L.innerHTML = D.map(function (c, i) {
         return (
-          '<button class="cf-rowbtn" type="button" data-i="' +
+          '<button data-part=customer class="cf-rowbtn" type="button" data-i="' +
           i +
           '"><span class="cf-av"><img src="' +
           M +
@@ -133,11 +139,11 @@ customElements.define("okk-side-panel", class extends HTMLElement {
           (cur + 1) +
           " of " +
           D.length +
-          '</span><button class="cf-ib" type="button" data-tip="Previous" data-tip-side="bottom" aria-label="Previous" data-m="-1">' +
+          '</span><button data-part=previous class="cf-ib" type="button" data-tip="Previous" data-tip-side="bottom" aria-label="Previous" data-m="-1">' +
           I('<path d="m6 15 6-6 6 6"/>') +
-          '</button><button class="cf-ib" type="button" data-tip="Next" data-tip-side="bottom" aria-label="Next" data-m="1">' +
+          '</button><button data-part=next class="cf-ib" type="button" data-tip="Next" data-tip-side="bottom" aria-label="Next" data-m="1">' +
           I('<path d="m6 9 6 6 6-6"/>') +
-          '</button><button class="cf-ib" type="button" data-tip="Close" data-tip-side="bottom" data-tip-align="end" aria-label="Close" data-x>' +
+          '</button><button data-part=close class="cf-ib" type="button" data-tip="Close" data-tip-side="bottom" data-tip-align="end" aria-label="Close" data-x>' +
           I('<path d="M6 6l12 12M18 6 6 18"/>') +
           "</button></div>" +
           '<div style="display:flex;align-items:center;gap:14px"><span class="cf-av cf-av--lg"><img src="' +
@@ -159,12 +165,12 @@ customElements.define("okk-side-panel", class extends HTMLElement {
           "</dd><dt>Classes</dt><dd>" +
           c[7] +
           "</dd></dl>" +
-          '<div class="cf-meta" style="margin-bottom:6px">Latest</div><div class="cf-tl" style="margin-bottom:22px"><div class="cf-tl__item">' +
+          '<div class="cf-meta" style="margin-bottom:6px">Latest</div><div class="cf-tl" style="margin-bottom:22px"><div data-part=event class="cf-tl__item">' +
           c[8] +
-          '<time>yesterday</time></div><div class="cf-tl__item">' +
+          '<time>yesterday</time></div><div data-part=event class="cf-tl__item">' +
           c[9] +
           "<time>3 days</time></div></div>" +
-          '<div style="display:flex;gap:8px"><button class="cf-btn cf-btn--soft" type="button" data-do="busy:Draft ready">Make invoice</button><button class="cf-btn" type="button" data-do="toast:Opens a new mail">Send mail</button></div>';
+          '<div style="display:flex;gap:8px"><button data-part=make-invoice class="cf-btn cf-btn--soft" type="button" data-do="busy:Draft ready">Make invoice</button><button data-part=send-mail class="cf-btn" type="button" data-do="toast:Opens a new mail">Send mail</button></div>';
       }
       L.addEventListener("click", function (e) {
         var r = e.target.closest(".cf-rowbtn");
@@ -173,18 +179,26 @@ customElements.define("okk-side-panel", class extends HTMLElement {
       P.addEventListener("click", function (e) {
         var b = e.target.closest("button");
         if (!b) return;
-        if (b.dataset.m) show(cur + +b.dataset.m);
-        if (b.hasAttribute("data-x")) {
-          S.classList.remove("is-open");
-          L.querySelectorAll(".cf-rowbtn").forEach(function (r) {
-            r.setAttribute("aria-current", false);
-          });
+        if (b.dataset.m) {
+          show(cur + +b.dataset.m);
+          P.querySelector('[data-m="' + b.dataset.m + '"]').focus();
         }
+        if (b.hasAttribute("data-x")) close();
       });
+      /* Closing puts you back on the row you came from. */
+      function close() {
+        if (!S.classList.contains("is-open")) return;
+        S.classList.remove("is-open");
+        L.querySelectorAll(".cf-rowbtn").forEach(function (r, k) {
+          r.setAttribute("aria-current", false);
+          if (k === cur) r.focus({ preventScroll: true });
+        });
+      }
       onPage(document, "keydown", function (e) {
-        if (e.key === "Escape") S.classList.remove("is-open");
+        if (e.key === "Escape") close();
       });
-      show(0);
+      /* On a phone you start with the list, because the panel covers it. */
+      if (matchMedia("(min-width: 721px)").matches) show(0);
     });
   }
 

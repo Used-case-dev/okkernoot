@@ -17,7 +17,7 @@ export function OtpInput() {
     draw();})();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OtpInput" ref={root}>
       <div
         style={{ padding: "32px 28px", width: "100%", maxWidth: "378px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -37,6 +37,7 @@ export function OtpInput() {
           id="otp"
         >
           <input
+            data-part="six-digit-code"
             inputMode="numeric"
             autoComplete="one-time-code"
             maxLength={6}
@@ -69,6 +70,7 @@ export function OtpInput() {
           style={{ margin: "16px 0 0" }}
         >
           No mail yet?{" "}<button
+            data-part="send-again"
             className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             id="otpr"
             disabled

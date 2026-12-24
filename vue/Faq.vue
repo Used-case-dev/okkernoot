@@ -8,14 +8,14 @@ const root = ref(null);
 let stop;
 onMounted(() => {
   stop = mount(root.value, ({ query, showAs }) => {
-    var l = query("#x-fq .x-fq-l"); [["Can I move my customers over?", "Yes. Send us the list you have now, a photo of a notebook is fine too. We put it in for you and you check it the next day."], ["What if I stop?", "You press stop and it ends that month. Your list stays yours: you download it as one file."], ["Do my customers need an account?", "No. They get a link, pick a time and that is it."], ["Does it work without internet?", "Reading works, changing waits. As soon as you are back online it catches up by itself."], ["Who can see my numbers?", "You and the people you name. We only look when you ask us to, and you see it when we do."]].forEach(function (x, i) { var d = document.createElement("div"); d.innerHTML = '<button type="button" aria-expanded="' + !i + '">' + x[0] + "</button><div><p>" + x[1] + "</p></div>"; if (!i) showAs(d, "on", "on", "[.x-fq-l_&.on>div]:grid-rows-[1fr]"); d.firstChild.onclick = function () { var o = !d.classList.contains("on"); [].forEach.call(l.children, function (k) { var y = o && k === d; k.classList.toggle("on", y); k.firstChild.setAttribute("aria-expanded", y); }); }; l.append(d); });
+    var l = query("#x-fq .x-fq-l"); [["Can I move my customers over?", "Yes. Send us the list you have now, a photo of a notebook is fine too. We put it in for you and you check it the next day."], ["What if I stop?", "You press stop and it ends that month. Your list stays yours: you download it as one file."], ["Do my customers need an account?", "No. They get a link, pick a time and that is it."], ["Does it work without internet?", "Reading works, changing waits. As soon as you are back online it catches up by itself."], ["Who can see my numbers?", "You and the people you name. We only look when you ask us to, and you see it when we do."]].forEach(function (x, i) { var d = document.createElement("div"); d.innerHTML = '<button data-part=question type="button" aria-expanded="' + !i + '">' + x[0] + "</button><div><p>" + x[1] + "</p></div>"; if (!i) showAs(d, "on", "on", "[.x-fq-l_&.on>div]:grid-rows-[1fr]"); d.firstChild.onclick = function () { var o = !d.classList.contains("on"); [].forEach.call(l.children, function (k) { var y = o && k === d; k.classList.toggle("on", y); k.firstChild.setAttribute("aria-expanded", y); }); }; l.append(d); });
   });
 });
 onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="Faq" ref="root">
     <section
       class="grid grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-18 w-full max-w-260 my-0 mx-auto py-16 px-9 text-[16px]/[26px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-10 max-[800px]:px-5 max-[800px]:gap-8 max-[800px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
       id="x-fq"
@@ -25,6 +25,7 @@ onBeforeUnmount(() => stop?.());
           class="mx-0 mt-0 mb-7.5 font-normal tracking-[-.057em] text-(--ink-strong) text-balance text-[length:clamp(34px,4.8vw,52px)]/[1.08] max-[800px]:mb-5.5"
         >What people ask before they start</h2>
         <a
+          data-part="ask"
           class="x-fq-p flex items-center gap-3.5 w-fit text-[15px]/[22px] text-inherit no-underline"
           href="#"
         ><img

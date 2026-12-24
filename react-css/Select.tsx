@@ -76,7 +76,7 @@ export function Select() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Select" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", gap: "40px", alignItems: "flex-start", flexWrap: "wrap", width: "100%", maxWidth: "616px", margin: "0 auto", boxSizing: "border-box", minHeight: "262px" }}
       >
@@ -84,6 +84,7 @@ export function Select() {
           <label id="sl1">Time zone</label>
           <div className="cf-dd" data-select="">
             <button
+              data-part="city"
               className="cf-select"
               type="button"
               aria-haspopup="listbox"
@@ -108,7 +109,13 @@ export function Select() {
             <div className="cf-pop" role="listbox" hidden>
               <div className="cf-pop__scroll">
                 <div className="cf-listbox__g">Europe</div>
-                <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Londen">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="false"
+                  data-v="Londen"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -122,7 +129,13 @@ export function Select() {
                     <path d="m5 12 4 4 10-10" />
                   </svg>London{" "}<small>GMT</small>
                 </button>
-                <button className="cf-listbox__o" role="option" aria-selected="true" data-v="Amsterdam">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="true"
+                  data-v="Amsterdam"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -136,7 +149,13 @@ export function Select() {
                     <path d="m5 12 4 4 10-10" />
                   </svg>Amsterdam{" "}<small>CET</small>
                 </button>
-                <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Berlijn">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="false"
+                  data-v="Berlijn"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -150,7 +169,13 @@ export function Select() {
                     <path d="m5 12 4 4 10-10" />
                   </svg>Berlin{" "}<small>CET</small>
                 </button>
-                <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Helsinki">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="false"
+                  data-v="Helsinki"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -165,7 +190,13 @@ export function Select() {
                   </svg>Helsinki{" "}<small>EET</small>
                 </button>
                 <div className="cf-listbox__g">America</div>
-                <button className="cf-listbox__o" role="option" aria-selected="false" data-v="New York">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="false"
+                  data-v="New York"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -179,7 +210,13 @@ export function Select() {
                     <path d="m5 12 4 4 10-10" />
                   </svg>New York{" "}<small>EST</small>
                 </button>
-                <button className="cf-listbox__o" role="option" aria-selected="false" data-v="San Francisco">
+                <button
+                  data-part="option"
+                  className="cf-listbox__o"
+                  role="option"
+                  aria-selected="false"
+                  data-v="San Francisco"
+                >
                   <svg
                     className="ck"
                     viewBox="0 0 24 24"
@@ -201,6 +238,7 @@ export function Select() {
           <label id="sl2">Role</label>
           <div className="cf-dd" data-select="">
             <button
+              data-part="role"
               className="cf-select"
               type="button"
               aria-haspopup="listbox"
@@ -223,7 +261,13 @@ export function Select() {
               </svg>
             </button>
             <div className="cf-pop" role="listbox">
-              <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Eigenaar">
+              <button
+                data-part="option"
+                className="cf-listbox__o"
+                role="option"
+                aria-selected="false"
+                data-v="Eigenaar"
+              >
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -237,7 +281,13 @@ export function Select() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Owner{" "}<small>payments too</small>
               </button>
-              <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Beheerder">
+              <button
+                data-part="option"
+                className="cf-listbox__o"
+                role="option"
+                aria-selected="false"
+                data-v="Beheerder"
+              >
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -251,7 +301,13 @@ export function Select() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Admin{" "}<small>members and settings</small>
               </button>
-              <button className="cf-listbox__o" role="option" aria-selected="true" data-v="Bewerker">
+              <button
+                data-part="option"
+                className="cf-listbox__o"
+                role="option"
+                aria-selected="true"
+                data-v="Bewerker"
+              >
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"
@@ -265,7 +321,13 @@ export function Select() {
                   <path d="m5 12 4 4 10-10" />
                 </svg>Editor{" "}<small>make and change</small>
               </button>
-              <button className="cf-listbox__o" role="option" aria-selected="false" data-v="Lezer">
+              <button
+                data-part="option"
+                className="cf-listbox__o"
+                role="option"
+                aria-selected="false"
+                data-v="Lezer"
+              >
                 <svg
                   className="ck"
                   viewBox="0 0 24 24"

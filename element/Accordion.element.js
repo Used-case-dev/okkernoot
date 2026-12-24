@@ -8,7 +8,7 @@ const HTML = `
   <div style="padding: 16px 28px; width: 100%; max-width: 679px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-accordion" id="acc">
       <details open>
-        <summary>
+        <summary data-part="question">
           <span>What do I bring to class?</span>
           <svg
             viewBox="0 0 24 24"
@@ -28,7 +28,7 @@ const HTML = `
         </div>
       </details>
       <details>
-        <summary>
+        <summary data-part="question">
           <span>Can I cancel a class?</span>
           <svg
             viewBox="0 0 24 24"
@@ -48,7 +48,7 @@ const HTML = `
         </div>
       </details>
       <details>
-        <summary>
+        <summary data-part="question">
           <span>Can I get in with a wheelchair?</span>
           <svg
             viewBox="0 0 24 24"
@@ -68,7 +68,7 @@ const HTML = `
         </div>
       </details>
       <details>
-        <summary>
+        <summary data-part="question">
           <span>Where can I park?</span>
           <svg
             viewBox="0 0 24 24"
@@ -94,6 +94,7 @@ const HTML = `
 customElements.define("okk-accordion", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Accordion";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

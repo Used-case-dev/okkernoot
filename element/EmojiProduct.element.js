@@ -19,6 +19,7 @@ const HTML = `
             draggable="false"
           >
           <button
+            data-part="option"
             class="cf-ec__go"
             type="button"
             aria-pressed="true"
@@ -72,6 +73,7 @@ const HTML = `
             draggable="false"
           >
           <button
+            data-part="option"
             class="cf-ec__go"
             type="button"
             aria-pressed="true"
@@ -125,6 +127,7 @@ const HTML = `
             draggable="false"
           >
           <button
+            data-part="option"
             class="cf-ec__go"
             type="button"
             aria-pressed="false"
@@ -178,6 +181,7 @@ const HTML = `
             draggable="false"
           >
           <button
+            data-part="option"
             class="cf-ec__go"
             type="button"
             aria-pressed="false"
@@ -225,6 +229,7 @@ const HTML = `
           <span class="cf-ec__price">$240</span>
           <div class="cf-ec__sw" role="radiogroup" aria-label="Color" data-em-group>
             <button
+              data-part="color"
               type="button"
               role="radio"
               aria-checked="true"
@@ -234,6 +239,7 @@ const HTML = `
               style="--c: #f2a35c"
             ></button>
             <button
+              data-part="color"
               type="button"
               role="radio"
               aria-checked="false"
@@ -243,6 +249,7 @@ const HTML = `
               style="--c: #5cc99a"
             ></button>
             <button
+              data-part="color"
               type="button"
               role="radio"
               aria-checked="false"
@@ -252,6 +259,7 @@ const HTML = `
               style="--c: #6aa6f2"
             ></button>
             <button
+              data-part="color"
               type="button"
               role="radio"
               aria-checked="false"
@@ -337,6 +345,7 @@ const HTML = `
 customElements.define("okk-emoji-product", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiProduct";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

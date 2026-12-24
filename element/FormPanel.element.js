@@ -9,14 +9,14 @@ const HTML = `
     <div class="cf-fpanel__bg">
       <div class="cf-scr__h">
         <h2 style="margin: 0 auto 0 0; font: 400 26px/32px var(--font-sans); letter-spacing: -0.04em">Companies</h2>
-        <button class="cf-btn cf-btn--primary" type="button" data-o>Add a company</button>
+        <button data-part="add-company" class="cf-btn cf-btn--primary" type="button" data-o>Add a company</button>
       </div>
       <div class="cf-rows" id="fpl"></div>
     </div>
-    <form class="cf-fpanel__p" aria-label="Add a company">
+    <form data-part="add-company" class="cf-fpanel__p" aria-label="Add a company">
       <div style="display: flex; align-items: center">
         <div class="cf-h2" style="margin-right: auto">New company</div>
-        <button class="cf-ib" type="button" aria-label="Close" data-x>
+        <button data-part="close" class="cf-ib" type="button" aria-label="Close" data-x>
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -32,11 +32,12 @@ const HTML = `
           </svg>
         </button>
       </div>
-      <label>Website<input class="cf-input" name="url" value="figma.com" autocomplete="off"></label>
+      <label>Website<input data-part="url" class="cf-input" name="url" value="figma.com" autocomplete="off"></label>
       <div class="cf-fpanel__hit"></div>
       <div class="cf-fpanel__2">
-        <label>Name<input class="cf-input" name="name" value="Figma"></label>
+        <label>Name<input data-part="name" class="cf-input" name="name" value="Figma"></label>
         <label>People<button
+            data-part="more-than"
             class="cf-select"
             type="button"
             data-do="menu:1 to 10|11 to 50|51 to 200|More than 200"
@@ -55,7 +56,13 @@ const HTML = `
               <path d="m7 10 5 5 5-5"></path>
           </svg></button></label>
       </div>
-      <label>Who looks after them<button class="cf-select" type="button" data-do="menu:Emma Jansen|David Smith|Lina Baker" data-set>Emma Jansen <svg
+      <label>Who looks after them<button
+          data-part="person"
+          class="cf-select"
+          type="button"
+          data-do="menu:Emma Jansen|David Smith|Lina Baker"
+          data-set
+        >Emma Jansen <svg
             viewBox="0 0 24 24"
             width="15"
             height="15"
@@ -68,10 +75,10 @@ const HTML = `
           >
             <path d="m7 10 5 5 5-5"></path>
         </svg></button></label>
-      <label>Note<textarea class="cf-textarea" rows="3" placeholder="How did you meet them?"></textarea></label>
+      <label>Note<textarea data-part="note" class="cf-textarea" rows="3" placeholder="How did you meet them?"></textarea></label>
       <div style="display: flex; gap: 8px; margin-top: auto; justify-content: flex-end">
-        <button class="cf-btn" type="button" data-x>Cancel</button>
-        <button class="cf-btn cf-btn--primary" type="submit">Add</button>
+        <button data-part="cancel" class="cf-btn" type="button" data-x>Cancel</button>
+        <button data-part="add" class="cf-btn cf-btn--primary" type="submit">Add</button>
       </div>
     </form>
   </div>
@@ -80,6 +87,7 @@ const HTML = `
 customElements.define("okk-form-panel", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "FormPanel";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

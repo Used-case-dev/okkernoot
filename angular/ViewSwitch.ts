@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-view-switch",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ViewSwitch" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -21,7 +21,14 @@ import { mount } from "./okkernoot.js";
           role="radiogroup"
           aria-label="View"
         >
-          <button type="button" role="radio" data-v="cards" aria-checked="true" aria-label="Cards"><svg
+          <button
+            data-part="cards"
+            type="button"
+            role="radio"
+            data-v="cards"
+            aria-checked="true"
+            aria-label="Cards"
+          ><svg
               viewBox="0 0 24 24"
               width="17"
               height="17"
@@ -37,7 +44,14 @@ import { mount } from "./okkernoot.js";
               <rect x="4.5" y="13.5" width="6" height="6" rx="1.5"></rect>
               <rect x="13.5" y="13.5" width="6" height="6" rx="1.5"></rect>
             </svg>Cards</button>
-          <button type="button" role="radio" data-v="list" aria-checked="false" aria-label="List"><svg
+          <button
+            data-part="list"
+            type="button"
+            role="radio"
+            data-v="list"
+            aria-checked="false"
+            aria-label="List"
+          ><svg
               viewBox="0 0 24 24"
               width="17"
               height="17"
@@ -50,7 +64,14 @@ import { mount } from "./okkernoot.js";
             >
               <path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"></path>
             </svg>List</button>
-          <button type="button" role="radio" data-v="stack" aria-checked="false" aria-label="Pile"><svg
+          <button
+            data-part="pile"
+            type="button"
+            role="radio"
+            data-v="stack"
+            aria-checked="false"
+            aria-label="Pile"
+          ><svg
               viewBox="0 0 24 24"
               width="17"
               height="17"
@@ -96,7 +117,7 @@ export class ViewSwitch {
         g.dataset.v = v;
         g.innerHTML = D.map(function (d, i) {
           return (
-            '<button type="button" data-n="' +
+            '<button data-part=item type="button" data-n="' +
             d[4] +
             '" class="[.cf-vsw-g[data-v=stack]>&.top:is(button)>span]:opacity-100 ' +
             (i ? "" : "top") +

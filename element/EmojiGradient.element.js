@@ -10,6 +10,7 @@ const HTML = `
       <article class="cf-ec cf-ec--ember cf-ec--tall s7">
         <h3>Order today, at your door tomorrow</h3>
         <button
+          data-part="see-delivery-times"
           class="cf-ec__go"
           type="button"
           aria-label="See the delivery times"
@@ -114,6 +115,7 @@ const HTML = `
 customElements.define("okk-emoji-gradient", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiGradient";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

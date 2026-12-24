@@ -30,19 +30,19 @@ export function Checkbox() {
     sync();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Checkbox" ref={root}>
       <div
         style={{ padding: "28px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "40px", width: "100%", maxWidth: "585px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div>
           <div className="cf-meta" style={{ marginBottom: "14px" }}>Mail me about</div>
           <div className="cf-checks">
-            <label className="cf-check"><input type="checkbox" id="cka" />All</label>
+            <label className="cf-check"><input data-part="option" type="checkbox" id="cka" />All</label>
             <div className="cf-checks cf-checks--in" id="ckg">
-              <label className="cf-check"><input type="checkbox" defaultChecked />A new comment</label>
-              <label className="cf-check"><input type="checkbox" defaultChecked />A task for me</label>
-              <label className="cf-check"><input type="checkbox" />The weekly overview</label>
-              <label className="cf-check"><input type="checkbox" />Product news</label>
+              <label className="cf-check"><input data-part="option" type="checkbox" defaultChecked />A new comment</label>
+              <label className="cf-check"><input data-part="option" type="checkbox" defaultChecked />A task for me</label>
+              <label className="cf-check"><input data-part="option" type="checkbox" />The weekly overview</label>
+              <label className="cf-check"><input data-part="option" type="checkbox" />Product news</label>
             </div>
           </div>
         </div>
@@ -50,21 +50,21 @@ export function Checkbox() {
           <div className="cf-meta" style={{ marginBottom: "14px" }}>Who sees this project</div>
           <div className="cf-checks" role="radiogroup">
             <label className="cf-check cf-radio-row">
-              <input type="radio" name="access" defaultChecked />
+              <input data-part="option" type="radio" name="access" defaultChecked />
               <div>
                 <b>Only you</b>
                 <span>Nobody else sees it.</span>
               </div>
             </label>
             <label className="cf-check cf-radio-row">
-              <input type="radio" name="access" />
+              <input data-part="option" type="radio" name="access" />
               <div>
                 <b>Your team</b>
                 <span>Everyone at Studio North.</span>
               </div>
             </label>
             <label className="cf-check cf-radio-row">
-              <input type="radio" name="access" />
+              <input data-part="option" type="radio" name="access" />
               <div>
                 <b>Everyone with the link</b>
                 <span>Also without an account.</span>

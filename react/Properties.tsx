@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Properties() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Properties">
       <div
         style={{ padding: "24px", width: "100%", maxWidth: "319px", margin: "0 auto", boxSizing: "border-box" }}
       >

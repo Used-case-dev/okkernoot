@@ -17,11 +17,12 @@ export function Toggle() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Toggle" ref={root}>
       <div className="x-to" id="x-to">
         <label>
           <span><b>Tell me about new bookings</b>On your phone, right away</span>
           <button
+            data-part="option"
             className="x-to__k"
             type="button"
             role="switch"
@@ -34,11 +35,19 @@ export function Toggle() {
             <b>Sound</b>
             <span data-l="">Quiet until you turn it on</span>
           </span>
-          <button className="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Sound" />
+          <button
+            data-part="option"
+            className="x-to__k"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-label="Sound"
+          />
         </label>{" "}
         <label>
           <span><b data-n="">By day</b>Lights and colors go along</span>
           <button
+            data-part="option"
             className="x-to__k x-to__s"
             type="button"
             role="switch"
@@ -51,6 +60,7 @@ export function Toggle() {
         <label>
           <span><b>Backup</b>Comes with a plan</span>
           <button
+            data-part="option"
             className="x-to__k"
             type="button"
             role="switch"

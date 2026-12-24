@@ -50,7 +50,7 @@ export function MetricTicker() {
     }, 1900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MetricTicker" ref={root}>
       <div className="cf-tick2" id="mk">
         <span>Loaves baked since 1998</span>
         <div className="cf-tick2__n" aria-hidden="true" />

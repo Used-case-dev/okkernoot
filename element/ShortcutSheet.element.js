@@ -32,7 +32,13 @@ const HTML = `
           >
             <circle cx="11" cy="11" r="6.5"></circle>
             <path d="m20 20-4-4"></path>
-          </svg><input class="cf-input" id="ssq" placeholder="Search" aria-label="Search a shortcut"></label>
+          </svg><input
+            data-part="search-shortcut"
+            class="cf-input"
+            id="ssq"
+            placeholder="Search"
+            aria-label="Search a shortcut"
+          ></label>
       </div>
       <div class="cf-shortcuts__cols" id="ssc"></div>
     </div>
@@ -42,6 +48,7 @@ const HTML = `
 customElements.define("okk-shortcut-sheet", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ShortcutSheet";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

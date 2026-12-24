@@ -8,8 +8,8 @@ const HTML = `
   <div style="padding: 28px; width: 100%; max-width: 440px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-field">
       <label for="tgi">Keywords</label>
-      <div class="cf-taginput" id="tgw"><input id="tgi" placeholder="Type and press Enter" autocomplete="off"></div>
-      <div class="cf-suggest" id="tgs">Used often <button class="cf-filter" type="button">beginners</button><button class="cf-filter" type="button">meditation</button><button class="cf-filter" type="button">breathwork</button></div>
+      <div class="cf-taginput" id="tgw"><input data-part="keywords" id="tgi" placeholder="Type and press Enter" autocomplete="off"></div>
+      <div class="cf-suggest" id="tgs">Used often <button data-part="suggestion" class="cf-filter" type="button">beginners</button><button data-part="suggestion" class="cf-filter" type="button">meditation</button><button data-part="suggestion" class="cf-filter" type="button">breathwork</button></div>
     </div>
   </div>
 `;
@@ -17,6 +17,7 @@ const HTML = `
 customElements.define("okk-tag-input", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TagInput";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -37,7 +38,7 @@ customElements.define("okk-tag-input", class extends HTMLElement {
           var c = document.createElement("span");
           c.className = "cf-chipx" + (armed && k === tags.length - 1 ? " is-mark" : "");
           c.textContent = t;
-          var b = document.createElement("button");
+          var b = document.createElement("button"); b.dataset.part = "take-away";
           b.type = "button";
           b.setAttribute("aria-label", t + " remove");
           b.innerHTML = X;

@@ -18,13 +18,13 @@ export function Tooltip() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Tooltip" ref={root}>
       <div
         className="cf-tipdemo"
         style={{ width: "100%", maxWidth: "421px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-toolbar">
-          <button className="cf-ib is-tip" type="button" data-tip="Bold ⌘B" aria-label="Bold">
+          <button data-part="bold" className="cf-ib is-tip" type="button" data-tip="Bold ⌘B" aria-label="Bold">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -39,7 +39,7 @@ export function Tooltip() {
               <path d="M7 5h6a3.5 3.5 0 0 1 0 7H7zM7 12h7a3.5 3.5 0 0 1 0 7H7z" />
             </svg>
           </button>
-          <button className="cf-ib" type="button" data-tip="Italic ⌘I" aria-label="Italic">
+          <button data-part="italic" className="cf-ib" type="button" data-tip="Italic ⌘I" aria-label="Italic">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -54,7 +54,7 @@ export function Tooltip() {
               <path d="M10 5h8M6 19h8M14 5l-4 14" />
             </svg>
           </button>
-          <button className="cf-ib" type="button" data-tip="Link ⌘K" aria-label="Link">
+          <button data-part="link" className="cf-ib" type="button" data-tip="Link ⌘K" aria-label="Link">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -72,7 +72,7 @@ export function Tooltip() {
             </svg>
           </button>
           <hr />
-          <button className="cf-ib" type="button" data-tip="Comment" aria-label="Comment">
+          <button data-part="comment" className="cf-ib" type="button" data-tip="Comment" aria-label="Comment">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -96,7 +96,7 @@ export function Tooltip() {
         >
           Updated 2 hours ago
         </span>
-        <button className="cf-ib" type="button" data-tip="Settings" aria-label="Settings">
+        <button data-part="settings" className="cf-ib" type="button" data-tip="Settings" aria-label="Settings">
           <svg
             viewBox="0 0 24 24"
             width="17"

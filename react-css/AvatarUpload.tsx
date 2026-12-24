@@ -55,24 +55,25 @@ export function AvatarUpload() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AvatarUpload" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "290px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-avup" id="avu">
-          <button className="cf-avup__ph" type="button" aria-label="Change photo">
+          <button data-part="change-photo" className="cf-avup__ph" type="button" aria-label="Change photo">
             <img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="Emma Jansen" />
             <svg className="cf-avup__ring" viewBox="0 0 72 72" aria-hidden="true">
               <circle cx="36" cy="36" r="33" strokeDasharray="207" strokeDashoffset="207" />
             </svg>
           </button>
-          <input type="file" accept="image/*" hidden />
+          <input data-part="file" type="file" accept="image/*" hidden />
           <div className="cf-avup__t">
             <b>Emma Jansen</b>
             <span id="avs">JPG or PNG, up to 5 MB</span>
             <div className="cf-avup__acts">
-              <button className="cf-btn cf-btn--text" type="button" id="avc">Change photo</button>
+              <button data-part="change-photo" className="cf-btn cf-btn--text" type="button" id="avc">Change photo</button>
               <button
+                data-part="delete"
                 className="cf-btn cf-btn--text"
                 type="button"
                 id="avd"

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-toast",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Toast" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -17,6 +17,7 @@ import { mount } from "./okkernoot.js";
         class="cf-toast inline-flex items-center justify-center gap-3 h-10 py-0 px-4 rounded-(--radius-md) bg-(--action) text-[13.5px]/[20px] text-(--on-action) font-normal shadow-(--shadow-pop) animate-[cf-toast-in_var(--dur-slow)_var(--ease-out)_backwards] [font-feature-settings:normal] [&:has(button)]:pr-1.5"
       >Task archived<button
           class="h-7 py-0 px-2.5 rounded-[6px] border-0 bg-transparent text-[13px]/[20px] font-medium text-(--on-action) opacity-70 cursor-pointer hover:opacity-100 hover:bg-[rgba(127,127,127,.18)]"
+          data-part="undo"
           type="button"
         >Undo</button></div>
       <div

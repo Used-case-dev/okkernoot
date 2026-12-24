@@ -2,21 +2,21 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Button.css">
 
-<div class="okk" id="okk-button">
+<div class="okk" data-okk="Button" id="okk-button">
   <div class="cf-shw" id="bt">
     <div class="cf-shw__r">Weight <div>
-        <button class="cf-b cf-b--main" type="button">Save changes</button>
-        <button class="cf-b cf-b--soft" type="button">Preview</button>
-        <button class="cf-b cf-b--line" type="button">Share</button>
-        <button class="cf-b cf-b--text" type="button">Cancel</button>
+        <button data-part="save-changes" class="cf-b cf-b--main" type="button">Save changes</button>
+        <button data-part="preview" class="cf-b cf-b--soft" type="button">Preview</button>
+        <button data-part="share" class="cf-b cf-b--line" type="button">Share</button>
+        <button data-part="cancel" class="cf-b cf-b--text" type="button">Cancel</button>
       </div></div>
     <div class="cf-shw__r">Size <div>
-        <button class="cf-b cf-b--main cf-b--s" type="button">Add</button>
-        <button class="cf-b cf-b--main" type="button">Add client</button>
-        <button class="cf-b cf-b--main cf-b--l" type="button">Add your first client</button>
+        <button data-part="add" class="cf-b cf-b--main cf-b--s" type="button">Add</button>
+        <button data-part="add-client" class="cf-b cf-b--main" type="button">Add client</button>
+        <button data-part="add-first-client" class="cf-b cf-b--main cf-b--l" type="button">Add your first client</button>
       </div></div>
     <div class="cf-shw__r">With an icon <div>
-        <button class="cf-b cf-b--main" type="button"><svg
+        <button data-part="new-booking" class="cf-b cf-b--main" type="button"><svg
             viewBox="0 0 24 24"
             width="18"
             height="18"
@@ -29,7 +29,7 @@
           >
             <path d="M12 5v14M5 12h14"></path>
           </svg>New booking</button>
-        <button class="cf-b cf-b--soft" type="button">Continue<svg
+        <button data-part="continue" class="cf-b cf-b--soft" type="button">Continue<svg
             viewBox="0 0 24 24"
             width="18"
             height="18"
@@ -42,7 +42,7 @@
           >
             <path d="M5 12h14M13 6l6 6-6 6"></path>
           </svg></button>
-        <button class="cf-b cf-b--soft cf-b--i" type="button" aria-label="Share">
+        <button data-part="share" class="cf-b cf-b--soft cf-b--i" type="button" aria-label="Share">
           <svg
             viewBox="0 0 24 24"
             width="19"
@@ -59,7 +59,7 @@
             ></path>
           </svg>
         </button>
-        <button class="cf-b cf-b--line cf-b--i" type="button" aria-label="Like">
+        <button data-part="like" class="cf-b cf-b--line cf-b--i" type="button" aria-label="Like">
           <svg
             viewBox="0 0 24 24"
             width="19"
@@ -78,8 +78,8 @@
         </button>
       </div></div>
     <div class="cf-shw__r">State <div>
-        <button class="cf-b cf-b--main" type="button" data-busy>Send invoice</button>
-        <button class="cf-b cf-b--soft" type="button" data-copy>
+        <button data-part="send-invoice" class="cf-b cf-b--main" type="button" data-busy>Send invoice</button>
+        <button data-part="copy-link" class="cf-b cf-b--soft" type="button" data-copy>
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -96,9 +96,9 @@
           </svg>
           <span>Copy link</span>
         </button>
-        <button class="cf-b cf-b--main" type="button" disabled>Sold out</button>
+        <button data-part="sold-out" class="cf-b cf-b--main" type="button" disabled>Sold out</button>
       </div></div>
-    <div class="cf-shw__r">Cannot be undone <div><button class="cf-b cf-b--red" type="button" data-sure>Delete account</button></div></div>
+    <div class="cf-shw__r">Cannot be undone <div><button data-part="delete-account" class="cf-b cf-b--red" type="button" data-sure>Delete account</button></div></div>
   </div>
 </div>
 

@@ -66,7 +66,7 @@ export function ComparisonTable() {
       "</tbody>";
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ComparisonTable" ref={root}>
       <section
         className="cf-versus w-[min(1080px,100%)] my-0 mx-auto [&_th]:p-3.5 [&_th]:text-left [&_th]:align-top [&_th]:font-normal [&_td]:p-3.5 [&_td]:text-left [&_td]:align-top [&_td]:font-normal [&_td]:relative [&_thead_th]:px-3.5 [&_thead_th]:text-[15px]/[20px] [&_thead_th]:pt-5 [&_thead_th]:pb-4.5 [&_thead_th]:font-medium [&_thead_th]:tracking-[-.01em] [&_thead_th]:text-(--ink-strong) [&_thead_th]:[font-feature-settings:normal] [&_thead_span]:gap-[9px] [&_thead_span]:flex [&_thead_span]:items-center [&_thead_i]:size-5.5 [&_thead_i]:rounded-[7px] [&_thead_i]:text-[12px]/none [&_thead_i]:grid [&_thead_i]:items-center [&_thead_i]:justify-items-center [&_thead_i]:bg-(--surface-chip) [&_thead_i]:font-medium [&_thead_i]:[font-feature-settings:normal] [&_thead_i]:not-italic [&_tr>:first-child]:w-40 [&_tr>:first-child]:text-(--ink-muted) [&_tr>:first-child]:text-[13.5px] max-[760px]:[&_tr>:first-child]:sticky max-[760px]:[&_tr>:first-child]:left-0 max-[760px]:[&_tr>:first-child]:z-1 max-[760px]:[&&_tr>:first-child]:w-28 max-[760px]:[&_tr>:first-child]:bg-(--surface) [&_tbody_tr:nth-child(even)>*]:bg-[color-mix(in_srgb,var(--ink)_2.6%,transparent)] [&_tbody_tr:nth-child(even)>:first-child]:rounded-l-[12px] [&_tbody_tr:nth-child(even)>:first-child]:rounded-r-none [&_tbody_tr:nth-child(even)>:last-child]:rounded-l-none [&_tbody_tr:nth-child(even)>:last-child]:rounded-r-[12px] max-[760px]:[&&_tbody_tr:nth-child(even)>:first-child]:bg-[color-mix(in_srgb,var(--ink)_2.6%,var(--surface))]"
         style={{ padding: "44px 20px" }}

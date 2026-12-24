@@ -84,7 +84,7 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
     if (!box) { box = document.createElement("div"); box.className = "cf-toaster"; box.setAttribute("role", "status"); box.setAttribute("aria-live", "polite"); document.body.appendChild(box); }
     var t = document.createElement("div"); t.className = "cf-toast"; t.textContent = text;
     var gone = function () { t.classList.add("is-out"); setTimeout(function () { t.remove(); }, 220); };
-    if (action) { var b = document.createElement("button"); b.type = "button"; b.textContent = action; b.onclick = function (e) { e.stopPropagation(); onAction(); gone(); }; t.appendChild(b); }
+    if (action) { var b = document.createElement("button"); b.type = "button"; b.dataset.part = "undo"; b.textContent = action; b.onclick = function (e) { e.stopPropagation(); onAction(); gone(); }; t.appendChild(b); }
     while (box.children.length > 1) box.firstChild.remove();
     box.appendChild(t); setTimeout(gone, action ? 5000 : 2600);
   };
@@ -99,7 +99,7 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
     var open = document.querySelector(".cf-domenu:not(.is-out)"); if (open) { var same = open._for === b; close(open); if (same) return; }
     var m = document.createElement("div"); m.className = "cf-pop cf-domenu"; m.setAttribute("role", "menu"); m._for = b;
     var now = (b.innerText || "").trim();
-    items.forEach(function (x) { var o = document.createElement("button"); o.type = "button"; o.className = "cf-listbox__o"; o.setAttribute("role", "menuitem"); o.textContent = x; if (x === now) o.classList.add("is-active"); o.onclick = function (e) { e.stopPropagation(); close(m); b.focus(); pick(x); }; m.appendChild(o); });
+    items.forEach(function (x) { var o = document.createElement("button"); o.type = "button"; o.className = "cf-listbox__o"; o.dataset.part = "menu-item"; o.setAttribute("role", "menuitem"); o.textContent = x; if (x === now) o.classList.add("is-active"); o.onclick = function (e) { e.stopPropagation(); close(m); b.focus(); pick(x); }; m.appendChild(o); });
     document.body.appendChild(m); b.setAttribute("aria-expanded", "true");
     var r = b.getBoundingClientRect(), W = document.documentElement.clientWidth, H = window.innerHeight;
     m.style.minWidth = Math.max(160, r.width) + "px";
@@ -203,7 +203,7 @@ if (typeof window !== "undefined" && !window.ContentFirst) {
     el.classList.add("cf-flw"); svg.setAttribute("aria-hidden", "true"); el.appendChild(svg);
     o.links.forEach(function (l) { var p = document.createElementNS(NS, "path"); svg.appendChild(p); line[l[0] + ">" + l[1]] = { p: p, l: l }; });
     Object.keys(o.nodes).forEach(function (id) {
-      var n = o.nodes[id], d = document.createElement(n.b ? "button" : "div"); if (n.b) d.type = "button";
+      var n = o.nodes[id], d = document.createElement(n.b ? "button" : "div"); if (n.b) { d.type = "button"; d.dataset.part = "step"; }
       d.className = "cf-flw__n" + (n.c ? " " + n.c : ""); d.innerHTML = (n.i ? "<i>" + n.i + "</i>" : "") + "<b></b><small></small>";
       d.children[n.i ? 1 : 0].textContent = n.t; d.lastElementChild.textContent = n.s || ""; el.appendChild(d); box[id] = d;
     });

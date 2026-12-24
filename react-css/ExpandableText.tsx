@@ -23,7 +23,7 @@ export function ExpandableText() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ExpandableText" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "609px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -38,7 +38,7 @@ export function ExpandableText() {
             </p>
             <p>After class there is tea in the hall. Your class card stays valid for a year.</p>
           </div>
-          <button className="cf-btn cf-btn--text" type="button" aria-expanded="false">Read more</button>
+          <button data-part="read-more" className="cf-btn cf-btn--text" type="button" aria-expanded="false">Read more</button>
         </div>
       </div>
     </div>

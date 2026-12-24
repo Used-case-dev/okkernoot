@@ -7,7 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "Tooltip.css");
 const HTML = `
   <div class="cf-tipdemo" style="width: 100%; max-width: 421px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-toolbar">
-      <button class="cf-ib is-tip" type="button" data-tip="Bold ⌘B" aria-label="Bold">
+      <button data-part="bold" class="cf-ib is-tip" type="button" data-tip="Bold ⌘B" aria-label="Bold">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -22,7 +22,7 @@ const HTML = `
           <path d="M7 5h6a3.5 3.5 0 0 1 0 7H7zM7 12h7a3.5 3.5 0 0 1 0 7H7z"></path>
         </svg>
       </button>
-      <button class="cf-ib" type="button" data-tip="Italic ⌘I" aria-label="Italic">
+      <button data-part="italic" class="cf-ib" type="button" data-tip="Italic ⌘I" aria-label="Italic">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -37,7 +37,7 @@ const HTML = `
           <path d="M10 5h8M6 19h8M14 5l-4 14"></path>
         </svg>
       </button>
-      <button class="cf-ib" type="button" data-tip="Link ⌘K" aria-label="Link">
+      <button data-part="link" class="cf-ib" type="button" data-tip="Link ⌘K" aria-label="Link">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -55,7 +55,7 @@ const HTML = `
         </svg>
       </button>
       <hr>
-      <button class="cf-ib" type="button" data-tip="Comment" aria-label="Comment">
+      <button data-part="comment" class="cf-ib" type="button" data-tip="Comment" aria-label="Comment">
         <svg
           viewBox="0 0 24 24"
           width="16"
@@ -77,7 +77,7 @@ const HTML = `
       data-tip="Updated every night at 03:00"
       style="text-decoration: underline dotted; text-underline-offset: 3px; cursor: help"
     >Updated 2 hours ago</span>
-    <button class="cf-ib" type="button" data-tip="Settings" aria-label="Settings">
+    <button data-part="settings" class="cf-ib" type="button" data-tip="Settings" aria-label="Settings">
       <svg
         viewBox="0 0 24 24"
         width="17"
@@ -100,6 +100,7 @@ const HTML = `
 customElements.define("okk-tooltip", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Tooltip";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

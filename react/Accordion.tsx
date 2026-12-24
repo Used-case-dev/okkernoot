@@ -37,7 +37,7 @@ export function Accordion() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Accordion" ref={root}>
       <div
         style={{ padding: "16px 28px", width: "100%", maxWidth: "679px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -46,7 +46,7 @@ export function Accordion() {
           id="acc"
         >
           <details className="shadow-[inset_0_-1px_0_var(--line)]" open>
-            <summary>
+            <summary data-part="question">
               <span className="flex-1">What do I bring to class?</span>
               <svg
                 className="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -73,7 +73,7 @@ export function Accordion() {
             </div>
           </details>
           <details className="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
+            <summary data-part="question">
               <span className="flex-1">Can I cancel a class?</span>
               <svg
                 className="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -100,7 +100,7 @@ export function Accordion() {
             </div>
           </details>
           <details className="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
+            <summary data-part="question">
               <span className="flex-1">Can I get in with a wheelchair?</span>
               <svg
                 className="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"
@@ -127,7 +127,7 @@ export function Accordion() {
             </div>
           </details>
           <details className="shadow-[inset_0_-1px_0_var(--line)]">
-            <summary>
+            <summary data-part="question">
               <span className="flex-1">Where can I park?</span>
               <svg
                 className="last:text-(--ink-muted) last:transition-[transform] last:duration-320 last:ease-(--ease-out) [.cf-accordion_details[open]_summary>&:last-child]:transform-[rotate(45deg)]"

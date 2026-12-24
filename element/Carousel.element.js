@@ -9,7 +9,14 @@ const HTML = `
     <div class="cf-carousel" id="car">
       <div class="cf-carousel__head">
         <div class="cf-h1">New in</div>
-        <button class="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+        <button
+          data-part="previous"
+          class="cf-ib"
+          type="button"
+          data-tip="Previous"
+          aria-label="Previous"
+          data-m="-1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -24,7 +31,15 @@ const HTML = `
             <path d="m14 6-6 6 6 6"></path>
           </svg>
         </button>
-        <button class="cf-ib" type="button" data-tip="Next" data-tip-align="end" aria-label="Next" data-m="1">
+        <button
+          data-part="next"
+          class="cf-ib"
+          type="button"
+          data-tip="Next"
+          data-tip-align="end"
+          aria-label="Next"
+          data-m="1"
+        >
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -80,6 +95,7 @@ const HTML = `
 customElements.define("okk-carousel", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Carousel";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

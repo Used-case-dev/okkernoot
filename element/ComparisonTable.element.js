@@ -18,6 +18,7 @@ const HTML = `
 customElements.define("okk-comparison-table", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ComparisonTable";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

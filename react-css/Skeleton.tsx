@@ -6,7 +6,7 @@ import "./Skeleton.css";
 
 export function Skeleton() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Skeleton">
       <div
         style={{ padding: "clamp(24px, 6vw, 32px)", width: "100%", maxWidth: "626px", margin: "0 auto", boxSizing: "border-box" }}
         aria-busy="true"

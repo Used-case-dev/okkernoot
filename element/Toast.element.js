@@ -8,7 +8,7 @@ const HTML = `
   <div
     style="padding:32px 24px;display:flex;gap:12px;flex-wrap:wrap;width:100%;max-width:320px;margin:0 auto;box-sizing:border-box"
   >
-    <div class="cf-toast">Task archived<button type="button">Undo</button></div>
+    <div class="cf-toast">Task archived<button data-part="undo" type="button">Undo</button></div>
     <div class="cf-toast" style="animation-delay:.2s">Link copied</div>
   </div>
 `;
@@ -16,6 +16,7 @@ const HTML = `
 customElements.define("okk-toast", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Toast";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

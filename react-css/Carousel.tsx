@@ -49,12 +49,19 @@ export function Carousel() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Carousel" ref={root}>
       <div style={{ padding: "24px 28px" }}>
         <div className="cf-carousel" id="car">
           <div className="cf-carousel__head">
             <div className="cf-h1">New in</div>
-            <button className="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+            <button
+              data-part="previous"
+              className="cf-ib"
+              type="button"
+              data-tip="Previous"
+              aria-label="Previous"
+              data-m="-1"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -70,6 +77,7 @@ export function Carousel() {
               </svg>
             </button>
             <button
+              data-part="next"
               className="cf-ib"
               type="button"
               data-tip="Next"

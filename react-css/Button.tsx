@@ -54,26 +54,26 @@ export function Button() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Button" ref={root}>
       <div className="cf-shw" id="bt">
         <div className="cf-shw__r">
           Weight{" "}<div>
-            <button className="cf-b cf-b--main" type="button">Save changes</button>
-            <button className="cf-b cf-b--soft" type="button">Preview</button>
-            <button className="cf-b cf-b--line" type="button">Share</button>
-            <button className="cf-b cf-b--text" type="button">Cancel</button>
+            <button data-part="save-changes" className="cf-b cf-b--main" type="button">Save changes</button>
+            <button data-part="preview" className="cf-b cf-b--soft" type="button">Preview</button>
+            <button data-part="share" className="cf-b cf-b--line" type="button">Share</button>
+            <button data-part="cancel" className="cf-b cf-b--text" type="button">Cancel</button>
           </div>
         </div>
         <div className="cf-shw__r">
           Size{" "}<div>
-            <button className="cf-b cf-b--main cf-b--s" type="button">Add</button>
-            <button className="cf-b cf-b--main" type="button">Add client</button>
-            <button className="cf-b cf-b--main cf-b--l" type="button">Add your first client</button>
+            <button data-part="add" className="cf-b cf-b--main cf-b--s" type="button">Add</button>
+            <button data-part="add-client" className="cf-b cf-b--main" type="button">Add client</button>
+            <button data-part="add-first-client" className="cf-b cf-b--main cf-b--l" type="button">Add your first client</button>
           </div>
         </div>
         <div className="cf-shw__r">
           With an icon{" "}<div>
-            <button className="cf-b cf-b--main" type="button">
+            <button data-part="new-booking" className="cf-b cf-b--main" type="button">
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -88,7 +88,7 @@ export function Button() {
                 <path d="M12 5v14M5 12h14" />
               </svg>New booking
             </button>
-            <button className="cf-b cf-b--soft" type="button">
+            <button data-part="continue" className="cf-b cf-b--soft" type="button">
               Continue<svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -103,7 +103,7 @@ export function Button() {
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </button>
-            <button className="cf-b cf-b--soft cf-b--i" type="button" aria-label="Share">
+            <button data-part="share" className="cf-b cf-b--soft cf-b--i" type="button" aria-label="Share">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -120,7 +120,7 @@ export function Button() {
                 />
               </svg>
             </button>
-            <button className="cf-b cf-b--line cf-b--i" type="button" aria-label="Like">
+            <button data-part="like" className="cf-b cf-b--line cf-b--i" type="button" aria-label="Like">
               <svg
                 viewBox="0 0 24 24"
                 width="19"
@@ -141,8 +141,8 @@ export function Button() {
         </div>
         <div className="cf-shw__r">
           State{" "}<div>
-            <button className="cf-b cf-b--main" type="button" data-busy="">Send invoice</button>
-            <button className="cf-b cf-b--soft" type="button" data-copy="">
+            <button data-part="send-invoice" className="cf-b cf-b--main" type="button" data-busy="">Send invoice</button>
+            <button data-part="copy-link" className="cf-b cf-b--soft" type="button" data-copy="">
               <svg
                 viewBox="0 0 24 24"
                 width="18"
@@ -159,11 +159,11 @@ export function Button() {
               </svg>
               <span>Copy link</span>
             </button>
-            <button className="cf-b cf-b--main" type="button" disabled>Sold out</button>
+            <button data-part="sold-out" className="cf-b cf-b--main" type="button" disabled>Sold out</button>
           </div>
         </div>
         <div className="cf-shw__r">
-          Cannot be undone{" "}<div><button className="cf-b cf-b--red" type="button" data-sure="">Delete account</button></div>
+          Cannot be undone{" "}<div><button data-part="delete-account" className="cf-b cf-b--red" type="button" data-sure="">Delete account</button></div>
         </div>
       </div>
     </div>

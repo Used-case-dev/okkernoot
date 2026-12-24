@@ -7,7 +7,7 @@ import "./Sidebar.css";
 
 export function Sidebar() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Sidebar">
       <aside
         className="cf-sidebar"
         style={{ width: "100%", maxWidth: "230px", margin: "0 auto", boxSizing: "border-box" }}
@@ -135,6 +135,7 @@ export function Sidebar() {
               transform="rotate(330 50 50)"
             />
           </svg>Time<button
+            data-part="collapse-sidebar"
             className="cf-ib"
             data-tip="Collapse sidebar"
             data-tip-side="bottom"
@@ -172,9 +173,15 @@ export function Sidebar() {
             <circle cx="11" cy="11" r="6.5" />
             <path d="m20 20-4-4" />
           </svg>
-          <input className="cf-input" placeholder="Search" style={{ height: "32px", fontSize: "13.5px" }} />
+          <input
+            data-part="search"
+            className="cf-input"
+            aria-label="Search"
+            placeholder="Search"
+            style={{ height: "32px", fontSize: "13.5px" }}
+          />
         </label>
-        <a className="cf-nav" aria-current="page">
+        <a data-part="dashboard" className="cf-nav" aria-current="page">
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -189,7 +196,7 @@ export function Sidebar() {
             <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />
           </svg>Dashboard
         </a>
-        <a className="cf-nav">
+        <a data-part="inbox" className="cf-nav">
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -204,7 +211,7 @@ export function Sidebar() {
             <path d="M4 13h4l1.5 2.5h5L16 13h4M5.5 6h13L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5z" />
           </svg>Inbox<span className="cf-nav__n">4</span>
         </a>
-        <a className="cf-nav">
+        <a data-part="tasks" className="cf-nav">
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -219,7 +226,7 @@ export function Sidebar() {
             <path d="m4 7 2 2 3-3M4 15l2 2 3-3M12 8h8M12 16h8" />
           </svg>Tasks<span className="cf-nav__n">12</span>
         </a>
-        <a className="cf-nav">
+        <a data-part="analytics" className="cf-nav">
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -234,7 +241,7 @@ export function Sidebar() {
             <path d="M5 20v-8M10 20V5M15 20v-6M20 20V9" />
           </svg>Analytics
         </a>
-        <a className="cf-nav">
+        <a data-part="documents" className="cf-nav">
           <svg
             viewBox="0 0 24 24"
             width="17"
@@ -250,23 +257,23 @@ export function Sidebar() {
           </svg>Documents
         </a>
         <div className="cf-sidebar__label">Projects</div>
-        <a className="cf-nav">
+        <a data-part="project" className="cf-nav">
           <span style={{ width: "17px", display: "grid", placeItems: "center" }}>
             <i style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--ink-faint)" }} />
           </span>Opening in March
         </a>
-        <a className="cf-nav">
+        <a data-part="project" className="cf-nav">
           <span style={{ width: "17px", display: "grid", placeItems: "center" }}>
             <i style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--ink-faint)" }} />
           </span>Harbor Bikes
         </a>
-        <a className="cf-nav">
+        <a data-part="project" className="cf-nav">
           <span style={{ width: "17px", display: "grid", placeItems: "center" }}>
             <i style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--ink-faint)" }} />
           </span>Time
         </a>
         <div className="cf-sidebar__foot">
-          <a className="cf-nav">
+          <a data-part="settings" className="cf-nav">
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -284,7 +291,7 @@ export function Sidebar() {
               />
             </svg>Settings
           </a>
-          <div className="cf-profile">
+          <div data-part="profile" className="cf-profile">
             <span className="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" /></span>
             <div>
               <div className="cf-profile__name">Nora</div>

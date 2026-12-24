@@ -116,7 +116,7 @@ export function DictationButton() {
       }, 900);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DictationButton" ref={root}>
       <div
         className="cf-dct grid justify-items-center gap-7.5 w-full max-w-155 my-0 mx-auto py-0 px-3.5 text-[15px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_p]:m-0 [&_p]:text-[length:clamp(22px,3.4vw,30px)]/[1.34] [&_p]:min-h-35 [&_p]:w-full [&_p]:font-normal [&_p]:tracking-[-.042em] [&_p]:text-(--ink-strong) [&_p]:text-center [&_p]:text-balance [&_p]:grid [&_p]:[align-content:end] [&_p>span]:block [&_p_s]:no-underline [&_p_s]:text-(--ink-faint) [&_p_s]:transition-opacity [&_p_s]:duration-300 [&_p_s]:ease-[ease] [&_p_b]:font-normal [&_p_b]:animate-[cfTone_.3s_both]"
         id="di"
@@ -129,7 +129,7 @@ export function DictationButton() {
         >
           <canvas width="340" height="80" aria-hidden="true" />
           <time>0:00</time>
-          <button type="button" aria-label="Start talking">
+          <button data-part="start-talking" type="button" aria-label="Start talking">
             <svg
               viewBox="0 0 24 24"
               width="25"

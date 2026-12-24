@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Testimonials() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Testimonials">
       <section
         className="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       >

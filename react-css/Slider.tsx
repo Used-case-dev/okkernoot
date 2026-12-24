@@ -17,7 +17,7 @@ export function Slider() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Slider" ref={root}>
       <div
         className="cf-col"
         style={{ width: "100%", maxWidth: "420px", margin: "0 auto", boxSizing: "border-box" }}
@@ -27,6 +27,7 @@ export function Slider() {
           <span style={{ fontSize: "13.5px", color: "var(--ink-strong)" }} id="sv">40%</span>
         </div>
         <input
+          data-part="slider"
           className="cf-slider"
           id="sl"
           type="range"

@@ -6,7 +6,7 @@ import "./Emoji3D.css";
 
 export function Emoji3D() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Emoji3D">
       <div style={{ padding: "24px" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(8, minmax(0, 1fr))", gap: "20px 12px" }}>
           <img

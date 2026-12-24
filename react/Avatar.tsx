@@ -5,7 +5,7 @@ import "./okkernoot.css";
 
 export function Avatar() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Avatar">
       <div
         className="grid gap-8.5 w-[min(860px,100%)] my-0 mx-auto py-9 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       >

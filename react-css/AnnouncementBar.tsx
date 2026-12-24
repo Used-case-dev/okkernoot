@@ -21,11 +21,11 @@ export function AnnouncementBar() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AnnouncementBar" ref={root}>
       <div className="cf-announce" id="an">
         <span className="cf-announce__new">New</span>
         <span>Connect your own Claude to your workspace.</span>
-        <a href="#an" data-do="toast:Opens the article">
+        <a data-part="see-how" href="#an" data-do="toast:Opens the article">
           See how<svg
             viewBox="0 0 24 24"
             width="14"
@@ -41,6 +41,7 @@ export function AnnouncementBar() {
           </svg>
         </a>
         <button
+          data-part="close"
           className="cf-ib"
           type="button"
           data-tip="Close"
@@ -70,13 +71,20 @@ export function AnnouncementBar() {
           </span>
         </span>
         <div className="cf-navbar__links">
-          <a>Product</a>
-          <a>Library</a>
-          <a>Price</a>
+          <a data-part="product">Product</a>
+          <a data-part="library">Library</a>
+          <a data-part="price">Price</a>
         </div>
         <div className="cf-navbar__end">
-          <button className="cf-btn" type="button" data-do="toast:Opens sign in">Sign in</button>
-          <button className="cf-btn cf-btn--primary" type="button" data-do="toast:Opens the maker">Make your package</button>
+          <button data-part="sign" className="cf-btn" type="button" data-do="toast:Opens sign in">Sign in</button>
+          <button
+            data-part="start"
+            className="cf-btn cf-btn--primary"
+            type="button"
+            data-do="toast:Opens the maker"
+          >
+            Make your package
+          </button>
         </div>
       </div>
     </div>

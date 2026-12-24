@@ -45,7 +45,7 @@ export function ExpandingSearch() {
     }, 700);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ExpandingSearch" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "696px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -57,7 +57,7 @@ export function ExpandingSearch() {
             style={{ display: "flex", flex: "1 1 auto", minWidth: "0", justifyContent: "flex-end", alignItems: "center", gap: "6px" }}
           >
             <div className="cf-xsearch" id="xs">
-              <button type="button" aria-label="Search" aria-expanded="false">
+              <button data-part="search" type="button" aria-label="Search" aria-expanded="false">
                 <svg
                   viewBox="0 0 24 24"
                   width="17"
@@ -73,10 +73,10 @@ export function ExpandingSearch() {
                   <path d="m20 20-4-4" />
                 </svg>
               </button>
-              <input placeholder="Search by name or city" tabIndex={-1} aria-label="Search" />
+              <input data-part="search" placeholder="Search by name or city" tabIndex={-1} aria-label="Search" />
               <span className="cf-kbd">⌘K</span>
             </div>
-            <button className="cf-ib" data-tip="Filter" aria-label="Filter">
+            <button data-part="filter" className="cf-ib" data-tip="Filter" aria-label="Filter">
               <svg
                 viewBox="0 0 24 24"
                 width="17"
@@ -91,7 +91,7 @@ export function ExpandingSearch() {
                 <path d="M4 6h16M7 12h10M10 18h4" />
               </svg>
             </button>
-            <button className="cf-btn cf-btn--primary" type="button">Add customer</button>
+            <button data-part="add-customer" className="cf-btn cf-btn--primary" type="button">Add customer</button>
           </div>
         </div>
       </div>

@@ -8,6 +8,7 @@ const HTML = `
   <div class="x-to" id="x-to"><label>
       <span><b>Tell me about new bookings</b>On your phone, right away</span>
       <button
+        data-part="option"
         class="x-to__k"
         type="button"
         role="switch"
@@ -16,19 +17,44 @@ const HTML = `
       ></button>
     </label> <label>
       <span><b>Sound</b><span data-l>Quiet until you turn it on</span></span>
-      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Sound"></button>
+      <button
+        data-part="option"
+        class="x-to__k"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Sound"
+      ></button>
     </label> <label>
       <span><b data-n>By day</b>Lights and colors go along</span>
-      <button class="x-to__k x-to__s" type="button" role="switch" aria-checked="false" aria-label="Night"><i></i></button>
+      <button
+        data-part="option"
+        class="x-to__k x-to__s"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Night"
+      >
+        <i></i>
+      </button>
     </label> <label>
       <span><b>Backup</b>Comes with a plan</span>
-      <button class="x-to__k" type="button" role="switch" aria-checked="false" aria-label="Backup" disabled></button>
+      <button
+        data-part="option"
+        class="x-to__k"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Backup"
+        disabled
+      ></button>
     </label></div>
 `;
 
 customElements.define("okk-toggle", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Toggle";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

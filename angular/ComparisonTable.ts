@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-comparison-table",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ComparisonTable" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section

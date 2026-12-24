@@ -62,7 +62,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="SpendAlert" use:start>
   <div style="padding: 22px 28px; width: 100%; max-width: 600px; margin: 0 auto; box-sizing: border-box">
     <div
       class="m-0 text-[28px]/[34px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
@@ -93,7 +93,13 @@
         style="width: 140px; flex: none"
       >
         <span>$</span>
-        <input id="sab" inputmode="numeric" value="100" aria-label="Budget per month">
+        <input
+          data-part="budget-per-month"
+          id="sab"
+          inputmode="numeric"
+          value="100"
+          aria-label="Budget per month"
+        >
       </div>
     </div>
     <div
@@ -102,18 +108,21 @@
       <div class="flex-1 min-w-50"><b class="block text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]">Warn me at</b><small class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">By mail and in the app</small></div>
       <div class="flex flex-wrap flex-1 gap-1.5 min-w-50" id="sap">
         <button
+          data-part="filter"
           class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
           type="button"
           aria-pressed="true"
           data-p="50"
         >50%</button>
         <button
+          data-part="filter"
           class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
           type="button"
           aria-pressed="true"
           data-p="80"
         >80%</button>
         <button
+          data-part="filter"
           class="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
           type="button"
           aria-pressed="true"
@@ -133,8 +142,8 @@
         role="group"
         id="sas"
       >
-        <button aria-pressed="true" data-t="Stop until next month">Stop</button>
-        <button aria-pressed="false" data-t="Keep going, with a message every $10">Keep going</button>
+        <button data-part="stop" aria-pressed="true" data-t="Stop until next month">Stop</button>
+        <button data-part="keep-going" aria-pressed="false" data-t="Keep going, with a message every $10">Keep going</button>
       </div>
     </div>
   </div>

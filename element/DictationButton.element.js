@@ -12,7 +12,7 @@ const HTML = `
     <div class="cf-dct__b">
       <canvas width="340" height="80" aria-hidden="true"></canvas>
       <time>0:00</time>
-      <button type="button" aria-label="Start talking">
+      <button data-part="start-talking" type="button" aria-label="Start talking">
         <svg
           viewBox="0 0 24 24"
           width="25"
@@ -35,6 +35,7 @@ const HTML = `
 customElements.define("okk-dictation-button", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "DictationButton";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

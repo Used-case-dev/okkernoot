@@ -45,7 +45,7 @@ export function JsonViewer() {
         op = arr ? "[" : "{",
         cl = arr ? "]" : "}";
       return (
-        '<button class="tg" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
+        '<button data-part=expand-or-collapse class="tg" type="button" aria-label="Expand or collapse" aria-expanded="true">▾</button>' +
         op +
         '<span class="dots"> ' +
         ks.length +
@@ -96,13 +96,20 @@ export function JsonViewer() {
     };
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="JsonViewer" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-meta" style={{ marginBottom: "8px" }}>booking.created</div>
         <div className="cf-json" id="jv">
-          <button className="cf-ib" type="button" data-tip="Copy" data-tip-align="end" aria-label="Copy">
+          <button
+            data-part="copy"
+            className="cf-ib"
+            type="button"
+            data-tip="Copy"
+            data-tip-align="end"
+            aria-label="Copy"
+          >
             <svg
               viewBox="0 0 24 24"
               width="15"

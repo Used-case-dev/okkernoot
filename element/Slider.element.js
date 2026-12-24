@@ -10,13 +10,23 @@ const HTML = `
       <span style="font-size: 13.5px">Original</span>
       <span style="font-size: 13.5px; color: var(--ink-strong)" id="sv">40%</span>
     </div>
-    <input class="cf-slider" id="sl" type="range" min="0" max="100" value="40" style="--v: 40">
+    <input
+      data-part="slider"
+      class="cf-slider"
+      id="sl"
+      type="range"
+      min="0"
+      max="100"
+      value="40"
+      style="--v: 40"
+    >
   </div>
 `;
 
 customElements.define("okk-slider", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Slider";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

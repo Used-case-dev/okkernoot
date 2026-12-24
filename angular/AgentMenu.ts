@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-agent-menu",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "AgentMenu" },
   styleUrls: ["./okkernoot.css", "./AgentMenu.css"],
   template: `
     <section
@@ -42,6 +42,7 @@ import { mount } from "./okkernoot.js";
           class="x-am-l relative flex-none w-11.5 h-[2.5px] mt-[31px] bg-white max-[760px]:my-0 max-[760px]:w-[2.5px] max-[760px]:h-6 max-[760px]:mr-0 max-[760px]:ml-[31px] before:size-2.5 before:rounded-full before:absolute before:left-[-5px] before:-top-1 before:bg-white max-[760px]:before:-left-1 max-[760px]:before:top-[-5px]"
         ></span>
         <button
+          data-part="add-step"
           class="x-am-p grid flex-none items-center justify-items-center h-8.5 w-8.5! mt-[15px]! rounded-[50%]! bg-white! text-[#14213a]! shadow-[0_8px_16px_-8px_#1b3a6a99] transition-[transform] duration-300 ease-[ease] aria-expanded:transform-[rotate(45deg)] max-[760px]:my-0! max-[760px]:mr-0! max-[760px]:ml-[15px]!"
           aria-label="Add a step"
           title="Add a step"
@@ -61,8 +62,8 @@ import { mount } from "./okkernoot.js";
             class="x-am-z relative flex items-center h-11.5 mb-0.5 pl-[13px] text-[15px] text-[#2c3a55] [&>span]:transition-opacity [&>span]:duration-250 [&>span]:ease-[ease] [&_input]:border-0 [&_input]:text-[17px]/[inherit] [&_input]:absolute [&_input]:left-[13px] [&_input]:right-13 [&_input]:top-0 [&_input]:h-11.5 [&_input]:bg-transparent [&_input]:bg-none [&_input]:[font-weight:inherit] [&_input]:[font-family:inherit] [&_input]:text-[#14213a] [&_input]:opacity-0 [&_input]:pointer-events-none [&_input]:transform-[translateX(18px)] [&_input]:transition-all [&_input]:duration-350 [&_input]:ease-[cubic-bezier(0.2,0.9,0.2,1)] [&_input]:placeholder:text-[#3f4f6b] [&&_button]:p-0 [&&_button]:size-11 [&&_button]:rounded-full [&_button]:ml-auto [&_button]:justify-center [&&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&.op>span]:opacity-0 [&.op_input]:opacity-100 [&.op_input]:pointer-events-auto [&.op_input]:transform-none [&_input]:outline-none!"
           >
             <span>Then what?</span>
-            <input placeholder="Find a step" aria-label="Find a step" tabindex="-1">
-            <button aria-label="Search" title="Search">
+            <input data-part="find-step" placeholder="Find a step" aria-label="Find a step" tabindex="-1">
+            <button data-part="search" aria-label="Search" title="Search">
               <svg
                 class="cf-i flex-none size-5 fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round]"
                 viewBox="0 0 24 24"
@@ -103,7 +104,7 @@ export class AgentMenu {
       let k = 0;
       l.innerHTML = D.map(
         ([t, c, d]) =>
-          `<button><span class="x-am-i grid flex-none items-center justify-items-center size-6 text-[#14213a] [&_svg]:size-5.5"><svg class="cf-i flex-none size-5 fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round]" viewBox="0 0 24 24"><path d="${d}"/></svg></span>${t}</button>`,
+          `<button data-part=step><span class="x-am-i grid flex-none items-center justify-items-center size-6 text-[#14213a] [&_svg]:size-5.5"><svg class="cf-i flex-none size-5 fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round]" viewBox="0 0 24 24"><path d="${d}"/></svg></span>${t}</button>`,
       ).join("");
       const B = [...l.children],
         zicht = () => B.filter((b) => !b.hidden),

@@ -18,15 +18,15 @@ const HTML = `
   >
     <div class="cf-h1" style="margin-bottom: 10px">Invoices</div>
     <div class="cf-checkrows" id="st" style="max-width: 640px">
-      <label><span class="cf-check"><input type="checkbox" checked></span><span>2026-118 <small>Light Room</small></span><small>$640</small></label>
-      <label><span class="cf-check"><input type="checkbox"></span><span>2026-117 <small>Garden Works Hoorn</small></span><small>$1,210</small></label>
-      <label><span class="cf-check"><input type="checkbox" checked></span><span>2026-116 <small>Smith Bakery</small></span><small>$320</small></label>
-      <label><span class="cf-check"><input type="checkbox"></span><span>2026-115 <small>Clay Atelier</small></span><small>$95</small></label>
-      <label><span class="cf-check"><input type="checkbox"></span><span>2026-114 <small>Jansen Bikes</small></span><small>$410</small></label>
+      <label><span class="cf-check"><input data-part="option" type="checkbox" checked></span><span>2026-118 <small>Light Room</small></span><small>$640</small></label>
+      <label><span class="cf-check"><input data-part="option" type="checkbox"></span><span>2026-117 <small>Garden Works Hoorn</small></span><small>$1,210</small></label>
+      <label><span class="cf-check"><input data-part="option" type="checkbox" checked></span><span>2026-116 <small>Smith Bakery</small></span><small>$320</small></label>
+      <label><span class="cf-check"><input data-part="option" type="checkbox"></span><span>2026-115 <small>Clay Atelier</small></span><small>$95</small></label>
+      <label><span class="cf-check"><input data-part="option" type="checkbox"></span><span>2026-114 <small>Jansen Bikes</small></span><small>$410</small></label>
     </div>
     <div class="cf-seltool" id="stb" role="toolbar" aria-label="Selection">
       <b></b>
-      <button class="cf-btn" type="button">
+      <button data-part="export" class="cf-btn" type="button">
         <svg
           viewBox="0 0 24 24"
           width="15"
@@ -42,7 +42,7 @@ const HTML = `
         </svg>
         <span class="cf-seltool__l" data-a="e">Export</span>
       </button>
-      <button class="cf-btn" type="button">
+      <button data-part="label" class="cf-btn" type="button">
         <svg
           viewBox="0 0 24 24"
           width="15"
@@ -59,7 +59,7 @@ const HTML = `
         </svg>
         <span class="cf-seltool__l" data-a="l">Label</span>
       </button>
-      <button class="cf-btn" type="button" style="color: var(--danger)">
+      <button data-part="delete" class="cf-btn" type="button" style="color: var(--danger)">
         <svg
           viewBox="0 0 24 24"
           width="15"
@@ -77,6 +77,7 @@ const HTML = `
       </button>
       <i></i>
       <button
+        data-part="clear-selection"
         class="cf-ib"
         type="button"
         data-tip="Clear selection"
@@ -104,6 +105,7 @@ const HTML = `
 customElements.define("okk-selection-toolbar", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SelectionToolbar";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

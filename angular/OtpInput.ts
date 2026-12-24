@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-otp-input",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "OtpInput" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding:32px 28px;width:100%;max-width:378px;margin:0 auto;box-sizing:border-box">
@@ -22,6 +22,7 @@ import { mount } from "./okkernoot.js";
         class="cf-otp relative inline-flex gap-2 max-[420px]:gap-1.5 [&_input]:inset-0 [&_input]:size-full [&_input]:border-0 [&_input]:absolute [&_input]:opacity-0 [&_input]:text-[16px] [&_input]:cursor-text"
         id="otp"
       ><input
+          data-part="six-digit-code"
           inputmode="numeric"
           autocomplete="one-time-code"
           maxlength="6"
@@ -45,6 +46,7 @@ import { mount } from "./okkernoot.js";
         id="otpm"
         style="margin:16px 0 0"
       >No mail yet? <button
+          data-part="send-again"
           class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           id="otpr"
           disabled

@@ -157,7 +157,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="ScatterChart" use:start>
   <div style="padding: 22px 28px; width: 100%; max-width: 696px; margin: 0 auto; box-sizing: border-box">
     <div
       class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"

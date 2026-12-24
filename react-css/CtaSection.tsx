@@ -12,13 +12,13 @@ export function CtaSection() {
     (function () { var w = query("#x-ct"), b = w.querySelector("button"); b.onpointerenter = b.onfocus = function () { w.classList.add("go"); }; b.onpointerleave = b.onblur = function () { w.classList.remove("go"); }; })();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CtaSection" ref={root}>
       <section className="x-ct" id="x-ct">
         <h2>
           Your shop{" "}<span className="s"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/storefront.webp" alt="" /></span>{" "}can be open in four minutes{" "}<span className="c"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/alarm-clock.webp" alt="" /></span>{" "}and the key{" "}<span className="k"><img src="https://okkernoot.dev/lib/media/emoji3d/realistic/key.webp" alt="" /></span>{" "}is yours
         </h2>
         <div>
-          <button className="cf-b cf-b--main" type="button">Open my shop</button>
+          <button data-part="open-my-shop" className="cf-b cf-b--main" type="button">Open my shop</button>
           <span>Free until your tenth order</span>
         </div>
       </section>

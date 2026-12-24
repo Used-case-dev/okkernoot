@@ -6,14 +6,20 @@ const ready = styles(import.meta.url, "okkernoot.css", "OverviewList.css");
 
 const HTML = `
   <div style="padding: 20px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
-    <div class="cf-orow unread">
-      <input type="checkbox">
+    <div data-part="row" class="cf-orow unread">
+      <input data-part="option" type="checkbox">
       <span class="w">Sanne de Vries</span>
       <span class="t">Images for the winter deal <span>· the 4:5 version is in there too</span></span>
       <div class="cf-orow__end">
         <time>10:42</time>
         <div>
-          <button class="cf-ib" data-tip="Archive" aria-label="Archive" data-do="remove:.cf-orow:Archived">
+          <button
+            data-part="archive"
+            class="cf-ib"
+            data-tip="Archive"
+            aria-label="Archive"
+            data-do="remove:.cf-orow:Archived"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -30,6 +36,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="later"
             class="cf-ib"
             data-tip="Later"
             aria-label="Later"
@@ -50,7 +57,13 @@ const HTML = `
               <path d="M12 8v4l3 2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Delete" aria-label="Delete" data-do="remove:.cf-orow:Deleted">
+          <button
+            data-part="delete"
+            class="cf-ib"
+            data-tip="Delete"
+            aria-label="Delete"
+            data-do="remove:.cf-orow:Deleted"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -68,14 +81,20 @@ const HTML = `
         </div>
       </div>
     </div>
-    <div class="cf-orow unread">
-      <input type="checkbox">
+    <div data-part="row" class="cf-orow unread">
+      <input data-part="option" type="checkbox">
       <span class="w">Joris Bakker</span>
       <span class="t">Plan for next week <span>· can we call on Tuesday</span></span>
       <div class="cf-orow__end">
         <time>09:15</time>
         <div>
-          <button class="cf-ib" data-tip="Archive" aria-label="Archive" data-do="remove:.cf-orow:Archived">
+          <button
+            data-part="archive"
+            class="cf-ib"
+            data-tip="Archive"
+            aria-label="Archive"
+            data-do="remove:.cf-orow:Archived"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -92,6 +111,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="later"
             class="cf-ib"
             data-tip="Later"
             aria-label="Later"
@@ -112,7 +132,13 @@ const HTML = `
               <path d="M12 8v4l3 2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Delete" aria-label="Delete" data-do="remove:.cf-orow:Deleted">
+          <button
+            data-part="delete"
+            class="cf-ib"
+            data-tip="Delete"
+            aria-label="Delete"
+            data-do="remove:.cf-orow:Deleted"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -130,14 +156,20 @@ const HTML = `
         </div>
       </div>
     </div>
-    <div class="cf-orow">
-      <input type="checkbox">
+    <div data-part="row" class="cf-orow">
+      <input data-part="option" type="checkbox">
       <span class="w">Lina Haddad</span>
       <span class="t">Invoice November <span>· you will find it attached</span></span>
       <div class="cf-orow__end">
         <time>Yesterday</time>
         <div>
-          <button class="cf-ib" data-tip="Archive" aria-label="Archive" data-do="remove:.cf-orow:Archived">
+          <button
+            data-part="archive"
+            class="cf-ib"
+            data-tip="Archive"
+            aria-label="Archive"
+            data-do="remove:.cf-orow:Archived"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -154,6 +186,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="later"
             class="cf-ib"
             data-tip="Later"
             aria-label="Later"
@@ -174,7 +207,13 @@ const HTML = `
               <path d="M12 8v4l3 2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Delete" aria-label="Delete" data-do="remove:.cf-orow:Deleted">
+          <button
+            data-part="delete"
+            class="cf-ib"
+            data-tip="Delete"
+            aria-label="Delete"
+            data-do="remove:.cf-orow:Deleted"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -192,14 +231,20 @@ const HTML = `
         </div>
       </div>
     </div>
-    <div class="cf-orow">
-      <input type="checkbox">
+    <div data-part="row" class="cf-orow">
+      <input data-part="option" type="checkbox">
       <span class="w">Mila Jansen</span>
       <span class="t">New texts <span>· three versions of the headline</span></span>
       <div class="cf-orow__end">
         <time>Yesterday</time>
         <div>
-          <button class="cf-ib" data-tip="Archive" aria-label="Archive" data-do="remove:.cf-orow:Archived">
+          <button
+            data-part="archive"
+            class="cf-ib"
+            data-tip="Archive"
+            aria-label="Archive"
+            data-do="remove:.cf-orow:Archived"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -216,6 +261,7 @@ const HTML = `
             </svg>
           </button>
           <button
+            data-part="later"
             class="cf-ib"
             data-tip="Later"
             aria-label="Later"
@@ -236,7 +282,13 @@ const HTML = `
               <path d="M12 8v4l3 2"></path>
             </svg>
           </button>
-          <button class="cf-ib" data-tip="Delete" aria-label="Delete" data-do="remove:.cf-orow:Deleted">
+          <button
+            data-part="delete"
+            class="cf-ib"
+            data-tip="Delete"
+            aria-label="Delete"
+            data-do="remove:.cf-orow:Deleted"
+          >
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -339,6 +391,7 @@ const HTML = `
 customElements.define("okk-overview-list", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "OverviewList";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

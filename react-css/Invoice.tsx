@@ -7,7 +7,7 @@ import "./Invoice.css";
 
 export function Invoice() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Invoice">
       <div
         style={{ padding: "28px", display: "flex", flexDirection: "column", alignItems: "center", gap: "16px" }}
       >
@@ -15,8 +15,8 @@ export function Invoice() {
           style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px", width: "min(720px, 100%)" }}
         >
           <span className="cf-status cf-status--orange" style={{ marginRight: "auto" }}>Open, due January 4</span>
-          <button className="cf-btn" type="button" data-do="busy:Downloaded">Download PDF</button>
-          <button className="cf-btn cf-btn--primary" type="button" data-do="busy:Sent">Send</button>
+          <button data-part="download-pdf" className="cf-btn" type="button" data-do="busy:Downloaded">Download PDF</button>
+          <button data-part="send" className="cf-btn cf-btn--primary" type="button" data-do="busy:Sent">Send</button>
         </div>
         <article className="cf-invoice">
           <div className="cf-invoice__top">

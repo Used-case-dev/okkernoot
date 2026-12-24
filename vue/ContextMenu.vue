@@ -64,7 +64,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ContextMenu" ref="root">
     <div
       class="relative h-full py-6 px-7 select-none"
       id="cx"
@@ -156,6 +156,7 @@ onBeforeUnmount(() => stop?.());
           class="w-60 p-1.5 rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] origin-[top_left] [transition:opacity_.18s_var(--ease-out),translate_.42s_var(--spring),display_.18s_allow-discrete] [&[hidden]]:hidden [&[hidden]]:opacity-0 [&[hidden]]:pointer-events-none [&[hidden]]:[translate:0_-4px]"
         >
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             role="menuitem"
           ><svg
@@ -173,6 +174,7 @@ onBeforeUnmount(() => stop?.());
               <path d="M14 4h6v6M20 4l-8 8M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"></path>
             </svg>Open</div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             role="menuitem"
           ><svg
@@ -192,6 +194,7 @@ onBeforeUnmount(() => stop?.());
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >R</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             role="menuitem"
           ><svg
@@ -212,6 +215,7 @@ onBeforeUnmount(() => stop?.());
               class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘D</span></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item has-sub is-open relative flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none after:size-1.5 after:border-t-[length:1.5px] after:border-r-[length:1.5px] after:[border-top-style:solid] after:[border-right-style:solid] after:border-t-(--ink-faint) after:border-r-(--ink-faint) after:ml-auto after:transform-[rotate(45deg)]"
             role="menuitem"
             aria-haspopup="true"
@@ -236,20 +240,25 @@ onBeforeUnmount(() => stop?.());
                 style="width: 200px"
               >
                 <div
+                  data-part="menu-item"
                   class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                 >Campaigns</div>
                 <div
+                  data-part="menu-item"
                   class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                 >Customers</div>
                 <div
+                  data-part="menu-item"
                   class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                 >Website</div>
                 <div
+                  data-part="menu-item"
                   class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                 >Archive</div>
               </div>
             </div></div>
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             role="menuitem"
           ><svg
@@ -270,6 +279,7 @@ onBeforeUnmount(() => stop?.());
             </svg>Copy link</div>
           <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
           <div
+            data-part="menu-item"
             class="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
             role="menuitem"
           ><svg

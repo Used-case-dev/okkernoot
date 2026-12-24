@@ -15,7 +15,7 @@ export function Stats() {
     w.innerHTML = D.map(function (d, i) {
       var lo = Math.min.apply(0, d[1]), hi = Math.max.apply(0, d[1]), p = d[1].map(function (v, k) { return [k * 40, 50 - ((v - lo) / (hi - lo)) * 44]; }), s = "M" + p[0].join(" ");
       for (var k = 1; k < 6; k++) { var m = (p[k - 1][0] + p[k][0]) / 2; s += "C" + m + " " + p[k - 1][1] + " " + m + " " + p[k][1] + " " + p[k].join(" "); } d.p = p;
-      return '<button type="button" style="--i:' + i + '" data-i="' + i + '"><span>' + d[0] + "</span><b>" + num(d, d[1][5]) + '</b><span class="t">' + d[4] + '</span><svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + s + '"/></svg></button>';
+      return '<button data-part=number type="button" style="--i:' + i + '" data-i="' + i + '"><span>' + d[0] + "</span><b>" + num(d, d[1][5]) + '</b><span class="t">' + d[4] + '</span><svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + s + '"/></svg></button>';
     }).join("");
     /* Point at a line and the number goes back to that month. */
     [].forEach.call(w.children, function (b, i) {
@@ -27,7 +27,7 @@ export function Stats() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Stats" ref={root}>
       <div className="x-sn" id="x-sn" />
     </div>
   );

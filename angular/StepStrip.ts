@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-step-strip",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "StepStrip" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section
@@ -19,10 +19,10 @@ import { mount } from "./okkernoot.js";
         <nav
           class="flex col-span-full items-center gap-5 h-15 py-0 px-6 text-[14.5px] max-[760px]:py-0 max-[760px]:px-4.5"
         >
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-w>Shop</button>
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-w>Story</button>
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="shop" data-w>Shop</button>
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="story" data-w>Story</button>
           <b>jarful</b>
-          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-m>Basket<i
+          <button class="last:gap-2 last:ml-auto [&&]:last:flex last:items-center" data-part="basket" data-m>Basket<i
               class="grid items-center justify-items-center min-w-5.5 h-5.5 rounded-[50%] bg-[#58d65c] not-italic text-[12.5px] font-medium"
             >0</i></button>
         </nav>
@@ -39,7 +39,7 @@ import { mount } from "./okkernoot.js";
               >
                 <path d="M8 4h8v3H8ZM7 7h10v12.5H7ZM11 11l2.5 2-3 2 2 2"></path>
               </svg>
-              <button aria-label="Remove the note" title="Remove">
+              <button data-part="remove-the-note" aria-label="Remove the note" title="Remove">
                 <svg
                   class="flex-none size-[19px] fill-none stroke-current [stroke-width:1.6] [stroke-linecap:round] [stroke-linejoin:round]"
                   viewBox="0 0 24 24"
@@ -57,6 +57,7 @@ import { mount } from "./okkernoot.js";
         <div class="x-strip-p absolute right-4.5 bottom-4 flex gap-1.5 max-[760px]:hidden">
           <button
             class="grid items-center justify-items-center size-11.5 rounded-full bg-(--surface-sunk) [transition:opacity_0.3s,background_0.2s] hover:bg-(--surface-chip) disabled:opacity-35 disabled:pointer-events-none"
+            data-part="previous-step"
             aria-label="Previous step"
             disabled
           >
@@ -69,6 +70,7 @@ import { mount } from "./okkernoot.js";
           </button>
           <button
             class="grid items-center justify-items-center size-11.5 rounded-full bg-(--surface-sunk) [transition:opacity_0.3s,background_0.2s] hover:bg-(--surface-chip) disabled:opacity-35 disabled:pointer-events-none"
+            data-part="next-step"
             aria-label="Next step"
           >
             <svg

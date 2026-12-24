@@ -7,7 +7,7 @@ import "./Sidebar.css";
 
 export function Sidebar() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Sidebar">
       <aside
         className="cf-sidebar flex flex-col gap-0.5 w-(--sidebar-width) h-full py-3.5 px-2.5 overflow-y-auto overflow-x-hidden bg-transparent whitespace-nowrap [overscroll-behavior:contain] transition-[width] duration-280 ease-(--ease-out) [@media(orientation:landscape)_and_(max-height:520px)]:py-2.5 [@media(orientation:landscape)_and_(max-height:520px)]:px-1.5 [@media(orientation:landscape)_and_(max-height:520px)]:w-16 motion-reduce:transition-none [&.is-folded]:min-w-15 [&.is-folded]:w-15!"
         style={{ width: "100%", maxWidth: "230px", margin: "0 auto", boxSizing: "border-box" }}
@@ -155,6 +155,7 @@ export function Sidebar() {
               transform="rotate(330 50 50)"
             />
           </svg>Time<button
+            data-part="collapse-sidebar"
             className="cf-ib relative inline-grid items-center justify-items-center size-8 ml-auto rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none [.cf-sidebar.is-folded_&]:text-(--ink) [.cf-sidebar.is-folded_&]:absolute [.cf-sidebar.is-folded_&]:right-2"
             data-tip="Collapse sidebar"
             data-tip-side="bottom"
@@ -216,12 +217,15 @@ export function Sidebar() {
             />
           </svg>
           <input
+            data-part="search"
             className="cf-input w-full h-(--control-height) py-0 pr-(--space-3) pl-8.5 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) outline-none [font-feature-settings:normal] [clip-path:inset(0_0_0_0_round_var(--radius-md))] [transition:clip-path_var(--dur-base)_var(--ease-out),background-color_var(--dur-base),box-shadow_var(--dur-base)] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] placeholder:[transition:opacity_var(--dur-fast)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:bg-transparent [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:cursor-pointer [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:placeholder:text-(--ink-muted)"
+            aria-label="Search"
             placeholder="Search"
             style={{ height: "32px", fontSize: "13.5px" }}
           />
         </label>
         <a
+          data-part="dashboard"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
           aria-current="page"
         >
@@ -244,6 +248,7 @@ export function Sidebar() {
           </svg>Dashboard
         </a>
         <a
+          data-part="inbox"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <svg
@@ -269,6 +274,7 @@ export function Sidebar() {
           </span>
         </a>
         <a
+          data-part="tasks"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <svg
@@ -294,6 +300,7 @@ export function Sidebar() {
           </span>
         </a>
         <a
+          data-part="analytics"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <svg
@@ -315,6 +322,7 @@ export function Sidebar() {
           </svg>Analytics
         </a>
         <a
+          data-part="documents"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <svg
@@ -341,6 +349,7 @@ export function Sidebar() {
           Projects
         </div>
         <a
+          data-part="project"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <span
@@ -354,6 +363,7 @@ export function Sidebar() {
           </span>Opening in March
         </a>
         <a
+          data-part="project"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <span
@@ -367,6 +377,7 @@ export function Sidebar() {
           </span>Harbor Bikes
         </a>
         <a
+          data-part="project"
           className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <span
@@ -383,6 +394,7 @@ export function Sidebar() {
           className="mt-auto [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
         >
           <a
+            data-part="settings"
             className="cf-nav relative flex items-center gap-2.5 w-full h-(--row-height) py-0 px-2.5 rounded-(--radius-pill) text-[13.5px]/[20px] font-normal text-(--ink-muted) no-underline cursor-pointer [font-feature-settings:normal] [transition:color_.2s_ease,background-color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink) aria-[current=page]:text-(--ink-strong) aria-[current=page]:bg-(--surface-hover) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&]:text-transparent [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
           >
             <svg
@@ -410,6 +422,7 @@ export function Sidebar() {
             </svg>Settings
           </a>
           <div
+            data-part="profile"
             className="cf-profile flex items-center gap-(--space-3) p-2 rounded-(--radius-md) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:transition-opacity [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:duration-200 [&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:ease-[ease] [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:opacity-0 [.cf-sidebar.is-folded_&:is(.cf-search,.cf-sidebar-label,.cf-nav-n,.cf-profile>:not(.cf-av),.cf-sidebar-top>svg)]:pointer-events-none"
           >
             <span

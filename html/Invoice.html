@@ -2,12 +2,12 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Invoice.css">
 
-<div class="okk" id="okk-invoice">
+<div class="okk" data-okk="Invoice" id="okk-invoice">
   <div style="padding: 28px; display: flex; flex-direction: column; align-items: center; gap: 16px">
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: min(720px, 100%)">
       <span class="cf-status cf-status--orange" style="margin-right: auto">Open, due January 4</span>
-      <button class="cf-btn" type="button" data-do="busy:Downloaded">Download PDF</button>
-      <button class="cf-btn cf-btn--primary" type="button" data-do="busy:Sent">Send</button>
+      <button data-part="download-pdf" class="cf-btn" type="button" data-do="busy:Downloaded">Download PDF</button>
+      <button data-part="send" class="cf-btn cf-btn--primary" type="button" data-do="busy:Sent">Send</button>
     </div>
     <article class="cf-invoice">
       <div class="cf-invoice__top">

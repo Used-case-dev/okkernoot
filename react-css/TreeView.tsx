@@ -34,7 +34,7 @@ export function TreeView() {
     function li(n) {
       var kids = n[2];
       return (
-        '<li role="treeitem"' +
+        '<li data-part=row role="treeitem"' +
         (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
         '><div class="cf-tree__r' +
         (n[0] === "january.md" ? " is-sel" : "") +
@@ -108,7 +108,7 @@ export function TreeView() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TreeView" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "360px", margin: "0 auto", boxSizing: "border-box" }}
       >

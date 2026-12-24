@@ -60,7 +60,7 @@ export function DataTable() {
           return (
             '<tr class="' +
             (sel[id] ? "is-sel" : "") +
-            '"><td><span class="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&_input]:m-0 [&_input]:size-4 [&_input]:rounded-(--radius-sm) [&_input]:appearance-none [&_input]:flex-none [&_input]:shadow-[inset_0_0_0_1px_var(--ink-strong)] [&_input]:cursor-pointer [&_input]:[transition:background-color_var(--dur-fast)] [&_input[type=radio]]:rounded-[50%] [&&_input:checked]:bg-(--action) [&_input:checked]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:indeterminate]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:focus-visible]:outline-none [&&_input:focus-visible]:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] [&_input[type=radio]:checked]:bg-(--surface) [&_input[type=radio]:checked]:shadow-[inset_0_0_0_5px_var(--action)]"><input type="checkbox" aria-label="' +
+            '"><td><span class="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&_input]:m-0 [&_input]:size-4 [&_input]:rounded-(--radius-sm) [&_input]:appearance-none [&_input]:flex-none [&_input]:shadow-[inset_0_0_0_1px_var(--ink-strong)] [&_input]:cursor-pointer [&_input]:[transition:background-color_var(--dur-fast)] [&_input]:relative [&_input]:before:-inset-2 [&_input]:before:absolute [&_input[type=radio]]:rounded-[50%] [&&_input:checked]:bg-(--action) [&_input:checked]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:indeterminate]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:focus-visible]:outline-none [&&_input:focus-visible]:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] [&_input[type=radio]:checked]:bg-(--surface) [&_input[type=radio]:checked]:shadow-[inset_0_0_0_5px_var(--action)]"><input data-part=option type="checkbox" aria-label="' +
             id +
             ' select" data-id="' +
             id +
@@ -145,7 +145,7 @@ export function DataTable() {
     draw();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="DataTable" ref={root}>
       <div style={{ padding: "22px 28px" }}>
         <div
           style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "12px", flexWrap: "wrap" }}
@@ -158,6 +158,7 @@ export function DataTable() {
           </div>
           <div className="flex flex-wrap gap-1.5 mx-0 mt-3 mb-1.5" style={{ margin: "0" }} id="dtf">
             <button
+              data-part="filter"
               className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="true"
@@ -166,6 +167,7 @@ export function DataTable() {
               All
             </button>
             <button
+              data-part="filter"
               className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="false"
@@ -174,6 +176,7 @@ export function DataTable() {
               Active
             </button>
             <button
+              data-part="filter"
               className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="false"
@@ -182,6 +185,7 @@ export function DataTable() {
               Trial
             </button>
             <button
+              data-part="filter"
               className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="false"
@@ -200,14 +204,15 @@ export function DataTable() {
               <tr>
                 <th>
                   <span
-                    className="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer normal-nums [&_input]:m-0 [&_input]:size-4 [&_input]:rounded-(--radius-sm) [&_input]:appearance-none [&_input]:flex-none [&_input]:shadow-[inset_0_0_0_1px_var(--ink-strong)] [&_input]:cursor-pointer [&_input]:[transition:background-color_var(--dur-fast)] [&_input[type=radio]]:rounded-[50%] [&&_input:checked]:bg-(--action) [&_input:checked]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:indeterminate]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:focus-visible]:outline-none [&&_input:focus-visible]:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] [&_input[type=radio]:checked]:bg-(--surface) [&_input[type=radio]:checked]:shadow-[inset_0_0_0_5px_var(--action)]"
+                    className="cf-check flex items-center gap-2.5 text-[14px]/[20px] font-normal text-(--ink) cursor-pointer normal-nums [&_input]:m-0 [&_input]:size-4 [&_input]:rounded-(--radius-sm) [&_input]:appearance-none [&_input]:flex-none [&_input]:shadow-[inset_0_0_0_1px_var(--ink-strong)] [&_input]:cursor-pointer [&_input]:[transition:background-color_var(--dur-fast)] [&_input]:relative [&_input]:before:-inset-2 [&_input]:before:absolute [&_input[type=radio]]:rounded-[50%] [&&_input:checked]:bg-(--action) [&_input:checked]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:indeterminate]:shadow-[inset_0_0_0_1px_var(--action)] [&_input:focus-visible]:outline-none [&&_input:focus-visible]:shadow-[inset_0_0_0_1px_var(--ink-strong),0_0_0_1px_var(--ink-strong)] [&_input[type=radio]:checked]:bg-(--surface) [&_input[type=radio]:checked]:shadow-[inset_0_0_0_5px_var(--action)]"
                   >
-                    <input type="checkbox" aria-label="Select all" id="dta" />
+                    <input data-part="select-all" type="checkbox" aria-label="Select all" id="dta" />
                   </span>
                 </th>
                 <th data-k="0">
                   <button
                     className="inline-flex items-center gap-1 h-6.5 my-0 -mx-2 py-0 px-2 rounded-[6px] border-0 bg-transparent bg-none text-inherit [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] hover:bg-(--surface-hover) hover:text-(--ink-strong) [th[aria-sort]_&]:text-(--ink-strong)"
+                    data-part="name"
                     type="button"
                   >
                     Name<svg
@@ -229,6 +234,7 @@ export function DataTable() {
                 <th data-k="1">
                   <button
                     className="inline-flex items-center gap-1 h-6.5 my-0 -mx-2 py-0 px-2 rounded-[6px] border-0 bg-transparent bg-none text-inherit [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] hover:bg-(--surface-hover) hover:text-(--ink-strong) [th[aria-sort]_&]:text-(--ink-strong)"
+                    data-part="city"
                     type="button"
                   >
                     City<svg
@@ -251,6 +257,7 @@ export function DataTable() {
                 <th data-k="3" className="r [&&]:text-right">
                   <button
                     className="inline-flex flex-row-reverse items-center gap-1 h-6.5 my-0 -mx-2 py-0 px-2 rounded-[6px] border-0 bg-transparent bg-none text-inherit [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] hover:bg-(--surface-hover) hover:text-(--ink-strong) [th[aria-sort]_&]:text-(--ink-strong)"
+                    data-part="classes"
                     type="button"
                   >
                     Classes<svg
@@ -272,6 +279,7 @@ export function DataTable() {
                 <th data-k="4" className="r [&&]:text-right" aria-sort="descending">
                   <button
                     className="inline-flex flex-row-reverse items-center gap-1 h-6.5 my-0 -mx-2 py-0 px-2 rounded-[6px] border-0 bg-transparent bg-none text-inherit [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] hover:bg-(--surface-hover) hover:text-(--ink-strong) [th[aria-sort]_&]:text-(--ink-strong)"
+                    data-part="revenue"
                     type="button"
                   >
                     Revenue<svg
@@ -293,6 +301,7 @@ export function DataTable() {
                 <th data-k="5">
                   <button
                     className="inline-flex items-center gap-1 h-6.5 my-0 -mx-2 py-0 px-2 rounded-[6px] border-0 bg-transparent bg-none text-inherit [font:inherit] cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] hover:bg-(--surface-hover) hover:text-(--ink-strong) [th[aria-sort]_&]:text-(--ink-strong)"
+                    data-part="latest"
                     type="button"
                   >
                     Latest<svg
@@ -323,6 +332,7 @@ export function DataTable() {
         >
           <span className="cf-pager-info mr-auto tabular-nums [&_b]:font-normal [&_b]:text-(--ink-strong)" />
           <button
+            data-part="previous"
             className="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
             type="button"
             data-tip="Previous"
@@ -344,6 +354,7 @@ export function DataTable() {
             </svg>
           </button>
           <button
+            data-part="next"
             className="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden"
             type="button"
             data-tip="Next"

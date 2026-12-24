@@ -8,7 +8,7 @@ const HTML = `
   <div style="padding: 22px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-set-h">
       <div class="cf-h1">Devices</div>
-      <button class="cf-btn" type="button" id="sso">Sign out everywhere else</button>
+      <button data-part="sign-out-everywhere" class="cf-btn" type="button" id="sso">Sign out everywhere else</button>
     </div>
     <div id="ssl">
       <div class="cf-device">
@@ -47,7 +47,12 @@ const HTML = `
           <path d="M11 18.5h2"></path>
         </svg>
         <div><b>iPhone, Safari</b><small>Utrecht, Netherlands, 2 hours ago</small></div>
-        <button class="cf-btn cf-btn--text" type="button" style="font-weight: 400; color: var(--ink-muted)">Sign out</button>
+        <button
+          data-part="sign-out"
+          class="cf-btn cf-btn--text"
+          type="button"
+          style="font-weight: 400; color: var(--ink-muted)"
+        >Sign out</button>
       </div>
       <div class="cf-device" data-x>
         <svg
@@ -65,7 +70,12 @@ const HTML = `
           <path d="M8 20h8M12 16v4"></path>
         </svg>
         <div><b>Windows, Edge</b><small>Amsterdam, Netherlands, 3 days ago</small></div>
-        <button class="cf-btn cf-btn--text" type="button" style="font-weight: 400; color: var(--ink-muted)">Sign out</button>
+        <button
+          data-part="sign-out"
+          class="cf-btn cf-btn--text"
+          type="button"
+          style="font-weight: 400; color: var(--ink-muted)"
+        >Sign out</button>
       </div>
       <div class="cf-device" data-x>
         <svg
@@ -83,7 +93,12 @@ const HTML = `
           <path d="M11 18.5h2"></path>
         </svg>
         <div><b>iPad, Safari</b><small>Lisbon, Portugal, 12 days ago</small></div>
-        <button class="cf-btn cf-btn--text" type="button" style="font-weight: 400; color: var(--ink-muted)">Sign out</button>
+        <button
+          data-part="sign-out"
+          class="cf-btn cf-btn--text"
+          type="button"
+          style="font-weight: 400; color: var(--ink-muted)"
+        >Sign out</button>
       </div>
     </div>
   </div>
@@ -92,6 +107,7 @@ const HTML = `
 customElements.define("okk-sessions", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Sessions";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

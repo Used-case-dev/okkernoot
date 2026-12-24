@@ -2,13 +2,13 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="Editor.css">
 
-<div class="okk" id="okk-editor">
+<div class="okk" data-okk="Editor" id="okk-editor">
   <div class="cf-wrt" id="ed">
     <div class="cf-wrt__b" role="toolbar" aria-label="Text" hidden>
-      <button type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
-      <button type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
-      <button type="button" data-c="h2" aria-label="Heading">H</button>
-      <button type="button" data-c="mark" aria-label="Mark">
+      <button data-part="bold" type="button" data-c="bold" aria-label="Bold"><b>B</b></button>
+      <button data-part="italic" type="button" data-c="italic" aria-label="Italic"><i style="font-family: Georgia, serif">I</i></button>
+      <button data-part="heading" type="button" data-c="h2" aria-label="Heading">H</button>
+      <button data-part="mark" type="button" data-c="mark" aria-label="Mark">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -24,7 +24,7 @@
           <path d="m14 7 3 3"></path>
         </svg>
       </button>
-      <button type="button" data-c="link" aria-label="Link">
+      <button data-part="link" type="button" data-c="link" aria-label="Link">
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -42,6 +42,7 @@
       </button>
     </div>
     <div
+      data-part="your-text"
       class="cf-wrt__t"
       contenteditable="true"
       spellcheck="false"

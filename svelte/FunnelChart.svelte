@@ -16,7 +16,7 @@
   }
 </script>
 
-<div class="okk" use:start>
+<div class="okk" data-okk="FunnelChart" use:start>
   <div
     class="x-fc w-full max-w-215 my-0 mx-auto py-9 px-6 text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-7 max-[600px]:px-4 [&_b]:text-[length:clamp(24px,3.6vw,36px)]/[1.24] [&_b]:block [&_b]:font-normal [&_b]:tracking-[-.052em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:transition-opacity [&_b]:duration-300 [&_b]:ease-[ease] [&_span]:transition-opacity [&_span]:duration-300 [&_span]:ease-[ease] [&_svg]:overflow-visible [&_svg]:absolute [&_svg]:left-0 [&_svg]:bottom-0 [&_svg]:w-full [&_svg]:h-55 [&_svg]:pointer-events-none [&_path]:fill-(--surface-hover) [&_path]:transition-[fill] [&_path]:duration-350 [&_path]:ease-[ease] max-[600px]:[&&_svg]:h-42.5 [&_path.on]:fill-(--ink-strong)"
     id="x-fc"

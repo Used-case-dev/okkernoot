@@ -11,15 +11,16 @@ const HTML = `
       <div class="cf-title" style="margin-top: 14px">Have your MVP tested by real people</div>
       <p class="cf-sub" style="margin-top: 12px; font-size: 16px; max-width: 440px">Put your idea or half finished app online. Testers sign up and you get feedback per screen.</p>
       <div id="wl">
-        <form>
+        <form data-part="form">
           <input
+            data-part="mail-address"
             class="cf-input"
             type="email"
             placeholder="you@example.com"
             aria-label="Mail address"
             autocomplete="email"
           >
-          <button class="cf-btn cf-btn--primary" type="submit">Put me on the list</button>
+          <button data-part="put-me-list" class="cf-btn cf-btn--primary" type="submit">Put me on the list</button>
         </form>
         <div class="cf-wait__people"><span class="cf-avs"><span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-lina.jpg" alt=""></span><span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-arjun.jpg" alt=""></span><span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span></span>214 makers are on it</div>
       </div>
@@ -36,6 +37,7 @@ const HTML = `
 customElements.define("okk-waitlist", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Waitlist";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -50,7 +52,7 @@ customElements.define("okk-waitlist", class extends HTMLElement {
           return;
         }
         w.innerHTML =
-          '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:13px"><button class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
+          '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input data-part=your-link readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:13px"><button data-part=copy class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
         query("#wlc").onclick = function () {
           try {
             navigator.clipboard.writeText("https://testlist.app/w/nora-7k2");

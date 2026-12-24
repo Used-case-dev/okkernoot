@@ -29,7 +29,7 @@ export function OnboardingChecklist() {
     requestAnimationFrame(draw);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OnboardingChecklist" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "436px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -43,7 +43,14 @@ export function OnboardingChecklist() {
               <b>Get started</b>
               <small />
             </div>
-            <button className="cf-ib" type="button" data-tip="Hide" data-tip-align="end" aria-label="Hide">
+            <button
+              data-part="hide"
+              className="cf-ib"
+              type="button"
+              data-tip="Hide"
+              data-tip-align="end"
+              aria-label="Hide"
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="15"
@@ -59,7 +66,7 @@ export function OnboardingChecklist() {
             </button>
           </div>
           <div className="cf-checklist__item is-done">
-            <button className="dot" type="button" aria-label="Ready">
+            <button data-part="ready" className="dot" type="button" aria-label="Ready">
               <svg
                 viewBox="0 0 24 24"
                 width="12"
@@ -77,7 +84,7 @@ export function OnboardingChecklist() {
             <span>Make an account</span>
           </div>
           <div className="cf-checklist__item is-done">
-            <button className="dot" type="button" aria-label="Ready">
+            <button data-part="ready" className="dot" type="button" aria-label="Ready">
               <svg
                 viewBox="0 0 24 24"
                 width="12"
@@ -93,10 +100,10 @@ export function OnboardingChecklist() {
               </svg>
             </button>
             <span>Add your first class</span>
-            <button className="cf-btn" type="button">Add</button>
+            <button data-part="add" className="cf-btn" type="button">Add</button>
           </div>
           <div className="cf-checklist__item">
-            <button className="dot" type="button" aria-label="Ready">
+            <button data-part="ready" className="dot" type="button" aria-label="Ready">
               <svg
                 viewBox="0 0 24 24"
                 width="12"
@@ -112,10 +119,10 @@ export function OnboardingChecklist() {
               </svg>
             </button>
             <span>Fill in the schedule</span>
-            <button className="cf-btn" type="button">Fill in</button>
+            <button data-part="fill" className="cf-btn" type="button">Fill in</button>
           </div>
           <div className="cf-checklist__item">
-            <button className="dot" type="button" aria-label="Ready">
+            <button data-part="ready" className="dot" type="button" aria-label="Ready">
               <svg
                 viewBox="0 0 24 24"
                 width="12"
@@ -131,10 +138,10 @@ export function OnboardingChecklist() {
               </svg>
             </button>
             <span>Turn on payments</span>
-            <button className="cf-btn" type="button">Turn on</button>
+            <button data-part="turn" className="cf-btn" type="button">Turn on</button>
           </div>
           <div className="cf-checklist__item">
-            <button className="dot" type="button" aria-label="Ready">
+            <button data-part="ready" className="dot" type="button" aria-label="Ready">
               <svg
                 viewBox="0 0 24 24"
                 width="12"
@@ -150,7 +157,7 @@ export function OnboardingChecklist() {
               </svg>
             </button>
             <span>Invite a colleague</span>
-            <button className="cf-btn" type="button">Invite</button>
+            <button data-part="invite" className="cf-btn" type="button">Invite</button>
           </div>
         </div>
       </div>

@@ -14,7 +14,7 @@ export function Stats() {
     w.innerHTML = D.map(function (d, i) {
       var lo = Math.min.apply(0, d[1]), hi = Math.max.apply(0, d[1]), p = d[1].map(function (v, k) { return [k * 40, 50 - ((v - lo) / (hi - lo)) * 44]; }), s = "M" + p[0].join(" ");
       for (var k = 1; k < 6; k++) { var m = (p[k - 1][0] + p[k][0]) / 2; s += "C" + m + " " + p[k - 1][1] + " " + m + " " + p[k][1] + " " + p[k].join(" "); } d.p = p;
-      return '<button type="button" style="--i:' + i + '" data-i="' + i + '"><span>' + d[0] + "</span><b>" + num(d, d[1][5]) + '</b><span class="t">' + d[4] + '</span><svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + s + '"/></svg></button>';
+      return '<button data-part=number type="button" style="--i:' + i + '" data-i="' + i + '"><span>' + d[0] + "</span><b>" + num(d, d[1][5]) + '</b><span class="t">' + d[4] + '</span><svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + s + '"/></svg></button>';
     }).join("");
     /* Point at a line and the number goes back to that month. */
     [].forEach.call(w.children, function (b, i) {
@@ -26,7 +26,7 @@ export function Stats() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Stats" ref={root}>
       <div
         className="x-sn grid grid-cols-4 gap-y-10 gap-x-7 w-full max-w-240 my-0 mx-auto py-12 px-7 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:py-8 max-[760px]:px-5 max-[760px]:grid-cols-2 max-[760px]:gap-y-9.5 max-[760px]:gap-x-5.5 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:grid [&_button]:justify-items-start [&_button]:min-w-0 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-inherit [&_button]:text-left [&_button]:cursor-pointer [&_b]:mx-0 [&_b]:text-[length:clamp(38px,5vw,52px)]/[1.06] [&_b]:mt-2 [&_b]:mb-1.5 [&_b]:font-normal [&_b]:tracking-[-.055em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:whitespace-nowrap [&_svg]:overflow-visible [&_svg]:block [&_svg]:w-full [&_svg]:h-13.5 [&_svg]:mt-5.5 [&_path]:fill-none [&_path]:stroke-(--ink-faint) [&_path]:[stroke-width:1.5] [&_path]:[vector-effect:non-scaling-stroke] [&_path]:[stroke-linecap:round] [&_path]:[stroke-linejoin:round] [&_path]:[stroke-dasharray:1] [&_path]:[stroke-dashoffset:1] [&_path]:animate-[x-sn-in_1.1s_cubic-bezier(.3,.6,.2,1)_forwards] [&_path]:[animation-delay:calc(var(--i)_*_110ms)] [&_path]:transition-[stroke] [&_path]:duration-300 [&_path]:ease-[ease] [&_em]:not-italic [&_em]:text-(--ink-strong) motion-reduce:[&&_path]:animate-none motion-reduce:[&&_path]:[stroke-dashoffset:0] [&_b_small]:text-[.5em] [&_b_small]:tracking-[-.03em] [&_b_small]:text-(--ink-muted) [&_button:hover_path]:stroke-(--ink-strong) [&_button:focus-visible_path]:stroke-(--ink-strong)"
         id="x-sn"

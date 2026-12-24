@@ -46,12 +46,19 @@
 :where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
 .cf-sidepanel {position: relative; display: flex; height: 100%; overflow: hidden;}
 .cf-sidepanel__main {flex: 1; min-width: 0; padding: 24px 28px; overflow: auto;}
-.cf-sidepanel__panel {width: 0; flex: none; overflow: hidden; background: var(--surface-raised); box-shadow: -1px 0 0 var(--line); transition: width 420ms var(--ease-out);}
-.cf-sidepanel.is-open .cf-sidepanel__panel {width: 380px;}
+.cf-sidepanel__panel {width: 0; flex: none; overflow: hidden; visibility: hidden; background: var(--surface-raised); box-shadow: -1px 0 0 var(--line); transition: width 420ms var(--ease-out), visibility 0s 420ms;}
+.cf-sidepanel.is-open .cf-sidepanel__panel {width: 380px; visibility: visible; transition-delay: 0s;}
 .cf-sidepanel__in {width: 380px; height: 100%; overflow: auto; padding: 18px 22px 24px;}
 .cf-sidepanel.is-open .cf-sidepanel__in > * {animation: cf-in 420ms var(--ease-out) backwards;}
 .cf-sidepanel__bar {display: flex; align-items: center; gap: 2px; margin: 0 -6px 18px;}
 .cf-sidepanel__bar > span {margin-right: auto;}
+@media (max-width: 720px) {
+  .cf-sidepanel__main {padding: 20px 16px;}
+  .cf-sidepanel__panel {position: absolute; z-index: 2; inset: 0 0 0 auto;}
+  .cf-sidepanel.is-open .cf-sidepanel__panel {width: 100%;}
+  .cf-sidepanel__in {width: 100vw; max-width: 100%; box-sizing: border-box;}
+  .cf-sidepanel__bar .cf-ib {width: 44px; height: 44px;}
+}
 .cf-rowbtn {display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 8px 10px; margin: 0 -10px; width: calc(100% + 20px); border: 0; border-radius: var(--radius-md); background: none; text-align: left; cursor: pointer; font: 400 14px/20px var(--font-sans); color: var(--ink); transition: background-color var(--dur-fast);}
 .cf-rowbtn:hover {background: var(--surface-hover);}
 .cf-rowbtn[aria-current="true"] {background: var(--surface-sunk);}

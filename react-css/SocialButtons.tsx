@@ -7,19 +7,19 @@ import "./SocialButtons.css";
 
 export function SocialButtons() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="SocialButtons">
       <div className="x-so">
         <div>
-          <button type="button" data-do="toast:Google opens">
+          <button data-part="continue-with-google" type="button" data-do="toast:Google opens">
             <img src="https://okkernoot.dev/lib/media/brands/google-color.svg" alt="" />Continue with Google
           </button>{" "}
-          <button type="button" className="d" data-do="toast:Apple opens">
+          <button data-part="continue-with-apple" type="button" className="d" data-do="toast:Apple opens">
             <img src="https://okkernoot.dev/lib/media/brands/apple.svg" alt="" />Continue with Apple
           </button>{" "}
-          <button type="button" className="m" data-do="toast:GitHub opens">
+          <button data-part="continue-with-github" type="button" className="m" data-do="toast:GitHub opens">
             <img src="https://okkernoot.dev/lib/media/brands/github.svg" alt="" />Continue with GitHub
           </button>{" "}
-          <button type="button" data-do="toast:Your passkey opens">
+          <button data-part="use-passkey" type="button" data-do="toast:Your passkey opens">
             <svg
               className="ok-key"
               xmlns="http://www.w3.org/2000/svg"
@@ -40,22 +40,22 @@ export function SocialButtons() {
           </button>
         </div>
         <div className="r">
-          <button type="button" aria-label="Google" data-tip="Google">
+          <button data-part="google" type="button" aria-label="Google" data-tip="Google">
             <img src="https://okkernoot.dev/lib/media/brands/google-color.svg" alt="" />
           </button>{" "}
-          <button type="button" className="m" aria-label="Apple" data-tip="Apple">
+          <button data-part="apple" type="button" className="m" aria-label="Apple" data-tip="Apple">
             <img src="https://okkernoot.dev/lib/media/brands/apple.svg" alt="" />
           </button>{" "}
-          <button type="button" className="m" aria-label="GitHub" data-tip="GitHub">
+          <button data-part="github" type="button" className="m" aria-label="GitHub" data-tip="GitHub">
             <img src="https://okkernoot.dev/lib/media/brands/github.svg" alt="" />
           </button>{" "}
-          <button type="button" className="m" aria-label="X" data-tip="X">
+          <button data-part="x" type="button" className="m" aria-label="X" data-tip="X">
             <img src="https://okkernoot.dev/lib/media/brands/x.svg" alt="" />
           </button>{" "}
-          <button type="button" aria-label="Slack" data-tip="Slack">
+          <button data-part="slack" type="button" aria-label="Slack" data-tip="Slack">
             <img src="https://okkernoot.dev/lib/media/brands/slack.svg" alt="" />
           </button>{" "}
-          <button type="button" aria-label="Email" data-tip="Email">
+          <button data-part="email" type="button" aria-label="Email" data-tip="Email">
             <svg
               className="ok-mail"
               xmlns="http://www.w3.org/2000/svg"

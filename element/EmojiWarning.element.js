@@ -21,7 +21,7 @@ const HTML = `
           <h3>Payment failed</h3>
           <p>Your card expired on November 30.</p>
           <div class="cf-ec__acts">
-            <button class="cf-btn" type="button" data-em-to="done" data-em-busy>Renew card</button>
+            <button data-part="renew-card" class="cf-btn" type="button" data-em-to="done" data-em-busy>Renew card</button>
           </div>
         </div>
         <div data-when="done" hidden>
@@ -36,7 +36,7 @@ const HTML = `
           >
           <h3>Paid again</h3>
           <p>The invoice is in your mail.</p>
-          <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="open">Back</button></div>
+          <div class="cf-ec__acts"><button data-part="back" class="cf-ec__link" type="button" data-em-to="open">Back</button></div>
         </div>
       </article>
       <article class="cf-ec cf-ec--sky cf-ec--mid s4" role="alert" data-em-state="open">
@@ -53,8 +53,8 @@ const HTML = `
           <h3>Is this you?</h3>
           <p>Signed in from Utrecht at 9:41.</p>
           <div class="cf-ec__acts">
-            <button class="cf-btn" type="button" data-em-to="yes">That was me</button>
-            <button class="cf-ec__link" type="button" data-em-to="no">Block</button>
+            <button data-part="that-was-me" class="cf-btn" type="button" data-em-to="yes">That was me</button>
+            <button data-part="block" class="cf-ec__link" type="button" data-em-to="no">Block</button>
           </div>
         </div>
         <div data-when="yes" hidden>
@@ -69,7 +69,7 @@ const HTML = `
           >
           <h3>Noted</h3>
           <p>This device can come in from now on.</p>
-          <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
+          <div class="cf-ec__acts"><button data-part="undo" class="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
         </div>
         <div data-when="no" hidden>
           <img
@@ -83,7 +83,7 @@ const HTML = `
           >
           <h3>Locked</h3>
           <p>Choose a new password now.</p>
-          <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
+          <div class="cf-ec__acts"><button data-part="undo" class="cf-ec__link" type="button" data-em-to="open">Undo</button></div>
         </div>
       </article>
       <article class="cf-ec cf-ec--sun cf-ec--mid s4">
@@ -124,6 +124,7 @@ const HTML = `
           >
           <h3>Maintenance tonight from 2:00 to 3:00</h3>
           <button
+            data-part="close"
             class="cf-ib"
             type="button"
             aria-label="Close"
@@ -147,7 +148,7 @@ const HTML = `
           </button>
         </div>
         <div data-when="closed" hidden>
-          <button class="cf-ec__link" type="button" data-em-to="open">Bring it back</button>
+          <button data-part="bring-it-back" class="cf-ec__link" type="button" data-em-to="open">Bring it back</button>
         </div>
       </article>
       <article class="cf-ec cf-ec--plain cf-ec--side s6" data-em-state="open">
@@ -165,8 +166,8 @@ const HTML = `
             <h3>Delete this project?</h3>
             <p>You can undo this for thirty days.</p>
             <div class="cf-ec__acts">
-              <button class="cf-btn" type="button" data-em-to="gone">Delete</button>
-              <button class="cf-ec__link" type="button" data-em-to="open" data-em-nudge>Keep</button>
+              <button data-part="delete" class="cf-btn" type="button" data-em-to="gone">Delete</button>
+              <button data-part="keep" class="cf-ec__link" type="button" data-em-to="open" data-em-nudge>Keep</button>
             </div>
           </div>
         </div>
@@ -184,7 +185,7 @@ const HTML = `
             <h3>Deleted</h3>
             <p>You can get it back until January 20.</p>
             <div class="cf-ec__acts">
-              <button class="cf-ec__link" type="button" data-em-to="open">Get it back</button>
+              <button data-part="get-it-back" class="cf-ec__link" type="button" data-em-to="open">Get it back</button>
             </div>
           </div>
         </div>
@@ -213,6 +214,7 @@ const HTML = `
 customElements.define("okk-emoji-warning", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiWarning";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-style-chooser",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "StyleChooser" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -24,7 +24,7 @@ import { mount } from "./okkernoot.js";
       >
         <h2 class="max-w-130 mx-0! mt-0! mb-2.5! text-balance tracking-(--l)! text-inherit! [font:var(--t2)]!">Your first lesson is on us</h2>
         <p class="mx-0 mt-0 mb-6 text-pretty opacity-70">Come on Thursday, bring nothing.</p>
-        <button type="button" data-do="toast:See you on Thursday">Save my place</button>
+        <button data-part="save-my-place" type="button" data-do="toast:See you on Thursday">Save my place</button>
       </div>
     </div>
   `,
@@ -111,7 +111,7 @@ export class StyleChooser {
       }
       g.innerHTML = D.map(function (d, i) {
         return (
-          '<button type="button" role="radio" aria-checked="' +
+          '<button data-part=time type="button" role="radio" aria-checked="' +
           !i +
           '" style="' +
           vars(d).replace(/"/g, "") +

@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="DictationButton.css">
 
-<div class="okk" id="okk-dictationbutton">
+<div class="okk" data-okk="DictationButton" id="okk-dictationbutton">
   <div class="cf-dct" id="di">
     <p aria-live="polite">
       <span><s>Press and tell what has to happen</s></span>
@@ -10,7 +10,7 @@
     <div class="cf-dct__b">
       <canvas width="340" height="80" aria-hidden="true"></canvas>
       <time>0:00</time>
-      <button type="button" aria-label="Start talking">
+      <button data-part="start-talking" type="button" aria-label="Start talking">
         <svg
           viewBox="0 0 24 24"
           width="25"

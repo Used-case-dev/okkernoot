@@ -4,7 +4,7 @@ import "./okkernoot.css";
 </script>
 
 <template>
-  <div class="okk" v-pre>
+  <div class="okk" data-okk="Skeleton" v-pre>
     <div
       style="padding: clamp(24px, 6vw, 32px); width: 100%; max-width: 626px; margin: 0 auto; box-sizing: border-box"
       aria-busy="true"

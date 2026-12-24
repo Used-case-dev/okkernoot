@@ -81,7 +81,7 @@ export function ColorPicker() {
     SW.forEach(function (c) {
       sw.insertAdjacentHTML(
         "beforeend",
-        '<button type="button" role="radio" aria-label="#' +
+        '<button data-part=option type="button" role="radio" aria-label="#' +
           c +
           '" data-c="' +
           c +
@@ -132,7 +132,7 @@ export function ColorPicker() {
     paint();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ColorPicker" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "330px", margin: "0 auto", boxSizing: "border-box", minHeight: "404px" }}
       >
@@ -145,6 +145,7 @@ export function ColorPicker() {
           </label>
           <div className="relative w-full max-w-75" style={{ maxWidth: "none" }}>
             <button
+              data-part="select"
               className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-expanded="true"
@@ -179,6 +180,8 @@ export function ColorPicker() {
               <div className="w-62">
                 <div
                   className="relative h-37.5 rounded-(--radius-md) cursor-crosshair touch-none [background:linear-gradient(to_top,#000,transparent),linear-gradient(to_right,#fff,transparent),linear-gradient(var(--hue,#2f5fe0),var(--hue,#2f5fe0))]"
+                  data-part="shade"
+                  data-drag=""
                   id="cpsv"
                   aria-label="Saturation and brightness"
                 >
@@ -187,6 +190,7 @@ export function ColorPicker() {
                   />
                 </div>
                 <div
+                  data-part="hue"
                   className="relative h-3 mt-3 rounded-[6px] bg-[linear-gradient(to_right,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)] cursor-pointer touch-none"
                   id="cphu"
                   aria-label="Hue"
@@ -211,7 +215,13 @@ export function ColorPicker() {
                     >
                       #
                     </span>
-                    <input id="cphex" maxLength={6} aria-label="Hex code" autoComplete="off" />
+                    <input
+                      data-part="hex-code"
+                      id="cphex"
+                      maxLength={6}
+                      aria-label="Hex code"
+                      autoComplete="off"
+                    />
                   </div>
                 </div>
               </div>

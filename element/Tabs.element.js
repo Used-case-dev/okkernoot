@@ -8,10 +8,10 @@ const HTML = `
   <div style="padding: 28px; width: 100%; max-width: 312px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-tabline" role="tablist">
       <span class="cf-tabline__bar cf-tabline__bar--k"></span>
-      <button role="tab" aria-selected="true">Overview</button>
-      <button role="tab" aria-selected="false">Activity</button>
-      <button role="tab" aria-selected="false">Files</button>
-      <button role="tab" aria-selected="false">Settings</button>
+      <button data-part="tab" role="tab" aria-selected="true">Overview</button>
+      <button data-part="tab" role="tab" aria-selected="false">Activity</button>
+      <button data-part="tab" role="tab" aria-selected="false">Files</button>
+      <button data-part="tab" role="tab" aria-selected="false">Settings</button>
     </div>
   </div>
 `;
@@ -19,6 +19,7 @@ const HTML = `
 customElements.define("okk-tabs", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Tabs";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

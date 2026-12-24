@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ResizablePanels.css">
 
-<div class="okk" id="okk-resizablepanels">
+<div class="okk" data-okk="ResizablePanels" id="okk-resizablepanels">
   <div class="cf-resizebox" style="padding: 20px; height: 420px">
     <div class="cf-resize" id="rz">
       <div class="cf-resize__p" style="flex-basis: 220px">
@@ -20,6 +20,8 @@
       </div>
       <div
         class="cf-resize__h"
+        data-part="edge"
+        data-drag
         role="separator"
         aria-orientation="vertical"
         tabindex="0"
@@ -36,6 +38,8 @@
       </div>
       <div
         class="cf-resize__h"
+        data-part="edge"
+        data-drag
         role="separator"
         aria-orientation="vertical"
         tabindex="0"

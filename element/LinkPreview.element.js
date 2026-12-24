@@ -7,11 +7,23 @@ const ready = styles(import.meta.url, "okkernoot.css", "LinkPreview.css");
 const HTML = `
   <div class="cf-lkp" id="lp">
     <div class="cf-lkp__b">
-      <textarea aria-label="Message">Look at this house, for the summer? </textarea>
+      <textarea data-part="message" aria-label="Message">Look at this house, for the summer? </textarea>
       <div class="cf-lkp__c"><div></div></div>
       <div class="cf-lkp__f">
-        <button class="cf-b cf-b--soft cf-b--s" type="button" data-p style="margin-right: auto">Paste a link</button>
-        <button class="cf-b cf-b--main cf-b--i" type="button" aria-label="Send" data-do="toast:Sent">
+        <button
+          data-part="paste-link"
+          class="cf-b cf-b--soft cf-b--s"
+          type="button"
+          data-p
+          style="margin-right: auto"
+        >Paste a link</button>
+        <button
+          data-part="send"
+          class="cf-b cf-b--main cf-b--i"
+          type="button"
+          aria-label="Send"
+          data-do="toast:Sent"
+        >
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -34,6 +46,7 @@ const HTML = `
 customElements.define("okk-link-preview", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "LinkPreview";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -75,7 +88,7 @@ customElements.define("okk-link-preview", class extends HTMLElement {
             x[1] +
             "</b>" +
             x[2] +
-            '</div><button type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
+            '</div><button data-part=take-card-away type="button" aria-label="Take the card away"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>';
           if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
             d.querySelector("img").animate(
               [

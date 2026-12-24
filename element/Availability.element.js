@@ -8,7 +8,7 @@ const HTML = `
   <div style="padding: 22px 28px; width: 100%; max-width: 640px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-set-h">
       <div class="cf-h1">Available</div>
-      <button class="cf-btn" type="button" id="avc">Monday to all working days</button>
+      <button data-part="day-on" class="cf-btn" type="button" id="avc">Monday to all working days</button>
     </div>
     <div id="avl"></div>
   </div>
@@ -17,6 +17,7 @@ const HTML = `
 customElements.define("okk-availability", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Availability";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -46,7 +47,7 @@ customElements.define("okk-availability", class extends HTMLElement {
         L.innerHTML = D.map(function (d, i) {
           var on = d[1].length > 0;
           return (
-            '<div class="cf-avl"><label><button class="cf-toggle" type="button" role="switch" aria-checked="' +
+            '<div class="cf-avl"><label><button data-part=toggle class="cf-toggle" type="button" role="switch" aria-checked="' +
             on +
             '" aria-label="' +
             d[0] +
@@ -59,13 +60,13 @@ customElements.define("okk-availability", class extends HTMLElement {
               ? d[1]
                   .map(function (r, k) {
                     return (
-                      '<div class="cf-avl__r"><button class="cf-tbtn" type="button" data-u="' +
+                      '<div class="cf-avl__r"><button data-part=from class="cf-tbtn" type="button" data-u="' +
                       i +
                       "-" +
                       k +
                       '-0">' +
                       r[0] +
-                      '</button>to<button class="cf-tbtn" type="button" data-u="' +
+                      '</button>to<button data-part=until class="cf-tbtn" type="button" data-u="' +
                       i +
                       "-" +
                       k +
@@ -73,13 +74,13 @@ customElements.define("okk-availability", class extends HTMLElement {
                       r[1] +
                       "</button>" +
                       (k === d[1].length - 1
-                        ? '<button class="cf-ib" type="button" data-tip="Add a block" aria-label="Add a block" data-a="' +
+                        ? '<button data-part=add-block class="cf-ib" type="button" data-tip="Add a block" aria-label="Add a block" data-a="' +
                           i +
                           '">' +
                           P +
                           "</button>"
                         : "") +
-                      '<button class="cf-ib" type="button" data-tip="Remove" data-tip-align="end" aria-label="Remove" data-r="' +
+                      '<button data-part=remove class="cf-ib" type="button" data-tip="Remove" data-tip-align="end" aria-label="Remove" data-r="' +
                       i +
                       "-" +
                       k +

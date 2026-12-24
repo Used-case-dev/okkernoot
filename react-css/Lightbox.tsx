@@ -24,13 +24,13 @@ export function Lightbox() {
       n = W.length,
       cur = 1;
     W.forEach(function (x, i) {
-      var f = document.createElement("figure");
+      var f = document.createElement("figure"); f.dataset.part = "photo";
       f.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="' + x[1] + '" draggable="false">';
       f.onclick = function () {
         if (f.dataset.p !== "0") go(i);
       };
       s.appendChild(f);
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "photo";
       b.type = "button";
       b.setAttribute("aria-label", x[1]);
       b.innerHTML = '<img src="https://okkernoot.dev/lib/media/' + x[0] + '.jpg" alt="">';
@@ -74,7 +74,7 @@ export function Lightbox() {
     go(1);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Lightbox" ref={root}>
       <div className="cf-lbx" id="lb" tabIndex={0} aria-roledescription="gallery" aria-label="Works on paper">
         <div className="cf-lbx__s" />
         <div className="cf-lbx__b">
@@ -82,7 +82,7 @@ export function Lightbox() {
             <b />
             <span />
           </div>
-          <button className="cf-rbn" type="button" aria-label="Previous">
+          <button data-part="previous" className="cf-rbn" type="button" aria-label="Previous">
             <svg
               viewBox="0 0 24 24"
               width="20"
@@ -97,7 +97,7 @@ export function Lightbox() {
               <path d="m14 6-6 6 6 6" />
             </svg>
           </button>
-          <button className="cf-rbn" type="button" aria-label="Next">
+          <button data-part="next" className="cf-rbn" type="button" aria-label="Next">
             <svg
               viewBox="0 0 24 24"
               width="20"

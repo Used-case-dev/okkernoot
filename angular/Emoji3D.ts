@@ -6,7 +6,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
   selector: "okk-emoji3-d",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Emoji3D" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 24px">

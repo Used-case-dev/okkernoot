@@ -69,30 +69,37 @@ export function CardStack() {
     lay();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CardStack" ref={root}>
       <div
         style={{ padding: "28px", display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}
       >
         <div className="cf-cstack" id="cs">
-          <figure className="cf-cstack__c" style={{ margin: "0" }}>
+          <figure className="cf-cstack__c" data-part="card" data-drag="" style={{ margin: "0" }}>
             <img src="https://okkernoot.dev/lib/media/photos/sun-woman.jpg" alt="" />
             <figcaption>Morning class in the sun<span>Every Tuesday 07:30</span></figcaption>
           </figure>
-          <figure className="cf-cstack__c" style={{ margin: "0" }}>
+          <figure className="cf-cstack__c" data-part="card" data-drag="" style={{ margin: "0" }}>
             <img src="https://okkernoot.dev/lib/media/photos/sky-woman.jpg" alt="" />
             <figcaption>Breathwork on the roof<span>Friday 18:00</span></figcaption>
           </figure>
-          <figure className="cf-cstack__c" style={{ margin: "0" }}>
+          <figure className="cf-cstack__c" data-part="card" data-drag="" style={{ margin: "0" }}>
             <img src="https://okkernoot.dev/lib/media/photos/home-living.jpg" alt="" />
             <figcaption>Yin by candlelight<span>Sunday 19:30</span></figcaption>
           </figure>
-          <figure className="cf-cstack__c" style={{ margin: "0" }}>
+          <figure className="cf-cstack__c" data-part="card" data-drag="" style={{ margin: "0" }}>
             <img src="https://okkernoot.dev/lib/media/photos/cafe-latte.jpg" alt="" />
             <figcaption>Tea after class<span>Every day</span></figcaption>
           </figure>
         </div>
         <div style={{ display: "flex", gap: "6px" }}>
-          <button className="cf-ib" type="button" data-tip="Previous" aria-label="Previous" data-m="-1">
+          <button
+            data-part="previous"
+            className="cf-ib"
+            type="button"
+            data-tip="Previous"
+            aria-label="Previous"
+            data-m="-1"
+          >
             <svg
               viewBox="0 0 24 24"
               width="17"
@@ -107,7 +114,14 @@ export function CardStack() {
               <path d="m14 6-6 6 6 6" />
             </svg>
           </button>
-          <button className="cf-ib" type="button" data-tip="Next" aria-label="Next" data-m="1">
+          <button
+            data-part="next"
+            className="cf-ib"
+            type="button"
+            data-tip="Next"
+            aria-label="Next"
+            data-m="1"
+          >
             <svg
               viewBox="0 0 24 24"
               width="17"

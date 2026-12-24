@@ -40,6 +40,7 @@ const HTML = `
 customElements.define("okk-stat-trio", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "StatTrio";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -56,7 +57,7 @@ customElements.define("okk-stat-trio", class extends HTMLElement {
         P = c.querySelectorAll("path");
       b.innerHTML = A.map(function (v, i) {
         return (
-          '<button type="button" style="--h:' +
+          '<button data-part=period type="button" style="--h:' +
           v / 54 +
           ";--i:" +
           i +

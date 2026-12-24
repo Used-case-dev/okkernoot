@@ -18,7 +18,7 @@ const HTML = `
       </ul>
       <div class="x-p2__o">
         <b>€39<small>per month</small></b>
-        <a class="cf-kbtn cf-kbtn--ink" href="#choose">Choose<svg class="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        <a data-part="choose" class="cf-kbtn cf-kbtn--ink" href="#choose">Choose<svg class="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
       </div>
     </article>
     <article>
@@ -36,7 +36,7 @@ const HTML = `
       </ul>
       <div class="x-p2__o">
         <b>€59<small>per month</small></b>
-        <a class="cf-kbtn cf-kbtn--white" href="#choose">Choose<svg class="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        <a data-part="choose" class="cf-kbtn cf-kbtn--white" href="#choose">Choose<svg class="cf-i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
       </div>
     </article>
   </section>
@@ -45,6 +45,7 @@ const HTML = `
 customElements.define("okk-pricing-duo", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "PricingDuo";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -182,7 +182,7 @@ export function MediaPlayer() {
     vs();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MediaPlayer" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "720px" }}
@@ -205,6 +205,7 @@ export function MediaPlayer() {
                 <span />
               </div>
               <button
+                data-part="keep"
                 className="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-(--surface-sunk) text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-92"
                 type="button"
                 aria-label="Keep"
@@ -229,6 +230,7 @@ export function MediaPlayer() {
               </button>
             </div>
             <div
+              data-part="place-song"
               className="cf-tune-w relative flex items-center gap-0.5 h-12 mx-2 mt-3.5 mb-0 cursor-pointer touch-none [outline-offset:6px] [&_i]:rounded-[3px] [&_i]:flex-1 [&_i]:bg-(--ink-strong) [&_i]:opacity-16 [&_i]:min-h-[3px] [&_i]:transition-opacity [&_i]:duration-200 [&_i]:ease-[ease] [&_i.on]:opacity-100"
               role="slider"
               tabIndex={0}
@@ -241,6 +243,7 @@ export function MediaPlayer() {
             </div>
             <div className="cf-tune-b flex items-center justify-center gap-3.5 py-1.5 px-0">
               <button
+                data-part="previous"
                 className="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
                 type="button"
                 aria-label="Previous"
@@ -260,11 +263,13 @@ export function MediaPlayer() {
                 </svg>
               </button>
               <button
+                data-part="play"
                 className="grid items-center justify-items-center size-16.5 p-0 rounded-full border-0 bg-(--action) text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--action) hover:opacity-88"
                 type="button"
                 aria-label="Play"
               />
               <button
+                data-part="next"
                 className="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
                 type="button"
                 aria-label="Next"
@@ -299,10 +304,17 @@ export function MediaPlayer() {
             <div
               className="absolute inset-x-3.5 bottom-3.5 flex items-center gap-2.5 h-13 py-0 px-2 rounded-[26px] bg-[rgba(28,28,32,.42)] text-[13px]/[18px] text-white font-normal tabular-nums [backdrop-filter:blur(20px)_saturate(1.5)] shadow-[inset_0_0_0_1px_rgba(255,255,255,.12)] [transition:opacity_.4s,translate_.6s_var(--spring)] [font-feature-settings:normal] [.cf-tune-v.is-idle>&]:opacity-0 [.cf-tune-v.is-idle>&]:[translate:0_14px]"
             >
-              <button type="button" aria-label="Play" />
+              <button data-part="play" type="button" aria-label="Play" />
               <span>0:00</span>
-              <input type="range" min="0" max="1000" defaultValue="0" aria-label="Place in the video" />
-              <button type="button" aria-label="Full screen">
+              <input
+                data-part="place-video"
+                type="range"
+                min="0"
+                max="1000"
+                defaultValue="0"
+                aria-label="Place in the video"
+              />
+              <button data-part="full-screen" type="button" aria-label="Full screen">
                 <svg
                   viewBox="0 0 24 24"
                   width="19"

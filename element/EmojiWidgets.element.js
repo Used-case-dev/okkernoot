@@ -206,6 +206,7 @@ const HTML = `
               <i style="height: 18px; animation-delay: -1170ms"></i>
             </div>
             <button
+              data-part="play"
               class="cf-ec__go cf-ec__go--in"
               type="button"
               aria-pressed="false"
@@ -261,8 +262,8 @@ const HTML = `
           <div>
             <h3>One cookie to count visits</h3>
             <div class="cf-ec__acts">
-              <button class="cf-btn" type="button" data-em-to="yes">Fine</button>
-              <button class="cf-ec__link" type="button" data-em-to="no">Rather not</button>
+              <button data-part="fine" class="cf-btn" type="button" data-em-to="yes">Fine</button>
+              <button data-part="rather-not" class="cf-ec__link" type="button" data-em-to="no">Rather not</button>
             </div>
           </div>
         </div>
@@ -278,7 +279,7 @@ const HTML = `
           >
           <div>
             <h3>Kept for a year</h3>
-            <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+            <div class="cf-ec__acts"><button data-part="change" class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
           </div>
         </div>
         <div data-when="no" hidden>
@@ -293,7 +294,7 @@ const HTML = `
           >
           <div>
             <h3>The tin stays closed</h3>
-            <div class="cf-ec__acts"><button class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+            <div class="cf-ec__acts"><button data-part="change" class="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
           </div>
         </div>
       </article>
@@ -311,7 +312,7 @@ const HTML = `
           <div>
             <h3>20% off your first order</h3>
             <div class="cf-ec__acts">
-              <button class="cf-btn cf-ec__code" type="button" data-em-copy="WINTER20">
+              <button data-part="season" class="cf-btn cf-ec__code" type="button" data-em-copy="WINTER20">
                 <span>WINTER20</span>
                 <svg
                   viewBox="0 0 24 24"
@@ -339,6 +340,7 @@ const HTML = `
 customElements.define("okk-emoji-widgets", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EmojiWidgets";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

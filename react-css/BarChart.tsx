@@ -18,11 +18,12 @@ export function BarChart() {
     c.onkeydown = function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); b = Math.max(0, Math.min(11, b + d)); if (!e.shiftKey) a = b; put(); }; put();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BarChart" ref={root}>
       <div className="x-bc" id="x-bc">
         <b />
         <p aria-live="polite" />
         <div
+          data-part="bar"
           className="x-bc__c"
           tabIndex={0}
           role="slider"

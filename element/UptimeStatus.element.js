@@ -11,7 +11,7 @@ const HTML = `
     <div class="cf-meta" style="margin: 22px 0 6px">Last problem</div>
     <div class="cf-tl">
       <div class="cf-tl__day">December 12</div>
-      <div class="cf-tl__item">Bookings were slow for 14 minutes. Solved by clearing a full queue.<time>09:12</time></div>
+      <div data-part="event" class="cf-tl__item">Bookings were slow for 14 minutes. Solved by clearing a full queue.<time>09:12</time></div>
     </div>
   </div>
 `;
@@ -19,6 +19,7 @@ const HTML = `
 customElements.define("okk-uptime-status", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "UptimeStatus";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

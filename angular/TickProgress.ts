@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-tick-progress",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TickProgress" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
@@ -36,6 +36,7 @@ import { mount } from "./okkernoot.js";
             <dd class="m-0" id="tpe"></dd>
           </dl>
           <button
+            data-part="pause"
             class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             id="tpb"

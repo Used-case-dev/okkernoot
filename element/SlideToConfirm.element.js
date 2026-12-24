@@ -10,7 +10,7 @@ const HTML = `
       <div class="cf-s2c" data-s2c>
         <div class="cf-s2c__f"></div>
         <div class="cf-s2c__t"><span>Slide to send $120</span><span>Sent to Maya</span></div>
-        <button class="cf-s2c__k" type="button" aria-label="Slide to send $120">
+        <button data-part="slide-to-send" class="cf-s2c__k" type="button" aria-label="Slide to send $120">
           <svg
             viewBox="0 0 24 24"
             width="22"
@@ -42,7 +42,7 @@ const HTML = `
       <div class="cf-s2c cf-s2c--metal" data-s2c>
         <div class="cf-s2c__f"></div>
         <div class="cf-s2c__t"><span>Slide to unlock</span><span>Welcome back</span></div>
-        <button class="cf-s2c__k" type="button" aria-label="Slide to unlock">
+        <button data-part="slide-to-unlock" class="cf-s2c__k" type="button" aria-label="Slide to unlock">
           <canvas></canvas>
           <svg
             viewBox="0 0 24 24"
@@ -79,6 +79,7 @@ const HTML = `
 customElements.define("okk-slide-to-confirm", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SlideToConfirm";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

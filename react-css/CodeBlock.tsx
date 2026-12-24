@@ -20,14 +20,14 @@ export function CodeBlock() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="CodeBlock" ref={root}>
       <div
         style={{ padding: "24px", width: "100%", maxWidth: "620px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-code">
           <div className="cf-code__head">
             <span className="cf-code__lang">JavaScript</span>
-            <button className="cf-ib" id="cp" data-tip="Copy" aria-label="Copy">
+            <button data-part="copy" className="cf-ib" id="cp" data-tip="Copy" aria-label="Copy">
               <svg
                 viewBox="0 0 24 24"
                 width="16"

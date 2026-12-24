@@ -29,7 +29,7 @@ export function MultiSelect() {
       on.forEach(function (v) {
         var c = document.createElement("span");
         c.className = "cf-chipx";
-        c.innerHTML = v + '<button type="button" aria-label="' + v + ' remove">' + X + "</button>";
+        c.innerHTML = v + '<button data-part=take-away type="button" aria-label="' + v + ' remove">' + X + "</button>";
         c.querySelector("button").onclick = function (e) {
           e.stopPropagation();
           toggle(v);
@@ -47,7 +47,7 @@ export function MultiSelect() {
         ? hits
             .map(function (v, i) {
               return (
-                '<button class="cf-listbox__o' +
+                '<button data-part=option class="cf-listbox__o' +
                 (i === ai ? " is-active" : "") +
                 '" role="option" aria-selected="' +
                 (on.indexOf(v) > -1) +
@@ -115,7 +115,7 @@ export function MultiSelect() {
     render();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="MultiSelect" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "380px", margin: "0 auto", boxSizing: "border-box", minHeight: "384px" }}
       >
@@ -123,7 +123,7 @@ export function MultiSelect() {
           <label htmlFor="msi">Labels</label>
           <div className="cf-dd" id="ms" style={{ maxWidth: "none" }}>
             <div className="cf-ms">
-              <input id="msi" placeholder="Search or make a label" autoComplete="off" />
+              <input data-part="labels" id="msi" placeholder="Search or make a label" autoComplete="off" />
               <svg
                 viewBox="0 0 24 24"
                 width="15"

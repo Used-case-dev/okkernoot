@@ -8,7 +8,7 @@ const HTML = `
   <div class="cf-sec" style="padding-top: 32px">
     <div class="cf-sec__h">
       <div class="cf-title">New</div>
-      <a class="cf-link" href="#" style="font-size: 14px" data-do="press">Follow by mail</a>
+      <a data-part="follow-by-mail" class="cf-link" href="#" style="font-size: 14px" data-do="press">Follow by mail</a>
     </div>
     <div class="cf-clog">
       <div class="cf-clog__e">
@@ -41,6 +41,7 @@ const HTML = `
 customElements.define("okk-changelog", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Changelog";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

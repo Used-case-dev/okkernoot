@@ -48,7 +48,7 @@ export function TextEffects() {
       .join("");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TextEffects" ref={root}>
       <div
         style={{ padding: "16px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >

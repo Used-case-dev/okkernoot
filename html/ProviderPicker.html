@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ProviderPicker.css">
 
-<div class="okk" id="okk-providerpicker">
+<div class="okk" data-okk="ProviderPicker" id="okk-providerpicker">
   <div class="cf-pg">
     <div class="cf-prov" id="pv">
       <div>
@@ -14,7 +14,7 @@
         <div class="cf-prov__g" role="radiogroup" aria-label="Calendar"></div>
       </div>
     </div>
-    <div class="cf-row2" style="margin-top: 28px"><button class="cf-lbtn" type="button">Connect 2</button></div>
+    <div class="cf-row2" style="margin-top: 28px"><button data-part="connect" class="cf-lbtn" type="button">Connect 2</button></div>
   </div>
 </div>
 
@@ -45,7 +45,7 @@
       e.innerHTML = D[k]
         .map(function (d) {
           return (
-            '<button type="button" role="' +
+            '<button data-part=provider type="button" role="' +
             (k ? "radio" : "checkbox") +
             '" aria-checked="' +
             !!d[2] +

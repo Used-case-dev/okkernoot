@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-hero-fan",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "HeroFan" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <header
@@ -15,10 +15,10 @@ import { mount } from "./okkernoot.js";
     >
       <nav class="flex items-center gap-6 w-[min(1040px,100%)] text-[14px]">
         <b class="mr-auto font-medium">Atelier Roos</b>
-        <a class="max-[700px]:hidden" href="#art">Art</a>
-        <a class="max-[700px]:hidden" href="#makers">Makers</a>
-        <a class="max-[700px]:hidden" href="#sell">Sell</a>
-        <a class="max-[700px]:hidden" href="#log-in">Log in</a>
+        <a class="max-[700px]:hidden" data-part="art" href="#art">Art</a>
+        <a class="max-[700px]:hidden" data-part="makers" href="#makers">Makers</a>
+        <a class="max-[700px]:hidden" data-part="sell" href="#sell">Sell</a>
+        <a class="max-[700px]:hidden" data-part="log" href="#log-in">Log in</a>
       </nav>
       <h1 class="mt-12 tracking-[-0.04em] font-medium text-[length:clamp(34px,5vw,58px)]/[1.04]">A place for<br>your best work</h1>
       <div
@@ -36,6 +36,7 @@ import { mount } from "./okkernoot.js";
       <p class="max-w-95 mb-4.5 text-(--ink-muted)">Makers hang their work, buyers take it home. You keep 90 percent.</p>
       <div>
         <a
+          data-part="hang-your-work"
           class="inline-flex items-center justify-center gap-2 h-10.5 py-0 px-5 rounded-full bg-(--action) font-medium text-[14.5px] whitespace-nowrap text-(--on-action) [transition:opacity_.2s_var(--ease-out),background-color_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:opacity-86 active:transform-[scale(.97)] active:[transition-duration:.09s]"
           href="#hang-your-work"
         >Hang your work</a>

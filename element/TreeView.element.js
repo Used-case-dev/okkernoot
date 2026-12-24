@@ -14,6 +14,7 @@ const HTML = `
 customElements.define("okk-tree-view", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "TreeView";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -44,7 +45,7 @@ customElements.define("okk-tree-view", class extends HTMLElement {
       function li(n) {
         var kids = n[2];
         return (
-          '<li role="treeitem"' +
+          '<li data-part=row role="treeitem"' +
           (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
           '><div class="cf-tree__r' +
           (n[0] === "january.md" ? " is-sel" : "") +

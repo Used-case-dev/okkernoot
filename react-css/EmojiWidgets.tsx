@@ -139,7 +139,7 @@ export function EmojiWidgets() {
     wireEmoji(document.body);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="EmojiWidgets" ref={root}>
       <div style={{ padding: "24px" }}>
         <div className="cf-eg">
           <article className="cf-ec cf-ec--rain cf-ec--mid s4">
@@ -351,6 +351,7 @@ export function EmojiWidgets() {
                   <i style={{ height: "18px", animationDelay: "-1170ms" }} />
                 </div>
                 <button
+                  data-part="play"
                   className="cf-ec__go cf-ec__go--in"
                   type="button"
                   aria-pressed="false"
@@ -406,8 +407,8 @@ export function EmojiWidgets() {
               <div>
                 <h3>One cookie to count visits</h3>
                 <div className="cf-ec__acts">
-                  <button className="cf-btn" type="button" data-em-to="yes">Fine</button>
-                  <button className="cf-ec__link" type="button" data-em-to="no">Rather not</button>
+                  <button data-part="fine" className="cf-btn" type="button" data-em-to="yes">Fine</button>
+                  <button data-part="rather-not" className="cf-ec__link" type="button" data-em-to="no">Rather not</button>
                 </div>
               </div>
             </div>
@@ -423,7 +424,9 @@ export function EmojiWidgets() {
               />
               <div>
                 <h3>Kept for a year</h3>
-                <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+                <div className="cf-ec__acts">
+                  <button data-part="change" className="cf-ec__link" type="button" data-em-to="ask">Change</button>
+                </div>
               </div>
             </div>
             <div data-when="no" hidden>
@@ -438,7 +441,9 @@ export function EmojiWidgets() {
               />
               <div>
                 <h3>The tin stays closed</h3>
-                <div className="cf-ec__acts"><button className="cf-ec__link" type="button" data-em-to="ask">Change</button></div>
+                <div className="cf-ec__acts">
+                  <button data-part="change" className="cf-ec__link" type="button" data-em-to="ask">Change</button>
+                </div>
               </div>
             </div>
           </article>
@@ -456,7 +461,12 @@ export function EmojiWidgets() {
               <div>
                 <h3>20% off your first order</h3>
                 <div className="cf-ec__acts">
-                  <button className="cf-btn cf-ec__code" type="button" data-em-copy="WINTER20">
+                  <button
+                    data-part="season"
+                    className="cf-btn cf-ec__code"
+                    type="button"
+                    data-em-copy="WINTER20"
+                  >
                     <span>WINTER20</span>
                     <svg
                       viewBox="0 0 24 24"

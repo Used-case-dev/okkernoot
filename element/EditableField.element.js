@@ -13,8 +13,14 @@ const HTML = `
       <span class="cf-meta">Name</span>
       <div class="cf-edit__row">
         <span class="cf-edit__value" data-empty="Still empty">Light Room</span>
-        <input class="cf-input cf-edit__field" type="text" aria-label="Name">
-        <button type="button" class="cf-ib cf-edit__pen" data-tip="Edit" aria-label="Edit name">
+        <input data-part="name" class="cf-input cf-edit__field" type="text" aria-label="Name">
+        <button
+          data-part="edit-name"
+          type="button"
+          class="cf-ib cf-edit__pen"
+          data-tip="Edit"
+          aria-label="Edit name"
+        >
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -50,8 +56,14 @@ const HTML = `
       <span class="cf-meta">Mail</span>
       <div class="cf-edit__row">
         <span class="cf-edit__value" data-empty="Still empty">hello@lightroom.com</span>
-        <input class="cf-input cf-edit__field" type="email" aria-label="Mail">
-        <button type="button" class="cf-ib cf-edit__pen" data-tip="Edit" aria-label="Edit mail">
+        <input data-part="mail" class="cf-input cf-edit__field" type="email" aria-label="Mail">
+        <button
+          data-part="edit-mail"
+          type="button"
+          class="cf-ib cf-edit__pen"
+          data-tip="Edit"
+          aria-label="Edit mail"
+        >
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -87,8 +99,19 @@ const HTML = `
       <span class="cf-meta">About the studio</span>
       <div class="cf-edit__row">
         <span class="cf-edit__value" data-empty="Still empty">Yoga and meditation in Utrecht. Classes in the morning and the evening.</span>
-        <textarea class="cf-input cf-edit__field" aria-label="About the studio" rows="3"></textarea>
-        <button type="button" class="cf-ib cf-edit__pen" data-tip="Edit" aria-label="Edit about the studio">
+        <textarea
+          data-part="about-the-studio"
+          class="cf-input cf-edit__field"
+          aria-label="About the studio"
+          rows="3"
+        ></textarea>
+        <button
+          data-part="edit-about-studio"
+          type="button"
+          class="cf-ib cf-edit__pen"
+          data-tip="Edit"
+          aria-label="Edit about the studio"
+        >
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -126,6 +149,7 @@ const HTML = `
 customElements.define("okk-editable-field", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "EditableField";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

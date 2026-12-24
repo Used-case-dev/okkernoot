@@ -16,18 +16,19 @@ export function OverviewList() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OverviewList" ref={root}>
       <div
         style={{ padding: "20px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="cf-orow unread">
-          <input type="checkbox" />
+        <div data-part="row" className="cf-orow unread">
+          <input data-part="option" type="checkbox" />
           <span className="w">Sanne de Vries</span>
           <span className="t">Images for the winter deal{" "}<span>· the 4:5 version is in there too</span></span>
           <div className="cf-orow__end">
             <time>10:42</time>
             <div>
               <button
+                data-part="archive"
                 className="cf-ib"
                 data-tip="Archive"
                 aria-label="Archive"
@@ -49,6 +50,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="later"
                 className="cf-ib"
                 data-tip="Later"
                 aria-label="Later"
@@ -70,6 +72,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="delete"
                 className="cf-ib"
                 data-tip="Delete"
                 aria-label="Delete"
@@ -92,14 +95,15 @@ export function OverviewList() {
             </div>
           </div>
         </div>
-        <div className="cf-orow unread">
-          <input type="checkbox" />
+        <div data-part="row" className="cf-orow unread">
+          <input data-part="option" type="checkbox" />
           <span className="w">Joris Bakker</span>
           <span className="t">Plan for next week{" "}<span>· can we call on Tuesday</span></span>
           <div className="cf-orow__end">
             <time>09:15</time>
             <div>
               <button
+                data-part="archive"
                 className="cf-ib"
                 data-tip="Archive"
                 aria-label="Archive"
@@ -121,6 +125,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="later"
                 className="cf-ib"
                 data-tip="Later"
                 aria-label="Later"
@@ -142,6 +147,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="delete"
                 className="cf-ib"
                 data-tip="Delete"
                 aria-label="Delete"
@@ -164,14 +170,15 @@ export function OverviewList() {
             </div>
           </div>
         </div>
-        <div className="cf-orow">
-          <input type="checkbox" />
+        <div data-part="row" className="cf-orow">
+          <input data-part="option" type="checkbox" />
           <span className="w">Lina Haddad</span>
           <span className="t">Invoice November{" "}<span>· you will find it attached</span></span>
           <div className="cf-orow__end">
             <time>Yesterday</time>
             <div>
               <button
+                data-part="archive"
                 className="cf-ib"
                 data-tip="Archive"
                 aria-label="Archive"
@@ -193,6 +200,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="later"
                 className="cf-ib"
                 data-tip="Later"
                 aria-label="Later"
@@ -214,6 +222,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="delete"
                 className="cf-ib"
                 data-tip="Delete"
                 aria-label="Delete"
@@ -236,14 +245,15 @@ export function OverviewList() {
             </div>
           </div>
         </div>
-        <div className="cf-orow">
-          <input type="checkbox" />
+        <div data-part="row" className="cf-orow">
+          <input data-part="option" type="checkbox" />
           <span className="w">Mila Jansen</span>
           <span className="t">New texts{" "}<span>· three versions of the headline</span></span>
           <div className="cf-orow__end">
             <time>Yesterday</time>
             <div>
               <button
+                data-part="archive"
                 className="cf-ib"
                 data-tip="Archive"
                 aria-label="Archive"
@@ -265,6 +275,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="later"
                 className="cf-ib"
                 data-tip="Later"
                 aria-label="Later"
@@ -286,6 +297,7 @@ export function OverviewList() {
                 </svg>
               </button>
               <button
+                data-part="delete"
                 className="cf-ib"
                 data-tip="Delete"
                 aria-label="Delete"

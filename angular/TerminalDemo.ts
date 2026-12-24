@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-terminal-demo",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "TerminalDemo" },
   styleUrls: ["./okkernoot.css", "./TerminalDemo.css"],
   template: `
     <div
@@ -18,10 +18,28 @@ import { mount } from "./okkernoot.js";
         class="overflow-hidden rounded-[30px] bg-[#101012] text-[#a3a3ad] shadow-[0_40px_70px_-46px_rgba(10,10,11,.7)]"
       >
         <header role="tablist">
-          <button type="button" role="tab" aria-selected="true" data-t="npm create light-room@latest">npm</button>
-          <button type="button" role="tab" aria-selected="false" data-t="pnpm create light-room">pnpm</button>
-          <button type="button" role="tab" aria-selected="false" data-t="bun create light-room">bun</button>
-          <button type="button" aria-label="Copy" data-c>
+          <button
+            data-part="npm"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-t="npm create light-room@latest"
+          >npm</button>
+          <button
+            data-part="pnpm"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-t="pnpm create light-room"
+          >pnpm</button>
+          <button
+            data-part="bun"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-t="bun create light-room"
+          >bun</button>
+          <button data-part="copy" type="button" aria-label="Copy" data-c>
             <svg
               viewBox="0 0 24 24"
               width="18"

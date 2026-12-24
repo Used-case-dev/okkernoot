@@ -30,7 +30,7 @@ export function HoldToConfirm() {
         w.classList.remove("is-done");
         w.classList.toggle("is-in", !!anim);
         w.innerHTML =
-          '<button class="cf-holdc__b" type="button" aria-label="' +
+          '<button data-part=hold class="cf-holdc__b" type="button" aria-label="' +
           d.l +
           ', hold to confirm">' +
           S(d.ic) +
@@ -90,7 +90,7 @@ export function HoldToConfirm() {
           '<span class="cf-holdc__b" role="status">' +
           S("check") +
           d.ok +
-          '</span><button class="cf-holdc__u" type="button"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.500" pathLength="1"/><circle cx="10" cy="10" r="7.500" pathLength="1"/></svg>Undo</button>';
+          '</span><button data-part=undo class="cf-holdc__u" type="button"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.500" pathLength="1"/><circle cx="10" cy="10" r="7.500" pathLength="1"/></svg>Undo</button>';
         w.lastElementChild.onclick = function () {
           rest(true);
           w.firstElementChild.focus();
@@ -101,7 +101,7 @@ export function HoldToConfirm() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="HoldToConfirm" ref={root}>
       <div className="cf-mid" style={{ minHeight: "340px" }}>
         <div style={{ display: "grid", gap: "18px", justifyItems: "center" }}>
           <div className="cf-holdc" data-ic="trash" data-l="Delete project" data-ok="Deleted" />

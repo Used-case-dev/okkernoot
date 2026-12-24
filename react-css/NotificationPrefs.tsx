@@ -37,7 +37,7 @@ export function NotificationPrefs() {
     place();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="NotificationPrefs" ref={root}>
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -53,49 +53,49 @@ export function NotificationPrefs() {
             <tr>
               <td>A class gets booked</td>
               <td>
-                <span className="cf-check"><input type="checkbox" aria-label="Mail" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" aria-label="Mail" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="Phone" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="Phone" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="In the app" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="In the app" /></span>
               </td>
             </tr>
             <tr>
               <td>Someone cancels</td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="Mail" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="Mail" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="Phone" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="Phone" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="In the app" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="In the app" /></span>
               </td>
             </tr>
             <tr>
               <td>A payment fails</td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="Mail" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="Mail" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" aria-label="Phone" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" aria-label="Phone" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="In the app" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="In the app" /></span>
               </td>
             </tr>
             <tr>
               <td>Someone mentions you</td>
               <td>
-                <span className="cf-check"><input type="checkbox" aria-label="Mail" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" aria-label="Mail" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="Phone" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="Phone" /></span>
               </td>
               <td>
-                <span className="cf-check"><input type="checkbox" defaultChecked aria-label="In the app" /></span>
+                <span className="cf-check"><input data-part="option" type="checkbox" defaultChecked aria-label="In the app" /></span>
               </td>
             </tr>
           </tbody>
@@ -107,6 +107,7 @@ export function NotificationPrefs() {
               <small>No notifications on your phone between 22:00 and 07:00</small>
             </div>
             <button
+              data-part="quiet-hours"
               className="cf-toggle"
               type="button"
               role="switch"
@@ -120,9 +121,9 @@ export function NotificationPrefs() {
               <small id="npd">Every Monday at 08:00</small>
             </div>
             <div className="cf-seg" role="group" id="nps">
-              <button aria-pressed="false" data-t="Every morning at 08:00">Daily</button>
-              <button aria-pressed="true" data-t="Every Monday at 08:00">Weekly</button>
-              <button aria-pressed="false" data-t="No overview">Off</button>
+              <button data-part="option" aria-pressed="false" data-t="Every morning at 08:00">Daily</button>
+              <button data-part="option" aria-pressed="true" data-t="Every Monday at 08:00">Weekly</button>
+              <button data-part="option" aria-pressed="false" data-t="No overview">Off</button>
             </div>
           </div>
         </div>

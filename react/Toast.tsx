@@ -11,7 +11,7 @@ export function Toast() {
     query('.cf-toast button').addEventListener('click',function(){this.parentNode.firstChild.data='Task restored';this.remove()});
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Toast" ref={root}>
       <div
         style={{ padding: "32px 24px", display: "flex", gap: "12px", flexWrap: "wrap", width: "100%", maxWidth: "320px", margin: "0 auto", boxSizing: "border-box" }}
       >
@@ -20,6 +20,7 @@ export function Toast() {
         >
           Task archived<button
             className="h-7 py-0 px-2.5 rounded-[6px] border-0 bg-transparent text-[13px]/[20px] font-medium text-(--on-action) opacity-70 cursor-pointer hover:opacity-100 hover:bg-[rgba(127,127,127,.18)]"
+            data-part="undo"
             type="button"
           >
             Undo

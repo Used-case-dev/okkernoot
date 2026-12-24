@@ -102,11 +102,11 @@ export function WalletStack() {
     lay();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="WalletStack" ref={root}>
       <div className="cf-mid" style={{ minHeight: "720px" }}>
         <div className="cf-wst" id="ws">
           <div className="cf-wst__c">
-            <button type="button" className="d">
+            <button data-part="account" type="button" className="d">
               <img src="https://okkernoot.dev/lib/media/art/dune.jpg" alt="" />
               <span>
                 Savings<svg
@@ -129,7 +129,7 @@ export function WalletStack() {
                 <small>04/30</small>
               </span>
             </button>
-            <button type="button">
+            <button data-part="account" type="button">
               <img src="https://okkernoot.dev/lib/media/art/field.jpg" alt="" />
               <span>
                 Travel<svg
@@ -152,7 +152,7 @@ export function WalletStack() {
                 <small>11/28</small>
               </span>
             </button>
-            <button type="button">
+            <button data-part="account" type="button">
               <img src="https://okkernoot.dev/lib/media/art/ridge.jpg" alt="" />
               <span>
                 Everyday<svg

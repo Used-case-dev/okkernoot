@@ -2,12 +2,12 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="FormFields.css">
 
-<div class="okk" id="okk-formfields">
+<div class="okk" data-okk="FormFields" id="okk-formfields">
   <div class="cf-col" style="gap: 18px; width: 100%; max-width: 400px; margin: 0 auto; box-sizing: border-box">
-    <div class="cf-field"><label>Name</label><input class="cf-input" value="Project framework"></div>
+    <div class="cf-field"><label>Name</label><input data-part="name" class="cf-input" value="Project framework"></div>
     <div class="cf-field">
       <label>Category</label>
-      <button class="cf-select" data-do="menu:SaaS|Online store|Services|App" data-set>SaaS<svg
+      <button data-part="saas" class="cf-select" data-do="menu:SaaS|Online store|Services|App" data-set>SaaS<svg
           viewBox="0 0 24 24"
           width="16"
           height="16"
@@ -23,13 +23,13 @@
     </div>
     <div class="cf-field">
       <label>Description</label>
-      <textarea class="cf-textarea" placeholder="What is it about?"></textarea>
+      <textarea data-part="description" class="cf-textarea" placeholder="What is it about?"></textarea>
       <small>One or two sentences is enough.</small>
     </div>
     <div style="display: flex; gap: 20px">
-      <label class="cf-check"><input type="checkbox" checked>Public</label>
-      <label class="cf-check"><input type="radio" name="r" checked>Monthly</label>
-      <label class="cf-check"><input type="radio" name="r">Yearly</label>
+      <label class="cf-check"><input data-part="option" type="checkbox" checked>Public</label>
+      <label class="cf-check"><input data-part="option" type="radio" name="r" checked>Monthly</label>
+      <label class="cf-check"><input data-part="option" type="radio" name="r">Yearly</label>
     </div>
   </div>
 </div>

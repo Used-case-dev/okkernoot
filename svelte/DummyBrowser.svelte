@@ -4,7 +4,7 @@
   import "./okkernoot.css";
 </script>
 
-<div class="okk">
+<div class="okk" data-okk="DummyBrowser">
   <div
     style="padding: clamp(16px, 3vw, 28px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px"
   >
@@ -75,6 +75,7 @@
                 <span class="opacity-60 max-[480px]:hidden">Prices</span>
                 <span class="opacity-60 max-[480px]:hidden">Customers</span>
                 <button
+                  data-part="try-for-free"
                   class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                   data-do="busy:Trial started"
                 >Try for free</button>
@@ -88,6 +89,7 @@
                     class="mx-0 mt-0 mb-3.5 text-[12.5px]/[18px] font-normal opacity-65 [font-feature-settings:normal]"
                   >Set up your home once. After that Lumen does it by itself, from morning to night.</p>
                   <button
+                    data-part="see-the-lamps"
                     class="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     data-do="toast:Opens the collection"
                   >See the lamps</button>
@@ -126,6 +128,7 @@
                 >
                   <b style="font: 500 18px/20px var(--font-sans)">$139</b>
                   <button
+                    data-part="add-to-bag"
                     class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     data-do="busy:In your bag"
                   >Add to bag</button>
@@ -203,6 +206,7 @@
                 <span class="opacity-60 max-[480px]:hidden">Audio</span>
                 <span class="opacity-60 max-[480px]:hidden">Bags</span>
                 <button
+                  data-part="bag"
                   class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-white font-medium whitespace-nowrap no-underline text-[#111] text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-white [&&]:hover:opacity-90 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                   data-do="toast:Your bag has 2 lamps"
                 >Bag</button>
@@ -306,6 +310,7 @@
                 <span class="opacity-60 max-[480px]:hidden">Prices</span>
                 <span class="opacity-60 max-[480px]:hidden">Customers</span>
                 <button
+                  data-part="try-for-free"
                   class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                   data-do="busy:Trial started"
                 >Try for free</button>
@@ -319,6 +324,7 @@
                     class="mx-0 mt-0 mb-3.5 text-[12.5px]/[18px] font-normal opacity-65 [font-feature-settings:normal]"
                   >Set up your home once. After that Lumen does it by itself, from morning to night.</p>
                   <button
+                    data-part="see-the-lamps"
                     class="inline-flex items-center gap-(--space-2) h-7.5 py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                     data-do="toast:Opens the collection"
                   >See the lamps</button>
@@ -399,6 +405,7 @@
               <span class="opacity-60 max-[480px]:hidden">Audio</span>
               <span class="opacity-60 max-[480px]:hidden">Bags</span>
               <button
+                data-part="bag"
                 class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-3 rounded-(--radius-pill) border-0 bg-(--action) font-medium whitespace-nowrap no-underline text-(--on-action) text-[12px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 data-do="toast:Your bag has 2 lamps"
               >Bag</button>

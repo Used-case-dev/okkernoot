@@ -29,7 +29,7 @@ export function HoldToConfirm() {
         w.classList.remove("is-done");
         w.classList.toggle("is-in", !!anim);
         w.innerHTML =
-          '<button class="cf-holdc-b relative inline-flex items-center gap-2.5 h-full py-0 px-6 overflow-hidden rounded-full border-0 bg-(--surface-chip) text-(--ink-strong) whitespace-nowrap [font:inherit] cursor-pointer touch-none select-none transition-[scale] duration-500 ease-(--spring) [&_i]:py-0 [&_i]:px-6 [&_i]:inset-0 [&_i]:gap-2.5 [&_i]:absolute [&_i]:inline-flex [&_i]:items-center [&_i]:[background:var(--c,#e5484d)] [&_i]:text-white [&_i]:not-italic [&_i]:[clip-path:inset(0_calc(100%_-_var(--p,0)_*_100%)_0_0_round_999px)] active:scale-97 [.cf-holdc.is-done_&]:py-0 [.cf-holdc.is-done_&]:px-5 [.cf-holdc.is-done_&]:bg-[color-mix(in_srgb,var(--c,#e5484d)_13%,var(--surface-raised))] [.cf-holdc.is-done_&]:text-[var(--c,#e5484d)] [.cf-holdc.is-done_&]:cursor-default [.cf-holdc.is-done_&]:animate-[cfHoldA_.7s_var(--spring-bounce)] [.cf-holdc.is-in_&]:animate-[cfHoldIn_.6s_var(--spring)]" type="button" aria-label="' +
+          '<button data-part=hold class="cf-holdc-b relative inline-flex items-center gap-2.5 h-full py-0 px-6 overflow-hidden rounded-full border-0 bg-(--surface-chip) text-(--ink-strong) whitespace-nowrap [font:inherit] cursor-pointer touch-none select-none transition-[scale] duration-500 ease-(--spring) [&_i]:py-0 [&_i]:px-6 [&_i]:inset-0 [&_i]:gap-2.5 [&_i]:absolute [&_i]:inline-flex [&_i]:items-center [&_i]:[background:var(--c,#e5484d)] [&_i]:text-white [&_i]:not-italic [&_i]:[clip-path:inset(0_calc(100%_-_var(--p,0)_*_100%)_0_0_round_999px)] active:scale-97 [.cf-holdc.is-done_&]:py-0 [.cf-holdc.is-done_&]:px-5 [.cf-holdc.is-done_&]:bg-[color-mix(in_srgb,var(--c,#e5484d)_13%,var(--surface-raised))] [.cf-holdc.is-done_&]:text-[var(--c,#e5484d)] [.cf-holdc.is-done_&]:cursor-default [.cf-holdc.is-done_&]:animate-[cfHoldA_.7s_var(--spring-bounce)] [.cf-holdc.is-in_&]:animate-[cfHoldIn_.6s_var(--spring)]" type="button" aria-label="' +
           d.l +
           ', hold to confirm">' +
           S(d.ic) +
@@ -89,7 +89,7 @@ export function HoldToConfirm() {
           '<span class="cf-holdc-b relative inline-flex items-center gap-2.5 h-full py-0 px-6 overflow-hidden rounded-full border-0 bg-(--surface-chip) text-(--ink-strong) whitespace-nowrap [font:inherit] cursor-pointer touch-none select-none transition-[scale] duration-500 ease-(--spring) [&_i]:py-0 [&_i]:px-6 [&_i]:inset-0 [&_i]:gap-2.5 [&_i]:absolute [&_i]:inline-flex [&_i]:items-center [&_i]:[background:var(--c,#e5484d)] [&_i]:text-white [&_i]:not-italic [&_i]:[clip-path:inset(0_calc(100%_-_var(--p,0)_*_100%)_0_0_round_999px)] active:scale-97 [.cf-holdc.is-done_&]:py-0 [.cf-holdc.is-done_&]:px-5 [.cf-holdc.is-done_&]:bg-[color-mix(in_srgb,var(--c,#e5484d)_13%,var(--surface-raised))] [.cf-holdc.is-done_&]:text-[var(--c,#e5484d)] [.cf-holdc.is-done_&]:cursor-default [.cf-holdc.is-done_&]:animate-[cfHoldA_.7s_var(--spring-bounce)] [.cf-holdc.is-in_&]:animate-[cfHoldIn_.6s_var(--spring)]" role="status">' +
           S("check") +
           d.ok +
-          '</span><button class="cf-holdc-u inline-flex items-center gap-2.5 h-full ml-1.5 py-0 pr-5 pl-4 rounded-full border-0 bg-(--action) text-(--on-action) whitespace-nowrap [font:inherit] cursor-pointer animate-[cfHoldB_.7s_var(--spring-bounce)] [&_circle]:fill-none [&_circle]:stroke-current [&_circle]:[stroke-width:2.6] [&_circle]:[stroke-linecap:round] hover:opacity-88 [&_circle:first-child]:opacity-25 [&_circle:last-child]:[stroke-dasharray:1] [&_circle:last-child]:animate-[cfHoldR_4s_linear_forwards] [&_circle:last-child]:transform-[rotate(-90deg)] [&_circle:last-child]:origin-[50%_50%]" type="button"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.500" pathLength="1"/><circle cx="10" cy="10" r="7.500" pathLength="1"/></svg>Undo</button>';
+          '</span><button data-part=undo class="cf-holdc-u inline-flex items-center gap-2.5 h-full ml-1.5 py-0 pr-5 pl-4 rounded-full border-0 bg-(--action) text-(--on-action) whitespace-nowrap [font:inherit] cursor-pointer animate-[cfHoldB_.7s_var(--spring-bounce)] [&_circle]:fill-none [&_circle]:stroke-current [&_circle]:[stroke-width:2.6] [&_circle]:[stroke-linecap:round] hover:opacity-88 [&_circle:first-child]:opacity-25 [&_circle:last-child]:[stroke-dasharray:1] [&_circle:last-child]:animate-[cfHoldR_4s_linear_forwards] [&_circle:last-child]:transform-[rotate(-90deg)] [&_circle:last-child]:origin-[50%_50%]" type="button"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.500" pathLength="1"/><circle cx="10" cy="10" r="7.500" pathLength="1"/></svg>Undo</button>';
         w.lastElementChild.onclick = function () {
           rest(true);
           w.firstElementChild.focus();
@@ -100,7 +100,7 @@ export function HoldToConfirm() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="HoldToConfirm" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
         style={{ minHeight: "340px" }}

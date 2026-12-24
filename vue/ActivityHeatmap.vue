@@ -21,7 +21,7 @@ onBeforeUnmount(() => stop?.());
 </script>
 
 <template>
-  <div class="okk" ref="root">
+  <div class="okk" data-okk="ActivityHeatmap" ref="root">
     <div
       class="x-ah w-full max-w-260 my-0 mx-auto py-9 px-7 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[700px]:py-6 max-[700px]:px-4 motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
       id="x-ah"

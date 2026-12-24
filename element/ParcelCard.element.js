@@ -9,7 +9,7 @@ const HTML = `
     <div class="x-pc__k">
       <div class="x-pc__f"></div>
       <img class="x-pc__d" src="https://okkernoot.dev/lib/media/cutouts/box.webp" alt="Parcel">
-      <button class="x-pc__p" aria-expanded="false">
+      <button data-part="show-full-route" class="x-pc__p" aria-expanded="false">
         <i><svg class="cf-i" viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9"></path></svg></i>
         <span>Show the full route</span>
       </button>
@@ -24,7 +24,13 @@ const HTML = `
         <h2>Arriving today</h2>
         <p>Parcel 4471 0963 2208</p>
         <p>Between three and five</p>
-        <button class="x-pc__q" aria-pressed="false" aria-label="Show the code larger" title="Enlarge"></button>
+        <button
+          data-part="show-code-larger"
+          class="x-pc__q"
+          aria-pressed="false"
+          aria-label="Show the code larger"
+          title="Enlarge"
+        ></button>
       </div>
     </div>
   </section>
@@ -33,6 +39,7 @@ const HTML = `
 customElements.define("okk-parcel-card", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ParcelCard";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

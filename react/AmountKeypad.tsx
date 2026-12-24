@@ -56,7 +56,7 @@ export function AmountKeypad() {
       show(true);
     }
     "1 2 3 4 5 6 7 8 9 . 0 <".split(" ").forEach(function (c) {
-      var q = document.createElement("button");
+      var q = document.createElement("button"); q.dataset.part = "delete";
       q.type = "button";
       if (c === "<") {
         q.setAttribute("aria-label", "Delete");
@@ -144,7 +144,7 @@ export function AmountKeypad() {
     show();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AmountKeypad" ref={root}>
       <div
         className="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip max-[480px]:[&:has(>.cf-phn)]:p-0 max-[480px]:[&:has(>.cf-phn)]:items-stretch max-[480px]:[&:has(>.cf-phn)]:justify-items-stretch max-[480px]:[&:has(>.cf-phn)]:min-h-0!"
         style={{ minHeight: "760px" }}
@@ -206,6 +206,7 @@ export function AmountKeypad() {
                 <span />
               </div>
               <button
+                data-part="slide-add-money"
                 className="absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_svg]:[grid-area:1_/_1] [&_svg]:relative [&_svg]:[transition:opacity_.25s,scale_.4s_var(--spring)] [&_svg:last-child]:opacity-0 [&_svg:last-child]:scale-40 [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring)"
                 type="button"
                 aria-label="Slide to add the money"
@@ -277,7 +278,7 @@ export function AmountKeypad() {
               style={{ "--i": "2" }}
             />
             <span style={{ "--i": "3", color: "rgba(255, 255, 255, 0.55)" }}>New balance</span>
-            <button type="button" style={{ "--i": "4" }}>Done</button>
+            <button data-part="done" type="button" style={{ "--i": "4" }}>Done</button>
           </div>
         </div>
       </div>

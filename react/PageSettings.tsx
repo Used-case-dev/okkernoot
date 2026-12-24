@@ -21,7 +21,7 @@ export function PageSettings() {
     S.forEach(function (s, i) {
       nv.insertAdjacentHTML(
         "beforeend",
-        '<a href="#' + s.id + '" class="' + (i ? "" : "on") + '">' + s.dataset.t + "</a>",
+        '<a data-part=link href="#' + s.id + '" class="' + (i ? "" : "on") + '">' + s.dataset.t + "</a>",
       );
     });
     var A = [].slice.call(nv.querySelectorAll("a")),
@@ -146,7 +146,7 @@ export function PageSettings() {
     base = snap();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="PageSettings" ref={root}>
       <div
         className="grid grid-cols-[76px_minmax(0,1fr)] min-h-screen bg-(--surface) text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:grid-cols-[minmax(0,1fr)] max-[760px]:pb-18.5"
         id="st"
@@ -160,7 +160,7 @@ export function PageSettings() {
           >
             N
           </b>
-          <button type="button" aria-label="Today" data-do="toast:Today">
+          <button data-part="today" type="button" aria-label="Today" data-do="toast:Today">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -175,7 +175,7 @@ export function PageSettings() {
               <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />
             </svg>
           </button>
-          <button type="button" aria-label="Calendar" data-do="toast:Calendar">
+          <button data-part="calendar" type="button" aria-label="Calendar" data-do="toast:Calendar">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -191,7 +191,7 @@ export function PageSettings() {
               <path d="M8 3.500v4M16 3.500v4M4 10h16" />
             </svg>
           </button>
-          <button type="button" aria-label="Team" data-do="toast:Team">
+          <button data-part="team" type="button" aria-label="Team" data-do="toast:Team">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -208,7 +208,7 @@ export function PageSettings() {
               <path d="M16 5.600a3 3 0 0 1 0 5.800M17.5 14.400c1.7.7 2.7 2.3 3 4.6" />
             </svg>
           </button>
-          <button type="button" aria-label="Files" data-do="toast:Files">
+          <button data-part="files" type="button" aria-label="Files" data-do="toast:Files">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -225,7 +225,7 @@ export function PageSettings() {
               />
             </svg>
           </button>
-          <button type="button" aria-label="Settings" aria-current="page">
+          <button data-part="settings" type="button" aria-label="Settings" aria-current="page">
             <svg
               viewBox="0 0 24 24"
               width="21"
@@ -263,9 +263,14 @@ export function PageSettings() {
               className="cf-pset-n sticky top-6 grid gap-0.5 [align-self:start] max-[900px]:py-0 max-[900px]:px-4 max-[900px]:my-0 max-[900px]:-mx-4 max-[900px]:gap-1 max-[900px]:static max-[900px]:flex max-[900px]:overflow-x-auto max-[900px]:[scrollbar-width:none] [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-[15px] [&_input]:border-0 [&_input]:text-[14.5px]/[20px] [&_input]:h-10.5 [&_input]:mb-3.5 [&_input]:outline-none [&_input]:bg-(--surface-chip) [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:w-full [&_a]:py-2 [&_a]:px-3.5 [&_a]:rounded-[13px] [&_a]:text-[15px]/[20px] [&_a]:font-normal [&_a]:text-(--ink-muted) [&_a]:no-underline [&_a]:transition-[background-color,color] [&_a]:duration-200 [&_a]:ease-[ease] max-[900px]:[&_input]:hidden max-[900px]:[&_a]:whitespace-nowrap [&_input]:placeholder:text-(--ink-muted) [&_input:focus]:bg-(--surface-raised) [&_input:focus]:shadow-[0_0_0_1px_var(--ink-strong)] [&_a:hover]:text-(--ink-strong) [&_a.on]:bg-(--surface-chip) [&_a.on]:text-(--ink-strong)"
               aria-label="Settings"
             >
-              <input type="search" placeholder="Find a setting" aria-label="Find a setting" />
+              <input
+                data-part="find-setting"
+                type="search"
+                placeholder="Find a setting"
+                aria-label="Find a setting"
+              />
             </nav>
-            <form>
+            <form data-part="form">
               <section id="st-you" data-t="You">
                 <h2
                   className="mx-0 mt-0 mb-2 text-[26px]/[32px] font-normal tracking-[-.045em] text-(--ink-strong)"
@@ -289,6 +294,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Photo</b>Square, at least 400 pixels
                   </span>
                   <button
+                    data-part="change"
                     className="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     data-do="toast:Choose a photo"
@@ -300,13 +306,13 @@ export function PageSettings() {
                   className="cf-srow flex items-center gap-4 min-h-13 py-3.5 px-0 text-[14px]/[20px] font-normal text-(--ink-muted) shadow-[0_1px_0_var(--line)] [&>input]:py-0 [&>input]:px-4 [&>input]:rounded-[15px] [&>input]:border-0 [&>input]:text-[15px]/[20px] [&>input]:w-65 [&>input]:h-11 [&>input]:outline-none [&>input]:bg-(--surface-chip) [&>input]:font-normal [&>input]:text-(--ink-strong) last:shadow-none max-[760px]:flex-wrap [&>span:not(.cf-face)]:flex-1 [&>span:not(.cf-face)]:min-w-0 [&>input:focus]:bg-(--surface-raised) [&>input:focus]:shadow-[0_0_0_1px_var(--ink-strong)] max-[760px]:[&&>input]:w-full"
                 >
                   <span><b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Name</b></span>
-                  <input name="name" defaultValue="Sanne Visser" />
+                  <input data-part="name" name="name" defaultValue="Sanne Visser" />
                 </label>
                 <label
                   className="cf-srow flex items-center gap-4 min-h-13 py-3.5 px-0 text-[14px]/[20px] font-normal text-(--ink-muted) shadow-[0_1px_0_var(--line)] [&>input]:py-0 [&>input]:px-4 [&>input]:rounded-[15px] [&>input]:border-0 [&>input]:text-[15px]/[20px] [&>input]:w-65 [&>input]:h-11 [&>input]:outline-none [&>input]:bg-(--surface-chip) [&>input]:font-normal [&>input]:text-(--ink-strong) last:shadow-none max-[760px]:flex-wrap [&>span:not(.cf-face)]:flex-1 [&>span:not(.cf-face)]:min-w-0 [&>input:focus]:bg-(--surface-raised) [&>input:focus]:shadow-[0_0_0_1px_var(--ink-strong)] max-[760px]:[&&>input]:w-full"
                 >
                   <span><b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Mail</b>This is where receipts go</span>
-                  <input name="mail" type="email" defaultValue="sanne@studionorth.com" />
+                  <input data-part="mail" name="mail" type="email" defaultValue="sanne@studionorth.com" />
                 </label>
               </section>
               <section id="st-look" data-t="Look">
@@ -321,6 +327,7 @@ export function PageSettings() {
                   aria-label="Look"
                 >
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="true"
@@ -333,6 +340,7 @@ export function PageSettings() {
                     </i>Light
                   </button>
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="false"
@@ -345,6 +353,7 @@ export function PageSettings() {
                     </i>Dark
                   </button>
                   <button
+                    data-part="look"
                     type="button"
                     role="radio"
                     aria-checked="false"
@@ -364,6 +373,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Move less</b>Things appear without sliding in
                   </span>
                   <button
+                    data-part="option"
                     className="cf-sw2 relative flex-none w-12.5 h-7.5 p-0 rounded-[30px] border-0 bg-(--surface-hover) cursor-pointer transition-[background-color] duration-250 ease-[ease] after:size-6 after:rounded-[24px] after:absolute after:left-[3px] after:top-[3px] after:bg-white after:shadow-[0_1px_3px_rgba(10,10,11,.25)] after:[transition:translate_.4s_var(--spring),width_.2s] aria-checked:bg-(--action) active:after:w-[29px] aria-checked:after:[translate:20px_0] aria-checked:after:bg-(--on-action) active:aria-checked:after:[translate:15px_0]"
                     type="button"
                     role="switch"
@@ -385,6 +395,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Someone books</b>Right away, on your phone
                   </span>
                   <button
+                    data-part="option"
                     className="cf-sw2 relative flex-none w-12.5 h-7.5 p-0 rounded-[30px] border-0 bg-(--surface-hover) cursor-pointer transition-[background-color] duration-250 ease-[ease] after:size-6 after:rounded-[24px] after:absolute after:left-[3px] after:top-[3px] after:bg-white after:shadow-[0_1px_3px_rgba(10,10,11,.25)] after:[transition:translate_.4s_var(--spring),width_.2s] aria-checked:bg-(--action) active:after:w-[29px] aria-checked:after:[translate:20px_0] aria-checked:after:bg-(--on-action) active:aria-checked:after:[translate:15px_0]"
                     type="button"
                     role="switch"
@@ -399,6 +410,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Someone cancels</b>Right away, on your phone
                   </span>
                   <button
+                    data-part="option"
                     className="cf-sw2 relative flex-none w-12.5 h-7.5 p-0 rounded-[30px] border-0 bg-(--surface-hover) cursor-pointer transition-[background-color] duration-250 ease-[ease] after:size-6 after:rounded-[24px] after:absolute after:left-[3px] after:top-[3px] after:bg-white after:shadow-[0_1px_3px_rgba(10,10,11,.25)] after:[transition:translate_.4s_var(--spring),width_.2s] aria-checked:bg-(--action) active:after:w-[29px] aria-checked:after:[translate:20px_0] aria-checked:after:bg-(--on-action) active:aria-checked:after:[translate:15px_0]"
                     type="button"
                     role="switch"
@@ -413,6 +425,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Your week</b>One mail on Monday at 8:00
                   </span>
                   <button
+                    data-part="option"
                     className="cf-sw2 relative flex-none w-12.5 h-7.5 p-0 rounded-[30px] border-0 bg-(--surface-hover) cursor-pointer transition-[background-color] duration-250 ease-[ease] after:size-6 after:rounded-[24px] after:absolute after:left-[3px] after:top-[3px] after:bg-white after:shadow-[0_1px_3px_rgba(10,10,11,.25)] after:[transition:translate_.4s_var(--spring),width_.2s] aria-checked:bg-(--action) active:after:w-[29px] aria-checked:after:[translate:20px_0] aria-checked:after:bg-(--on-action) active:aria-checked:after:[translate:15px_0]"
                     type="button"
                     role="switch"
@@ -439,6 +452,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Google Calendar</b>Both ways, last time a minute ago
                   </span>
                   <button
+                    data-part="disconnect"
                     className="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     data-con=""
@@ -458,6 +472,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Stripe</b>Your bookings can be paid
                   </span>
                   <button
+                    data-part="disconnect"
                     className="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     data-con=""
@@ -477,6 +492,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Slack</b>New bookings in one channel
                   </span>
                   <button
+                    data-part="connect"
                     className="cf-b--main relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     data-con=""
@@ -498,6 +514,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Take everything with you</b>Bookings, people and invoices as CSV
                   </span>
                   <button
+                    data-part="download"
                     className="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     data-do="busy:Sent to your mail"
@@ -512,6 +529,7 @@ export function PageSettings() {
                     <b className="block text-[15.5px]/[21px] font-medium text-(--ink-strong)">Delete this account</b>You have thirty days to come back
                   </span>
                   <button
+                    data-part="delete"
                     className="cf-b--soft relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-transparent bg-none font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
                     type="button"
                     style={{ color: "var(--danger)" }}
@@ -536,12 +554,14 @@ export function PageSettings() {
           >
             <span />
             <button
+              data-part="put-back"
               className="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit active:[transition-duration:.09s] [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
               type="button"
             >
               Put back
             </button>
             <button
+              data-part="save"
               className="relative inline-flex items-center justify-center gap-[9px] h-10 py-0 px-5.5 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] [&.cf-b--main]:bg-(--action) [&.cf-b--main]:text-(--on-action) [&.cf-b--soft]:bg-(--surface-chip) active:scale-97 [&.cf-b--main:hover]:opacity-86 [&.cf-b--soft:hover]:bg-(--surface-hover) [&&&]:disabled:opacity-35 disabled:cursor-not-allowed [&&&]:text-inherit active:[transition-duration:.09s] [&&&]:last:bg-(--on-action) [&&]:last:text-(--action)"
               type="button"
             >

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-sparkline",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Sparkline" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 22px 28px; width: 100%; max-width: 676px; margin: 0 auto; box-sizing: border-box">

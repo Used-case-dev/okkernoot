@@ -11,7 +11,7 @@ export function OrbitLogos() {
     var r = query("#x-ol"), w = r.querySelector(".x-ol-w"), t = r.querySelector(".x-ol-t"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches,
       L = [["slack", "Slack", "A message in your channel when somebody pays."], ["notion", "Notion", "Your pages come in with the photos still in place."], ["googlecalendar", "Google Calendar", "Move it there and it moves here."], ["figma", "Figma", "Your colors and letters come along."], ["gmail", "Gmail", "Answer from your mail, it lands in the right place."], ["linear", "Linear", "A remark becomes a task with one tap."], ["googledrive", "Google Drive", "Files stay where they are. We only show them."], ["spotify", "Spotify", "The playlist of the shop, next to the orders."], ["github", "GitHub", "Every change with the person who made it."], ["hubspot", "HubSpot", "New customers are in both lists."], ["whatsapp", "WhatsApp", "Customers send a photo and you see the order."], ["zoom", "Zoom", "The link is there before you ask for it."]],
       n = L.length, step = 360 / n, a = 0, v = 0, goal = 0, raf = 0, hold = false, top = -1, lx = 0, lt = 0, moved = 0;
-    L.forEach(function (l, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", l[1] + ": " + l[2]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/brands-color/' + l[0] + '.svg" alt="" draggable="false">'; b.onclick = function () { if (moved > 6) return; var d = ((-i * step - a) % 360 + 540) % 360 - 180; goal = a + d; v = 0; run(); }; b.onfocus = function () { if (b.matches(":focus-visible")) b.onclick(); }; w.append(b); });
+    L.forEach(function (l, i) { var b = document.createElement("button"); b.dataset.part = "logo"; b.type = "button"; b.setAttribute("aria-label", l[1] + ": " + l[2]); b.innerHTML = '<img src="https://okkernoot.dev/lib/media/brands-color/' + l[0] + '.svg" alt="" draggable="false">'; b.onclick = function () { if (moved > 6) return; var d = ((-i * step - a) % 360 + 540) % 360 - 180; goal = a + d; v = 0; run(); }; b.onfocus = function () { if (b.matches(":focus-visible")) b.onclick(); }; w.append(b); });
     function put() {
       var R = w.clientWidth / 2 - (innerWidth > 600 ? 74 : 61);
       for (var i = 0; i < n; i++) { var q = i * step + a, d = Math.abs(((q % 360) + 540) % 360 - 180), k = Math.max(0, 1 - d / step), s = 1 + k * .16; w.children[i].style.transform = "rotate(" + q + "deg) translateY(" + -R + "px) rotate(" + -q * .72 + "deg) scale(" + s + ")"; }
@@ -25,7 +25,7 @@ export function OrbitLogos() {
     put(); onPage(window, "resize", put); var auto = calm ? 0 : repeat(function () { if (!hold && !r.matches(":hover, :focus-within")) { goal = Math.round(a / step) * step - step; run(); } }, 3200);
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="OrbitLogos" ref={root}>
       <div
         className="x-ol relative w-full max-w-225 h-140 my-0 mx-auto overflow-hidden text-[16px]/[25px] text-center font-normal text-(--ink-muted) select-none [-webkit-mask-image:linear-gradient(#000_78%,transparent)] [mask-image:linear-gradient(#000_78%,transparent)] [font-feature-settings:normal] max-[600px]:h-125"
         id="x-ol"
@@ -33,6 +33,8 @@ export function OrbitLogos() {
         <i className="absolute left-1/2 top-13 size-2.5 ml-[-5px] rounded-full bg-(--ink-strong)" />
         <div
           className="x-ol-w absolute left-1/2 top-19.5 size-190 -ml-95 rounded-full cursor-grab touch-pan-y max-[600px]:size-150 max-[600px]:-ml-75 before:inset-0 before:rounded-[50%] before:absolute before:bg-(--surface-raised) before:shadow-(--shadow-pop) after:inset-37 after:rounded-[50%] after:absolute after:bg-(--surface) after:shadow-[inset_0_2px_8px_rgba(10,10,11,.07)] [&_button]:p-0 [&_button]:-m-10.5 [&_button]:size-21 [&_button]:rounded-[24px] [&_button]:border-0 [&_button]:absolute [&_button]:left-1/2 [&_button]:top-1/2 [&_button]:bg-white [&_button]:shadow-[0_1px_2px_rgba(10,10,11,.08),0_6px_16px_rgba(10,10,11,.1)] [&_button]:cursor-[inherit] [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:will-change-transform max-[600px]:after:inset-30.5 max-[600px]:[&&_button]:m-[-35px] max-[600px]:[&&_button]:size-17.5 max-[600px]:[&&_button]:rounded-[20px] [&_button_img]:size-11 [&_button_img]:object-contain [&_button_img]:pointer-events-none max-[600px]:[&&_button_img]:size-9 active:cursor-grabbing [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:3px]"
+          data-part="orbit"
+          data-drag=""
           role="group"
           aria-label="Works with"
         />

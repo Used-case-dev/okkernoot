@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-metric-trio",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "MetricTrio" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

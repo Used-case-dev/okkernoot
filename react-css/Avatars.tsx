@@ -6,7 +6,7 @@ import "./Avatars.css";
 
 export function Avatars() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Avatars">
       <div className="cf-avset">
         <section>
           <h3>Green<span>close, from the front</span></h3>

@@ -177,7 +177,7 @@ export function TextLoaders() {
       Object.keys(X).forEach(function (q) {
         if (k !== "All" && k !== q) return;
         X[q].forEach(function (x) {
-          var b = document.createElement("button");
+          var b = document.createElement("button"); b.dataset.part = "copy";
           b.type = "button";
           b.setAttribute("aria-label", "Copy " + x[0]);
           b.innerHTML = '<pre aria-hidden="true"></pre><span>' + x[0] + "</span>";
@@ -203,7 +203,7 @@ export function TextLoaders() {
       N += X[q].length;
     });
     ["All"].concat(Object.keys(X)).forEach(function (k) {
-      var b = document.createElement("button");
+      var b = document.createElement("button"); b.dataset.part = "group";
       b.type = "button";
       b.setAttribute("role", "radio");
       b.dataset.k = k;
@@ -218,7 +218,7 @@ export function TextLoaders() {
     draw("All");
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="TextLoaders" ref={root}>
       <div className="w-full max-w-215 my-0 mx-auto p-6">
         <div className="flex justify-center mb-5.5">
           <div

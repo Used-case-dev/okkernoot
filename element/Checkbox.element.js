@@ -20,12 +20,12 @@ const HTML = `
     <div>
       <div class="cf-meta" style="margin-bottom: 14px">Mail me about</div>
       <div class="cf-checks">
-        <label class="cf-check"><input type="checkbox" id="cka">All</label>
+        <label class="cf-check"><input data-part="option" type="checkbox" id="cka">All</label>
         <div class="cf-checks cf-checks--in" id="ckg">
-          <label class="cf-check"><input type="checkbox" checked>A new comment</label>
-          <label class="cf-check"><input type="checkbox" checked>A task for me</label>
-          <label class="cf-check"><input type="checkbox">The weekly overview</label>
-          <label class="cf-check"><input type="checkbox">Product news</label>
+          <label class="cf-check"><input data-part="option" type="checkbox" checked>A new comment</label>
+          <label class="cf-check"><input data-part="option" type="checkbox" checked>A task for me</label>
+          <label class="cf-check"><input data-part="option" type="checkbox">The weekly overview</label>
+          <label class="cf-check"><input data-part="option" type="checkbox">Product news</label>
         </div>
       </div>
     </div>
@@ -33,15 +33,15 @@ const HTML = `
       <div class="cf-meta" style="margin-bottom: 14px">Who sees this project</div>
       <div class="cf-checks" role="radiogroup">
         <label class="cf-check cf-radio-row">
-          <input type="radio" name="access" checked>
+          <input data-part="option" type="radio" name="access" checked>
           <div><b>Only you</b><span>Nobody else sees it.</span></div>
         </label>
         <label class="cf-check cf-radio-row">
-          <input type="radio" name="access">
+          <input data-part="option" type="radio" name="access">
           <div><b>Your team</b><span>Everyone at Studio North.</span></div>
         </label>
         <label class="cf-check cf-radio-row">
-          <input type="radio" name="access">
+          <input data-part="option" type="radio" name="access">
           <div><b>Everyone with the link</b><span>Also without an account.</span></div>
         </label>
       </div>
@@ -52,6 +52,7 @@ const HTML = `
 customElements.define("okk-checkbox", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "Checkbox";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

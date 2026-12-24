@@ -9,8 +9,16 @@ const HTML = `
     <div class="cf-field">
       <label for="pwi">New password</label>
       <div class="cf-pw">
-        <input class="cf-input" id="pwi" type="password" value="North2026" autocomplete="new-password">
+        <input
+          data-part="new-password"
+          class="cf-input"
+          id="pwi"
+          type="password"
+          value="North2026"
+          autocomplete="new-password"
+        >
         <button
+          data-part="show-password"
           class="cf-ib"
           type="button"
           id="pwe"
@@ -96,6 +104,7 @@ const HTML = `
 customElements.define("okk-password-field", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "PasswordField";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

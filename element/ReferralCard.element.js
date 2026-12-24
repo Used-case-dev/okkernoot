@@ -10,8 +10,8 @@ const HTML = `
       <h2>A month for them, a month for you</h2>
       <p aria-live="polite">Lina and Joris came through you. That is two months free.</p>
       <div class="cf-refl">
-        <input readonly value="okkernoot.dev/with/emma" aria-label="Your link">
-        <button class="cf-b cf-b--main" type="button">Copy</button>
+        <input data-part="your-link" readonly value="okkernoot.dev/with/emma" aria-label="Your link">
+        <button data-part="copy" class="cf-b cf-b--main" type="button">Copy</button>
       </div>
     </div>
     <div aria-hidden="true">
@@ -39,6 +39,7 @@ const HTML = `
 customElements.define("okk-referral-card", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ReferralCard";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

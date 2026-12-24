@@ -48,12 +48,12 @@ export function ParcelCard() {
     q.innerHTML = `<svg viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges"><path fill="#17171a" d="${G.flatMap((r, y) => r.map((v, x) => (v ? `M${x} ${y}h1v1h-1Z` : ""))).join("")}"/></svg>`;
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="ParcelCard" ref={root}>
       <section className="cf-k cf-kd x-pc">
         <div className="x-pc__k">
           <div className="x-pc__f" />
           <img className="x-pc__d" src="https://okkernoot.dev/lib/media/cutouts/box.webp" alt="Parcel" />
-          <button className="x-pc__p" aria-expanded="false">
+          <button data-part="show-full-route" className="x-pc__p" aria-expanded="false">
             <i><svg className="cf-i" viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9" /></svg></i>
             <span>Show the full route</span>
           </button>
@@ -68,7 +68,13 @@ export function ParcelCard() {
             <h2>Arriving today</h2>
             <p>Parcel 4471 0963 2208</p>
             <p>Between three and five</p>
-            <button className="x-pc__q" aria-pressed="false" aria-label="Show the code larger" title="Enlarge" />
+            <button
+              data-part="show-code-larger"
+              className="x-pc__q"
+              aria-pressed="false"
+              aria-label="Show the code larger"
+              title="Enlarge"
+            />
           </div>
         </div>
       </section>

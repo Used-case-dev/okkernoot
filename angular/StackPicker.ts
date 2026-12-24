@@ -7,7 +7,7 @@ import "./okkernoot.js";
   selector: "okk-stack-picker",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "StackPicker" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <section class="grid justify-items-center gap-11 py-14 px-5 text-center">
@@ -19,6 +19,7 @@ import "./okkernoot.js";
       >
         <a
           class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+          data-part="work"
           href="#"
           data-do="toast:Opens the work"
         ><img
@@ -36,6 +37,7 @@ import "./okkernoot.js";
           >Work</a>
         <a
           class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+          data-part="prints"
           href="#"
           data-do="toast:Opens the prints"
         ><img
@@ -53,6 +55,7 @@ import "./okkernoot.js";
           >Prints</a>
         <a
           class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+          data-part="people"
           href="#"
           data-do="toast:Opens about us"
         ><img
@@ -70,6 +73,7 @@ import "./okkernoot.js";
           >People</a>
         <a
           class="relative flex flex-col items-center justify-end w-49 h-59 pb-5 rounded-[32px] bg-(--surface-sunk) text-[16px]/[22px] font-medium text-(--ink-strong) no-underline [transition:background-color_.3s,scale_.5s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:scale-97 max-[560px]:w-auto!"
+          data-part="clients"
           href="#"
           data-do="toast:Opens the clients"
         ><img
@@ -88,11 +92,13 @@ import "./okkernoot.js";
       </div>
       <div class="flex flex-wrap items-center gap-2.5">
         <button
+          data-part="plan-call"
           class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] hover:opacity-88 active:scale-97"
           type="button"
           data-do="toast:Opens the calendar"
         >Plan a call</button>
         <button
+          data-part="copy-mail-address"
           class="inline-flex items-center gap-2 h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium no-underline whitespace-nowrap text-(--ink-strong) cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:opacity-100 hover:bg-(--surface-hover)"
           type="button"
           data-do="copy:hello@studionorth.com"

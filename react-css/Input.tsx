@@ -6,7 +6,7 @@ import "./Input.css";
 
 export function Input() {
   return (
-    <div className="okk">
+    <div className="okk" data-okk="Input">
       <div
         className="cf-col"
         style={{ width: "100%", maxWidth: "380px", margin: "0 auto", boxSizing: "border-box" }}
@@ -26,10 +26,10 @@ export function Input() {
             <circle cx="11" cy="11" r="6.5" />
             <path d="m20 20-4-4" />
           </svg>
-          <input className="cf-input" placeholder="Search" />
+          <input data-part="search" className="cf-input" aria-label="Search" placeholder="Search" />
         </label>
-        <input className="cf-input" placeholder="Mail" />
-        <input className="cf-input" defaultValue="Nora" />
+        <input data-part="mail" className="cf-input" placeholder="Mail" />
+        <input data-part="input" className="cf-input" defaultValue="Nora" />
       </div>
     </div>
   );

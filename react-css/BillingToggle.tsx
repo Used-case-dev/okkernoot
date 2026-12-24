@@ -41,11 +41,11 @@ export function BillingToggle() {
     place();
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="BillingToggle" ref={root}>
       <div style={{ padding: "32px 28px" }} className="cf-billing" id="bil">
         <div className="cf-seg" role="group">
-          <button aria-pressed="true" data-p="m">Monthly</button>
-          <button aria-pressed="false" data-p="y">Yearly</button>
+          <button data-part="monthly" aria-pressed="true" data-p="m">Monthly</button>
+          <button data-part="yearly" aria-pressed="false" data-p="y">Yearly</button>
         </div>
         <div className="cf-billing__price">
           <b id="bilp">$24</b>

@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-scatter-chart",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "ScatterChart" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 22px 28px; width: 100%; max-width: 696px; margin: 0 auto; box-sizing: border-box">

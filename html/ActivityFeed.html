@@ -2,11 +2,16 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ActivityFeed.css">
 
-<div class="okk" id="okk-activityfeed">
+<div class="okk" data-okk="ActivityFeed" id="okk-activityfeed">
   <div class="cf-act" id="af">
     <header>
       <h2>What happened</h2>
-      <button class="cf-b cf-b--soft cf-b--s" type="button" data-do="menu:Everything|Only people|Only money">Everything</button>
+      <button
+        data-part="everything"
+        class="cf-b cf-b--soft cf-b--s"
+        type="button"
+        data-do="menu:Everything|Only people|Only money"
+      >Everything</button>
     </header>
     <div data-l></div>
   </div>

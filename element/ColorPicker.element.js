@@ -11,7 +11,7 @@ const HTML = `
     <div class="cf-field" style="width: 274px">
       <label id="cpl">Accent color</label>
       <div class="cf-dd" style="max-width: none">
-        <button class="cf-select" type="button" aria-expanded="true" aria-labelledby="cpl">
+        <button data-part="select" class="cf-select" type="button" aria-expanded="true" aria-labelledby="cpl">
           <span style="display: flex; align-items: center; gap: 8px"><i id="cpi" style="width: 16px; height: 16px; border-radius: 5px"></i><b style="font-weight: 400" id="cpt"></b></span>
           <svg
             viewBox="0 0 24 24"
@@ -29,15 +29,21 @@ const HTML = `
         </button>
         <div class="cf-pop" style="padding: 12px">
           <div class="cf-cpick">
-            <div class="cf-cpick__sv" id="cpsv" aria-label="Saturation and brightness">
+            <div
+              class="cf-cpick__sv"
+              data-part="shade"
+              data-drag
+              id="cpsv"
+              aria-label="Saturation and brightness"
+            >
               <span class="cf-cpick__knob"></span>
             </div>
-            <div class="cf-cpick__hue" id="cphu" aria-label="Hue"><span class="cf-cpick__knob"></span></div>
+            <div data-part="hue" class="cf-cpick__hue" id="cphu" aria-label="Hue"><span class="cf-cpick__knob"></span></div>
             <div class="cf-swatchrow" id="cpsw" role="radiogroup" aria-label="Fixed colors"></div>
             <div class="cf-cpick__hex">
               <div class="cf-affix" style="flex: 1">
                 <span>#</span>
-                <input id="cphex" maxlength="6" aria-label="Hex code" autocomplete="off">
+                <input data-part="hex-code" id="cphex" maxlength="6" aria-label="Hex code" autocomplete="off">
               </div>
             </div>
           </div>
@@ -50,6 +56,7 @@ const HTML = `
 customElements.define("okk-color-picker", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ColorPicker";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -127,7 +134,7 @@ customElements.define("okk-color-picker", class extends HTMLElement {
       SW.forEach(function (c) {
         sw.insertAdjacentHTML(
           "beforeend",
-          '<button type="button" role="radio" aria-label="#' +
+          '<button data-part=option type="button" role="radio" aria-label="#' +
             c +
             '" data-c="' +
             c +

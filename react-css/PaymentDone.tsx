@@ -25,7 +25,7 @@ export function PaymentDone() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="PaymentDone" ref={root}>
       <div className="cf-mid" style={{ minHeight: "800px" }}>
         <div className="cf-ph" id="pd">
           <div className="cf-ph__s" style={{ alignItems: "center", textAlign: "center" }}>
@@ -50,7 +50,13 @@ export function PaymentDone() {
               </svg>
             </div>
             <i className="cf-phn__h" aria-hidden="true" />
-            <button className="cf-gbtn cf-okc" type="button" aria-label="Paid" style={{ marginTop: "70px" }}>
+            <button
+              data-part="paid"
+              className="cf-gbtn cf-okc"
+              type="button"
+              aria-label="Paid"
+              style={{ marginTop: "70px" }}
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="42"
@@ -80,6 +86,7 @@ export function PaymentDone() {
             </div>
             <div style={{ width: "100%", display: "grid", gap: "8px", marginTop: "auto" }}>
               <button
+                data-part="share-receipt"
                 className="cf-btn cf-btn--soft"
                 type="button"
                 data-do="copy:https://studionorth.com/r/QQ-20418"
@@ -87,6 +94,7 @@ export function PaymentDone() {
                 Share receipt
               </button>
               <button
+                data-part="done"
                 className="cf-btn cf-btn--primary"
                 type="button"
                 data-do="toast:Back to your home screen"

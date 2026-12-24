@@ -43,7 +43,7 @@ Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use
 | `html` | HTML with a CSS file |
 | `element` | A web component, for WordPress, Webflow and Shopify |
 
-Okkernoot has 605 parts. The other 397 are Pro, one payment of €49.99 without a subscription. You can open and try those on the site as well.
+Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without a subscription. You can open and try those on the site as well.
 
 ## The parts
 
@@ -433,7 +433,7 @@ Okkernoot has 605 parts. The other 397 are Pro, one payment of €49.99 without 
 
 | Part | Try it | Code |
 | --- | --- | --- |
-| Office overview | [Open](https://okkernoot.dev/lib/#/c/OverviewScreen) | [React](react/OverviewScreen.tsx) · [Vue](vue/OverviewScreen.vue) · [Svelte](svelte/OverviewScreen.svelte) · [Angular](angular/OverviewScreen.ts) · [Astro](astro/OverviewScreen.astro) · [HTML](html/OverviewScreen.html) |
+| Metric tree | [Open](https://okkernoot.dev/lib/#/c/MetricTree) | [React](react/MetricTree.tsx) · [Vue](vue/MetricTree.vue) · [Svelte](svelte/MetricTree.svelte) · [Angular](angular/MetricTree.ts) · [Astro](astro/MetricTree.astro) · [HTML](html/MetricTree.html) |
 
 ### CRM and work
 
@@ -452,7 +452,7 @@ Okkernoot has 605 parts. The other 397 are Pro, one payment of €49.99 without 
 
 | Part | Try it | Code |
 | --- | --- | --- |
-| One page site | [Open](https://okkernoot.dev/lib/#/c/OnePager) | [React](react/OnePager.tsx) · [Vue](vue/OnePager.vue) · [Svelte](svelte/OnePager.svelte) · [Angular](angular/OnePager.ts) · [Astro](astro/OnePager.astro) · [HTML](html/OnePager.html) |
+| Portfolio | [Open](https://okkernoot.dev/lib/#/c/PortfolioHero) | [React](react/PortfolioHero.tsx) · [Vue](vue/PortfolioHero.vue) · [Svelte](svelte/PortfolioHero.svelte) · [Angular](angular/PortfolioHero.ts) · [Astro](astro/PortfolioHero.astro) · [HTML](html/PortfolioHero.html) |
 
 ### Sign in and start
 

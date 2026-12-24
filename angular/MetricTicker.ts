@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-metric-ticker",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "MetricTicker" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div

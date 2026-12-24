@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="okkernoot.css">
 <link rel="stylesheet" href="ConfirmPopover.css">
 
-<div class="okk" id="okk-confirmpopover">
+<div class="okk" data-okk="ConfirmPopover" id="okk-confirmpopover">
   <div
     style="padding: 24px 28px; width: 100%; max-width: 560px; margin: 0 auto; box-sizing: border-box; min-height: 288px"
   >
@@ -15,7 +15,7 @@
         </div>
         <span class="cf-item__s">used yesterday</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
+          <button data-part="revoke" class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -39,7 +39,7 @@
         </div>
         <span class="cf-item__s">never used</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" aria-label="Revoke" aria-expanded="true">
+          <button data-part="revoke" class="cf-ib" type="button" aria-label="Revoke" aria-expanded="true">
             <svg
               viewBox="0 0 24 24"
               width="16"
@@ -55,8 +55,8 @@
             </svg>
           </button>
           <div class="cf-confirm" role="alertdialog"><b>Revoke this key?</b>Whatever uses it stops right away. <div class="cf-confirm__acts">
-              <button class="cf-btn" type="button" data-no>Cancel</button>
-              <button class="cf-btn cf-btn--quietdanger" type="button" data-yes>Revoke</button>
+              <button data-part="cancel" class="cf-btn" type="button" data-no>Cancel</button>
+              <button data-part="revoke" class="cf-btn cf-btn--quietdanger" type="button" data-yes>Revoke</button>
             </div></div>
         </div>
       </div>
@@ -67,7 +67,7 @@
         </div>
         <span class="cf-item__s">3 days ago</span>
         <div style="position: relative">
-          <button class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
+          <button data-part="revoke" class="cf-ib" type="button" data-tip="Revoke" aria-label="Revoke">
             <svg
               viewBox="0 0 24 24"
               width="16"

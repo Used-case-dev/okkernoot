@@ -30,7 +30,7 @@ export function AgentMenu() {
     let k = 0;
     l.innerHTML = D.map(
       ([t, c, d]) =>
-        `<button><span class="x-am__i"><svg class="cf-i" viewBox="0 0 24 24"><path d="${d}"/></svg></span>${t}</button>`,
+        `<button data-part=step><span class="x-am__i"><svg class="cf-i" viewBox="0 0 24 24"><path d="${d}"/></svg></span>${t}</button>`,
     ).join("");
     const B = [...l.children],
       zicht = () => B.filter((b) => !b.hidden),
@@ -104,7 +104,7 @@ export function AgentMenu() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="AgentMenu" ref={root}>
       <section className="cf-k x-am">
         <svg className="k" aria-hidden="true">
           <filter id="amr" x="0" y="0" width="100%" height="100%">
@@ -119,14 +119,20 @@ export function AgentMenu() {
             <span className="x-am__i"><svg className="cf-i" viewBox="0 0 24 24"><path d="m8 5.5 10.5 6.5L8 18.5Z" /></svg></span>New mail
           </div>
           <span className="x-am__l" />
-          <button className="x-am__p" aria-label="Add a step" title="Add a step" aria-expanded="true">
+          <button
+            data-part="add-step"
+            className="x-am__p"
+            aria-label="Add a step"
+            title="Add a step"
+            aria-expanded="true"
+          >
             <svg className="cf-i" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12" /></svg>
           </button>
           <div className="x-am__m">
             <div className="x-am__z">
               <span>Then what?</span>
-              <input placeholder="Find a step" aria-label="Find a step" tabIndex={-1} />
-              <button aria-label="Search" title="Search">
+              <input data-part="find-step" placeholder="Find a step" aria-label="Find a step" tabIndex={-1} />
+              <button data-part="search" aria-label="Search" title="Search">
                 <svg className="cf-i" viewBox="0 0 24 24">
                   <path d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM15 15l4.5 4.5" />
                 </svg>

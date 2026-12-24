@@ -13,7 +13,14 @@ const HTML = `
           <circle cx="18" cy="18" r="15" stroke-dasharray="94.2" stroke-dashoffset="94.2"></circle>
         </svg>
         <div><b>Get started</b><small></small></div>
-        <button class="cf-ib" type="button" data-tip="Hide" data-tip-align="end" aria-label="Hide">
+        <button
+          data-part="hide"
+          class="cf-ib"
+          type="button"
+          data-tip="Hide"
+          data-tip-align="end"
+          aria-label="Hide"
+        >
           <svg
             viewBox="0 0 24 24"
             width="15"
@@ -29,7 +36,7 @@ const HTML = `
         </button>
       </div>
       <div class="cf-checklist__item is-done">
-        <button class="dot" type="button" aria-label="Ready">
+        <button data-part="ready" class="dot" type="button" aria-label="Ready">
           <svg
             viewBox="0 0 24 24"
             width="12"
@@ -47,7 +54,7 @@ const HTML = `
         <span>Make an account</span>
       </div>
       <div class="cf-checklist__item is-done">
-        <button class="dot" type="button" aria-label="Ready">
+        <button data-part="ready" class="dot" type="button" aria-label="Ready">
           <svg
             viewBox="0 0 24 24"
             width="12"
@@ -63,10 +70,10 @@ const HTML = `
           </svg>
         </button>
         <span>Add your first class</span>
-        <button class="cf-btn" type="button">Add</button>
+        <button data-part="add" class="cf-btn" type="button">Add</button>
       </div>
       <div class="cf-checklist__item">
-        <button class="dot" type="button" aria-label="Ready">
+        <button data-part="ready" class="dot" type="button" aria-label="Ready">
           <svg
             viewBox="0 0 24 24"
             width="12"
@@ -82,10 +89,10 @@ const HTML = `
           </svg>
         </button>
         <span>Fill in the schedule</span>
-        <button class="cf-btn" type="button">Fill in</button>
+        <button data-part="fill" class="cf-btn" type="button">Fill in</button>
       </div>
       <div class="cf-checklist__item">
-        <button class="dot" type="button" aria-label="Ready">
+        <button data-part="ready" class="dot" type="button" aria-label="Ready">
           <svg
             viewBox="0 0 24 24"
             width="12"
@@ -101,10 +108,10 @@ const HTML = `
           </svg>
         </button>
         <span>Turn on payments</span>
-        <button class="cf-btn" type="button">Turn on</button>
+        <button data-part="turn" class="cf-btn" type="button">Turn on</button>
       </div>
       <div class="cf-checklist__item">
-        <button class="dot" type="button" aria-label="Ready">
+        <button data-part="ready" class="dot" type="button" aria-label="Ready">
           <svg
             viewBox="0 0 24 24"
             width="12"
@@ -120,7 +127,7 @@ const HTML = `
           </svg>
         </button>
         <span>Invite a colleague</span>
-        <button class="cf-btn" type="button">Invite</button>
+        <button data-part="invite" class="cf-btn" type="button">Invite</button>
       </div>
     </div>
   </div>
@@ -129,6 +136,7 @@ const HTML = `
 customElements.define("okk-onboarding-checklist", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "OnboardingChecklist";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

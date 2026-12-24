@@ -49,16 +49,16 @@ export function Tabs() {
     });
   }), []);
   return (
-    <div className="okk" ref={root}>
+    <div className="okk" data-okk="Tabs" ref={root}>
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "312px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-tabline" role="tablist">
           <span className="cf-tabline__bar cf-tabline__bar--k" />
-          <button role="tab" aria-selected="true">Overview</button>
-          <button role="tab" aria-selected="false">Activity</button>
-          <button role="tab" aria-selected="false">Files</button>
-          <button role="tab" aria-selected="false">Settings</button>
+          <button data-part="tab" role="tab" aria-selected="true">Overview</button>
+          <button data-part="tab" role="tab" aria-selected="false">Activity</button>
+          <button data-part="tab" role="tab" aria-selected="false">Files</button>
+          <button data-part="tab" role="tab" aria-selected="false">Settings</button>
         </div>
       </div>
     </div>

@@ -16,13 +16,14 @@ const HTML = `
         <div class="cf-prov__g" role="radiogroup" aria-label="Calendar"></div>
       </div>
     </div>
-    <div class="cf-row2" style="margin-top: 28px"><button class="cf-lbtn" type="button">Connect 2</button></div>
+    <div class="cf-row2" style="margin-top: 28px"><button data-part="connect" class="cf-lbtn" type="button">Connect 2</button></div>
   </div>
 `;
 
 customElements.define("okk-provider-picker", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ProviderPicker";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -51,7 +52,7 @@ customElements.define("okk-provider-picker", class extends HTMLElement {
         e.innerHTML = D[k]
           .map(function (d) {
             return (
-              '<button type="button" role="' +
+              '<button data-part=provider type="button" role="' +
               (k ? "radio" : "checkbox") +
               '" aria-checked="' +
               !!d[2] +

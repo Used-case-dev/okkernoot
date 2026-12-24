@@ -14,22 +14,28 @@ const HTML = `
       <div><b>Budget per month</b></div>
       <div class="cf-affix" style="width: 140px; flex: none">
         <span>$</span>
-        <input id="sab" inputmode="numeric" value="100" aria-label="Budget per month">
+        <input
+          data-part="budget-per-month"
+          id="sab"
+          inputmode="numeric"
+          value="100"
+          aria-label="Budget per month"
+        >
       </div>
     </div>
     <div class="cf-setrow">
       <div><b>Warn me at</b><small>By mail and in the app</small></div>
       <div class="cf-chips" id="sap">
-        <button class="cf-filter" type="button" aria-pressed="true" data-p="50">50%</button>
-        <button class="cf-filter" type="button" aria-pressed="true" data-p="80">80%</button>
-        <button class="cf-filter" type="button" aria-pressed="true" data-p="100">100%</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="true" data-p="50">50%</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="true" data-p="80">80%</button>
+        <button data-part="filter" class="cf-filter" type="button" aria-pressed="true" data-p="100">100%</button>
       </div>
     </div>
     <div class="cf-setrow">
       <div><b>At the limit</b><small id="sam">Stop until next month</small></div>
       <div class="cf-seg" role="group" id="sas">
-        <button aria-pressed="true" data-t="Stop until next month">Stop</button>
-        <button aria-pressed="false" data-t="Keep going, with a message every $10">Keep going</button>
+        <button data-part="stop" aria-pressed="true" data-t="Stop until next month">Stop</button>
+        <button data-part="keep-going" aria-pressed="false" data-t="Keep going, with a message every $10">Keep going</button>
       </div>
     </div>
   </div>
@@ -38,6 +44,7 @@ const HTML = `
 customElements.define("okk-spend-alert", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "SpendAlert";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;

@@ -11,8 +11,19 @@ const HTML = `
       <div class="cf-hscore__c" aria-live="polite"><b></b><span></span></div>
     </div>
     <div style="display: flex; gap: 8px">
-      <button class="cf-btn cf-btn--primary" type="button" data-do="busy:Planned for Monday">Plan a check-up</button>
-      <button class="cf-ib" type="button" data-do="copy:https://score.example.com/sophie" aria-label="Share">
+      <button
+        data-part="plan-check-up"
+        class="cf-btn cf-btn--primary"
+        type="button"
+        data-do="busy:Planned for Monday"
+      >Plan a check-up</button>
+      <button
+        data-part="share"
+        class="cf-ib"
+        type="button"
+        data-do="copy:https://score.example.com/sophie"
+        aria-label="Share"
+      >
         <svg
           viewBox="0 0 24 24"
           width="18"
@@ -36,6 +47,7 @@ const HTML = `
 customElements.define("okk-score-ring", class extends HTMLElement {
   async connectedCallback() {
     this.classList.add("okk");
+    this.dataset.okk = "ScoreRing";
     if (!this.firstElementChild) this.innerHTML = HTML;
     this.style.visibility = "hidden";
     await ready;
@@ -97,7 +109,7 @@ customElements.define("okk-score-ring", class extends HTMLElement {
           x = C + R * Math.cos(m) - 9,
           y = C + R * Math.sin(m) - 9,
           h =
-            '<path data-i="' +
+            '<path data-part=part data-i="' +
             i +
             '" tabindex="0" role="button" aria-label="' +
             d[0] +

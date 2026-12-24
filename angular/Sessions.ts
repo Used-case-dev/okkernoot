@@ -7,7 +7,7 @@ import { mount } from "./okkernoot.js";
   selector: "okk-sessions",
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  host: { class: "okk" },
+  host: { class: "okk", "data-okk": "Sessions" },
   styleUrls: ["./okkernoot.css"],
   template: `
     <div style="padding: 22px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
@@ -16,6 +16,7 @@ import { mount } from "./okkernoot.js";
           class="m-0 text-[28px]/[34px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal] first:mr-auto"
         >Devices</div>
         <button
+          data-part="sign-out-everywhere"
           class="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none first:mr-auto [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           id="sso"
@@ -67,6 +68,7 @@ import { mount } from "./okkernoot.js";
               class="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
             >iPhone, Safari</b><small class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Utrecht, Netherlands, 2 hours ago</small></div>
           <button
+            data-part="sign-out"
             class="cf-btn inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             style="font-weight: 400; color: var(--ink-muted)"
@@ -92,6 +94,7 @@ import { mount } from "./okkernoot.js";
               class="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
             >Windows, Edge</b><small class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Amsterdam, Netherlands, 3 days ago</small></div>
           <button
+            data-part="sign-out"
             class="cf-btn inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             style="font-weight: 400; color: var(--ink-muted)"
@@ -117,6 +120,7 @@ import { mount } from "./okkernoot.js";
               class="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
             >iPad, Safari</b><small class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Lisbon, Portugal, 12 days ago</small></div>
           <button
+            data-part="sign-out"
             class="cf-btn inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             style="font-weight: 400; color: var(--ink-muted)"

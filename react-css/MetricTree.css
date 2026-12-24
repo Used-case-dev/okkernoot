@@ -1,0 +1,31 @@
+/* MetricTree from Okkernoot, https://okkernoot.dev/lib/#/c/MetricTree. Text, data and pictures are samples: put in your own. */
+
+.cf-slider {-webkit-appearance: none; appearance: none; display: block; width: 100%; height: 32px; margin: 0; background: none; cursor: grab; outline: 0; touch-action: pan-y;}
+.cf-slider:active {cursor: grabbing;}
+.cf-slider::-webkit-slider-runnable-track {height: 6px; border-radius: 3px; background: linear-gradient(var(--ink-strong), var(--ink-strong)) 0 0 / calc(16px + (100% - 32px) * var(--v, 50) / 100) 100% no-repeat, color-mix(in srgb, var(--ink-strong) 11%, transparent);}
+.cf-slider::-moz-range-track {height: 6px; border-radius: 3px; background: linear-gradient(var(--ink-strong), var(--ink-strong)) 0 0 / calc(16px + (100% - 32px) * var(--v, 50) / 100) 100% no-repeat, color-mix(in srgb, var(--ink-strong) 11%, transparent);}
+.cf-slider::-webkit-slider-thumb {-webkit-appearance: none; width: 32px; height: 22px; margin-top: -8px; border-radius: 11px; background: #fff; box-shadow: 0 0 0 .5px rgba(10,10,11,.1), 0 1px 2px rgba(10,10,11,.1), 0 4px 12px rgba(10,10,11,.16); transition: transform .35s var(--ease-spring), box-shadow .2s;}
+.cf-slider::-moz-range-thumb {width: 32px; height: 22px; border: 0; border-radius: 11px; background: #fff; box-shadow: 0 0 0 .5px rgba(10,10,11,.1), 0 1px 2px rgba(10,10,11,.1), 0 4px 12px rgba(10,10,11,.16); transition: transform .35s var(--ease-spring), box-shadow .2s;}
+.cf-slider:active::-webkit-slider-thumb {transform: scale(1.16); box-shadow: 0 0 0 .5px rgba(10,10,11,.08), 0 6px 18px rgba(10,10,11,.2);}
+.cf-slider:active::-moz-range-thumb {transform: scale(1.16); box-shadow: 0 0 0 .5px rgba(10,10,11,.08), 0 6px 18px rgba(10,10,11,.2);}
+.cf-slider:focus-visible::-webkit-slider-thumb {box-shadow: 0 0 0 1px var(--ink-strong), 0 4px 12px rgba(10,10,11,.16);}
+.cf-slider:focus-visible::-moz-range-thumb {box-shadow: 0 0 0 1px var(--ink-strong), 0 4px 12px rgba(10,10,11,.16);}
+.cf-slider:disabled {opacity: .4; cursor: default;}
+.cf-mtr {width: 100%; max-width: 960px; margin: 0 auto; padding: 0 14px; box-sizing: border-box; font: 400 14.500px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-mtr__t {text-align: center;}
+.cf-mtr__t strong {display: block; font: 400 clamp(56px, 9vw, 92px)/1 var(--font-sans); letter-spacing: -.075em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-mtr__t span {display: block; margin-top: 10px; font-size: 16px;}
+.cf-mtr > svg {display: block; width: 100%; height: 64px;}
+.cf-mtr > svg path {fill: none; stroke: var(--ink-faint); stroke-width: 2;}
+.cf-mtr__g {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;}
+.cf-mtr__g > div {padding: 20px 22px 18px; border-radius: 28px; background: var(--surface-sunk);}
+.cf-mtr__g b {font: 500 15px/21px var(--font-sans); color: var(--ink-strong);}
+.cf-mtr__g strong {display: block; margin: 5px 0 10px; font: 400 38px/42px var(--font-sans); letter-spacing: -.06em; color: var(--ink-strong); font-variant-numeric: tabular-nums;}
+.cf-mtr__g small {font: inherit;}
+@media (max-width: 680px) {
+  .cf-mtr > svg {display: none;}
+  .cf-mtr__g {grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 24px;}
+  .cf-mtr__g > div {display: grid; grid-template-columns: minmax(0, 1fr) auto; padding: 14px 18px 12px;}
+  .cf-mtr__g strong {margin: 0; grid-column: 2; grid-row: 1 / 3; font-size: 32px;}
+  .cf-mtr__g input {grid-column: 1 / -1;}
+}
