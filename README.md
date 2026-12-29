@@ -36,7 +36,7 @@ Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use
 
 ## Lucide icons with motion and sound
 
-All 2,212 Lucide icons, each with its own motion and its own sound. Try them on [okkernoot.dev/lucide](https://okkernoot.dev/lucide), or take one:
+All 2,212 Lucide icons, with motion and a sound for on a click. Try them on [okkernoot.dev/lucide](https://okkernoot.dev/lucide), or take one:
 
 ```
 npx shadcn@latest add https://okkernoot.dev/r/lucide-bell.json
