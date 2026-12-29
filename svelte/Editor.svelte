@@ -88,11 +88,11 @@
 
 <div class="okk" data-okk="Editor" use:start>
   <div
-    class="relative w-[min(680px,100%)] my-0 mx-auto px-6 pt-12 pb-22.5 [&_*]:selection:bg-[rgba(10,10,11,.13)]"
+    class="relative w-[min(680px,100%)] my-0 mx-auto px-6 pt-12 pb-24 [&_*]:selection:bg-[rgba(10,10,11,.13)]"
     id="ed"
   >
     <div
-      class="cf-wrt-b absolute left-0 top-0 z-5 flex gap-0.5 p-[5px] rounded-[18px] bg-[#161618] text-white shadow-[0_16px_40px_-14px_rgba(10,10,11,.5)] origin-[50%_100%] [transition:opacity_.16s,scale_.4s_var(--spring),visibility_.16s] [&_button]:py-0 [&_button]:px-2.5 [&_button]:rounded-[13px] [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:min-w-9.5 [&_button]:h-9.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-[rgba(255,255,255,.78)] [&_button]:font-medium [&_button]:cursor-pointer [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:[font-feature-settings:normal] [&[hidden]]:flex [&[hidden]]:opacity-0 [&[hidden]]:scale-90 [&[hidden]]:invisible [&_button:hover]:bg-[rgba(255,255,255,.12)] [&_button:hover]:text-white [&_button[aria-pressed=true]]:bg-white [&_button[aria-pressed=true]]:text-[#0a0a0b]"
+      class="cf-wrt-b absolute left-0 top-0 z-5 flex gap-0.5 p-1 rounded-[16px] bg-[#161618] text-white shadow-(--shadow-high) origin-[50%_100%] [transition:opacity_.16s,scale_.4s_var(--spring),visibility_.16s] [&_button]:py-0 [&_button]:px-2 [&_button]:rounded-[12px] [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:min-w-9.5 [&_button]:h-9 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-[rgba(255,255,255,.78)] [&_button]:font-medium [&_button]:cursor-pointer [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:[font-feature-settings:normal] [&[hidden]]:flex [&[hidden]]:opacity-0 [&[hidden]]:scale-90 [&[hidden]]:invisible [&_button:active]:scale-97 [&_button:hover]:bg-[rgba(255,255,255,.12)] [&_button:hover]:text-white [&_button[aria-pressed=true]]:bg-white [&_button[aria-pressed=true]]:text-[#0a0a0b]"
       role="toolbar"
       aria-label="Text"
       hidden
@@ -135,24 +135,24 @@
     </div>
     <div
       data-part="your-text"
-      class="cf-wrt-t text-[18px]/[30px] font-normal text-(--ink) outline-none [font-feature-settings:normal] [&_h2]:mx-0 [&_h2]:text-[22px]/[30px] [&_h2]:mt-8.5 [&_h2]:mb-1.5 [&_h2]:font-medium [&_h2]:tracking-[-.03em] [&_h2]:text-(--ink-strong) [&_h2]:[font-feature-settings:normal] [&_p]:mx-0 [&_p]:mt-0 [&_p]:mb-4.5 [&_mark]:py-px [&_mark]:px-[3px] [&_mark]:rounded-[5px] [&_mark]:bg-(--surface-chip) [&_mark]:text-inherit [&_a]:text-inherit [&_a]:[text-underline-offset:4px]"
+      class="cf-wrt-t text-[20px]/[32px] font-normal text-(--ink) outline-none [font-feature-settings:normal] [&_h2]:mx-0 [&_h2]:text-[24px]/[32px] [&_h2]:mt-10 [&_h2]:mb-1.5 [&_h2]:font-medium [&_h2]:tracking-[-.025em] [&_h2]:text-(--ink-strong) [&_h2]:[font-feature-settings:normal] [&_p]:mx-0 [&_p]:mt-0 [&_p]:mb-4 [&_mark]:py-px [&_mark]:px-0.5 [&_mark]:rounded-[4px] [&_mark]:bg-(--surface-chip) [&_mark]:text-inherit [&_a]:text-inherit [&_a]:[text-underline-offset:4px]"
       contenteditable="true"
       spellcheck="false"
       role="textbox"
       aria-multiline="true"
       aria-label="Your text"
     >
-      <h1 class="mx-0 mt-0 mb-1.5 text-[46px]/[50px] font-normal tracking-[-.042em] text-(--ink-strong)">The baker who starts at noon</h1>
-      <p class="text-(--ink-faint) text-[15px] [&&]:mb-10">Emma Jansen, December 21</p>
+      <h1 class="mx-0 mt-0 mb-1.5 text-[48px]/[52px] font-normal tracking-[-.04em] text-(--ink-strong)">The baker who starts at noon</h1>
+      <p class="text-(--ink-faint) text-[16px] [&&]:mb-10">Emma Jansen, December 21</p>
       <p>Most bakers go to bed when you eat dinner. Not this one. <span id="eds">She sleeps in until seven</span>, walks the dog, and lights the oven when the lunch crowd is already leaving.</p>
       <img
-        class="block w-full h-65 mx-0 mt-2.5 mb-6 rounded-[24px] object-cover"
+        class="block w-full h-65 mx-0 mt-2 mb-6 rounded-[24px] object-cover"
         src="https://okkernoot.dev/lib/media/photos/bread.jpg"
         alt="Bread from the oven"
       >
       <h2>Warm at five</h2>
       <p>The first bread comes out when people cycle home. That was the whole idea.</p>
-      <ul class="mx-0 mt-0 mb-4.5 pl-5.5">
+      <ul class="mx-0 mt-0 mb-4 pl-5">
         <li>One kind of bread a day</li>
         <li>Sold from the window</li>
         <li>Closed when it is gone</li>

@@ -57,7 +57,7 @@ onMounted(() => {
           });
           if (!rows.length) return "";
           return (
-            '<div><div class="cf-meta text-[13px]/[18px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal] [.cf-shortcuts_&]:mx-0 [.cf-shortcuts_&]:mt-2 [.cf-shortcuts_&]:mb-1">' +
+            '<div><div class="cf-meta text-[14px]/[20px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal] [.cf-shortcuts_&]:mx-0 [.cf-shortcuts_&]:mt-2 [.cf-shortcuts_&]:mb-1">' +
             g[0] +
             "</div>" +
             rows
@@ -67,13 +67,13 @@ onMounted(() => {
                     ? r[0].slice(0, k) + "<mark>" + r[0].slice(k, k + s.length) + "</mark>" + r[0].slice(k + s.length)
                     : r[0];
                 return (
-                  '<div class="cf-shortcuts-row flex items-center justify-between gap-3 min-h-9 text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) [font-feature-settings:normal]"><span>' +
+                  '<div class="cf-shortcuts-row flex items-center justify-between gap-3 min-h-9 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) [font-feature-settings:normal]"><span>' +
                   t +
                   '</span><span class="cf-keys inline-flex items-center gap-1">' +
                   r[1]
                     .split(" ")
                     .map(function (x) {
-                      return '<span class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [.cf-shortcuts-row_.cf-keys_&]:py-0 [.cf-shortcuts-row_.cf-keys_&]:px-1.5 [.cf-shortcuts-row_.cf-keys_&]:min-w-5.5 [.cf-shortcuts-row_.cf-keys_&]:h-5.5 [.cf-shortcuts-row_.cf-keys_&]:text-[11.5px]">' + x + "</span>";
+                      return '<span class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [.cf-shortcuts-row_.cf-keys_&]:py-0 [.cf-shortcuts-row_.cf-keys_&]:px-1.5 [.cf-shortcuts-row_.cf-keys_&]:min-w-5.5 [.cf-shortcuts-row_.cf-keys_&]:h-5.5 [.cf-shortcuts-row_.cf-keys_&]:text-[12px]">' + x + "</span>";
                     })
                     .join("") +
                   "</span></div>"
@@ -82,7 +82,7 @@ onMounted(() => {
               .join("") +
             "</div>"
           );
-        }).join("") || '<p class="cf-item-s text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]">No shortcut with "' + q.value.replace(/</g, "&lt;") + '".</p>';
+        }).join("") || '<p class="cf-item-s text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]">No shortcut with "' + q.value.replace(/</g, "&lt;") + '".</p>';
     }
     q.addEventListener("input", draw);
     draw();
@@ -113,7 +113,7 @@ onBeforeUnmount(() => stop?.());
       >
         <div style="display: flex; align-items: center; gap: 12px">
           <div
-            class="mx-0 mt-0 mb-1.5 text-[19px]/[26px] font-medium font-(family-name:--font-sans) tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+            class="mx-0 mt-0 mb-1.5 text-[20px]/[28px] font-medium font-(family-name:--font-sans) tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
             style="margin: 0 auto 0 0"
           >Shortcuts</div>
           <label class="cf-search relative block cursor-pointer" style="width: 200px"><svg
@@ -132,7 +132,7 @@ onBeforeUnmount(() => stop?.());
               <path d="m20 20-4-4"></path>
             </svg><input
               data-part="search-shortcut"
-              class="cf-input w-full h-(--control-height) py-0 pr-(--space-3) pl-8.5 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) outline-none [font-feature-settings:normal] [clip-path:inset(0_0_0_0_round_var(--radius-md))] [transition:clip-path_var(--dur-base)_var(--ease-out),background-color_var(--dur-base),box-shadow_var(--dur-base)] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] placeholder:[transition:opacity_var(--dur-fast)] [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:bg-transparent [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:cursor-pointer [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:placeholder:text-(--ink-muted)"
+              class="cf-input w-full h-(--control-height) py-0 pr-(--space-3) pl-8 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) outline-none [font-feature-settings:normal] [clip-path:inset(0_0_0_0_round_var(--radius-md))] [transition:clip-path_var(--dur-base)_var(--ease-out),background-color_var(--dur-base),box-shadow_var(--dur-base)] placeholder:text-(--ink-faint) focus-visible:outline-none focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] placeholder:[transition:opacity_var(--dur-fast)] [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:bg-transparent [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:cursor-pointer [.cf-search:not(:focus-within):has(.cf-input:placeholder-shown)_&]:placeholder:text-(--ink-muted)"
               id="ssq"
               placeholder="Search"
               aria-label="Search a shortcut"

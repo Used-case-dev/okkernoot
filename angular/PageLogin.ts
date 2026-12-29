@@ -11,21 +11,21 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css", "./PageLogin.css"],
   template: `
     <main
-      class="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] min-h-screen p-3.5 bg-(--surface) text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:grid-cols-[1fr] [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-[16px] [&_input]:border-0 [&_input]:text-[15px]/[20px] [&_input]:h-12 [&_input]:bg-(--surface-chip) [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:transition-[background-color,box-shadow] [&_input]:duration-200 [&_input]:ease-[ease] [&_output]:text-(--danger) [&_output]:text-[14px] [&_input:focus]:bg-(--surface-raised) [&_input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
+      class="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] min-h-screen p-3 bg-(--surface) text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:grid-cols-[1fr] [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-[16px] [&_input]:border-0 [&_input]:text-[16px]/[20px] [&_input]:h-11 [&_input]:bg-(--surface-chip) [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:transition-[background-color,box-shadow] [&_input]:duration-200 [&_input]:ease-[ease] [&_output]:text-(--danger) [&_output]:text-[14px] [&_input:focus]:bg-(--surface-raised) [&_input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
     >
       <div class="grid content-center justify-items-center py-10 px-5">
-        <form class="grid gap-2.5 w-[min(340px,100%)]" data-part="form" id="lf" novalidate>
+        <form class="grid gap-2 w-[min(340px,100%)]" data-part="form" id="lf" novalidate>
           <b style="font: 600 20px/24px var(--font-sans); letter-spacing: -0.04em; color: var(--ink-strong)">Studio North</b>
-          <h1 class="mx-0 mt-6.5 mb-4.5 text-[36px]/[40px] font-normal tracking-[-.042em] text-(--ink-strong)">Welcome back</h1>
+          <h1 class="mx-0 mt-6 mb-4 text-[40px]/[44px] font-normal tracking-[-.04em] text-(--ink-strong)">Welcome back</h1>
           <button
             data-part="continue-with-google"
-            class="flex items-center justify-self-start self-start justify-start gap-2.5 h-12 w-57.5 px-4.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] text-(--ink-strong) font-medium cursor-pointer transition-[background-color] duration-200 ease-[ease] hover:bg-(--surface-hover)"
+            class="flex items-center justify-self-start self-start justify-start gap-2 h-11 w-57.5 px-4 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] text-(--ink-strong) font-medium cursor-pointer [transition:background-color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover)"
             type="button"
             data-do="toast:Opens Google"
           ><img src="https://okkernoot.dev/lib/media/brands/google-color.svg" width="19" height="19" alt="">Continue with Google</button>
           <button
             data-part="continue-with-github"
-            class="flex items-center justify-self-start self-start justify-start gap-2.5 h-12 w-57.5 px-4.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] text-(--ink-strong) font-medium cursor-pointer transition-[background-color] duration-200 ease-[ease] hover:bg-(--surface-hover)"
+            class="flex items-center justify-self-start self-start justify-start gap-2 h-11 w-57.5 px-4 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] text-(--ink-strong) font-medium cursor-pointer [transition:background-color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover)"
             type="button"
             data-do="toast:Opens GitHub"
           ><img src="https://okkernoot.dev/lib/media/brands/github.svg" width="19" height="19" alt="">Continue with GitHub</button>
@@ -40,7 +40,7 @@ import { mount } from "./okkernoot.js";
           <output aria-live="polite"></output>
           <button
             data-part="sign"
-            class="inline-flex items-center justify-center justify-self-start self-start gap-2 h-12 w-auto mt-2 py-0 px-6 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
+            class="inline-flex items-center justify-center justify-self-start self-start gap-2 h-11 w-auto mt-2 py-0 px-6 rounded-full border-0 bg-(--action) text-[16px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
             type="submit"
           >Sign in</button>
           <div class="flex justify-between pt-1.5 text-[14px]">
@@ -89,7 +89,7 @@ export class PageLogin {
           return i[1].focus();
         }
         o.textContent = "";
-        b.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+        b.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
         setTimeout(function () {
           b.textContent = "Welcome back";
           setTimeout(function () {

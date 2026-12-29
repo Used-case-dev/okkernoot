@@ -49,9 +49,9 @@ export function ShareDialog() {
         .getElementById("shp")
         .insertAdjacentHTML(
           "beforeend",
-          '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
+          '<div class="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[14px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&&_span]:text-[12px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"><span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80 [&_img]:rounded-full"></span><div><b style="color:var(--ink-muted);font-weight:400">' +
             i.value.replace(/</g, "&lt;") +
-            '</b><span>Invited, just now</span></div><button data-part=send-again class="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button">Send again</button></div>',
+            '</b><span>Invited, just now</span></div><button data-part=send-again class="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)" type="button">Send again</button></div>',
         );
       i.value = "";
     };
@@ -82,11 +82,11 @@ export function ShareDialog() {
           aria-label="Share"
         >
           <div
-            className="mx-0 mt-0 mb-1.5 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+            className="mx-0 mt-0 mb-1.5 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
           >
             Share the January schedule
           </div>
-          <div className="flex gap-2 mx-0 mt-3.5 mb-1.5 max-[480px]:flex-wrap">
+          <div className="flex gap-2 mx-0 mt-3 mb-1.5 max-[480px]:flex-wrap">
             <div
               className="cf-affix flex flex-1 items-center h-(--control-height) min-w-0 overflow-hidden rounded-(--radius-md) bg-(--surface-chip) [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>span]:py-0 [&>span]:text-[14px]/[20px] [&>span]:pr-0 [&>span]:pl-3 [&>span]:font-normal [&>span]:text-(--ink-muted) [&>span]:whitespace-nowrap [&>span]:[font-feature-settings:normal] focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)] max-[480px]:[flex-basis:100%] [&[hidden]]:hidden [&>span:last-child]:py-0 [&>span:last-child]:pr-3 [&>span:last-child]:pl-0"
             >
@@ -100,7 +100,7 @@ export function ShareDialog() {
               />
               <button
                 data-part="can-edit"
-                className="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)"
+                className="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)"
                 type="button"
                 data-role=""
               >
@@ -121,16 +121,16 @@ export function ShareDialog() {
             </div>
             <button
               data-part="invite"
-              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
               id="shb"
             >
               Invite
             </button>
           </div>
-          <div className="mx-0 mt-2.5 mb-1" id="shp">
+          <div className="mx-0 mt-2 mb-1" id="shp">
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[14px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -146,14 +146,14 @@ export function ShareDialog() {
                 <span>nora@studionorth.com</span>
               </div>
               <span
-                className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
                 style={{ paddingRight: "8px" }}
               >
                 Owner
               </span>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[14px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -170,7 +170,7 @@ export function ShareDialog() {
               </div>
               <button
                 data-part="can-edit"
-                className="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)"
+                className="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)"
                 type="button"
                 data-role=""
               >
@@ -190,7 +190,7 @@ export function ShareDialog() {
               </button>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[14px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)"
@@ -207,7 +207,7 @@ export function ShareDialog() {
               </div>
               <button
                 data-part="can-comment"
-                className="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)"
+                className="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)"
                 type="button"
                 data-role=""
               >
@@ -227,7 +227,7 @@ export function ShareDialog() {
               </button>
             </div>
             <div
-              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[13.5px]/[18px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12.5px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
+              className="cf-share-p flex items-center gap-3 min-h-12 [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&_b]:text-[14px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal] [&_span]:text-[12px]/[16px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&>:last-child]:flex-none"
             >
               <span
                 className="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80"
@@ -238,7 +238,7 @@ export function ShareDialog() {
               </div>
               <button
                 data-part="send-again"
-                className="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)"
+                className="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)"
                 type="button"
               >
                 Send again
@@ -246,7 +246,7 @@ export function ShareDialog() {
             </div>
           </div>
           <div
-            className="flex items-center gap-3 mt-2 pt-3.5 shadow-[0_-1px_0_var(--line)] [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&>:last-child]:flex-none"
+            className="flex items-center gap-3 mt-2 pt-3 shadow-[0_-1px_0_var(--line)] [&>div>*]:overflow-hidden [&>div>*]:text-ellipsis [&>div>*]:whitespace-nowrap [&>div]:flex-1 [&>div]:min-w-0 [&>:last-child]:flex-none"
           >
             <i className="flex-none grid items-center justify-items-center size-8 text-(--ink-muted)">
               <svg
@@ -267,19 +267,19 @@ export function ShareDialog() {
             <div style={{ flex: "1" }}>
               <div
                 className="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
-                style={{ fontSize: "13.5px" }}
+                style={{ fontSize: "14px" }}
               >
                 Everyone with the link
               </div>
               <div
-                className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               >
                 Also without an account
               </div>
             </div>
             <button
               data-part="can-view"
-              className="cf-rolebtn inline-flex items-center gap-1 h-7.5 py-0 pr-2 pl-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13px]/[18px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) hover:text-(--ink-strong)"
+              className="cf-rolebtn inline-flex items-center gap-1 h-7 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong)"
               type="button"
               data-role=""
             >
@@ -298,10 +298,10 @@ export function ShareDialog() {
               </svg>
             </button>
           </div>
-          <div className="flex items-center justify-between mt-5.5">
+          <div className="flex items-center justify-between mt-5">
             <button
               data-part="copy-link"
-              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
               id="shl"
             >
@@ -323,7 +323,7 @@ export function ShareDialog() {
             </button>
             <button
               data-part="ready"
-              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="cf-btn inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[14px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
             >
               Ready
@@ -337,21 +337,21 @@ export function ShareDialog() {
           >
             <div
               data-part="menu-item"
-              className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               data-r="Can edit"
             >
               Can edit
             </div>
             <div
               data-part="menu-item"
-              className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               data-r="Can comment"
             >
               Can comment
             </div>
             <div
               data-part="menu-item"
-              className="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_svg]:text-(--ink-muted) hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               data-r="Can view"
             >
               Can view
@@ -359,7 +359,7 @@ export function ShareDialog() {
             <hr className="h-px my-1.5 mx-1 border-0 [background:var(--line)]" />
             <div
               data-part="menu-item"
-              className="is-danger flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none [&_svg]:text-(--danger)"
+              className="is-danger flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none [&_svg]:text-(--danger)"
               data-r="x"
             >
               Remove access

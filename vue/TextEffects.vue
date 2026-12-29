@@ -55,49 +55,49 @@ onBeforeUnmount(() => stop?.());
   <div class="okk" data-okk="TextEffects" ref="root">
     <div style="padding: 16px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
       <div
-        class="cf-fxrow grid grid-cols-[150px_1fr] items-center gap-4 min-h-16 [.cf-fxrow+&]:shadow-[0_-1px_0_var(--line)]"
+        class="cf-fxrow grid grid-cols-[min(150px,30%)_minmax(0,1fr)] items-center gap-4 min-h-16 [.cf-fxrow+&]:shadow-[0_-1px_0_var(--line)]"
       >
         <span
-          class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         >Shine</span>
         <span
           class="text-transparent [background:linear-gradient(90deg,var(--ink-faint)_0%,var(--ink-faint)_35%,var(--ink-strong)_50%,var(--ink-faint)_65%,var(--ink-faint)_100%)_0_0_/_300%_100%] animate-[cf-shimmer-text_2.2s_linear_infinite] [&&]:bg-clip-text motion-reduce:animate-none motion-reduce:text-(--ink-muted) motion-reduce:bg-transparent motion-reduce:bg-none"
-          style="font: 400 15px/22px var(--font-sans)"
+          style="font: 400 16px/24px var(--font-sans)"
         >Checking your schedule</span>
       </div>
       <div
-        class="cf-fxrow grid grid-cols-[150px_1fr] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
+        class="cf-fxrow grid grid-cols-[min(150px,30%)_minmax(0,1fr)] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
       >
         <span
-          class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         >Switching</span>
-        <span style="font: 400 22px/30px var(--font-sans); letter-spacing: -0.02em; color: var(--ink-strong)">A package for your <span
+        <span style="font: 400 24px/32px var(--font-sans); letter-spacing: -0.02em; color: var(--ink-strong)">A package for your <span
             class="inline-grid align-bottom [&>span]:[grid-area:1_/_1] [&>span]:transition-[opacity,filter,transform] [&>span]:duration-400 [&>span]:ease-(--ease-out) motion-reduce:[&&>span]:transition-none [&>span:not(.on)]:opacity-0 [&>span:not(.on)]:blur-[6px] [&>span:not(.on)]:transform-[translateY(8px)]"
             id="fxm"
           ><span class="on">yoga studio</span><span>online store</span><span>quote tool</span><span>calendar</span></span></span>
       </div>
       <div
-        class="cf-fxrow grid grid-cols-[150px_1fr] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
+        class="cf-fxrow grid grid-cols-[min(150px,30%)_minmax(0,1fr)] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
       >
         <span
-          class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         >Typing</span>
         <span
-          class="after:inline-block after:w-[1.5px] after:h-[1em] after:ml-0.5 after:[vertical-align:-2px] after:bg-(--ink-strong) after:animate-[cf-caret_1s_steps(1)_infinite] motion-reduce:after:animate-none"
+          class="after:inline-block after:w-px after:h-[1em] after:ml-0.5 after:[vertical-align:-2px] after:bg-(--ink-strong) after:animate-[cf-caret_1s_steps(1)_infinite] motion-reduce:after:animate-none"
           id="fxt"
-          style="font: 400 15px/22px var(--font-sans); color: var(--ink-muted)"
+          style="font: 400 16px/24px var(--font-sans); color: var(--ink-muted)"
         ></span>
       </div>
       <div
-        class="cf-fxrow grid grid-cols-[150px_1fr] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
+        class="cf-fxrow grid grid-cols-[min(150px,30%)_minmax(0,1fr)] items-center gap-4 min-h-16 shadow-[0_-1px_0_var(--line)]"
       >
         <span
-          class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         >Wave</span>
         <span
           class="[&_span]:inline-block [&_span]:animate-[cf-wavetext_1.6s_var(--ease-in-out)_infinite] motion-reduce:[&&_span]:animate-none"
           id="fxw"
-          style="font: 400 15px/22px var(--font-sans); color: var(--ink-muted)"
+          style="font: 400 16px/24px var(--font-sans); color: var(--ink-muted)"
         >Connecting to your calendar</span>
       </div>
     </div>

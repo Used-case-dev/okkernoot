@@ -148,7 +148,7 @@ export function FilterBar() {
       <div
         style={{ padding: "22px 28px", width: "100%", maxWidth: "720px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
           <div className="cf-h1" style={{ marginRight: "auto" }}>Leads</div>
           <span className="cf-item__s" id="fbn" />
         </div>

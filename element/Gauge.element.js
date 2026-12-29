@@ -55,7 +55,7 @@ customElements.define("okk-gauge", class extends HTMLElement {
           (200 + Math.cos(a) * 190) +
           '" y2="' +
           (200 + Math.sin(a) * 190) +
-          '" stroke-width="3.4" stroke="var(--line)"/>';
+          '" stroke-width="1" stroke="var(--line)"/>';
       }
       s.innerHTML = h;
       var L = s.children;
@@ -71,7 +71,7 @@ customElements.define("okk-gauge", class extends HTMLElement {
         var c = Math.max(0, Math.min(100, cur));
         for (var i = 0; i < N; i++) {
           var d = (i / (N - 1)) * 100;
-          L[i].style.stroke = d <= c ? "var(--ink-strong)" : "";
+          L[i].style.stroke = d <= c ? "var(--data)" : "";
         }
         n.textContent = Math.round(c) + "%";
         if (on) requestAnimationFrame(tick);

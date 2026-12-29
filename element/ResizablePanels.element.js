@@ -31,7 +31,7 @@ const HTML = `
       ></div>
       <div class="cf-resize__p" style="flex: 1 1 0">
         <div class="cf-meta" style="margin-bottom: 10px">schedule.md</div>
-        <pre style="margin: 0; font: 400 13px/22px var(--font-mono); color: var(--ink); white-space: pre-wrap"># Schedule January
+        <pre style="margin: 0; font: 400 14px/20px var(--font-mono); color: var(--ink); white-space: pre-wrap"># Schedule January
 
 - di 07:30 Vinyasa flow, Sanne
 - di 19:00 Yin yoga, Lina

@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "LineChart.css");
 
 const HTML = `
   <div style="padding: 28px; width: 100%; max-width: 660px; margin: 0 auto; box-sizing: border-box">
-    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 24px; margin-bottom: 34px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 24px; margin-bottom: 34px">
       <div style="margin-right: auto">
         <div class="cf-meta">Sign-ups</div>
         <div class="cf-line__v" aria-live="polite"><span class="cf-stat__value" id="lnv"></span><small id="lnw"></small></div>
@@ -125,7 +125,7 @@ customElements.define("okk-line-chart", class extends HTMLElement {
         svg.innerHTML =
           '<path class="rule" vector-effect="non-scaling-stroke" d="M0 0H600M0 100H600M0 200H600"/><path d="' +
           p +
-          'L600 200L0 200Z" fill="var(--ink-strong)" opacity=".05"/><path class="was" vector-effect="non-scaling-stroke" d="' +
+          'L600 200L0 200Z" fill="var(--data)" opacity=".05"/><path class="was" vector-effect="non-scaling-stroke" d="' +
           path(cur.was) +
           '"/><path class="path" vector-effect="non-scaling-stroke" d="' +
           p +

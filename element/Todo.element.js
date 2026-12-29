@@ -5,7 +5,7 @@ import { styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "Todo.css");
 
 const HTML = `
-  <div class="cf-col" style="width: 100%; max-width: 294px; margin: 0 auto; box-sizing: border-box">
+  <div class="cf-col" style="width: 100%; max-width: 320px; margin: 0 auto; box-sizing: border-box">
     <label class="cf-todo"><input data-part="option" type="checkbox" checked><span>Write down the page framework</span></label>
     <label class="cf-todo"><input data-part="option" type="checkbox"><span>Build components</span></label>
     <label class="cf-todo"><input data-part="option" type="checkbox"><span>Choose animations</span></label>

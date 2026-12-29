@@ -11,14 +11,14 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
     >
-      <div class="flex flex-wrap items-center gap-4 mb-6.5">
+      <div class="flex flex-wrap items-center gap-4 mb-6">
         <h2
-          class="m-0 text-(--ink-strong) font-normal text-balance tracking-[-.042em] text-[length:clamp(28px,3.8vw,42px)]/[1.08]"
+          class="m-0 text-(--ink-strong) font-normal text-balance tracking-[-.04em] text-[length:clamp(24px,3.8vw,40px)]/[1.08]"
         >Selected work</h2>
         <div
-          class="flex gap-0.5 max-w-full ml-auto p-1 overflow-x-auto rounded-full bg-(--surface-chip) [scrollbar-width:none] [&_button]:py-0 [&_button]:px-[15px] [&_button]:rounded-full [&_button]:border-0 [&_button]:text-[13.5px]/[18px] [&_button]:flex-none [&_button]:h-8.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_.2s,background-color_.25s,box-shadow_.25s] [&_button:hover]:text-(--ink-strong) [&_button[aria-checked=true]]:bg-(--surface-raised) [&_button[aria-checked=true]]:text-(--ink-strong) [&_button[aria-checked=true]]:shadow-[0_1px_3px_rgba(10,10,11,.1)] [&_button[aria-selected=true]]:bg-(--surface-raised) [&_button[aria-selected=true]]:text-(--ink-strong) [&_button[aria-selected=true]]:shadow-[0_1px_3px_rgba(10,10,11,.1)]"
+          class="flex gap-0.5 max-w-full ml-auto p-1 overflow-x-auto rounded-full bg-(--surface-chip) [scrollbar-width:none] [&_button]:py-0 [&_button]:px-4 [&_button]:rounded-full [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:flex-none [&_button]:h-9 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_.2s,background-color_.25s,box-shadow_.25s,scale_.3s_var(--spring)] [&_button:active]:scale-97 [&_button:hover]:text-(--ink-strong) [&_button[aria-checked=true]]:bg-(--surface-raised) [&_button[aria-checked=true]]:text-(--ink-strong) [&_button[aria-checked=true]]:shadow-[0_1px_3px_rgba(10,10,11,.1)] [&_button[aria-selected=true]]:bg-(--surface-raised) [&_button[aria-selected=true]]:text-(--ink-strong) [&_button[aria-selected=true]]:shadow-[0_1px_3px_rgba(10,10,11,.1)]"
           id="pf"
           role="radiogroup"
           aria-label="Kind of work"
@@ -30,7 +30,7 @@ import { mount } from "./okkernoot.js";
         </div>
       </div>
       <div
-        class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-y-7.5 gap-x-5 [&_b]:text-[16px]/[22px] [&_b]:font-medium [&_b]:tracking-[-.01em] [&_b]:text-(--ink-strong)"
+        class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-y-8 gap-x-5 [&_b]:text-[16px]/[24px] [&_b]:font-medium [&_b]:tracking-[-.01em] [&_b]:text-(--ink-strong)"
         id="pj"
       >
         <a
@@ -39,7 +39,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="product"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/work/schedule.jpg"
@@ -55,7 +55,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="product"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/work/wallet.jpg"
@@ -71,7 +71,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="print"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/art/halftone.jpg"
@@ -87,7 +87,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="site"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/work/shop.jpg"
@@ -103,7 +103,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="product"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/work/pass.jpg"
@@ -119,7 +119,7 @@ import { mount } from "./okkernoot.js";
           href="#"
           data-k="site"
         >
-          <div class="aspect-[4/3] overflow-hidden rounded-[22px] bg-(--surface-chip)">
+          <div class="aspect-[4/3] overflow-hidden rounded-[24px] bg-(--surface-chip)">
             <img
               class="block size-full object-cover transition-[scale] duration-1100 ease-(--ease-out) [a:hover_&]:[scale:1.035]"
               src="https://okkernoot.dev/lib/media/work/globe.jpg"

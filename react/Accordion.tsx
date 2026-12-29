@@ -42,7 +42,7 @@ export function Accordion() {
         style={{ padding: "16px 28px", width: "100%", maxWidth: "679px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="cf-accordion max-w-155 [&_summary]:py-4 [&_summary]:px-0 [&_summary]:gap-3 [&_summary]:text-[15.5px]/[22px] [&_summary]:list-none [&_summary]:flex [&_summary]:items-center [&_summary]:cursor-pointer [&_summary]:font-normal [&_summary]:text-(--ink-strong) [&_summary]:[font-feature-settings:normal] [&_summary::-webkit-details-marker]:hidden"
+          className="cf-accordion max-w-155 [&_summary]:py-4 [&_summary]:px-0 [&_summary]:gap-3 [&_summary]:text-[16px]/[24px] [&_summary]:list-none [&_summary]:flex [&_summary]:items-center [&_summary]:cursor-pointer [&_summary]:font-normal [&_summary]:text-(--ink-strong) [&_summary]:[font-feature-settings:normal] [&_summary::-webkit-details-marker]:hidden"
           id="acc"
         >
           <details className="shadow-[inset_0_-1px_0_var(--line)]" open>
@@ -66,7 +66,7 @@ export function Accordion() {
               className="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)"
             >
               <div
-                className="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="pt-0 pr-8 pb-4 pl-0 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               >
                 Easy clothes and a bottle of water. Mats, blocks and blankets are ready in the room.
               </div>
@@ -93,7 +93,7 @@ export function Accordion() {
               className="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)"
             >
               <div
-                className="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="pt-0 pr-8 pb-4 pl-0 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               >
                 Up to 12 hours before, then the class goes back on your card. After that it counts.
               </div>
@@ -120,7 +120,7 @@ export function Accordion() {
               className="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)"
             >
               <div
-                className="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="pt-0 pr-8 pb-4 pl-0 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               >
                 Yes. The entrance is at street level and there is an adapted toilet next to the changing room.
               </div>
@@ -147,7 +147,7 @@ export function Accordion() {
               className="cf-accordion-body overflow-hidden transition-[height] duration-320 ease-(--ease-out)"
             >
               <div
-                className="pt-0 pr-8 pb-4.5 pl-0 text-[14.5px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+                className="pt-0 pr-8 pb-4 pl-0 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               >
                 In the garage on Mariaplaats, five minutes on foot. Bikes can go in the rack at the door.
               </div>

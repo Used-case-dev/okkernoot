@@ -112,7 +112,7 @@ onMounted(() => {
           '" r="' +
           (odd ? 5 : 4.5) +
           '" fill="' +
-          (odd ? "var(--chart-mark)" : "var(--ink-strong)") +
+          (odd ? "var(--data)" : "var(--data)") +
           '" fill-opacity="' +
           (odd ? 1 : 0.7) +
           '" data-n="' +
@@ -168,15 +168,15 @@ onBeforeUnmount(() => stop?.());
   <div class="okk" data-okk="ScatterChart" ref="root">
     <div style="padding: 22px 28px; width: 100%; max-width: 696px; margin: 0 auto; box-sizing: border-box">
       <div
-        class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+        class="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
         style="font-size: 16px; margin-bottom: 2px"
       >Pricier classes are just as full</div>
       <div
-        class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+        class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         style="margin-bottom: 14px"
       >Price per class and occupancy, 24 classes</div>
       <div
-        class="relative [&_text]:text-[11.5px] [&_text]:leading-[normal] [&_text]:font-normal [&_text]:fill-(--ink-faint) [&_text]:[font-feature-settings:normal]"
+        class="relative [&_text]:text-[12px] [&_text]:leading-[normal] [&_text]:font-normal [&_text]:fill-(--ink-faint) [&_text]:[font-feature-settings:normal]"
         style="max-width: 640px"
       >
         <svg
@@ -188,7 +188,7 @@ onBeforeUnmount(() => stop?.());
           aria-label="Price against occupancy"
         ></svg>
         <div
-          class="absolute z-10 py-1.5 px-2.5 rounded-[8px] bg-(--action) text-[12.5px]/[17px] text-(--on-action) font-normal whitespace-nowrap tabular-nums pointer-events-none transform-[translate(-50%,calc(-100%_-_10px))] opacity-0 [transition:opacity_var(--dur-fast)] [font-feature-settings:normal] [&_b]:font-medium [&.is-under]:transform-[translate(-50%,18px)] [&.on]:opacity-100"
+          class="absolute z-10 py-1.5 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap tabular-nums pointer-events-none transform-[translate(-50%,calc(-100%_-_10px))] opacity-0 [transition:opacity_var(--dur-fast)] [font-feature-settings:normal] [&_b]:font-medium [&.is-under]:transform-[translate(-50%,18px)] [&.on]:opacity-100"
           id="sct"
         ></div>
       </div>

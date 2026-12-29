@@ -112,19 +112,19 @@ export function StyleChooser() {
   return (
     <div className="okk" data-okk="StyleChooser" ref={root}>
       <div
-        className="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[15px]/[23px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+        className="w-full max-w-280 my-0 mx-auto p-[clamp(20px,4vw,40px)] text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
         id="sc"
       >
         <div
-          className="cf-look grid grid-cols-4 gap-3.5 max-[700px]:grid-cols-[1fr_1fr] [&_button]:p-0 [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:bg-transparent [&_button]:bg-none [&_button]:cursor-pointer [&_button]:font-medium [&_button]:text-(--ink-muted) [&_button]:transition-[color] [&_button]:duration-200 [&_button]:ease-[ease] [&_span]:p-5 [&_span]:rounded-[28px] [&_span]:flex [&_span]:flex-col [&_span]:items-start [&_span]:justify-between [&_span]:h-47.5 [&_span]:mb-3 [&_span]:[background:var(--b)] [&_span]:text-(--f) [&_span]:text-left [&_span]:shadow-[inset_0_0_0_1px_rgba(10,10,11,.06)] [&_span]:[transition:scale_.5s_var(--spring),box-shadow_.25s] [&_em]:[font:var(--t)] [&_em]:tracking-(--l) [&&_em]:not-italic [&_i]:py-[9px] [&_i]:px-4 [&_i]:rounded-(--r) [&_i]:text-[13px]/[17px] [&_i]:[background:var(--p)] [&_i]:text-(--q) [&_i]:font-medium [&_i]:not-italic max-[700px]:[&&_span]:h-44 [&_button[aria-checked=true]]:text-(--ink-strong) [&_button:hover_span]:[scale:1.015] [&_button[aria-checked=true]_span]:shadow-[0_0_0_3px_var(--surface),0_0_0_4px_var(--ink-strong)]"
+          className="cf-look grid grid-cols-4 gap-3 max-[700px]:grid-cols-[1fr_1fr] [&_button]:p-0 [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:bg-transparent [&_button]:bg-none [&_button]:cursor-pointer [&_button]:font-medium [&_button]:text-(--ink-muted) [&_button]:transition-[color,opacity] [&_button]:duration-200 [&_button]:ease-[ease] [&_span]:p-5 [&_span]:rounded-[24px] [&_span]:flex [&_span]:flex-col [&_span]:items-start [&_span]:justify-between [&_span]:h-47.5 [&_span]:mb-3 [&_span]:[background:var(--b)] [&_span]:text-(--f) [&_span]:text-left [&_span]:shadow-[inset_0_0_0_1px_rgba(10,10,11,.06)] [&_span]:[transition:scale_.5s_var(--spring),box-shadow_.25s] [&_em]:[font:var(--t)] [&_em]:tracking-(--l) [&&_em]:not-italic [&_i]:py-2 [&_i]:px-4 [&_i]:rounded-(--r) [&_i]:text-[14px]/[20px] [&_i]:[background:var(--p)] [&_i]:text-(--q) [&_i]:font-medium [&_i]:not-italic max-[700px]:[&&_span]:h-44 [&_button:active]:opacity-72 [&_button[aria-checked=true]]:text-(--ink-strong) [&_button:hover_span]:[scale:1.015] [&_button[aria-checked=true]_span]:shadow-[0_0_0_3px_var(--surface),0_0_0_4px_var(--ink-strong)]"
           role="radiogroup"
           aria-label="Look"
         />
         <div
-          className="cf-lookp mt-6.5 p-[clamp(26px,5vw,52px)] rounded-(--rr) text-(--f) [background:var(--b)] shadow-[inset_0_0_0_1px_rgba(10,10,11,.06)] [transition:background-color_.45s,color_.45s,border-radius_.6s_var(--spring)] [&_button]:py-[13px] [&_button]:px-5.5 [&_button]:rounded-(--r) [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:[background:var(--p)] [&_button]:text-(--q) [&_button]:font-medium [&_button]:cursor-pointer [&_button]:[transition:border-radius_.5s_var(--spring),background-color_.3s]"
+          className="cf-lookp mt-6 p-[clamp(26px,5vw,52px)] rounded-(--rr) text-(--f) [background:var(--b)] shadow-[inset_0_0_0_1px_rgba(10,10,11,.06)] [transition:background-color_.45s,color_.45s,border-radius_.6s_var(--spring)] [&_button]:py-3 [&_button]:px-5 [&_button]:rounded-(--r) [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:[background:var(--p)] [&_button]:text-(--q) [&_button]:font-medium [&_button]:cursor-pointer [&_button]:[transition:border-radius_.5s_var(--spring),background-color_.3s,scale_.3s_var(--spring)] [&_button:active]:scale-97"
         >
           <h2
-            className="max-w-130 mx-0! mt-0! mb-2.5! text-balance tracking-(--l)! text-inherit! [font:var(--t2)]!"
+            className="max-w-130 mx-0! mt-0! mb-2! text-balance tracking-(--l)! text-inherit! [font:var(--t2)]!"
           >
             Your first lesson is on us
           </h2>

@@ -57,18 +57,18 @@ export function AvatarUpload() {
   return (
     <div className="okk" data-okk="AvatarUpload" ref={root}>
       <div
-        style={{ padding: "28px", width: "100%", maxWidth: "290px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", width: "100%", maxWidth: "316px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="cf-avup flex items-center gap-4.5" id="avu">
+        <div className="cf-avup flex items-center gap-4" id="avu">
           <button
             data-part="change-photo"
-            className="cf-avup-ph relative flex-none size-18 p-0 overflow-hidden rounded-full border-0 bg-(--surface-chip) cursor-pointer [&_img]:size-full [&_img]:object-cover [&_img]:block [&_img]:[transition:filter_var(--dur-base)] after:inset-0 after:absolute after:opacity-0 after:[transition:opacity_var(--dur-fast)] hover:after:opacity-100 focus-visible:after:opacity-100 [.cf-avup.is-busy_&_img]:[filter:brightness(.55)]"
+            className="cf-avup-ph relative flex-none size-18 p-0 overflow-hidden rounded-full border-0 bg-(--surface-chip) cursor-pointer [&_img]:size-full [&_img]:object-cover [&_img]:block [&_img]:[transition:filter_var(--dur-base)] after:inset-0 after:absolute after:opacity-0 after:[transition:opacity_var(--dur-fast)] active:scale-97 hover:after:opacity-100 focus-visible:after:opacity-100 [.cf-avup.is-busy_&_img]:[filter:brightness(.55)]"
             type="button"
             aria-label="Change photo"
           >
             <img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="Emma Jansen" />
             <svg
-              className="absolute inset-0 pointer-events-none [&_circle]:fill-none [&_circle]:stroke-(--on-action) [&_circle]:stroke-3 [&_circle]:[stroke-linecap:round] [&_circle]:transform-[rotate(-90deg)] [&_circle]:origin-[center]"
+              className="absolute inset-0 pointer-events-none [&_circle]:fill-none [&_circle]:stroke-(--on-action) [&_circle]:stroke-1 [&_circle]:[stroke-linecap:round] [&_circle]:transform-[rotate(-90deg)] [&_circle]:origin-[center]"
               viewBox="0 0 72 72"
               aria-hidden="true"
             >
@@ -83,15 +83,15 @@ export function AvatarUpload() {
               Emma Jansen
             </b>
             <span
-              className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               id="avs"
             >
               JPG or PNG, up to 5 MB
             </span>
-            <div className="flex gap-3.5 mt-1.5">
+            <div className="flex gap-3 mt-1.5">
               <button
                 data-part="change-photo"
-                className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 id="avc"
               >
@@ -99,7 +99,7 @@ export function AvatarUpload() {
               </button>
               <button
                 data-part="delete"
-                className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                className="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 id="avd"
                 style={{ color: "var(--ink-muted)" }}

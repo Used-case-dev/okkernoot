@@ -18,7 +18,7 @@ export function Breadcrumb() {
   return (
     <div className="okk" data-okk="Breadcrumb" ref={root}>
       <div
-        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "22px", width: "100%", maxWidth: "508px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "20px", width: "100%", maxWidth: "508px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <nav className="cf-bc" aria-label="Breadcrumb">
           <a data-part="level" href="#">Projects</a>

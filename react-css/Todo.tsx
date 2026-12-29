@@ -9,7 +9,7 @@ export function Todo() {
     <div className="okk" data-okk="Todo">
       <div
         className="cf-col"
-        style={{ width: "100%", maxWidth: "294px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ width: "100%", maxWidth: "320px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <label className="cf-todo">
           <input data-part="option" type="checkbox" defaultChecked />

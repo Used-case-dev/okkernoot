@@ -1,7 +1,7 @@
 /* AgentMenu from Okkernoot, https://okkernoot.dev/lib/#/c/AgentMenu. Text, data and pictures are samples: put in your own. */
 
-.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
-:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k {text-wrap: pretty; font: 400 16px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #686870; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #1f7a49; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-knob: 0 0 0 .5px rgba(10,10,11,0.06), 0 1px 2px rgba(10,10,11,0.12), 0 3px 8px rgba(10,10,11,0.12); --shadow-card: 0 0 0 1px rgba(10,10,11,0.04), 0 1px 2px rgba(10,10,11,0.04), 0 8px 24px -4px rgba(10,10,11,0.07); --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --shadow-high: 0 0 0 1px rgba(10,10,11,0.05), 0 8px 20px rgba(10,10,11,0.08), 0 32px 64px -8px rgba(10,10,11,0.20); --secondary: #ececee; --on-secondary: #1d1d20;}
 .cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
@@ -41,8 +41,8 @@
   right: 0;
   top: 58px;
   text-align: center;
-  font-size: clamp(28px, 4vw, 44px);
-  letter-spacing: -0.035em;
+  font-size: clamp(24px, 4vw, 48px);
+  letter-spacing: -.04em;
   text-shadow: 0 2px 24px #2a5aa059;
 }
 .x-am__v {
@@ -55,11 +55,11 @@
 }
 .x-am__n {
   height: 64px;
-  border-radius: 21px;
+  border-radius: 24px;
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 0 22px 0 18px;
+  gap: 8px;
+  padding: 0 20px 0 16px;
   background: linear-gradient(#ffffff57, #ffffff33);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -67,9 +67,9 @@
     inset 0 1px 0 #ffffffa6,
     0 18px 26px -20px #1b3a6a80;
   white-space: nowrap;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 500;
-  letter-spacing: -0.015em;
+  letter-spacing: -.02em;
   color: #14213a;
   animation: x-am 0.45s cubic-bezier(0.2, 1.2, 0.4, 1);
 }
@@ -93,9 +93,9 @@
 }
 .x-am__l {
   width: 46px;
-  height: 2.5px;
+  height: 1px;
   background: #fff;
-  margin-top: 31px;
+  margin-top: 32px;
   flex: none;
   position: relative;
 }
@@ -117,21 +117,21 @@
   color: #14213a !important;
   display: grid;
   place-items: center;
-  margin-top: 15px !important;
+  margin-top: 12px !important;
   flex: none;
   box-shadow: 0 8px 16px -8px #1b3a6a99;
-  transition: transform 0.3s;
-}
+  transition: transform 0.3s, scale .3s var(--spring);
+} .x-am__p:active { scale: .97; }
 .x-am__p[aria-expanded="true"] {
   transform: rotate(45deg);
 }
 .x-am__m {
   width: 330px;
-  margin: 0 0 0 14px;
+  margin: 0 0 0 12px;
   background: linear-gradient(#ffffff6b, #ffffff4d);
   backdrop-filter: blur(26px) saturate(1.3);
   -webkit-backdrop-filter: blur(26px) saturate(1.3);
-  border-radius: 30px;
+  border-radius: 32px;
   padding: 12px;
   box-shadow:
     inset 0 1px 0 #ffffffb3,
@@ -150,8 +150,8 @@
   display: flex;
   align-items: center;
   height: 46px;
-  padding-left: 13px;
-  font-size: 15px;
+  padding-left: 12px;
+  font-size: 16px;
   color: #2c3a55;
   margin-bottom: 2px;
 }
@@ -163,11 +163,11 @@
   left: 13px;
   right: 52px;
   top: 0;
-  height: 46px;
+  height: 44px;
   border: 0;
   background: none;
   font: inherit;
-  font-size: 17px;
+  font-size: 16px;
   color: #14213a;
   outline: 0 !important;
   opacity: 0;
@@ -200,16 +200,16 @@
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 13px;
-  padding: 12px 13px;
-  border-radius: 17px;
-  font-size: 17px;
+  gap: 12px;
+  padding: 12px 12px;
+  border-radius: 16px;
+  font-size: 16px;
   font-weight: 500;
-  letter-spacing: -0.015em;
-}
+  letter-spacing: -.01em;
+} .x-am__m button:active { opacity: .72; }
 .x-am__m button.now {
   background: #ffffff80;
-}
+} .x-am__m button.now:active { opacity: .72; }
 .x-am__m button[hidden] {
   display: none;
 }
@@ -225,15 +225,15 @@
   }
   .x-am__l {
     width: 2.5px;
-    height: 24px;
-    margin: 0 0 0 31px;
+    height: 1px;
+    margin: 0 0 0 32px;
   }
   .x-am__l::before {
     left: -4px;
     top: -5px;
   }
   .x-am__p {
-    margin: 0 0 0 15px !important;
+    margin: 0 0 0 12px !important;
   }
   .x-am__m {
     margin: 12px 0 0;

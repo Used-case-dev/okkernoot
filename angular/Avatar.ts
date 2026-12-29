@@ -10,10 +10,10 @@ import { Component, ViewEncapsulation } from "@angular/core";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="grid gap-8.5 w-[min(860px,100%)] my-0 mx-auto py-9 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="grid gap-10 w-[min(860px,100%)] my-0 mx-auto py-10 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
     >
       <div
-        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Size <div class="flex flex-wrap items-center gap-3">
           <span
             class="relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none"
@@ -57,7 +57,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
           </span>
         </div></div>
       <div
-        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Who <div class="flex flex-wrap items-center gap-3">
           <span
             class="relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none"
@@ -93,7 +93,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
           >H</span>
         </div></div>
       <div
-        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >State <div class="flex flex-wrap items-center gap-3">
           <span
             class="relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none"
@@ -146,7 +146,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
           </span>
         </div></div>
       <div
-        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+        class="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
       >Together <div class="flex flex-wrap items-center gap-3">
           <span class="cf-crowd flex" style="--s: 48px"><span
               class="relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] -ml-3 rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] shadow-[0_0_0_3px_var(--surface)] transition-[translate,margin] duration-450 ease-(--spring) text-[length:calc(var(--s,48px)_*_.36)]/none first:ml-0 [.cf-crowd:hover_&]:-ml-1 hover:[translate:0_-5px]"

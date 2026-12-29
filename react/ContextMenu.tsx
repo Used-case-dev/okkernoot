@@ -62,12 +62,12 @@ export function ContextMenu() {
   return (
     <div className="okk" data-okk="ContextMenu" ref={root}>
       <div
-        className="relative h-full py-6 px-7 select-none"
+        className="relative h-full py-6 px-8 select-none"
         id="cx"
         style={{ height: "420px", width: "100%", maxWidth: "794px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="text-[13px]/[18px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style={{ marginBottom: "14px" }}
         >
           Right click on a file
@@ -82,7 +82,7 @@ export function ContextMenu() {
               style={{ backgroundImage: "url(https://okkernoot.dev/lib/media/photos/sun-woman.jpg)" }}
             />
             <b
-              className="overflow-hidden text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
+              className="overflow-hidden text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
             >
               summer-hero.jpg
             </b>
@@ -101,7 +101,7 @@ export function ContextMenu() {
               style={{ backgroundImage: "url(https://okkernoot.dev/lib/media/photos/cafe-latte.jpg)" }}
             />
             <b
-              className="overflow-hidden text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
+              className="overflow-hidden text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
             >
               menu-winter.jpg
             </b>
@@ -120,7 +120,7 @@ export function ContextMenu() {
               style={{ backgroundImage: "url(https://okkernoot.dev/lib/media/products/chair.jpg)" }}
             />
             <b
-              className="overflow-hidden text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
+              className="overflow-hidden text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
             >
               stoel-eiken.jpg
             </b>
@@ -139,7 +139,7 @@ export function ContextMenu() {
               style={{ backgroundImage: "url(https://okkernoot.dev/lib/media/photos/home-living.jpg)" }}
             />
             <b
-              className="overflow-hidden text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
+              className="overflow-hidden text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
             >
               woonkamer.jpg
             </b>
@@ -158,7 +158,7 @@ export function ContextMenu() {
               style={{ backgroundImage: "url(https://okkernoot.dev/lib/media/products/plant.jpg)" }}
             />
             <b
-              className="overflow-hidden text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
+              className="overflow-hidden text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) text-ellipsis whitespace-nowrap [font-feature-settings:normal]"
             >
               office-plant.jpg
             </b>
@@ -179,7 +179,7 @@ export function ContextMenu() {
           >
             <div
               data-part="menu-item"
-              className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               role="menuitem"
             >
               <svg
@@ -199,7 +199,7 @@ export function ContextMenu() {
             </div>
             <div
               data-part="menu-item"
-              className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               role="menuitem"
             >
               <svg
@@ -216,14 +216,14 @@ export function ContextMenu() {
               >
                 <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3" />
               </svg>Rename<span
-                className="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+                className="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
               >
                 R
               </span>
             </div>
             <div
               data-part="menu-item"
-              className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               role="menuitem"
             >
               <svg
@@ -241,14 +241,14 @@ export function ContextMenu() {
                 <rect x="8" y="8" width="12" height="12" rx="2.5" />
                 <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
               </svg>Duplicate<span
-                className="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+                className="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
               >
                 ⌘D
               </span>
             </div>
             <div
               data-part="menu-item"
-              className="cf-menu-item has-sub is-open relative flex items-center gap-2.5 h-8 w-full py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none after:size-1.5 after:border-t-[length:1.5px] after:border-r-[length:1.5px] after:[border-top-style:solid] after:[border-right-style:solid] after:border-t-(--ink-faint) after:border-r-(--ink-faint) after:ml-auto after:transform-[rotate(45deg)]"
+              className="cf-menu-item has-sub is-open relative flex items-center gap-2 h-8 w-full py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none after:size-1.5 after:border-t after:border-r after:[border-top-style:solid] after:[border-right-style:solid] after:border-t-(--ink-faint) after:border-r-(--ink-faint) after:ml-auto after:transform-[rotate(45deg)]"
               role="menuitem"
               aria-haspopup="true"
             >
@@ -274,25 +274,25 @@ export function ContextMenu() {
                 >
                   <div
                     data-part="menu-item"
-                    className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+                    className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) bg-(--surface-hover) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                   >
                     Campaigns
                   </div>
                   <div
                     data-part="menu-item"
-                    className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+                    className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                   >
                     Customers
                   </div>
                   <div
                     data-part="menu-item"
-                    className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+                    className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                   >
                     Website
                   </div>
                   <div
                     data-part="menu-item"
-                    className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+                    className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
                   >
                     Archive
                   </div>
@@ -301,7 +301,7 @@ export function ContextMenu() {
             </div>
             <div
               data-part="menu-item"
-              className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               role="menuitem"
             >
               <svg
@@ -324,7 +324,7 @@ export function ContextMenu() {
             <hr className="h-px my-1.5 mx-1 border-0 [background:var(--line)]" />
             <div
               data-part="menu-item"
-              className="cf-menu-item flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+              className="cf-menu-item flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
               role="menuitem"
             >
               <svg
@@ -341,7 +341,7 @@ export function ContextMenu() {
               >
                 <path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" />
               </svg>Delete<span
-                className="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+                className="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
               >
                 ⌫
               </span>

@@ -92,7 +92,7 @@ onBeforeUnmount(() => stop?.());
     >
       <div style="display: grid; gap: 20px; justify-items: center; width: 100%">
         <div
-          class="cf-s2c relative w-[min(320px,100%)] h-16 p-1 overflow-hidden rounded-full bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-muted) [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease] [font-feature-settings:normal]"
+          class="cf-s2c relative w-[min(320px,100%)] h-16 p-1 overflow-hidden rounded-full bg-(--surface-chip) text-[16px]/[20px] font-medium text-(--ink-muted) [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease] [font-feature-settings:normal]"
           data-s2c
         >
           <div
@@ -107,7 +107,7 @@ onBeforeUnmount(() => stop?.());
             >Sent to Maya</span></div>
           <button
             data-part="slide-to-send"
-            class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
+            class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-(--shadow-knob) touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
             type="button"
             aria-label="Slide to send $120"
           >
@@ -142,7 +142,7 @@ onBeforeUnmount(() => stop?.());
           </button>
         </div>
         <div
-          class="cf-s2c relative w-[min(320px,100%)] h-16 p-1 overflow-hidden rounded-full bg-[#0c0c0e] text-[15px]/[20px] font-medium text-[rgba(255,255,255,.75)] [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease] [font-feature-settings:normal] shadow-[inset_0_0_0_1px_rgba(255,255,255,.08),0_20px_40px_-18px_rgba(10,10,11,.6)]"
+          class="cf-s2c relative w-[min(320px,100%)] h-16 p-1 overflow-hidden rounded-full bg-[#0c0c0e] text-[16px]/[20px] font-medium text-[rgba(255,255,255,.75)] [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease] [font-feature-settings:normal] shadow-[inset_0_0_0_1px_rgba(255,255,255,.08),0_20px_40px_-18px_rgba(10,10,11,.6)]"
           data-s2c
         >
           <div
@@ -157,7 +157,7 @@ onBeforeUnmount(() => stop?.());
             >Welcome back</span></div>
           <button
             data-part="slide-to-unlock"
-            class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
+            class="cf-s2c-k absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-(--shadow-knob) touch-none [&_canvas]:inset-0 [&_canvas]:size-full [&_canvas]:rounded-full [&_canvas]:absolute [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring) [.cf-s2c.is-done_&]:transition-[transform] [.cf-s2c.is-done_&]:duration-700 [.cf-s2c.is-done_&]:ease-(--spring)"
             type="button"
             aria-label="Slide to unlock"
           >

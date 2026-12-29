@@ -8,7 +8,7 @@ const HTML = `
   <div class="cf-col" style="gap: 0; width: 100%; max-width: 460px; margin: 0 auto; box-sizing: border-box">
     <div style="display: flex; align-items: center; margin-bottom: 8px">
       <span class="cf-h2" style="margin-right: auto">Notifications</span>
-      <button data-part="mark-all-read" class="cf-btn" style="height: 30px; font-size: 13px">Mark all read</button>
+      <button data-part="mark-all-read" class="cf-btn" style="height: 28px; font-size: 14px">Mark all read</button>
     </div>
     <div data-part="message" class="cf-note">
       <span class="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>

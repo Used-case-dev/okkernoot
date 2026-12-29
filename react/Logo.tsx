@@ -7,14 +7,14 @@ export function Logo() {
   return (
     <div className="okk" data-okk="Logo">
       <div
-        style={{ padding: "clamp(20px, 6vw, 28px)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "28px" }}
+        style={{ padding: "clamp(20px, 6vw, 28px)", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "32px" }}
       >
         <div
           style={{ display: "flex", alignItems: "center", gap: "clamp(20px, 6vw, 40px)", flexWrap: "wrap" }}
         >
           <span
-            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.042em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
-            style={{ fontSize: "clamp(36px, 10.5vw, 46px)", color: "var(--ink-strong)" }}
+            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.04em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
+            style={{ fontSize: "clamp(40px, 10.5vw, 48px)", color: "var(--ink-strong)" }}
           >
             <b className="min-w-0 overflow-hidden text-ellipsis [font:inherit]">northlight</b>
             <i
@@ -22,8 +22,8 @@ export function Logo() {
             />
           </span>{" "}
           <span
-            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.042em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
-            style={{ fontSize: "27px", color: "var(--ink-strong)" }}
+            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.04em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
+            style={{ fontSize: "24px", color: "var(--ink-strong)" }}
           >
             <b className="min-w-0 overflow-hidden text-ellipsis [font:inherit]">northlight</b>
             <i
@@ -31,8 +31,8 @@ export function Logo() {
             />
           </span>{" "}
           <span
-            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.042em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
-            style={{ fontSize: "17px", color: "var(--ink-strong)" }}
+            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.04em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
+            style={{ fontSize: "16px", color: "var(--ink-strong)" }}
           >
             <b className="min-w-0 overflow-hidden text-ellipsis [font:inherit]">northlight</b>
             <i
@@ -44,8 +44,8 @@ export function Logo() {
           style={{ display: "flex", alignItems: "center", gap: "clamp(20px, 6vw, 40px)", flexWrap: "wrap", padding: "28px", borderRadius: "16px", background: "#0b0b0c" }}
         >
           <span
-            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.042em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
-            style={{ fontSize: "clamp(36px, 10.5vw, 46px)", color: "#fff" }}
+            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.04em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
+            style={{ fontSize: "clamp(40px, 10.5vw, 48px)", color: "#fff" }}
           >
             <b className="min-w-0 overflow-hidden text-ellipsis [font:inherit]">northlight</b>
             <i
@@ -53,8 +53,8 @@ export function Logo() {
             />
           </span>{" "}
           <span
-            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.042em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
-            style={{ fontSize: "27px", color: "#fff" }}
+            className="inline-flex items-baseline gap-[.16em] max-w-full min-w-0 text-[1em]/none font-semibold tracking-[-.04em] text-inherit whitespace-nowrap [font-feature-settings:normal]"
+            style={{ fontSize: "24px", color: "#fff" }}
           >
             <b className="min-w-0 overflow-hidden text-ellipsis [font:inherit]">northlight</b>
             <i

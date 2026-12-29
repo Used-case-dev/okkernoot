@@ -13,11 +13,11 @@
 
 <div class="okk" data-okk="CtaSection" use:start>
   <section
-    class="x-ct w-full max-w-240 my-0 mx-auto px-7 pt-21 pb-20 text-[16px]/[25px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:px-5 max-[600px]:pt-15 max-[600px]:pb-14"
+    class="x-ct w-full max-w-240 my-0 mx-auto px-8 pt-24 pb-20 text-[16px]/[24px] text-center font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-16 max-[600px]:px-5"
     id="x-ct"
   >
     <h2
-      class="mx-0 mt-0 mb-9.5 font-normal tracking-[-.058em] text-(--ink-strong) text-balance text-[length:clamp(36px,6.4vw,72px)]/[1.14] motion-reduce:animate-none! motion-reduce:transition-none!"
+      class="mx-0 mt-0 mb-10 font-normal tracking-[-.045em] text-(--ink-strong) text-balance text-[length:clamp(40px,6.4vw,64px)]/[1.14] motion-reduce:animate-none! motion-reduce:transition-none!"
     >Your shop <span
         class="s relative inline-block w-[1.22em] h-[1em] my-0 mx-[.02em] [vertical-align:-.14em] cursor-pointer motion-reduce:animate-none! motion-reduce:transition-none!"
       >
@@ -48,7 +48,7 @@
     >
       <button
         data-part="open-my-shop"
-        class="relative inline-flex items-center justify-center gap-[9px] h-13.5 py-0 px-7.5 rounded-[27px] border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[16px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] motion-reduce:animate-none! motion-reduce:transition-none!"
+        class="relative inline-flex items-center justify-center gap-2 h-14 py-0 px-6 rounded-full border-0 bg-(--action) font-medium whitespace-nowrap text-(--on-action) text-[16px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] motion-reduce:animate-none! motion-reduce:transition-none!"
         type="button"
       >Open my shop</button>
       <span class="motion-reduce:animate-none! motion-reduce:transition-none!">Free until your tenth order</span>

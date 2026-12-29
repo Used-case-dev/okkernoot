@@ -7,7 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "Typography.css");
 const HTML = `
   <div
     class="cf-col cf-stagger"
-    style="gap: 14px; width: 100%; max-width: 487px; margin: 0 auto; box-sizing: border-box"
+    style="gap: 12px; width: 100%; max-width: 487px; margin: 0 auto; box-sizing: border-box"
   >
     <div class="cf-meta">Typography</div>
     <h1 class="cf-display">We grow with<br>our people.</h1>

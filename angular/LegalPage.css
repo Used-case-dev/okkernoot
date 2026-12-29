@@ -1,0 +1,4 @@
+/* LegalPage from Okkernoot, https://okkernoot.dev/lib/#/c/LegalPage. Text, data and pictures are samples: put in your own. */
+
+.okk html:has(.x-lg) { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { .okk html:has(.x-lg) { scroll-behavior: auto; } }

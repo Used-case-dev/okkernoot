@@ -154,11 +154,11 @@ onBeforeUnmount(() => stop?.());
       style="min-height: 760px"
     >
       <div
-        class="cf-phn relative w-85 h-172.5 overflow-hidden rounded-[56px] border-9 border-solid border-[#0a0a0b] bg-[#050506] text-[14px]/[20px] font-normal text-[rgba(255,255,255,.6)] shadow-[0_0_0_1.5px_#3a3a40,0_40px_80px_-36px_rgba(10,10,11,.55)] isolate [font-feature-settings:normal] max-[480px]:rounded-none max-[480px]:border-0 max-[480px]:w-full max-[480px]:h-185 max-[480px]:shadow-none"
+        class="cf-phn relative w-85 h-172.5 overflow-hidden rounded-[56px] border-9 border-solid border-[#0a0a0b] bg-[#050506] text-[14px]/[20px] font-normal text-[rgba(255,255,255,.6)] shadow-(--shadow-high) isolate [font-feature-settings:normal] max-[480px]:rounded-none max-[480px]:border-0 max-[480px]:w-full max-[480px]:h-185 max-[480px]:shadow-none"
         id="ak"
       >
         <div
-          class="absolute inset-x-0 top-0 bottom-auto z-20 flex justify-between items-center h-13 pt-1.5 pr-6.5 pb-0 pl-8 text-[15px]/[20px] font-semibold text-white pointer-events-none max-[480px]:hidden before:rounded-[20px] before:absolute before:left-1/2 before:top-[11px] before:w-23 before:h-[27px] before:[translate:-50%_0] before:bg-black [&_svg]:h-3 [&_svg]:w-auto"
+          class="absolute inset-x-0 top-0 bottom-auto z-20 flex justify-between items-center h-13 pt-1.5 pr-6 pb-0 pl-8 text-[16px]/[20px] font-semibold text-white pointer-events-none max-[480px]:hidden before:rounded-full before:absolute before:left-1/2 before:top-[11px] before:w-23 before:h-[27px] before:[translate:-50%_0] before:bg-black [&_svg]:h-3 [&_svg]:w-auto"
           aria-hidden="true"
         >
           <span>9:41</span>
@@ -181,23 +181,23 @@ onBeforeUnmount(() => stop?.());
           </svg>
         </div>
         <i
-          class="absolute left-1/2 bottom-[7px] z-20 w-31 h-[5px] rounded-[5px] bg-current text-white [translate:-50%_0] pointer-events-none max-[480px]:hidden"
+          class="absolute left-1/2 bottom-[7px] z-20 w-31 h-[5px] rounded-full bg-current text-white [translate:-50%_0] pointer-events-none max-[480px]:hidden"
           aria-hidden="true"
         ></i>
         <div
-          class="absolute inset-0 flex flex-col px-5.5 pt-15 pb-7.5 text-white [transition:filter_.5s,opacity_.5s,scale_.8s_var(--spring)] [.is-pay_&]:blur-[16px] [.is-pay_&]:opacity-0 [.is-pay_&]:scale-95 [.is-pay_&]:pointer-events-none"
+          class="absolute inset-0 flex flex-col px-5 pt-16 pb-8 text-white [transition:filter_.5s,opacity_.5s,scale_.8s_var(--spring)] [.is-pay_&]:blur-[16px] [.is-pay_&]:opacity-0 [.is-pay_&]:scale-95 [.is-pay_&]:pointer-events-none"
         >
-          <div style="text-align: center; font: 500 16px/22px var(--font-sans)">Add money</div>
+          <div style="text-align: center; font: 500 16px/24px var(--font-sans)">Add money</div>
           <div
-            class="cf-topup-a is-0 h-17 mx-0 mt-6.5 mb-0.5 text-[62px]/[68px] text-center font-medium tracking-[-.042em] tabular-nums whitespace-nowrap [&_span]:inline-block [&_span]:animate-[cfTop_.45s_var(--spring)_backwards] [&.is-0]:text-[rgba(255,255,255,.35)] [&.is-no]:animate-[cfNo_.4s]"
+            class="cf-topup-a is-0 h-17 mx-0 mt-6 mb-0.5 text-[64px]/[68px] text-center font-medium tracking-[-.045em] tabular-nums whitespace-nowrap [&_span]:inline-block [&_span]:animate-[cfTop_.45s_var(--spring)_backwards] [&.is-0]:text-[rgba(255,255,255,.35)] [&.is-no]:animate-[cfNo_.4s]"
             aria-live="polite"
           ></div>
           <div style="text-align: center; color: rgba(255, 255, 255, 0.5)" data-n>Arrives right away</div>
           <div
-            class="cf-topup-k grid grid-cols-[repeat(3,1fr)] mt-auto [&_button]:border-0 [&_button]:text-[26px]/[30px] [&_button]:h-15.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-white [&_button]:font-normal [&_button]:cursor-pointer [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:relative [&_button]:[font-feature-settings:normal] [&_button]:before:size-14.5 [&_button]:before:rounded-full [&_button]:before:absolute [&_button]:before:bg-[rgba(255,255,255,.14)] [&_button]:before:opacity-0 [&_button]:before:scale-60 [&_button]:before:[transition:opacity_.3s,scale_.4s_var(--spring)] [&_button:active]:before:opacity-100 [&_button:active]:before:scale-100 [&_button:active]:before:transition-none"
+            class="cf-topup-k grid grid-cols-[repeat(3,1fr)] mt-auto [&_button]:border-0 [&_button]:text-[24px]/[28px] [&_button]:h-15.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-white [&_button]:font-normal [&_button]:cursor-pointer [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:relative [&_button]:[font-feature-settings:normal] [&_button]:before:size-14.5 [&_button]:before:rounded-full [&_button]:before:absolute [&_button]:before:bg-[rgba(255,255,255,.14)] [&_button]:before:opacity-0 [&_button]:before:scale-60 [&_button]:before:[transition:opacity_.3s,scale_.4s_var(--spring)] [&_button:active]:scale-97 [&_button:active]:before:opacity-100 [&_button:active]:before:scale-100 [&_button:active]:before:transition-none"
           ></div>
           <div
-            class="cf-s2c relative h-16 w-full mt-3.5 p-1 overflow-hidden rounded-full bg-[#1b1b1f] text-[15px]/[20px] font-medium text-(--ink-muted) [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease]"
+            class="cf-s2c relative h-16 w-full mt-3 p-1 overflow-hidden rounded-full bg-[#1b1b1f] text-[16px]/[20px] font-medium text-(--ink-muted) [--k:56px] touch-pan-y select-none transition-[background-color] duration-500 ease-[ease]"
           >
             <div
               class="absolute inset-y-1 right-auto left-1 w-[calc(var(--k)_+_var(--x,0px))] rounded-full bg-(--action) [.cf-s2c.is-back_&]:transition-[width] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring)"
@@ -208,7 +208,7 @@ onBeforeUnmount(() => stop?.());
             ><span>Slide to add</span><span></span></div>
             <button
               data-part="slide-add-money"
-              class="absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-[0_1px_3px_rgba(10,10,11,.25),0_6px_14px_rgba(10,10,11,.16)] touch-none [&_svg]:[grid-area:1_/_1] [&_svg]:relative [&_svg]:[transition:opacity_.25s,scale_.4s_var(--spring)] [&_svg:last-child]:opacity-0 [&_svg:last-child]:scale-40 [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring)"
+              class="absolute left-1 top-1 grid items-center justify-items-center size-(--k) p-0 rounded-full border-0 bg-white text-[#0a0a0b] transform-[translateX(var(--x,0px))] cursor-grab shadow-(--shadow-knob) touch-none [&_svg]:[grid-area:1_/_1] [&_svg]:relative [&_svg]:[transition:opacity_.25s,scale_.4s_var(--spring)] [&_svg:last-child]:opacity-0 [&_svg:last-child]:scale-40 [.cf-s2c.is-back_&]:transition-[transform] [.cf-s2c.is-back_&]:duration-700 [.cf-s2c.is-back_&]:ease-(--spring)"
               type="button"
               aria-label="Slide to add the money"
             >
@@ -245,7 +245,7 @@ onBeforeUnmount(() => stop?.());
           class="absolute left-1/2 -bottom-75 size-140 rounded-full [translate:-50%_0] opacity-0 pointer-events-none [background:radial-gradient(38%_38%_at_50%_40%,#fff,transparent_70%),radial-gradient(48%_48%_at_30%_46%,#35d08a,transparent_72%),radial-gradient(48%_48%_at_72%_46%,#ff5a36,transparent_72%)] blur-[28px] transition-none [.is-pay_&]:animate-[cfGlow_2.3s_cubic-bezier(.3,.6,.3,1)_both]"
         ></div>
         <div
-          class="cf-paid absolute inset-0 hidden flex-col items-center px-6.5 pt-16.5 pb-7.5 text-white [&>*]:animate-[cfPaid_.9s_var(--spring)_backwards] [&>*]:[animation-delay:calc(var(--i)_*_.09s)] [&_button]:rounded-full [&_button]:border-0 [&_button]:text-[16px]/[22px] [&_button]:mt-auto [&_button]:h-13 [&_button]:bg-white [&_button]:text-[#0a0a0b] [&_button]:font-medium [&_button]:cursor-pointer [&_button]:[font-feature-settings:normal] [&_button]:px-8.5 [&_button]:mx-auto [&_button]:w-auto [&_button]:self-center [.is-paid_&]:flex"
+          class="cf-paid absolute inset-0 hidden flex-col items-center px-6 pt-20 pb-8 text-white [&>*]:animate-[cfPaid_.9s_var(--spring)_backwards] [&>*]:[animation-delay:calc(var(--i)_*_.09s)] [&_button]:rounded-full [&_button]:border-0 [&_button]:text-[16px]/[24px] [&_button]:mt-auto [&_button]:h-14 [&_button]:bg-white [&_button]:text-[#0a0a0b] [&_button]:font-medium [&_button]:cursor-pointer [&_button]:[font-feature-settings:normal] [&_button]:px-10 [&_button]:mx-auto [&_button]:w-auto [&_button]:self-center [.is-paid_&]:flex"
         >
           <span
             style="
@@ -270,12 +270,12 @@ onBeforeUnmount(() => stop?.());
               <path d="m5 12.5 4.5 4.500L19 7.5"></path>
             </svg>Added</span>
           <div
-            class="relative w-54.5 aspect-[5/7.4] mx-0 mt-4 mb-5 overflow-hidden rounded-[22px] bg-[linear-gradient(155deg,#4a4a50,#17171a_45%,#2c2c31)] shadow-[inset_0_0_0_1px_rgba(255,255,255,.12),inset_0_1px_0_rgba(255,255,255,.3),0_40px_60px_-20px_#000] after:inset-[-40%] after:absolute after:bg-[linear-gradient(115deg,transparent_42%,rgba(255,255,255,.5)_50%,transparent_58%)] after:animate-[cfShine_2.8s_.9s_var(--ease-in-out)_both]"
+            class="relative w-54.5 aspect-[5/7.4] mx-0 mt-4 mb-5 overflow-hidden rounded-[24px] bg-[linear-gradient(155deg,#4a4a50,#17171a_45%,#2c2c31)] shadow-[inset_0_0_0_1px_rgba(255,255,255,.12),inset_0_1px_0_rgba(255,255,255,.3),0_40px_60px_-20px_#000] after:inset-[-40%] after:absolute after:bg-[linear-gradient(115deg,transparent_42%,rgba(255,255,255,.5)_50%,transparent_58%)] after:animate-[cfShine_2.8s_.9s_var(--ease-in-out)_both]"
             style="--i: 1"
           ><i
-              class="absolute left-4.5 top-4.5 w-9 h-[27px] rounded-[6px] bg-[linear-gradient(135deg,#e9e9ee,#9c9ca6)]"
-            ></i><b class="absolute left-4.5 bottom-4 text-[20px]/[24px] font-medium tracking-[-.04em]">North</b><small class="absolute right-4.5 bottom-4.5 opacity-60">4417</small></div>
-          <div class="cf-paid-n text-[44px]/[48px] font-medium tracking-[-.042em] tabular-nums" style="--i: 2"></div>
+              class="absolute left-4.5 top-4.5 w-9 h-[27px] rounded-[4px] bg-[linear-gradient(135deg,#e9e9ee,#9c9ca6)]"
+            ></i><b class="absolute left-4.5 bottom-4 text-[20px]/[24px] font-medium tracking-[-.02em]">North</b><small class="absolute right-4.5 bottom-4.5 opacity-60">4417</small></div>
+          <div class="cf-paid-n text-[48px]/[52px] font-medium tracking-[-.04em] tabular-nums" style="--i: 2"></div>
           <span style="--i: 3; color: rgba(255, 255, 255, 0.55)">New balance</span>
           <button data-part="done" type="button" style="--i: 4">Done</button>
         </div>

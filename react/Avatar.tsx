@@ -7,10 +7,10 @@ export function Avatar() {
   return (
     <div className="okk" data-okk="Avatar">
       <div
-        className="grid gap-8.5 w-[min(860px,100%)] my-0 mx-auto py-9 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+        className="grid gap-10 w-[min(860px,100%)] my-0 mx-auto py-10 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       >
         <div
-          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
         >
           Size{" "}<div className="flex flex-wrap items-center gap-3">
             <span
@@ -56,7 +56,7 @@ export function Avatar() {
           </div>
         </div>
         <div
-          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
         >
           Who{" "}<div className="flex flex-wrap items-center gap-3">
             <span
@@ -98,7 +98,7 @@ export function Avatar() {
           </div>
         </div>
         <div
-          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
         >
           State{" "}<div className="flex flex-wrap items-center gap-3">
             <span
@@ -162,7 +162,7 @@ export function Avatar() {
           </div>
         </div>
         <div
-          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3.5 gap-x-6 max-[560px]:grid-cols-[1fr]"
+          className="grid grid-cols-[130px_minmax(0,1fr)] items-center gap-y-3 gap-x-6 max-[560px]:grid-cols-[1fr]"
         >
           Together{" "}<div className="flex flex-wrap items-center gap-3">
             <span className="cf-crowd flex" style={{ "--s": "48px" }}>

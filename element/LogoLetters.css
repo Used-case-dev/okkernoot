@@ -3,9 +3,10 @@
 @property --pil-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
 @property --pil-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
 :is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-seg {position: relative; display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-chip);}
-.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 7px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
-.cf-seg button {position: relative; z-index: 1; font: 500 13px/20px var(--font-sans); height: 30px; padding: 0 14px; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base);}
+.cf-seg {position: relative; display: inline-flex; padding: 4px; border-radius: 8px; background: var(--surface-chip);}
+.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 8px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
+.cf-seg button {position: relative; z-index: 1; font: 500 14px/20px var(--font-sans); height: 28px; padding: 0 12px; border: 0; border-radius: 8px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base), scale .3s var(--spring);}
+.cf-seg button:active {scale: .97;}
 .cf-seg button[aria-pressed="true"] {color: var(--ink-strong);}
 :where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
 .cf-seg {border-radius: var(--radius-pill); width: fit-content; justify-self: start;}
@@ -25,15 +26,15 @@
 .x-ll {
   display: grid;
   justify-items: center;
-  gap: 34px;
+  gap: 40px;
   padding: clamp(40px, 9vw, 84px) clamp(0px, 3vw, 24px) clamp(36px, 8vw, 72px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --pop: cubic-bezier(0.3, 1.45, 0.5, 1);
 }
 .x-ll h2 {
   margin: 0;
-  font: 500 clamp(29px, 8.4vw, 84px)/1.1 var(--font-sans);
-  letter-spacing: -0.042em;
+  font: 500 clamp(32px, 8.4vw, 84px)/1.1 var(--font-sans);
+  letter-spacing: -.04em;
   text-align: center;
   color: var(--ink-strong);
   cursor: default;

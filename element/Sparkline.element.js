@@ -10,8 +10,8 @@ const HTML = `
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
       <defs>
         <linearGradient id="spf" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="var(--ink-strong)" stop-opacity=".14"></stop>
-          <stop offset="1" stop-color="var(--ink-strong)" stop-opacity="0"></stop>
+          <stop offset="0" stop-color="var(--data)" stop-opacity=".14"></stop>
+          <stop offset="1" stop-color="var(--data)" stop-opacity="0"></stop>
         </linearGradient>
       </defs>
     </svg>

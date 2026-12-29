@@ -35,7 +35,7 @@ onMounted(() => {
       return (
         '<li data-part=row role="treeitem"' +
         (kids ? ' aria-expanded="' + !!n[1] + '"' : "") +
-        '><div class="cf-tree-r flex items-center gap-1.5 w-full h-7.5 py-0 pr-2 pl-1 rounded-[6px] cursor-pointer [transition:background-color_var(--dur-fast)] [&>svg]:text-(--ink-muted) [&_small]:ml-2 [&_small]:text-[12px] [&_small]:text-(--ink-faint) hover:bg-(--surface-hover) [&.is-sel]:bg-(--surface-chip) [&.is-sel]:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]' +
+        '><div class="cf-tree-r flex items-center gap-1.5 w-full h-7.5 py-0 pr-2 pl-1 rounded-[4px] cursor-pointer [transition:background-color_var(--dur-fast)] [&>svg]:text-(--ink-muted) [&_small]:ml-2 [&_small]:text-[12px] [&_small]:text-(--ink-faint) hover:bg-(--surface-hover) [&.is-sel]:bg-(--surface-chip) [&.is-sel]:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]' +
         (n[0] === "january.md" ? " is-sel" : "") +
         '" tabindex="-1"><span class="cf-tree-c grid flex-none items-center justify-items-center size-4 text-(--ink-faint) [transition:transform_var(--dur-base)_var(--ease-out)] [li[aria-expanded=true]>.cf-tree-r_&]:transform-[rotate(90deg)]">' +
         (kids
@@ -114,11 +114,11 @@ onBeforeUnmount(() => stop?.());
   <div class="okk" data-okk="TreeView" ref="root">
     <div style="padding: 22px 28px; width: 100%; max-width: 360px; margin: 0 auto; box-sizing: border-box">
       <div
-        class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+        class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         style="margin-bottom: 10px"
       >Files</div>
       <div
-        class="text-[13.5px]/[20px] font-normal text-(--ink) select-none [font-feature-settings:normal] [&_ul]:p-0 [&_ul]:m-0 [&_ul]:list-none [&_ul_ul]:overflow-hidden [&_ul_ul]:pl-4.5 [&_li[aria-expanded=false]>ul]:hidden"
+        class="text-[14px]/[20px] font-normal text-(--ink) select-none [font-feature-settings:normal] [&_ul]:p-0 [&_ul]:m-0 [&_ul]:list-none [&_ul_ul]:overflow-hidden [&_ul_ul]:pl-4 [&_li[aria-expanded=false]>ul]:hidden"
         id="tv"
         role="tree"
         aria-label="Files"

@@ -146,7 +146,7 @@ export function Transitions() {
         style={{ padding: "24px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px", marginBottom: "14px" }}
+          style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px", marginBottom: "14px" }}
         >
           <div className="cf-seg" role="group" id="tm">
             <button data-part="option" aria-pressed="true" data-m="blur">Blur up</button>

@@ -114,15 +114,15 @@ export function DummyBrowser() {
                   <div style={{ padding: "16px 16px 0" }}>
                     <div className="cf-meta">Running</div>
                     <div
-                      style={{ font: "500 19px/23px var(--font-sans)", letterSpacing: "-0.02em", margin: "4px 0 2px" }}
+                      style={{ font: "500 20px/24px var(--font-sans)", letterSpacing: "-0.02em", margin: "4px 0 2px" }}
                     >
                       Runner Air
                     </div>
-                    <div style={{ font: "400 13px/18px var(--font-sans)", color: "#6b6d72" }}>Light knit, springs back</div>
+                    <div style={{ font: "400 14px/20px var(--font-sans)", color: "#6b6d72" }}>Light knit, springs back</div>
                     <div
                       style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: "16px" }}
                     >
-                      <b style={{ font: "500 18px/20px var(--font-sans)" }}>$139</b>
+                      <b style={{ font: "500 20px/24px var(--font-sans)" }}>$139</b>
                       <button
                         data-part="add-to-bag"
                         className="cf-btn cf-btn--primary"

@@ -46,9 +46,9 @@ export function CodeBlock() {
           </div>
           <pre><span className="l"><span className="c">{"// Load the system on every page"}</span></span><span className="l"><span className="k">{"import"}</span>{" "}<span className="s">{"\"./tokens.css\""}</span>{";"}</span><span className="l"><span className="k">{"import"}</span>{" "}<span className="s">{"\"./bundle.css\""}</span>{";"}</span><span className="l"></span><span className="l"><span className="k">{"const"}</span>{" page = document."}<span className="n">{"querySelector"}</span>{"("}<span className="s">{"\".cf-page\""}</span>{");"}</span><span className="l">{"page.classList."}<span className="n">{"add"}</span>{"("}<span className="s">{"\"cf-stagger\""}</span>{");"}</span></pre>
         </div>
-        <p className="cf-sub" style={{ fontSize: "13.5px", marginTop: "14px" }}>
+        <p className="cf-sub" style={{ fontSize: "14px", marginTop: "14px" }}>
           Inline: put{" "}<code
-            style={{ font: "400 13px/20px var(--font-mono)", background: "var(--surface-chip)", borderRadius: "5px", padding: "1px 5px" }}
+            style={{ font: "400 14px/20px var(--font-mono)", background: "var(--surface-chip)", borderRadius: "4px", padding: "1px 5px" }}
           >
             cf-stagger
           </code>{" "}on a list.

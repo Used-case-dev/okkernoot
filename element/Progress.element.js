@@ -10,7 +10,7 @@ const HTML = `
     padding: 24px 28px;
     display: flex;
     flex-direction: column;
-    gap: 26px;
+    gap: 24px;
     width: 100%;
     max-width: 560px;
     margin: 0 auto;

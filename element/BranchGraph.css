@@ -1,6 +1,6 @@
 /* BranchGraph from Okkernoot, https://okkernoot.dev/lib/#/c/BranchGraph. Text, data and pictures are samples: put in your own. */
 
-.cf-b {height: 46px; padding: 0 22px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 9px; font: 500 15px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
+.cf-b {height: 44px; padding: 0 20px; border: 0; border-radius: 999px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 500 16px/20px var(--font-sans); color: var(--ink-strong); background: none; cursor: pointer; white-space: nowrap; position: relative; transition: background-color .2s, color .2s, box-shadow .2s, opacity .2s, scale .4s var(--spring);}
 .cf-b:active {scale: .97;}
 .cf-b--main {background: var(--action); color: var(--on-action);}
 .cf-b--main:hover {opacity: .86;}
@@ -13,17 +13,17 @@
 .cf-face i.b img {width: 74%; height: 74%; border-radius: 0; object-fit: contain;}
 .cf-face img {position: absolute; inset: 0; width: 100%; height: 100%;}
 .cf-face i img {position: static;}
-.cf-ill {width: 100%; max-width: 980px; margin: 0 auto; padding: 0 14px; box-sizing: border-box; font: 400 14.500px/20px var(--font-sans); color: var(--ink-muted);}
-.cf-ill__b {display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 14px;}
+.cf-ill {width: 100%; max-width: 980px; margin: 0 auto; padding: 0 12px; box-sizing: border-box; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
+.cf-ill__b {display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 12px;}
 .cf-brg {position: relative; max-width: 620px; margin: 0 auto;}
 .cf-brg svg {position: absolute; left: 0; top: 0; overflow: visible;}
-.cf-brg svg path {fill: none; stroke-width: 3; stroke-linecap: round; stroke: var(--ink-strong);}
+.cf-brg svg path {fill: none; stroke-width: 1; stroke-linecap: round; stroke: var(--ink-strong);}
 .cf-brg svg path.b {stroke: var(--ink-faint);}
-.cf-brg svg circle {fill: var(--ink-strong); stroke: var(--surface); stroke-width: 4;}
+.cf-brg svg circle {fill: var(--ink-strong); stroke: var(--surface); stroke-width: 1;}
 .cf-brg svg circle.b {fill: var(--ink-faint);}
-.cf-brg__r {display: grid; grid-template-columns: minmax(0, 1fr) auto 30px; gap: 12px; align-items: center; height: 52px; padding: 0 10px 0 14px; margin-left: 74px; border-radius: 18px; transition: background-color .2s; animation: cfBrg .5s var(--ease-out) both; animation-delay: calc(var(--i) * 70ms);}
+.cf-brg__r {display: grid; grid-template-columns: minmax(0, 1fr) auto 30px; gap: 12px; align-items: center; height: 52px; padding: 0 8px 0 12px; margin-left: 80px; border-radius: 16px; transition: background-color .2s; animation: cfBrg .5s var(--ease-out) both; animation-delay: calc(var(--i) * 70ms);}
 .cf-brg__r:hover {background: var(--surface-sunk);}
-.cf-brg__r b {font: 500 15px/21px var(--font-sans); color: var(--ink-strong); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
+.cf-brg__r b {font: 500 16px/24px var(--font-sans); color: var(--ink-strong); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
 .cf-brg__r .cf-face {--s: 30px;}
 @media (prefers-reduced-motion: reduce) {
   .cf-brg__r, .cf-trw.is-play :is(i, span), .cf-pca__r, .cf-dac s {animation: none;}

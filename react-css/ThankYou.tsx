@@ -16,7 +16,7 @@ export function ThankYou() {
               pathLength="1"
               d="m15.500 24.500 6 6L33 18.500"
               stroke="var(--on-action)"
-              strokeWidth="2.800"
+              strokeWidth=".8"
               strokeLinecap="round"
               strokeLinejoin="round"
             />

@@ -5,7 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "Countdown.css");
 
 const HTML = `
-  <div style="padding: 28px; width: 100%; max-width: 451px; margin: 0 auto; box-sizing: border-box">
+  <div style="padding: 28px; width: 100%; max-width: 496px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-meta" style="margin-bottom: 14px">The class in the Vondelpark starts in</div>
     <div class="cf-countdown" id="cd">
       <div>

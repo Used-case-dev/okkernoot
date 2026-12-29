@@ -27,19 +27,19 @@
 
 <div class="okk" data-okk="OrbitLogos" use:start>
   <div
-    class="x-ol relative w-full max-w-225 h-140 my-0 mx-auto overflow-hidden text-[16px]/[25px] text-center font-normal text-(--ink-muted) select-none [-webkit-mask-image:linear-gradient(#000_78%,transparent)] [mask-image:linear-gradient(#000_78%,transparent)] [font-feature-settings:normal] max-[600px]:h-125"
+    class="x-ol relative w-full max-w-225 h-140 my-0 mx-auto overflow-hidden text-[16px]/[24px] text-center font-normal text-(--ink-muted) select-none [-webkit-mask-image:linear-gradient(#000_78%,transparent)] [mask-image:linear-gradient(#000_78%,transparent)] [font-feature-settings:normal] max-[600px]:h-125"
     id="x-ol"
   >
     <i class="absolute left-1/2 top-13 size-2.5 ml-[-5px] rounded-full bg-(--ink-strong)"></i>
     <div
-      class="x-ol-w absolute left-1/2 top-19.5 size-190 -ml-95 rounded-full cursor-grab touch-pan-y max-[600px]:size-150 max-[600px]:-ml-75 before:inset-0 before:rounded-[50%] before:absolute before:bg-(--surface-raised) before:shadow-(--shadow-pop) after:inset-37 after:rounded-[50%] after:absolute after:bg-(--surface) after:shadow-[inset_0_2px_8px_rgba(10,10,11,.07)] [&_button]:p-0 [&_button]:-m-10.5 [&_button]:size-21 [&_button]:rounded-[24px] [&_button]:border-0 [&_button]:absolute [&_button]:left-1/2 [&_button]:top-1/2 [&_button]:bg-white [&_button]:shadow-[0_1px_2px_rgba(10,10,11,.08),0_6px_16px_rgba(10,10,11,.1)] [&_button]:cursor-[inherit] [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:will-change-transform max-[600px]:after:inset-30.5 max-[600px]:[&&_button]:m-[-35px] max-[600px]:[&&_button]:size-17.5 max-[600px]:[&&_button]:rounded-[20px] [&_button_img]:size-11 [&_button_img]:object-contain [&_button_img]:pointer-events-none max-[600px]:[&&_button_img]:size-9 active:cursor-grabbing [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:3px]"
+      class="x-ol-w absolute left-1/2 top-19.5 size-190 -ml-95 rounded-full cursor-grab touch-pan-y max-[600px]:size-150 max-[600px]:-ml-75 before:inset-0 before:rounded-[50%] before:absolute before:bg-(--surface-raised) before:shadow-(--shadow-pop) after:inset-37 after:rounded-[50%] after:absolute after:bg-(--surface) after:shadow-[inset_0_2px_8px_rgba(10,10,11,.07)] [&_button]:p-0 [&_button]:-m-10.5 [&_button]:size-21 [&_button]:rounded-[24px] [&_button]:border-0 [&_button]:absolute [&_button]:left-1/2 [&_button]:top-1/2 [&_button]:bg-white [&_button]:shadow-(--shadow-card) [&_button]:cursor-[inherit] [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:will-change-transform max-[600px]:after:inset-30.5 max-[600px]:[&&_button]:m-[-35px] max-[600px]:[&&_button]:size-17.5 max-[600px]:[&_button]:rounded-[24px] [&_button_img]:size-11 [&_button_img]:object-contain [&_button_img]:pointer-events-none max-[600px]:[&&_button_img]:size-9 active:cursor-grabbing [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:3px]"
       data-part="orbit"
       data-drag
       role="group"
       aria-label="Works with"
     ></div>
     <div
-      class="x-ol-t absolute left-1/2 top-70 w-95 max-w-[calc(100%_-_40px)] transform-[translateX(-50%)] pointer-events-none max-[600px]:top-61.5 max-[600px]:w-65 max-[600px]:text-[15px]/[23px] [&_div]:animate-[x-ol-in_.5s_var(--ease-out)] [&_b]:text-[30px]/[37px] [&_b]:block [&_b]:mb-1.5 [&_b]:font-medium [&_b]:tracking-[-.045em] [&_b]:text-(--ink-strong) max-[600px]:[&&_b]:text-[25px]/[31px] motion-reduce:[&&_div]:animate-none"
+      class="x-ol-t absolute left-1/2 top-70 w-95 max-w-[calc(100%_-_40px)] transform-[translateX(-50%)] pointer-events-none max-[600px]:top-61.5 max-[600px]:w-65 max-[600px]:text-[16px]/[24px] [&_div]:animate-[x-ol-in_.5s_var(--ease-out)] [&_b]:text-[32px]/[40px] [&_b]:block [&_b]:mb-1.5 [&_b]:font-medium [&_b]:tracking-[-.035em] [&_b]:text-(--ink-strong) max-[600px]:[&&_b]:text-[24px]/[28px] motion-reduce:[&&_div]:animate-none"
       aria-live="polite"
     ></div>
   </div>

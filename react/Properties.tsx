@@ -11,7 +11,7 @@ export function Properties() {
       >
         <div className="grid grid-cols-[160px_1fr] items-center gap-y-1.5 gap-x-(--space-4)">
           <div
-            className="flex items-center gap-2 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -28,16 +28,16 @@ export function Properties() {
             </svg>Status
           </div>
           <div
-            className="flex items-center gap-2 min-h-7 text-[13.5px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
+            className="flex items-center gap-2 min-h-7 text-[14px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
           >
             <span
-              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-gray-bg) text-[12.5px]/[20px] font-medium text-(--tag-gray-ink) whitespace-nowrap before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
+              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-gray-bg) text-[12px]/[16px] font-medium text-(--tag-gray-ink) whitespace-nowrap before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
             >
               Not started
             </span>
           </div>
           <div
-            className="flex items-center gap-2 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -55,7 +55,7 @@ export function Properties() {
             </svg>Assigned to
           </div>
           <div
-            className="flex items-center gap-2 min-h-7 text-[13.5px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
+            className="flex items-center gap-2 min-h-7 text-[14px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
           >
             <span className="relative flex-none block size-6 overflow-hidden rounded-full bg-(--surface-chip)">
               <img
@@ -66,7 +66,7 @@ export function Properties() {
             </span>Nora
           </div>
           <div
-            className="flex items-center gap-2 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -83,12 +83,12 @@ export function Properties() {
             </svg>Priority
           </div>
           <div
-            className="flex items-center gap-2 min-h-7 text-[13.5px]/[28px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
+            className="flex items-center gap-2 min-h-7 text-[14px]/[28px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
           >
             Empty
           </div>
           <div
-            className="flex items-center gap-2 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex items-center gap-2 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -106,7 +106,7 @@ export function Properties() {
             </svg>End date
           </div>
           <div
-            className="flex items-center gap-2 min-h-7 text-[13.5px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
+            className="flex items-center gap-2 min-h-7 text-[14px]/[28px] font-normal text-(--ink) [font-feature-settings:normal]"
           >
             December 12
           </div>

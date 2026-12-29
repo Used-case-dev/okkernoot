@@ -61,7 +61,7 @@ export function TickProgress() {
         style={{ minHeight: "340px" }}
       >
         <div
-          className="grid grid-cols-[180px_1fr] items-center gap-6.5 w-[min(500px,100%)] p-5.5 rounded-[26px] bg-(--action) text-[13.5px]/[20px] text-(--on-action) font-normal [font-feature-settings:normal] max-[520px]:grid-cols-[1fr] max-[520px]:justify-items-center"
+          className="grid grid-cols-[180px_1fr] items-center gap-6 w-[min(500px,100%)] p-5 rounded-[24px] bg-(--action) text-[14px]/[20px] text-(--on-action) font-normal [font-feature-settings:normal] max-[520px]:grid-cols-[1fr] max-[520px]:justify-items-center"
           id="tp"
         >
           <div
@@ -69,12 +69,12 @@ export function TickProgress() {
           >
             <svg viewBox="0 0 180 180" />
             <b
-              className="absolute inset-0 grid items-center justify-items-center text-[30px]/none font-normal tracking-[-.03em] tabular-nums"
+              className="absolute inset-0 grid items-center justify-items-center text-[32px]/none font-normal tracking-[-.035em] tabular-nums"
             />
           </div>
           <div className="max-[520px]:last:w-full">
-            <h3 className="m-0 text-[16px]/[22px] font-medium">Moving your files</h3>
-            <dl className="grid grid-cols-[auto_1fr] gap-y-1.5 gap-x-4.5 mx-0 mt-3.5 mb-0">
+            <h3 className="m-0 text-[16px]/[24px] font-medium">Moving your files</h3>
+            <dl className="grid grid-cols-[auto_1fr] gap-y-1.5 gap-x-4 mx-0 mt-3 mb-0">
               <dt className="opacity-60">Status</dt>
               <dd className="m-0" id="tps" />
               <dt className="opacity-60">Done</dt>
@@ -86,7 +86,7 @@ export function TickProgress() {
             </dl>
             <button
               data-part="pause"
-              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[14px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
               id="tpb"
               style={{ marginTop: "14px", background: "color-mix(in srgb, var(--on-action) 14%, transparent)", color: "inherit" }}

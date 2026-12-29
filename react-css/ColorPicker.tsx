@@ -147,7 +147,7 @@ export function ColorPicker() {
               aria-labelledby="cpl"
             >
               <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                <i id="cpi" style={{ width: "16px", height: "16px", borderRadius: "5px" }} />
+                <i id="cpi" style={{ width: "16px", height: "16px", borderRadius: "4px" }} />
                 <b style={{ fontWeight: "400" }} id="cpt" />
               </span>
               <svg

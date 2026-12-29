@@ -21,7 +21,7 @@ export function SpendAlert() {
         var p = +b.dataset.p;
         T.insertAdjacentHTML(
           "beforeend",
-          '<span class="cf-spend-mark absolute -inset-y-1 w-0.5 rounded-[1px] bg-(--ink-faint) [&&_span]:text-[11.5px]/[14px] [&_span]:absolute [&_span]:top-4.5 [&_span]:left-1/2 [&_span]:transform-[translateX(-50%)] [&_span]:font-normal [&&_span]:text-(--ink-faint) [&_span]:whitespace-nowrap [&_span]:[font-feature-settings:normal]" style="left:calc(' + p + '% - 1px)"><span>' + p + "%</span></span>",
+          '<span class="cf-spend-mark absolute -inset-y-1 w-px rounded-[1px] bg-(--ink-faint) [&&_span]:text-[12px]/[16px] [&_span]:absolute [&_span]:top-4.5 [&_span]:left-1/2 [&_span]:transform-[translateX(-50%)] [&_span]:font-normal [&&_span]:text-(--ink-faint) [&_span]:whitespace-nowrap [&_span]:[font-feature-settings:normal]" style="left:calc(' + p + '% - 1px)"><span>' + p + "%</span></span>",
         );
       });
       var bud = +B.value || 100;
@@ -67,28 +67,28 @@ export function SpendAlert() {
         style={{ padding: "22px 28px", width: "100%", maxWidth: "600px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="m-0 text-[28px]/[34px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+          className="m-0 text-[24px]/[28px] font-normal tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
           style={{ marginBottom: "12px" }}
         >
           Budget for AI
         </div>
         <div
-          className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
         >
           December
         </div>
         <div
-          className="flex items-baseline gap-2.5 mx-0 mt-1 mb-2.5 [&_span]:text-[14px]/[20px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
+          className="flex items-baseline gap-2 mx-0 mt-1 mb-2 [&_span]:text-[14px]/[20px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
         >
           <b
-            className="text-[40px]/[44px] font-light tracking-[-.03em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+            className="text-[40px]/[44px] font-light tracking-[-.04em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
           >
             $64.20
           </b>
           <span id="sat">of $100</span>
         </div>
         <div
-          className="relative h-2 mx-0 mt-1.5 mb-6.5 rounded-[4px] bg-(--surface-chip) [&>i]:inset-y-0 [&>i]:rounded-[4px] [&>i]:absolute [&>i]:left-0 [&>i]:bg-(--ink-strong)"
+          className="relative h-px mx-0 mt-1.5 mb-6 rounded-full bg-(--surface-chip) [&>i]:inset-y-0 [&>i]:rounded-[4px] [&>i]:absolute [&>i]:left-0 [&>i]:bg-(--ink-strong)"
           id="st"
         >
           <i style={{ width: "64.2%" }} />
@@ -127,7 +127,7 @@ export function SpendAlert() {
               Warn me at
             </b>
             <small
-              className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               By mail and in the app
             </small>
@@ -135,7 +135,7 @@ export function SpendAlert() {
           <div className="flex flex-wrap flex-1 gap-1.5 min-w-50" id="sap">
             <button
               data-part="filter"
-              className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
+              className="h-7 py-0 px-2 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="true"
               data-p="50"
@@ -144,7 +144,7 @@ export function SpendAlert() {
             </button>
             <button
               data-part="filter"
-              className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
+              className="h-7 py-0 px-2 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="true"
               data-p="80"
@@ -153,7 +153,7 @@ export function SpendAlert() {
             </button>
             <button
               data-part="filter"
-              className="h-7 py-0 px-2.5 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[13px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
+              className="h-7 py-0 px-2 rounded-(--radius-sm) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 aria-pressed:bg-(--ink-strong) aria-pressed:text-(--surface)"
               type="button"
               aria-pressed="true"
               data-p="100"
@@ -172,14 +172,14 @@ export function SpendAlert() {
               At the limit
             </b>
             <small
-              className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               id="sam"
             >
               Stop until next month
             </small>
           </div>
           <div
-            className="relative inline-flex flex-1 justify-self-start w-fit min-w-50 p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
+            className="relative inline-flex flex-1 justify-self-start w-fit min-w-50 p-1 rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button:active]:scale-97 [&_button[aria-pressed=true]]:text-(--accent-ink)"
             role="group"
             id="sas"
           >

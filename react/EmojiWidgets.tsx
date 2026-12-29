@@ -16,7 +16,7 @@ export function EmojiWidgets() {
           w = btn.offsetWidth;
         btn.dataset.busy = "1";
         btn.style.minWidth = w + "px";
-        btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+        btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
         setTimeout(function () {
           btn.innerHTML = html;
           btn.style.minWidth = "";
@@ -143,15 +143,15 @@ export function EmojiWidgets() {
       <div style={{ padding: "24px" }}>
         <div className="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
           <article
-            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_90%_at_100%_100%,#7ea6c9_0%,transparent_74%),linear-gradient(180deg,#d9e4ec,#b7cbdb)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_90%_at_100%_100%,#7ea6c9_0%,transparent_74%),linear-gradient(180deg,#d9e4ec,#b7cbdb)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           >
             <span
-              className="cf-ec-num mb-1.5 text-[60px]/[60px] font-light font-(family-name:--font-sans) tracking-[-.05em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+              className="cf-ec-num mb-1.5 text-[64px]/[68px] font-light font-(family-name:--font-sans) tracking-[-.045em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
             >
               14°
             </span>
             <h3
-              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[18px]/[24px] tracking-[-.02em] [font-feature-settings:normal]"
+              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal]"
             >
               Rain from 15:00
             </h3>
@@ -166,7 +166,7 @@ export function EmojiWidgets() {
             />
           </article>
           <article
-            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(75%_90%_at_100%_100%,#86bbff_0%,transparent_68%),radial-gradient(80%_90%_at_0%_100%,#ffc2a3_0%,transparent_70%),radial-gradient(90%_90%_at_70%_0%,#ffd9a0_0%,transparent_72%),linear-gradient(#ffcdb4,#ffcdb4)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(75%_90%_at_100%_100%,#86bbff_0%,transparent_68%),radial-gradient(80%_90%_at_0%_100%,#ffc2a3_0%,transparent_70%),radial-gradient(90%_90%_at_70%_0%,#ffd9a0_0%,transparent_72%),linear-gradient(#ffcdb4,#ffcdb4)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           >
             <img
               className="cf-em absolute -right-3.5 -top-3.5 -z-1 block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [@media(hover:hover)]:[.cf-ec:hover>&]:transform-[translateY(-6px)_scale(1.035)] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -178,12 +178,12 @@ export function EmojiWidgets() {
               draggable="false"
             />
             <span
-              className="cf-ec-num mb-1.5 text-[60px]/[60px] font-light font-(family-name:--font-sans) tracking-[-.05em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+              className="cf-ec-num mb-1.5 text-[64px]/[68px] font-light font-(family-name:--font-sans) tracking-[-.045em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
             >
               12
             </span>
             <h3
-              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[18px]/[24px] tracking-[-.02em] [font-feature-settings:normal]"
+              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal]"
             >
               days in a row
             </h3>
@@ -299,7 +299,7 @@ export function EmojiWidgets() {
             </div>
           </article>
           <article
-            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_100%_100%,#ffb9a8_0%,transparent_66%),radial-gradient(90%_90%_at_0%_0%,#d9ecff_0%,transparent_70%),linear-gradient(180deg,#b9dbff,#c9e2ff)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_100%_100%,#ffb9a8_0%,transparent_66%),radial-gradient(90%_90%_at_0%_0%,#d9ecff_0%,transparent_70%),linear-gradient(180deg,#b9dbff,#c9e2ff)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           >
             <img
               className="cf-em absolute -right-3.5 -top-3.5 -z-1 block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] [@media(hover:hover)]:[.cf-ec:hover>&]:transform-[translateY(-6px)_scale(1.035)] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -311,17 +311,17 @@ export function EmojiWidgets() {
               draggable="false"
             />
             <span
-              className="cf-ec-num mb-1.5 text-[60px]/[60px] font-light font-(family-name:--font-sans) tracking-[-.05em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+              className="cf-ec-num mb-1.5 text-[64px]/[68px] font-light font-(family-name:--font-sans) tracking-[-.045em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
             >
               $640
             </span>
             <h3
-              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[18px]/[24px] tracking-[-.02em] [font-feature-settings:normal]"
+              className="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal]"
             >
               saved of $900
             </h3>
             <div
-              className="h-1.5 mt-auto overflow-hidden rounded-[3px] bg-[rgba(10,10,11,.1)]"
+              className="h-px mt-auto overflow-hidden rounded-full bg-[rgba(10,10,11,.1)]"
               role="meter"
               aria-label="Savings goal"
               aria-valuenow="71"
@@ -329,22 +329,22 @@ export function EmojiWidgets() {
               aria-valuemax="100"
             >
               <i
-                className="block h-full rounded-[3px] bg-(--ink-strong) transition-[width] duration-500 ease-(--ease-out)"
+                className="block h-full rounded-[3px] bg-(--data) transition-[width] duration-500 ease-(--ease-out)"
                 style={{ width: "71%" }}
               />
             </div>
           </article>
           <article
-            className="cf-ec relative flex flex-col col-span-7 min-w-0 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec relative flex flex-col col-span-7 min-w-0 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           >
             <h3
-              className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em]"
+              className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em]"
             >
               Today between 14:00 and 15:00
             </h3>
-            <ol className="grid grid-cols-3 mx-0 mt-auto mb-0 px-0 pt-4.5 pb-0 list-none [&_li_span]:row-3">
+            <ol className="grid grid-cols-3 mx-0 mt-auto mb-0 px-0 pt-4 pb-0 list-none [&_li_span]:row-3">
               <li
-                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2.5 text-[14.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[13px] before:rounded-[2px] before:row-2 before:w-full before:h-1 before:bg-(--ink-strong)"
+                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[14px] before:rounded-full before:row-2 before:w-full before:h-px before:bg-(--ink-strong)"
               >
                 <img
                   className="cf-em block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -358,7 +358,7 @@ export function EmojiWidgets() {
                 <span>Packed</span>
               </li>
               <li
-                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2.5 text-[14.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[13px] before:rounded-[2px] before:row-2 before:w-full before:h-1 before:bg-[linear-gradient(90deg,var(--ink-strong)_58%,var(--surface-hover)_58%)] before:bg-transparent"
+                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[14px] before:rounded-full before:row-2 before:w-full before:h-px before:bg-[linear-gradient(90deg,var(--ink-strong)_58%,var(--surface-hover)_58%)] before:bg-transparent"
               >
                 <img
                   className="cf-em block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-18 motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -372,7 +372,7 @@ export function EmojiWidgets() {
                 <span>On its way</span>
               </li>
               <li
-                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2.5 text-[14.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[13px] before:rounded-[2px] before:row-2 before:w-full before:h-1 before:bg-(--surface-hover)"
+                className="relative grid grid-rows-[112px_auto_auto] justify-items-center items-end gap-2 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[560px]:grid-rows-[80px_auto_auto] max-[560px]:text-[14px] before:rounded-full before:row-2 before:w-full before:h-px before:bg-(--surface-hover)"
               >
                 <img
                   className="cf-em block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] opacity-50 max-[560px]:size-18 motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -388,10 +388,10 @@ export function EmojiWidgets() {
             </ol>
           </article>
           <article
-            className="cf-ec relative flex flex-col col-span-5 min-w-0 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_0%_100%,#8fc7f8_0%,transparent_70%),radial-gradient(80%_80%_at_100%_0%,#ffe3d2_0%,transparent_66%),linear-gradient(#cfe5f7,#cfe5f7)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec relative flex flex-col col-span-5 min-w-0 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_0%_100%,#8fc7f8_0%,transparent_70%),radial-gradient(80%_80%_at_100%_0%,#ffe3d2_0%,transparent_66%),linear-gradient(#cfe5f7,#cfe5f7)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
             data-em-play=""
           >
-            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5">
+            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3">
               <img
                 className="cf-em block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/microphone.webp"
@@ -403,71 +403,71 @@ export function EmojiWidgets() {
               />
               <div className="flex-1 min-w-0">
                 <h3
-                  className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[25px]"
+                  className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[24px]"
                 >
                   Episode 12
                 </h3>
                 <div className="flex items-center gap-1 h-8 mt-3" aria-hidden="true">
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "9px", animationDelay: "0ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "16px", animationDelay: "-90ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "24px", animationDelay: "-180ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "14px", animationDelay: "-270ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "28px", animationDelay: "-360ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "20px", animationDelay: "-450ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "11px", animationDelay: "-540ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "25px", animationDelay: "-630ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "17px", animationDelay: "-720ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "30px", animationDelay: "-810ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "13px", animationDelay: "-900ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "22px", animationDelay: "-990ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "10px", animationDelay: "-1080ms" }}
                   />
                   <i
-                    className="w-1 rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
+                    className="w-px rounded-[2px] bg-[#0a0a0b] opacity-28 transform-[scaleY(.45)] transition-[transform,opacity] duration-300 ease-[ease] [.is-on_&]:opacity-90 [.is-on_&]:animate-[cf-em-wave_.9s_ease-in-out_infinite_alternate]"
                     style={{ height: "18px", animationDelay: "-1170ms" }}
                   />
                 </div>
                 <button
                   data-part="play"
-                  className="relative grid items-center justify-items-center size-10.5 mt-3.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
+                  className="relative grid items-center justify-items-center size-11 mt-3 p-0 rounded-full border-0 bg-[rgba(255,255,255,.72)] text-[#0a0a0b] cursor-pointer [transition:background-color_.2s,transform_.2s_var(--ease-out)] [&>span]:[grid-area:1_/_1] [&>span]:grid [&>span]:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&>span+span]:opacity-0 [&>span+span]:transform-[scale(.5)_rotate(-30deg)] hover:bg-white active:transform-[scale(.94)] [&[aria-pressed=true]>span+span]:opacity-100 [&[aria-pressed=true]>span+span]:transform-none [&[aria-pressed=true]>span:first-child]:opacity-0 [&[aria-pressed=true]>span:first-child]:transform-[scale(.5)_rotate(-30deg)]"
                   type="button"
                   aria-pressed="false"
                   aria-label="Play"
@@ -509,10 +509,10 @@ export function EmojiWidgets() {
             </div>
           </article>
           <article
-            className="cf-ec relative flex flex-col col-span-5 min-w-0 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec relative flex flex-col col-span-5 min-w-0 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
             data-em-state="ask"
           >
-            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5" data-when="ask">
+            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3" data-when="ask">
               <img
                 className="cf-em block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/cookie-tin.webp"
@@ -524,14 +524,14 @@ export function EmojiWidgets() {
               />
               <div className="flex-1 min-w-0">
                 <h3
-                  className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[25px]"
+                  className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[24px]"
                 >
                   One cookie to count visits
                 </h3>
-                <div className="flex flex-wrap items-center gap-4 mt-4.5">
+                <div className="flex flex-wrap items-center gap-4 mt-4">
                   <button
                     data-part="fine"
-                    className="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
+                    className="inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                     type="button"
                     data-em-to="yes"
                   >
@@ -539,7 +539,7 @@ export function EmojiWidgets() {
                   </button>
                   <button
                     data-part="rather-not"
-                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
                     type="button"
                     data-em-to="no"
                   >
@@ -549,7 +549,7 @@ export function EmojiWidgets() {
               </div>
             </div>
             <div
-              className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5"
+              className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3"
               data-when="yes"
               hidden
             >
@@ -564,14 +564,14 @@ export function EmojiWidgets() {
               />
               <div className="flex-1 min-w-0">
                 <h3
-                  className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[25px]"
+                  className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[24px]"
                 >
                   Kept for a year
                 </h3>
-                <div className="flex flex-wrap items-center gap-4 mt-4.5">
+                <div className="flex flex-wrap items-center gap-4 mt-4">
                   <button
                     data-part="change"
-                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
                     type="button"
                     data-em-to="ask"
                   >
@@ -580,11 +580,7 @@ export function EmojiWidgets() {
                 </div>
               </div>
             </div>
-            <div
-              className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5"
-              data-when="no"
-              hidden
-            >
+            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3" data-when="no" hidden>
               <img
                 className="cf-em block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/cookie-tin.webp"
@@ -596,14 +592,14 @@ export function EmojiWidgets() {
               />
               <div className="flex-1 min-w-0">
                 <h3
-                  className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[25px]"
+                  className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[24px]"
                 >
                   The tin stays closed
                 </h3>
-                <div className="flex flex-wrap items-center gap-4 mt-4.5">
+                <div className="flex flex-wrap items-center gap-4 mt-4">
                   <button
                     data-part="change"
-                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+                    className="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
                     type="button"
                     data-em-to="ask"
                   >
@@ -614,9 +610,9 @@ export function EmojiWidgets() {
             </div>
           </article>
           <article
-            className="cf-ec relative flex flex-col col-span-7 min-w-0 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_100%_0%,#ffd9b8_0%,transparent_68%),radial-gradient(90%_80%_at_0%_100%,#ffa9b4_0%,transparent_72%),linear-gradient(#ffd0d2,#ffd0d2)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+            className="cf-ec relative flex flex-col col-span-7 min-w-0 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_100%_0%,#ffd9b8_0%,transparent_68%),radial-gradient(90%_80%_at_0%_100%,#ffa9b4_0%,transparent_72%),linear-gradient(#ffd0d2,#ffd0d2)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           >
-            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5">
+            <div className="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3">
               <img
                 className="cf-em block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
                 src="https://okkernoot.dev/lib/media/emoji3d/glass/price-tag.webp"
@@ -628,14 +624,14 @@ export function EmojiWidgets() {
               />
               <div className="flex-1 min-w-0">
                 <h3
-                  className="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[18px]/[24px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[25px]"
+                  className="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] [.cf-ec-num+&]:text-[20px]/[28px] [.cf-ec-num+&]:tracking-[-.02em] [&&&]:max-[560px]:text-[20px]/[24px]"
                 >
                   20% off your first order
                 </h3>
-                <div className="flex flex-wrap items-center gap-4 mt-4.5">
+                <div className="flex flex-wrap items-center gap-4 mt-4">
                   <button
                     data-part="season"
-                    className="inline-flex items-center justify-center gap-2.5 min-w-37 h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 whitespace-nowrap no-underline text-[14px]/[20px] font-normal font-(family-name:--font-mono) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
+                    className="inline-flex items-center justify-center gap-2 min-w-37 h-9 py-0 px-4 rounded-(--radius-pill) border-0 whitespace-nowrap no-underline text-[14px]/[20px] font-normal font-(family-name:--font-mono) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                     type="button"
                     data-em-copy="WINTER20"
                   >

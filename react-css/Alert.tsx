@@ -21,7 +21,7 @@ export function Alert() {
   return (
     <div className="okk" data-okk="Alert" ref={root}>
       <div
-        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "10px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "8px", width: "100%", maxWidth: "640px", margin: "0 auto", boxSizing: "border-box" }}
         id="al"
       >
         <div className="cf-alert" role="status">

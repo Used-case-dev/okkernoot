@@ -13,22 +13,22 @@ import { mount } from "./okkernoot.js";
     <div style="padding: 24px">
       <div class="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
         <article
-          class="cf-ec relative flex flex-col col-span-7 min-w-0 min-h-101 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_0%_0%,#ffe6d4_0%,transparent_70%),radial-gradient(90%_90%_at_100%_100%,#bcdcff_0%,transparent_72%),linear-gradient(#f3e6ea,#f3e6ea)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec relative flex flex-col col-span-7 min-w-0 min-h-101 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_0%_0%,#ffe6d4_0%,transparent_70%),radial-gradient(90%_90%_at_100%_100%,#bcdcff_0%,transparent_72%),linear-gradient(#f3e6ea,#f3e6ea)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           data-em-state="1"
         >
-          <div class="cf-ec-prog flex gap-1.5 mb-6.5" aria-hidden="true"><i
-              class="w-8.5 h-1 rounded-[2px] bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
+          <div class="cf-ec-prog flex gap-1.5 mb-6" aria-hidden="true"><i
+              class="w-8.5 h-px rounded-full bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
             ></i><i
-              class="w-8.5 h-1 rounded-[2px] bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
+              class="w-8.5 h-px rounded-full bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
             ></i><i
-              class="w-8.5 h-1 rounded-[2px] bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
+              class="w-8.5 h-px rounded-full bg-[rgba(10,10,11,.14)] transition-[background-color] duration-300 ease-[ease] [[data-em-state='3']>.cf-ec-prog_&]:bg-(--ink-strong) [[data-em-state='1']>.cf-ec-prog_&:first-child]:bg-(--ink-strong) [[data-em-state='2']>.cf-ec-prog_&:nth-child(-n+2)]:bg-(--ink-strong)"
             ></i></div>
           <div data-when="1">
             <h3
-              class="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[30px]/[35px] tracking-[-.036em] [font-feature-settings:normal] max-[560px]:text-[25px]/[30px]"
+              class="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[32px]/[36px] tracking-[-.035em] [font-feature-settings:normal] max-[560px]:text-[24px]/[28px]"
             >What do you want to do first?</h3>
             <div
-              class="cf-ec-tiles grid grid-cols-4 gap-2.5 mt-6 [&_button]:px-2 [&_button]:gap-2.5 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:bg-[rgba(255,255,255,.42)] [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_[aria-checked=true]]:bg-white max-[560px]:grid-cols-2 [&_button:hover]:bg-[rgba(255,255,255,.7)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_[aria-checked=true]:hover]:bg-white"
+              class="cf-ec-tiles grid grid-cols-4 gap-2 mt-6 [&_button]:px-2 [&_button]:gap-2 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:bg-[rgba(255,255,255,.42)] [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_[aria-checked=true]]:bg-white max-[560px]:grid-cols-2 [&_button:hover]:bg-[rgba(255,255,255,.7)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_[aria-checked=true]:hover]:bg-white"
               role="radiogroup"
               aria-label="First goal"
               data-em-group
@@ -82,10 +82,10 @@ import { mount } from "./okkernoot.js";
                 <span>Teach</span>
               </button>
             </div>
-            <div class="flex flex-wrap items-center gap-4 mt-auto pt-5.5">
+            <div class="flex flex-wrap items-center gap-4 mt-auto pt-5">
               <button
                 data-part="choose-your-team"
-                class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-em-to="2"
               >Choose your team</button>
@@ -93,10 +93,10 @@ import { mount } from "./okkernoot.js";
           </div>
           <div data-when="2" hidden>
             <h3
-              class="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[30px]/[35px] tracking-[-.036em] [font-feature-settings:normal] max-[560px]:text-[25px]/[30px]"
+              class="m-0 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[32px]/[36px] tracking-[-.035em] [font-feature-settings:normal] max-[560px]:text-[24px]/[28px]"
             >Who do you work with?</h3>
             <div
-              class="cf-ec-tiles grid grid-cols-3 gap-2.5 mt-6 [&_button]:px-2 [&_button]:gap-2.5 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:bg-[rgba(255,255,255,.42)] [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_[aria-checked=true]]:bg-white [&_button:hover]:bg-[rgba(255,255,255,.7)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_[aria-checked=true]:hover]:bg-white"
+              class="cf-ec-tiles grid grid-cols-3 gap-2 mt-6 [&_button]:px-2 [&_button]:gap-2 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:bg-[rgba(255,255,255,.42)] [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_[aria-checked=true]]:bg-white [&_button:hover]:bg-[rgba(255,255,255,.7)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_[aria-checked=true]:hover]:bg-white"
               role="radiogroup"
               aria-label="Team"
               data-em-group
@@ -138,17 +138,17 @@ import { mount } from "./okkernoot.js";
                 <span>Company</span>
               </button>
             </div>
-            <div class="flex flex-wrap items-center gap-4 mt-auto pt-5.5">
+            <div class="flex flex-wrap items-center gap-4 mt-auto pt-5">
               <button
                 data-part="make-workspace"
-                class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                class="cf-btn cf-btn--primary inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-em-to="3"
                 data-em-busy
               >Make workspace</button>
               <button
                 data-part="back"
-                class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+                class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
                 type="button"
                 data-em-to="1"
               >Back</button>
@@ -165,12 +165,12 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <h3
-              class="mx-0 mb-0 mt-3 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[30px]/[35px] tracking-[-.036em] [font-feature-settings:normal] max-[560px]:text-[25px]/[30px]"
+              class="mx-0 mb-0 mt-3 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[32px]/[36px] tracking-[-.035em] [font-feature-settings:normal] max-[560px]:text-[24px]/[28px]"
             >Your workspace is ready</h3>
-            <div class="flex flex-wrap items-center gap-4 mt-0! pt-2.5!">
+            <div class="flex flex-wrap items-center gap-4 mt-0! pt-2!">
               <button
                 data-part="see-it-again"
-                class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+                class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
                 type="button"
                 data-em-to="1"
               >See it again</button>
@@ -178,26 +178,26 @@ import { mount } from "./okkernoot.js";
           </div>
         </article>
         <article
-          class="cf-ec relative flex flex-col col-span-5 min-w-0 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec relative flex flex-col col-span-5 min-w-0 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           data-em-list
         >
           <div
             class="flex items-baseline justify-between gap-3 [&_span]:text-[14px]/[20px] [&_span]:font-normal [&_span]:font-(family-name:--font-sans) [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal]"
           >
             <h3
-              class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+              class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
             >Get started</h3>
             <span data-em-count>2 of 5</span>
           </div>
-          <div class="h-1.5 mt-4.5 overflow-hidden rounded-[3px] bg-[rgba(10,10,11,.1)]">
+          <div class="h-px mt-4 overflow-hidden rounded-full bg-[rgba(10,10,11,.1)]">
             <i
-              class="block h-full rounded-[3px] bg-(--ink-strong) transition-[width] duration-500 ease-(--ease-out)"
+              class="block h-full rounded-[3px] bg-(--data) transition-[width] duration-500 ease-(--ease-out)"
               style="width: 40%"
               data-em-bar
             ></i>
           </div>
           <div
-            class="grid gap-0.5 -mx-2.5 mt-4 -mb-2 [&_button]:py-1.5 [&_button]:px-2.5 [&_button]:gap-3 [&_button]:rounded-[16px] [&_button]:border-0 [&_button]:text-[15.5px]/[21px] [&_button]:flex [&_button]:items-center [&_button]:min-h-13.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_button]:transition-[background-color] [&_button]:duration-150 [&_button]:ease-[ease] [&_button]:[font-feature-settings:normal] [&_span]:flex-1 [&_span]:transition-[color] [&_span]:duration-200 [&_span]:ease-[ease] [&_button:hover]:bg-(--surface-hover) [&_[aria-checked=true]_span]:text-(--ink-muted)"
+            class="grid gap-0.5 -mx-2 mt-4 -mb-2 [&_button]:py-1.5 [&_button]:px-2 [&_button]:gap-3 [&_button]:rounded-[16px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:flex [&_button]:items-center [&_button]:min-h-14 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_button]:[transition:background-color_.15s,opacity_.2s] [&_button]:[font-feature-settings:normal] [&_span]:flex-1 [&_span]:transition-[color] [&_span]:duration-200 [&_span]:ease-[ease] [&_button:active]:opacity-72 [&_button:hover]:bg-(--surface-hover) [&_[aria-checked=true]_span]:text-(--ink-muted)"
           ><button data-part="option" type="button" role="checkbox" aria-checked="true" data-em-check>
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -341,7 +341,7 @@ import { mount } from "./okkernoot.js";
             </button></div>
         </article>
         <article
-          class="cf-ec cf-ec--mid relative flex flex-col col-span-5 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_100%_100%,#8fd9c4_0%,transparent_72%),radial-gradient(80%_80%_at_0%_0%,#f3f8d8_0%,transparent_70%),linear-gradient(#cdeee1,#cdeee1)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec cf-ec--mid relative flex flex-col col-span-5 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_100%_100%,#8fd9c4_0%,transparent_72%),radial-gradient(80%_80%_at_0%_0%,#f3f8d8_0%,transparent_70%),linear-gradient(#cdeee1,#cdeee1)] max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
           data-em-state="1"
         >
           <div class="flex [&&&]:flex-col [&&&]:flex-1" data-when="1">
@@ -355,12 +355,12 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <h3
-              class="mx-0 mb-0 mt-4 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+              class="mx-0 mb-0 mt-4 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
             >Search with one key</h3>
             <p
-              class="mx-0 mt-1.5 mb-0 text-[14.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
+              class="mx-0 mt-1.5 mb-0 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
             >Press <kbd
-                class="inline-block min-w-5.5 py-px px-1.5 rounded-[6px] bg-(--surface-chip) text-[13px]/[19px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
+                class="inline-block min-w-5.5 py-px px-1.5 rounded-[4px] bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
               >/</kbd> and type.</p>
           </div>
           <div class="flex [&&&]:flex-col [&&&]:flex-1" data-when="2" hidden>
@@ -374,12 +374,12 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <h3
-              class="mx-0 mb-0 mt-4 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+              class="mx-0 mb-0 mt-4 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
             >A note with every task</h3>
             <p
-              class="mx-0 mt-1.5 mb-0 text-[14.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
+              class="mx-0 mt-1.5 mb-0 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
             >Press <kbd
-                class="inline-block min-w-5.5 py-px px-1.5 rounded-[6px] bg-(--surface-chip) text-[13px]/[19px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
+                class="inline-block min-w-5.5 py-px px-1.5 rounded-[4px] bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
               >N</kbd> and write.</p>
           </div>
           <div class="flex [&&&]:flex-col [&&&]:flex-1" data-when="3" hidden>
@@ -393,16 +393,16 @@ import { mount } from "./okkernoot.js";
               draggable="false"
             >
             <h3
-              class="mx-0 mb-0 mt-4 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+              class="mx-0 mb-0 mt-4 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
             >Tidy up in one go</h3>
             <p
-              class="mx-0 mt-1.5 mb-0 text-[14.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
+              class="mx-0 mt-1.5 mb-0 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
             >Press <kbd
-                class="inline-block min-w-5.5 py-px px-1.5 rounded-[6px] bg-(--surface-chip) text-[13px]/[19px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
+                class="inline-block min-w-5.5 py-px px-1.5 rounded-[4px] bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-mono) text-(--ink-strong) text-center"
               >O</kbd> to sort.</p>
           </div>
           <div
-            class="absolute right-5 bottom-5 flex [&_button]:p-0 [&_button]:border-0 [&_button]:w-5.5 [&_button]:h-7 [&_button]:bg-[radial-gradient(circle,rgba(10,10,11,.2)_0_3.5px,transparent_4px)] [&_button]:bg-transparent [&_button]:cursor-pointer [[data-em-state='1']>&_button:nth-child(1)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='1']>&_button:nth-child(1)]:bg-transparent [[data-em-state='2']>&_button:nth-child(2)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='2']>&_button:nth-child(2)]:bg-transparent [[data-em-state='3']>&_button:nth-child(3)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='3']>&_button:nth-child(3)]:bg-transparent"
+            class="absolute right-5 bottom-5 flex [&_button]:p-0 [&_button]:border-0 [&_button]:w-5.5 [&_button]:h-7 [&_button]:bg-[radial-gradient(circle,rgba(10,10,11,.2)_0_3.5px,transparent_4px)] [&_button]:bg-transparent [&_button]:cursor-pointer [&_button:active]:scale-97 [[data-em-state='1']>&_button:nth-child(1)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='1']>&_button:nth-child(1)]:bg-transparent [[data-em-state='2']>&_button:nth-child(2)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='2']>&_button:nth-child(2)]:bg-transparent [[data-em-state='3']>&_button:nth-child(3)]:bg-[radial-gradient(circle,#0a0a0b_0_3.5px,transparent_4px)] [[data-em-state='3']>&_button:nth-child(3)]:bg-transparent"
             role="group"
             aria-label="Tips"
           >
@@ -412,13 +412,13 @@ import { mount } from "./okkernoot.js";
           </div>
         </article>
         <article
-          class="cf-ec relative flex flex-col col-span-7 min-w-0 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec relative flex flex-col col-span-7 min-w-0 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
         >
           <h3
-            class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+            class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
           >Choose your pace</h3>
           <div
-            class="cf-ec-tiles grid grid-cols-3 gap-2.5 mt-6 [&_button]:px-2 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[15px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:gap-1 [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_button]:bg-(--surface-chip) [&_[aria-checked=true]]:bg-(--surface-raised) [&_button:hover]:bg-(--surface-hover) [&_[aria-checked=true]:hover]:bg-(--surface-raised)"
+            class="cf-ec-tiles grid grid-cols-3 gap-2 mt-6 [&_button]:px-2 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:text-[16px]/[20px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-5 [&_button]:pb-4 [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,transform_.25s_var(--ease-out)] [&_button]:[font-feature-settings:normal] [&_button]:relative [&_button]:gap-1 [&_button]:after:size-5 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:right-3 [&_button]:after:top-3 [&_button]:after:opacity-0 [&_button]:after:transform-[scale(.5)] [&_button]:after:[transition:opacity_.2s,transform_.3s_var(--ease-spring)] [&_button:active]:transform-[scale(.975)] [&_[aria-checked=true]]:after:opacity-100 [&_[aria-checked=true]]:after:transform-none [&_button]:bg-(--surface-chip) [&_[aria-checked=true]]:bg-(--surface-raised) [&_button:hover]:bg-(--surface-hover) [&_[aria-checked=true]:hover]:bg-(--surface-raised)"
             role="radiogroup"
             aria-label="Plan"
             data-em-group
@@ -435,7 +435,7 @@ import { mount } from "./okkernoot.js";
               >
               <span>Solo</span>
               <b
-                class="text-[26px]/[32px] font-light font-(family-name:--font-sans) tracking-[-.03em] [font-feature-settings:normal]"
+                class="text-[24px]/[28px] font-light font-(family-name:--font-sans) tracking-[-.025em] [font-feature-settings:normal]"
               >$9</b>
             </button>
             <button data-part="plan" type="button" role="radio" aria-checked="true">
@@ -450,7 +450,7 @@ import { mount } from "./okkernoot.js";
               >
               <span>Team</span>
               <b
-                class="text-[26px]/[32px] font-light font-(family-name:--font-sans) tracking-[-.03em] [font-feature-settings:normal]"
+                class="text-[24px]/[28px] font-light font-(family-name:--font-sans) tracking-[-.025em] [font-feature-settings:normal]"
               >$29</b>
             </button>
             <button data-part="plan" type="button" role="radio" aria-checked="false">
@@ -465,7 +465,7 @@ import { mount } from "./okkernoot.js";
               >
               <span>Agency</span>
               <b
-                class="text-[26px]/[32px] font-light font-(family-name:--font-sans) tracking-[-.03em] [font-feature-settings:normal]"
+                class="text-[24px]/[28px] font-light font-(family-name:--font-sans) tracking-[-.025em] [font-feature-settings:normal]"
               >$79</b>
             </button>
           </div>
@@ -486,7 +486,7 @@ export class EmojiOnboarding {
             w = btn.offsetWidth;
           btn.dataset.busy = "1";
           btn.style.minWidth = w + "px";
-          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
           setTimeout(function () {
             btn.innerHTML = html;
             btn.style.minWidth = "";

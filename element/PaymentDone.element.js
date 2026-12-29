@@ -7,7 +7,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "PaymentDone.css");
 const HTML = `
   <div class="cf-mid" style="min-height: 800px">
     <div class="cf-ph" id="pd">
-      <div class="cf-ph__s" style="align-items: center; text-align: center">
+      <div class="cf-ph__s" style="align-items: center; text-align: center; padding-bottom: 32px">
         <div class="cf-phn__s" aria-hidden="true">
           <span>9:41</span>
           <svg viewBox="0 0 78 13" fill="currentColor">
@@ -42,7 +42,7 @@ const HTML = `
             height="42"
             fill="none"
             stroke="currentColor"
-            stroke-width="2"
+            stroke-width=".8"
             stroke-linecap="round"
             stroke-linejoin="round"
           >

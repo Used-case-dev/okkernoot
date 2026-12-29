@@ -1,0 +1,11 @@
+/* Separator from Okkernoot, https://okkernoot.dev/lib/#/c/Separator. Text, data and pictures are samples: put in your own. */
+
+.x-se { width: 100%; max-width: 440px; margin: 0 auto; padding: 48px 24px; box-sizing: border-box; font: 400 16px/24px var(--font-sans); color: var(--ink-muted); } .x-se section + section { margin-top: 64px; } .x-se h3 { margin: 0 0 12px; font: 500 16px/24px var(--font-sans); letter-spacing: -.01em; color: var(--ink-strong); } .x-se p { margin: 0; }
+/* 1. Space. Try this first: twice as much between two groups as inside one. */
+.x-se__g { display: grid; gap: 8px; } .x-se__g + .x-se__g { margin-top: 24px; } .x-se__g span { color: var(--ink-strong); }
+/* 2. A word. */
+.x-se__w { display: flex; align-items: center; gap: 12px; margin: 12px 0; font-size: 16px; } .x-se__w::before, .x-se__w::after { content: ""; flex: 1; height: 1px; background: var(--ink-strong); opacity: .12; } .x-se button { width: 100%; height: 44px; border: 0; border-radius: 999px; background: var(--surface-chip); font: 500 16px/20px var(--font-sans); color: var(--ink-strong); cursor: pointer; } .x-se button:active { opacity: .72; } .x-se button:hover { background: var(--surface-hover); } .x-se button.is-main { background: var(--action); color: var(--on-action); } .x-se button.is-main:hover { opacity: .86; } .x-se button:focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 2px; }
+/* 3. A dot, between things on one line. It goes away where the line breaks. */
+.x-se__d { display: flex; flex-wrap: wrap; overflow: hidden; margin: 0; padding: 0; list-style: none; } .x-se__d li { position: relative; margin-left: -1px; padding: 0 12px 0 12px; } .x-se__d li::before { content: ""; position: absolute; left: 0; top: 11px; width: 3px; height: 3px; border-radius: 999px; background: currentColor; opacity: .7; } .x-se__d { margin-left: -12px; clip-path: inset(0 0 0 14px); }
+/* 4. A line, for a total under a sum. Hardly ever for anything else. */
+.x-se__s { margin: 0; } .x-se__s div { display: flex; justify-content: space-between; padding: 4px 0; font-variant-numeric: tabular-nums; } .x-se__s dd { margin: 0; } .x-se__s div:last-child { margin-top: 8px; padding-top: 12px; font-weight: 500; color: var(--ink-strong); box-shadow: 0 -1px 0 color-mix(in srgb, var(--ink-strong) 16%, transparent); }

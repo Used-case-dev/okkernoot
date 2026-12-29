@@ -398,7 +398,7 @@ export function PageSettings() {
               <p
                 data-none=""
                 hidden
-                style={{ font: "400 17px/26px var(--font-sans)", color: "var(--ink-strong)" }}
+                style={{ font: "400 16px/24px var(--font-sans)", color: "var(--ink-strong)" }}
               >
                 Nothing is called that. Try mail, look or Slack.
               </p>

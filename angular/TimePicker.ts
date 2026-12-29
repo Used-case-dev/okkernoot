@@ -14,7 +14,7 @@ import { mount } from "./okkernoot.js";
       style="
     padding: 28px;
     display: flex;
-    gap: 28px;
+    gap: 32px;
     flex-wrap: wrap;
     align-items: flex-start;
     width: 100%;
@@ -26,13 +26,13 @@ import { mount } from "./okkernoot.js";
     >
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden" style="width: 180px">
         <label
-          class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
           id="tpl"
         >Starts at</label>
         <div class="relative w-full max-w-75" id="tp">
           <button
             data-part="time"
-            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
             type="button"
             aria-expanded="true"
             aria-labelledby="tpl"
@@ -72,7 +72,7 @@ import { mount } from "./okkernoot.js";
             style="min-width: 0; width: fit-content"
           >
             <div
-              class="grid grid-cols-[64px_64px] gap-1 [&_button]:rounded-(--radius-md) [&_button]:border-0 [&_button]:text-[14px]/none [&_button]:h-8 [&_button]:flex-none [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:text-(--ink) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:snap-start [&_button]:[transition:background-color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_button:hover]:bg-(--surface-hover) [&_button[aria-selected=true]]:bg-(--action) [&_button[aria-selected=true]]:text-(--on-action)"
+              class="grid grid-cols-[64px_64px] gap-1 [&_button]:rounded-(--radius-md) [&_button]:border-0 [&_button]:text-[14px]/none [&_button]:h-8 [&_button]:flex-none [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:text-(--ink) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:snap-start [&_button]:[transition:background-color_var(--dur-fast),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button:active]:scale-97 [&_button:hover]:bg-(--surface-hover) [&_button[aria-selected=true]]:bg-(--action) [&_button[aria-selected=true]]:text-(--on-action)"
             >
               <div
                 class="flex flex-col gap-0.5 max-h-50 overflow-auto [scrollbar-width:thin] [scroll-snap-type:y_mandatory]"
@@ -91,9 +91,9 @@ import { mount } from "./okkernoot.js";
         </div>
       </div>
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden">
-        <label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
+        <label class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
         <div
-          class="relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
+          class="relative inline-flex justify-self-start w-fit p-1 rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button:active]:scale-97 [&_button[aria-pressed=true]]:text-(--accent-ink)"
           role="group"
           id="tpd"
         >
@@ -103,7 +103,7 @@ import { mount } from "./okkernoot.js";
           <button data-part="option" aria-pressed="false" data-m="90">1.5 hours</button>
         </div>
         <span
-          class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           id="tps"
           style="margin-top: 6px"
         ></span>

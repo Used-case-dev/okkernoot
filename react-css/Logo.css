@@ -1,6 +1,6 @@
 /* Logo from Okkernoot, https://okkernoot.dev/lib/#/c/Logo. Text, data and pictures are samples: put in your own. */
 
-.cf-wordmark {display: inline-flex; align-items: baseline; gap: .16em; font: 600 1em/1 var(--font-sans); letter-spacing: -.042em; color: inherit; white-space: nowrap;}
+.cf-wordmark {display: inline-flex; align-items: baseline; gap: .16em; font: 600 1em/1 var(--font-sans); letter-spacing: -.04em; color: inherit; white-space: nowrap;}
 .cf-wordmark b {font: inherit;}
 .cf-wordmark i {position: relative; display: inline-block; width: 1.85em; height: .3em; transform: translateY(-.1em); transform-origin: 0 50%;}
 .cf-wordmark i::before, .cf-wordmark i::after {content: ""; position: absolute; background: linear-gradient(90deg, #e2372b 0%, #f0612f 14%, #f7b64a 30%, #f7e7a0 44%, #b8ecf3 58%, #5cc8f2 72%, #2f5fe0 86%, rgba(47,95,224,0) 100%) no-repeat;}

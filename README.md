@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/okkernoot.webp" width="64" alt=""></p>
 <h1 align="center">Okkernoot, the free parts</h1>
-<p align="center">208 components, blocks and screens for apps and websites.<br>React, Vue, Svelte, Angular, Astro, plain HTML or a web component. With Tailwind or plain CSS.</p>
+<p align="center">236 components, blocks and screens for apps and websites.<br>React, Vue, Svelte, Angular, Astro, plain HTML or a web component. With Tailwind or plain CSS.</p>
 <p align="center"><a href="https://okkernoot.dev/lib/">Try every part</a> · <a href="https://okkernoot.dev">okkernoot.dev</a></p>
 
 ![Eight of the free parts](assets/parts.webp)
@@ -29,9 +29,18 @@ Text, names, numbers and photos in a part are samples. Put in your own. Photos l
 
 ```
 claude mcp add --transport http okkernoot https://okkernoot.dev/mcp
+codex mcp add okkernoot --url https://okkernoot.dev/mcp
 ```
 
 Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use an MCP server. It asks you to log in once, and a free account is enough for the free parts. Copying from this repository or from the site needs no account.
+
+## Lucide icons with motion and sound
+
+All 2,212 Lucide icons, each with its own motion and its own sound. Try them on [okkernoot.dev/lucide](https://okkernoot.dev/lucide), or take one:
+
+```
+npx shadcn@latest add https://okkernoot.dev/r/lucide-bell.json
+```
 
 ## What is in here
 
@@ -43,7 +52,7 @@ Works with Claude, Claude Code, Cursor, ChatGPT and everything else that can use
 | `html` | HTML with a CSS file |
 | `element` | A web component, for WordPress, Webflow and Shopify |
 
-Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without a subscription. You can open and try those on the site as well.
+Okkernoot has 738 parts. The other 502 are Pro: [one payment](https://okkernoot.dev/pro), no subscription. You can open and try those on the site as well.
 
 ## The parts
 
@@ -61,6 +70,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Empty state | [Open](https://okkernoot.dev/lib/#/c/EmptyState) | [React](react/EmptyState.tsx) · [Vue](vue/EmptyState.vue) · [Svelte](svelte/EmptyState.svelte) · [Angular](angular/EmptyState.ts) · [Astro](astro/EmptyState.astro) · [HTML](html/EmptyState.html) |
 | Typography | [Open](https://okkernoot.dev/lib/#/c/Typography) | [React](react/Typography.tsx) · [Vue](vue/Typography.vue) · [Svelte](svelte/Typography.svelte) · [Angular](angular/Typography.ts) · [Astro](astro/Typography.astro) · [HTML](html/Typography.html) |
 | Logo | [Open](https://okkernoot.dev/lib/#/c/Logo) | [React](react/Logo.tsx) · [Vue](vue/Logo.vue) · [Svelte](svelte/Logo.svelte) · [Angular](angular/Logo.ts) · [Astro](astro/Logo.astro) · [HTML](html/Logo.html) |
+| Keyboard keys | [Open](https://okkernoot.dev/lib/#/c/Kbd) | [React](react/Kbd.tsx) · [Vue](vue/Kbd.vue) · [Svelte](svelte/Kbd.svelte) · [Angular](angular/Kbd.ts) · [Astro](astro/Kbd.astro) · [HTML](html/Kbd.html) |
 
 ### Buttons
 
@@ -115,6 +125,8 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Shortcut recorder | [Open](https://okkernoot.dev/lib/#/c/ShortcutRecorder) | [React](react/ShortcutRecorder.tsx) · [Vue](vue/ShortcutRecorder.vue) · [Svelte](svelte/ShortcutRecorder.svelte) · [Angular](angular/ShortcutRecorder.ts) · [Astro](astro/ShortcutRecorder.astro) · [HTML](html/ShortcutRecorder.html) |
 | Billing toggle | [Open](https://okkernoot.dev/lib/#/c/BillingToggle) | [React](react/BillingToggle.tsx) · [Vue](vue/BillingToggle.vue) · [Svelte](svelte/BillingToggle.svelte) · [Angular](angular/BillingToggle.ts) · [Astro](astro/BillingToggle.astro) · [HTML](html/BillingToggle.html) |
 | Date picker | [Open](https://okkernoot.dev/lib/#/c/DatePicker) | [React](react/DatePicker.tsx) · [Vue](vue/DatePicker.vue) · [Svelte](svelte/DatePicker.svelte) · [Angular](angular/DatePicker.ts) · [Astro](astro/DatePicker.astro) · [HTML](html/DatePicker.html) |
+| Text field that grows | [Open](https://okkernoot.dev/lib/#/c/Textarea) | [React](react/Textarea.tsx) · [Vue](vue/Textarea.vue) · [Svelte](svelte/Textarea.svelte) · [Angular](angular/Textarea.ts) · [Astro](astro/Textarea.astro) · [HTML](html/Textarea.html) |
+| Radio group | [Open](https://okkernoot.dev/lib/#/c/RadioGroup) | [React](react/RadioGroup.tsx) · [Vue](vue/RadioGroup.vue) · [Svelte](svelte/RadioGroup.svelte) · [Angular](angular/RadioGroup.ts) · [Astro](astro/RadioGroup.astro) · [HTML](html/RadioGroup.html) |
 
 ### Navigation
 
@@ -164,6 +176,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Uptime status | [Open](https://okkernoot.dev/lib/#/c/UptimeStatus) | [React](react/UptimeStatus.tsx) · [Vue](vue/UptimeStatus.vue) · [Svelte](svelte/UptimeStatus.svelte) · [Angular](angular/UptimeStatus.ts) · [Astro](astro/UptimeStatus.astro) · [HTML](html/UptimeStatus.html) |
 | Countdown | [Open](https://okkernoot.dev/lib/#/c/Countdown) | [React](react/Countdown.tsx) · [Vue](vue/Countdown.vue) · [Svelte](svelte/Countdown.svelte) · [Angular](angular/Countdown.ts) · [Astro](astro/Countdown.astro) · [HTML](html/Countdown.html) |
 | Text loaders | [Open](https://okkernoot.dev/lib/#/c/TextLoaders) | [React](react/TextLoaders.tsx) · [Vue](vue/TextLoaders.vue) · [Svelte](svelte/TextLoaders.svelte) · [Angular](angular/TextLoaders.ts) · [Astro](astro/TextLoaders.astro) · [HTML](html/TextLoaders.html) |
+| Spinners | [Open](https://okkernoot.dev/lib/#/c/Spinner) | [React](react/Spinner.tsx) · [Vue](vue/Spinner.vue) · [Svelte](svelte/Spinner.svelte) · [Angular](angular/Spinner.ts) · [Astro](astro/Spinner.astro) · [HTML](html/Spinner.html) |
 
 ### People
 
@@ -208,6 +221,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Metric ticker | [Open](https://okkernoot.dev/lib/#/c/MetricTicker) | [React](react/MetricTicker.tsx) · [Vue](vue/MetricTicker.vue) · [Svelte](svelte/MetricTicker.svelte) · [Angular](angular/MetricTicker.ts) · [Astro](astro/MetricTicker.astro) · [HTML](html/MetricTicker.html) |
 | Metric trio | [Open](https://okkernoot.dev/lib/#/c/MetricTrio) | [React](react/MetricTrio.tsx) · [Vue](vue/MetricTrio.vue) · [Svelte](svelte/MetricTrio.svelte) · [Angular](angular/MetricTrio.ts) · [Astro](astro/MetricTrio.astro) · [HTML](html/MetricTrio.html) |
 | View switch | [Open](https://okkernoot.dev/lib/#/c/ViewSwitch) | [React](react/ViewSwitch.tsx) · [Vue](vue/ViewSwitch.vue) · [Svelte](svelte/ViewSwitch.svelte) · [Angular](angular/ViewSwitch.ts) · [Astro](astro/ViewSwitch.astro) · [HTML](html/ViewSwitch.html) |
+| Rows with an action | [Open](https://okkernoot.dev/lib/#/c/ItemList) | [React](react/ItemList.tsx) · [Vue](vue/ItemList.vue) · [Svelte](svelte/ItemList.svelte) · [Angular](angular/ItemList.ts) · [Astro](astro/ItemList.astro) · [HTML](html/ItemList.html) |
 
 ### Cards
 
@@ -244,6 +258,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Expandable text | [Open](https://okkernoot.dev/lib/#/c/ExpandableText) | [React](react/ExpandableText.tsx) · [Vue](vue/ExpandableText.vue) · [Svelte](svelte/ExpandableText.svelte) · [Angular](angular/ExpandableText.ts) · [Astro](astro/ExpandableText.astro) · [HTML](html/ExpandableText.html) |
 | To-do list | [Open](https://okkernoot.dev/lib/#/c/Todo) | [React](react/Todo.tsx) · [Vue](vue/Todo.vue) · [Svelte](svelte/Todo.svelte) · [Angular](angular/Todo.ts) · [Astro](astro/Todo.astro) · [HTML](html/Todo.html) |
 | Timeline | [Open](https://okkernoot.dev/lib/#/c/Timeline) | [React](react/Timeline.tsx) · [Vue](vue/Timeline.vue) · [Svelte](svelte/Timeline.svelte) · [Angular](angular/Timeline.ts) · [Astro](astro/Timeline.astro) · [HTML](html/Timeline.html) |
+| Install command tabs | [Open](https://okkernoot.dev/lib/#/c/InstallTabs) | [React](react/InstallTabs.tsx) · [Vue](vue/InstallTabs.vue) · [Svelte](svelte/InstallTabs.svelte) · [Angular](angular/InstallTabs.ts) · [Astro](astro/InstallTabs.astro) · [HTML](html/InstallTabs.html) |
 
 ### Layout
 
@@ -251,6 +266,10 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | --- | --- | --- |
 | Accordion | [Open](https://okkernoot.dev/lib/#/c/Accordion) | [React](react/Accordion.tsx) · [Vue](vue/Accordion.vue) · [Svelte](svelte/Accordion.svelte) · [Angular](angular/Accordion.ts) · [Astro](astro/Accordion.astro) · [HTML](html/Accordion.html) |
 | Resizable panels | [Open](https://okkernoot.dev/lib/#/c/ResizablePanels) | [React](react/ResizablePanels.tsx) · [Vue](vue/ResizablePanels.vue) · [Svelte](svelte/ResizablePanels.svelte) · [Angular](angular/ResizablePanels.ts) · [Astro](astro/ResizablePanels.astro) · [HTML](html/ResizablePanels.html) |
+| Scroll area | [Open](https://okkernoot.dev/lib/#/c/ScrollArea) | [React](react/ScrollArea.tsx) · [Vue](vue/ScrollArea.vue) · [Svelte](svelte/ScrollArea.svelte) · [Angular](angular/ScrollArea.ts) · [Astro](astro/ScrollArea.astro) · [HTML](html/ScrollArea.html) |
+| Separator | [Open](https://okkernoot.dev/lib/#/c/Separator) | [React](react/Separator.tsx) · [Vue](vue/Separator.vue) · [Svelte](svelte/Separator.svelte) · [Angular](angular/Separator.ts) · [Astro](astro/Separator.astro) · [HTML](html/Separator.html) |
+| Right to left | [Open](https://okkernoot.dev/lib/#/c/RightToLeft) | [React](react/RightToLeft.tsx) · [Vue](vue/RightToLeft.vue) · [Svelte](svelte/RightToLeft.svelte) · [Angular](angular/RightToLeft.ts) · [Astro](astro/RightToLeft.astro) · [HTML](html/RightToLeft.html) |
+| Fold open | [Open](https://okkernoot.dev/lib/#/c/Collapsible) | [React](react/Collapsible.tsx) · [Vue](vue/Collapsible.vue) · [Svelte](svelte/Collapsible.svelte) · [Angular](angular/Collapsible.ts) · [Astro](astro/Collapsible.astro) · [HTML](html/Collapsible.html) |
 
 ### Emoji
 
@@ -282,6 +301,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Transitions | [Open](https://okkernoot.dev/lib/#/c/Transitions) | [React](react/Transitions.tsx) · [Vue](vue/Transitions.vue) · [Svelte](svelte/Transitions.svelte) · [Angular](angular/Transitions.ts) · [Astro](astro/Transitions.astro) · [HTML](html/Transitions.html) |
 | Animated number | [Open](https://okkernoot.dev/lib/#/c/AnimatedNumber) | [React](react/AnimatedNumber.tsx) · [Vue](vue/AnimatedNumber.vue) · [Svelte](svelte/AnimatedNumber.svelte) · [Angular](angular/AnimatedNumber.ts) · [Astro](astro/AnimatedNumber.astro) · [HTML](html/AnimatedNumber.html) |
 | Logo letters | [Open](https://okkernoot.dev/lib/#/c/LogoLetters) | [React](react/LogoLetters.tsx) · [Vue](vue/LogoLetters.vue) · [Svelte](svelte/LogoLetters.svelte) · [Angular](angular/LogoLetters.ts) · [Astro](astro/LogoLetters.astro) · [HTML](html/LogoLetters.html) |
+| Day and night switch | [Open](https://okkernoot.dev/lib/#/c/ThemeSwitch) | [React](react/ThemeSwitch.tsx) · [Vue](vue/ThemeSwitch.vue) · [Svelte](svelte/ThemeSwitch.svelte) · [Angular](angular/ThemeSwitch.ts) · [Astro](astro/ThemeSwitch.astro) · [HTML](html/ThemeSwitch.html) |
 
 ### Booking
 
@@ -359,6 +379,7 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | --- | --- | --- |
 | Changelog | [Open](https://okkernoot.dev/lib/#/c/Changelog) | [React](react/Changelog.tsx) · [Vue](vue/Changelog.vue) · [Svelte](svelte/Changelog.svelte) · [Angular](angular/Changelog.ts) · [Astro](astro/Changelog.astro) · [HTML](html/Changelog.html) |
 | Social post | [Open](https://okkernoot.dev/lib/#/c/FeedPost) | [React](react/FeedPost.tsx) · [Vue](vue/FeedPost.vue) · [Svelte](svelte/FeedPost.svelte) · [Angular](angular/FeedPost.ts) · [Astro](astro/FeedPost.astro) · [HTML](html/FeedPost.html) |
+| Terms | [Open](https://okkernoot.dev/lib/#/c/LegalPage) | [React](react/LegalPage.tsx) · [Vue](vue/LegalPage.vue) · [Svelte](svelte/LegalPage.svelte) · [Angular](angular/LegalPage.ts) · [Astro](astro/LegalPage.astro) · [HTML](html/LegalPage.html) |
 
 ### AI
 
@@ -368,6 +389,9 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Chat bubbles | [Open](https://okkernoot.dev/lib/#/c/ChatBubbles) | [React](react/ChatBubbles.tsx) · [Vue](vue/ChatBubbles.vue) · [Svelte](svelte/ChatBubbles.svelte) · [Angular](angular/ChatBubbles.ts) · [Astro](astro/ChatBubbles.astro) · [HTML](html/ChatBubbles.html) |
 | Answer sources | [Open](https://okkernoot.dev/lib/#/c/AnswerSources) | [React](react/AnswerSources.tsx) · [Vue](vue/AnswerSources.vue) · [Svelte](svelte/AnswerSources.svelte) · [Angular](angular/AnswerSources.ts) · [Astro](astro/AnswerSources.astro) · [HTML](html/AnswerSources.html) |
 | Dictation button | [Open](https://okkernoot.dev/lib/#/c/DictationButton) | [React](react/DictationButton.tsx) · [Vue](vue/DictationButton.vue) · [Svelte](svelte/DictationButton.svelte) · [Angular](angular/DictationButton.ts) · [Astro](astro/DictationButton.astro) · [HTML](html/DictationButton.html) |
+| Chat with a way back | [Open](https://okkernoot.dev/lib/#/c/ChatRewind) | [React](react/ChatRewind.tsx) · [Vue](vue/ChatRewind.vue) · [Svelte](svelte/ChatRewind.svelte) · [Angular](angular/ChatRewind.ts) · [Astro](astro/ChatRewind.astro) · [HTML](html/ChatRewind.html) |
+| Answer that scrolls along | [Open](https://okkernoot.dev/lib/#/c/ChatStream) | [React](react/ChatStream.tsx) · [Vue](vue/ChatStream.vue) · [Svelte](svelte/ChatStream.svelte) · [Angular](angular/ChatStream.ts) · [Astro](astro/ChatStream.astro) · [HTML](html/ChatStream.html) |
+| Attached files | [Open](https://okkernoot.dev/lib/#/c/Attachments) | [React](react/Attachments.tsx) · [Vue](vue/Attachments.vue) · [Svelte](svelte/Attachments.svelte) · [Angular](angular/Attachments.ts) · [Astro](astro/Attachments.astro) · [HTML](html/Attachments.html) |
 
 ### Agents
 
@@ -384,6 +408,8 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Search results | [Open](https://okkernoot.dev/lib/#/c/SearchResults) | [React](react/SearchResults.tsx) · [Vue](vue/SearchResults.vue) · [Svelte](svelte/SearchResults.svelte) · [Angular](angular/SearchResults.ts) · [Astro](astro/SearchResults.astro) · [HTML](html/SearchResults.html) |
 | Thank you | [Open](https://okkernoot.dev/lib/#/c/ThankYou) | [React](react/ThankYou.tsx) · [Vue](vue/ThankYou.vue) · [Svelte](svelte/ThankYou.svelte) · [Angular](angular/ThankYou.ts) · [Astro](astro/ThankYou.astro) · [HTML](html/ThankYou.html) |
 | Parcel card | [Open](https://okkernoot.dev/lib/#/c/ParcelCard) | [React](react/ParcelCard.tsx) · [Vue](vue/ParcelCard.vue) · [Svelte](svelte/ParcelCard.svelte) · [Angular](angular/ParcelCard.ts) · [Astro](astro/ParcelCard.astro) · [HTML](html/ParcelCard.html) |
+| Shipping cost | [Open](https://okkernoot.dev/lib/#/c/ShippingCost) | [React](react/ShippingCost.tsx) · [Vue](vue/ShippingCost.vue) · [Svelte](svelte/ShippingCost.svelte) · [Angular](angular/ShippingCost.ts) · [Astro](astro/ShippingCost.astro) · [HTML](html/ShippingCost.html) |
+| Return an order | [Open](https://okkernoot.dev/lib/#/c/ReturnOrder) | [React](react/ReturnOrder.tsx) · [Vue](vue/ReturnOrder.vue) · [Svelte](svelte/ReturnOrder.svelte) · [Angular](angular/ReturnOrder.ts) · [Astro](astro/ReturnOrder.astro) · [HTML](html/ReturnOrder.html) |
 
 ### Money
 
@@ -392,6 +418,23 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Invoice | [Open](https://okkernoot.dev/lib/#/c/Invoice) | [React](react/Invoice.tsx) · [Vue](vue/Invoice.vue) · [Svelte](svelte/Invoice.svelte) · [Angular](angular/Invoice.ts) · [Astro](astro/Invoice.astro) · [HTML](html/Invoice.html) |
 | Spend alert | [Open](https://okkernoot.dev/lib/#/c/SpendAlert) | [React](react/SpendAlert.tsx) · [Vue](vue/SpendAlert.vue) · [Svelte](svelte/SpendAlert.svelte) · [Angular](angular/SpendAlert.ts) · [Astro](astro/SpendAlert.astro) · [HTML](html/SpendAlert.html) |
 | Referral card | [Open](https://okkernoot.dev/lib/#/c/ReferralCard) | [React](react/ReferralCard.tsx) · [Vue](vue/ReferralCard.vue) · [Svelte](svelte/ReferralCard.svelte) · [Angular](angular/ReferralCard.ts) · [Astro](astro/ReferralCard.astro) · [HTML](html/ReferralCard.html) |
+
+### Fintech
+
+| Part | Try it | Code |
+| --- | --- | --- |
+| Six features in joined cells | [Open](https://okkernoot.dev/lib/#/c/CellFeatures) | [React](react/CellFeatures.tsx) · [Vue](vue/CellFeatures.vue) · [Svelte](svelte/CellFeatures.svelte) · [Angular](angular/CellFeatures.ts) · [Astro](astro/CellFeatures.astro) · [HTML](html/CellFeatures.html) |
+| Four numbers with their days | [Open](https://okkernoot.dev/lib/#/c/StatCells) | [React](react/StatCells.tsx) · [Vue](vue/StatCells.vue) · [Svelte](svelte/StatCells.svelte) · [Angular](angular/StatCells.ts) · [Astro](astro/StatCells.astro) · [HTML](html/StatCells.html) |
+| Square buttons | [Open](https://okkernoot.dev/lib/#/c/SharpButtons) | [React](react/SharpButtons.tsx) · [Vue](vue/SharpButtons.vue) · [Svelte](svelte/SharpButtons.svelte) · [Angular](angular/SharpButtons.ts) · [Astro](astro/SharpButtons.astro) · [HTML](html/SharpButtons.html) |
+
+### Line art
+
+| Part | Try it | Code |
+| --- | --- | --- |
+| Six reasons with a drawing | [Open](https://okkernoot.dev/lib/#/c/LineSigns) | [React](react/LineSigns.tsx) · [Vue](vue/LineSigns.vue) · [Svelte](svelte/LineSigns.svelte) · [Angular](angular/LineSigns.ts) · [Astro](astro/LineSigns.astro) · [HTML](html/LineSigns.html) |
+| Three stories, one wide | [Open](https://okkernoot.dev/lib/#/c/StoryCards) | [React](react/StoryCards.tsx) · [Vue](vue/StoryCards.vue) · [Svelte](svelte/StoryCards.svelte) · [Angular](angular/StoryCards.ts) · [Astro](astro/StoryCards.astro) · [HTML](html/StoryCards.html) |
+| Questions on a plane | [Open](https://okkernoot.dev/lib/#/c/PlaneFaq) | [React](react/PlaneFaq.tsx) · [Vue](vue/PlaneFaq.vue) · [Svelte](svelte/PlaneFaq.svelte) · [Angular](angular/PlaneFaq.ts) · [Astro](astro/PlaneFaq.astro) · [HTML](html/PlaneFaq.html) |
+| Button that floats along | [Open](https://okkernoot.dev/lib/#/c/FloatingCall) | [React](react/FloatingCall.tsx) · [Vue](vue/FloatingCall.vue) · [Svelte](svelte/FloatingCall.svelte) · [Angular](angular/FloatingCall.ts) · [Astro](astro/FloatingCall.astro) · [HTML](html/FloatingCall.html) |
 
 ### Settings
 
@@ -415,6 +458,8 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Activity feed | [Open](https://okkernoot.dev/lib/#/c/ActivityFeed) | [React](react/ActivityFeed.tsx) · [Vue](vue/ActivityFeed.vue) · [Svelte](svelte/ActivityFeed.svelte) · [Angular](angular/ActivityFeed.ts) · [Astro](astro/ActivityFeed.astro) · [HTML](html/ActivityFeed.html) |
 | Deploy list | [Open](https://okkernoot.dev/lib/#/c/DeployList) | [React](react/DeployList.tsx) · [Vue](vue/DeployList.vue) · [Svelte](svelte/DeployList.svelte) · [Angular](angular/DeployList.ts) · [Astro](astro/DeployList.astro) · [HTML](html/DeployList.html) |
 | Kanban | [Open](https://okkernoot.dev/lib/#/c/Kanban) | [React](react/Kanban.tsx) · [Vue](vue/Kanban.vue) · [Svelte](svelte/Kanban.svelte) · [Angular](angular/Kanban.ts) · [Astro](astro/Kanban.astro) · [HTML](html/Kanban.html) |
+| Leaderboard | [Open](https://okkernoot.dev/lib/#/c/Leaderboard) | [React](react/Leaderboard.tsx) · [Vue](vue/Leaderboard.vue) · [Svelte](svelte/Leaderboard.svelte) · [Angular](angular/Leaderboard.ts) · [Astro](astro/Leaderboard.astro) · [HTML](html/Leaderboard.html) |
+| Error with its trace | [Open](https://okkernoot.dev/lib/#/c/StackTrace) | [React](react/StackTrace.tsx) · [Vue](vue/StackTrace.vue) · [Svelte](svelte/StackTrace.svelte) · [Angular](angular/StackTrace.ts) · [Astro](astro/StackTrace.astro) · [HTML](html/StackTrace.html) |
 
 ### Portfolio
 
@@ -462,6 +507,8 @@ Okkernoot has 617 parts. The other 409 are Pro, one payment of €49.99 without 
 | Sign in split | [Open](https://okkernoot.dev/lib/#/c/SignInSplit) | [React](react/SignInSplit.tsx) · [Vue](vue/SignInSplit.vue) · [Svelte](svelte/SignInSplit.svelte) · [Angular](angular/SignInSplit.ts) · [Astro](astro/SignInSplit.astro) · [HTML](html/SignInSplit.html) |
 | Magic link | [Open](https://okkernoot.dev/lib/#/c/MagicLink) | [React](react/MagicLink.tsx) · [Vue](vue/MagicLink.vue) · [Svelte](svelte/MagicLink.svelte) · [Angular](angular/MagicLink.ts) · [Astro](astro/MagicLink.astro) · [HTML](html/MagicLink.html) |
 | Page not found | [Open](https://okkernoot.dev/lib/#/c/NotFound) | [React](react/NotFound.tsx) · [Vue](vue/NotFound.vue) · [Svelte](svelte/NotFound.svelte) · [Angular](angular/NotFound.ts) · [Astro](astro/NotFound.astro) · [HTML](html/NotFound.html) |
+| Password reset | [Open](https://okkernoot.dev/lib/#/c/PasswordReset) | [React](react/PasswordReset.tsx) · [Vue](vue/PasswordReset.vue) · [Svelte](svelte/PasswordReset.svelte) · [Angular](angular/PasswordReset.ts) · [Astro](astro/PasswordReset.astro) · [HTML](html/PasswordReset.html) |
+| Confirm your email | [Open](https://okkernoot.dev/lib/#/c/VerifyEmail) | [React](react/VerifyEmail.tsx) · [Vue](vue/VerifyEmail.vue) · [Svelte](svelte/VerifyEmail.svelte) · [Angular](angular/VerifyEmail.ts) · [Astro](astro/VerifyEmail.astro) · [HTML](html/VerifyEmail.html) |
 
 ### Mobile
 

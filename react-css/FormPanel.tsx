@@ -103,7 +103,7 @@ export function FormPanel() {
         <div className="cf-fpanel__bg">
           <div className="cf-scr__h">
             <h2
-              style={{ margin: "0 auto 0 0", font: "400 26px/32px var(--font-sans)", letterSpacing: "-0.04em" }}
+              style={{ margin: "0 auto 0 0", font: "400 24px/28px var(--font-sans)", letterSpacing: "-0.04em" }}
             >
               Companies
             </h2>

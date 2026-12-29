@@ -71,8 +71,8 @@ export function Sparkline() {
         <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
           <defs>
             <linearGradient id="spf" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="var(--ink-strong)" stopOpacity=".14" />
-              <stop offset="1" stopColor="var(--ink-strong)" stopOpacity="0" />
+              <stop offset="0" stopColor="var(--data)" stopOpacity=".14" />
+              <stop offset="1" stopColor="var(--data)" stopOpacity="0" />
             </linearGradient>
           </defs>
         </svg>

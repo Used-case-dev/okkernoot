@@ -28,8 +28,8 @@ export function MetricTrio() {
                 <circle className="f" cx="82" cy="82" r="78" />
                 <circle className="p" cx="82" cy="82" r="29" pathLength="1" />
                 <g className="k" />
-                <line className="h" x1="82" y1="82" x2="82" y2="48" strokeWidth="5" />
-                <line className="m" x1="82" y1="82" x2="82" y2="26" strokeWidth="3" />
+                <line className="h" x1="82" y1="82" x2="82" y2="48" strokeWidth="1" />
+                <line className="m" x1="82" y1="82" x2="82" y2="26" strokeWidth="1" />
                 <circle cx="82" cy="82" r="5" fill="var(--ink-strong)" />
               </svg>
             </div>

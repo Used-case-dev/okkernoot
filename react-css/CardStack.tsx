@@ -71,7 +71,7 @@ export function CardStack() {
   return (
     <div className="okk" data-okk="CardStack" ref={root}>
       <div
-        style={{ padding: "28px", display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}
+        style={{ padding: "28px", display: "flex", flexDirection: "column", alignItems: "center", gap: "16px" }}
       >
         <div className="cf-cstack" id="cs">
           <figure className="cf-cstack__c" data-part="card" data-drag="" style={{ margin: "0" }}>

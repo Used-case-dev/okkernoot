@@ -25,7 +25,7 @@ export function Notifications() {
       >
         <div style={{ display: "flex", alignItems: "center", marginBottom: "8px" }}>
           <span className="cf-h2" style={{ marginRight: "auto" }}>Notifications</span>
-          <button data-part="mark-all-read" className="cf-btn" style={{ height: "30px", fontSize: "13px" }}>Mark all read</button>
+          <button data-part="mark-all-read" className="cf-btn" style={{ height: "28px", fontSize: "14px" }}>Mark all read</button>
         </div>
         <div data-part="message" className="cf-note">
           <span className="cf-av"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="" /></span>

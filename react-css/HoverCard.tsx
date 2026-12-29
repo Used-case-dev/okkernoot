@@ -46,7 +46,7 @@ export function HoverCard() {
       <div
         style={{ padding: "30px 28px", width: "100%", maxWidth: "600px", margin: "0 auto", boxSizing: "border-box", minHeight: "287px" }}
       >
-        <p style={{ margin: "0", font: "400 15px/27px var(--font-sans)", color: "var(--ink)" }}>
+        <p style={{ margin: "0", font: "400 16px/24px var(--font-sans)", color: "var(--ink)" }}>
           The new intake was written by{" "}<span className="cf-hc is-open">
             <a data-part="person" tabIndex={0}>Sanne Visser</a>
             <span className="cf-hc__card" role="tooltip">

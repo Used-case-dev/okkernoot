@@ -9,7 +9,7 @@ export function Typography() {
     <div className="okk" data-okk="Typography">
       <div
         className="cf-col cf-stagger"
-        style={{ gap: "14px", width: "100%", maxWidth: "487px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ gap: "12px", width: "100%", maxWidth: "487px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-meta">Typography</div>
         <h1 className="cf-display">We grow with<br />our people.</h1>

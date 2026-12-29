@@ -45,22 +45,22 @@ export function ImageCompare() {
             />
           </div>
           <span
-            className="absolute top-3 py-1 px-[9px] rounded-[7px] bg-[rgba(255,255,255,.82)] text-[12px]/[16px] font-medium text-[#111] backdrop-blur-[8px] [font-feature-settings:normal]"
+            className="absolute top-3 py-1 px-2 rounded-[8px] bg-[rgba(255,255,255,.82)] text-[12px]/[16px] font-medium text-[#111] backdrop-blur-[8px] [font-feature-settings:normal]"
             style={{ left: "12px" }}
           >
             Before
           </span>
           <span
-            className="absolute top-3 py-1 px-[9px] rounded-[7px] bg-[rgba(255,255,255,.82)] text-[12px]/[16px] font-medium text-[#111] backdrop-blur-[8px] [font-feature-settings:normal]"
+            className="absolute top-3 py-1 px-2 rounded-[8px] bg-[rgba(255,255,255,.82)] text-[12px]/[16px] font-medium text-[#111] backdrop-blur-[8px] [font-feature-settings:normal]"
             style={{ right: "12px" }}
           >
             After
           </span>
           <div
-            className="absolute inset-y-0 left-[var(--x,50%)] w-0.5 -ml-px bg-white shadow-[0_0_12px_rgba(0,0,0,.25)]"
+            className="absolute inset-y-0 left-[var(--x,50%)] w-px ml-[-.5px] bg-white shadow-(--shadow-knob)"
           >
             <span
-              className="absolute top-1/2 left-1/2 grid items-center justify-items-center size-9 -mt-4.5 mr-0 mb-0 -ml-4.5 rounded-full bg-white text-[#111] shadow-[0_2px_10px_rgba(0,0,0,.2)]"
+              className="absolute top-1/2 left-1/2 grid items-center justify-items-center size-9 -mt-4.5 mr-0 mb-0 -ml-4.5 rounded-full bg-white text-[#111] shadow-(--shadow-knob)"
             >
               <svg
                 viewBox="0 0 24 24"

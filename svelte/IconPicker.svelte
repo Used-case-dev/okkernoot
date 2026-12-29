@@ -79,23 +79,23 @@
 
 <div class="okk" data-okk="IconPicker" use:start>
   <div
-    class="relative w-full max-w-110 my-0 mx-auto py-0 px-3 text-[15px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+    class="relative w-full max-w-110 my-0 mx-auto py-0 px-3 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
     id="ic"
   >
-    <div class="cf-icp-d flex items-center gap-4 mb-4.5">
+    <div class="cf-icp-d flex items-center gap-4 mb-4">
       <span
         class="first:size-18 first:rounded-[24px] first:flex-none first:bg-(--action) first:text-(--on-action) first:grid first:items-center first:justify-items-center"
       ></span>
       <span
         class="first:size-18 first:rounded-[24px] first:flex-none first:bg-(--action) first:text-(--on-action) first:grid first:items-center first:justify-items-center"
-      ><h2 class="m-0 text-[29px]/[34px] font-normal tracking-[-.05em] text-(--ink-strong)">Open day</h2> Where the plan for January lives</span>
+      ><h2 class="m-0 text-[32px]/[36px] font-normal tracking-[-.035em] text-(--ink-strong)">Open day</h2> Where the plan for January lives</span>
     </div>
     <div
-      class="p-3 rounded-[30px] bg-(--surface-raised) shadow-[0_0_0_1px_var(--line),0_34px_64px_-40px_rgba(10,10,11,.45)] [&_input]:py-0 [&_input]:px-4.5 [&_input]:rounded-[20px] [&_input]:border-0 [&_input]:text-[16px]/[22px] [&_input]:w-full [&_input]:h-11.5 [&_input]:outline-none [&_input]:bg-(--surface-sunk) [&_input]:font-normal [&_input]:text-(--ink-strong)"
+      class="p-3 rounded-[32px] bg-(--surface-raised) shadow-(--shadow-pop) [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-full [&_input]:border-0 [&_input]:text-[16px]/[24px] [&_input]:w-full [&_input]:h-11 [&_input]:outline-none [&_input]:bg-(--surface-sunk) [&_input]:font-normal [&_input]:text-(--ink-strong)"
     >
       <input data-part="search-an-icon" aria-label="Search an icon" placeholder="Search, for example money">
       <div
-        class="cf-icp-g grid grid-cols-8 gap-0.5 h-59 mt-2.5 overflow-y-auto [align-content:start] [scrollbar-width:none] [&_button]:p-0 [&_button]:rounded-[34%] [&_button]:border-0 [&_button]:aspect-square [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-strong) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:transition-[background-color] [&_button]:duration-150 [&_button]:ease-[ease] [&_button:hover]:bg-(--surface-sunk) [&&_button.on]:bg-(--surface-chip) [&_button[hidden]]:hidden"
+        class="cf-icp-g grid grid-cols-8 gap-0.5 h-59 mt-2 overflow-y-auto [align-content:start] [scrollbar-width:none] [&_button]:p-0 [&_button]:rounded-[34%] [&_button]:border-0 [&_button]:aspect-square [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-strong) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button]:[transition:background-color_.15s,scale_.3s_var(--spring)] [&_button:active]:scale-97 [&_button:hover]:bg-(--surface-sunk) [&&_button.on]:bg-(--surface-chip) [&_button[hidden]]:hidden"
         role="listbox"
         aria-label="Icons"
       >

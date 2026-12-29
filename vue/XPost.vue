@@ -89,7 +89,7 @@ onMounted(() => {
       if (!t) return;
       var o = document.createElement("div"),
         p = document.createElement("div");
-      o.className = "x-xp-o flex gap-2.5 px-0 pt-2.5 pb-2 text-[15px]/[21px] [&&_img]:size-8.5 [&_img]:rounded-full [&_img]:object-cover [&_b]:font-semibold [&_small]:text-[14px] [&_small]:text-(--ink-muted)";
+      o.className = "x-xp-o flex gap-2 py-2 px-0 text-[16px]/[24px] [&&_img]:size-8.5 [&_img]:rounded-full [&_img]:object-cover [&_b]:font-semibold [&_small]:text-[14px] [&_small]:text-(--ink-muted)";
       o.innerHTML = '<img src="https://okkernoot.dev/lib/media/photos/head-david.jpg" alt="">';
       p.innerHTML = "<b>You</b> <small>now</small><br>";
       p.append(t);
@@ -114,15 +114,15 @@ onBeforeUnmount(() => stop?.());
 
 <template>
   <div class="okk" data-okk="XPost" ref="root">
-    <section class="cf-k cf-kd x-xp grid items-center justify-items-center w-full py-7 px-4">
+    <section class="cf-k cf-kd x-xp grid items-center justify-items-center w-full py-8 px-4">
       <article
-        class="w-[min(500px,100%)] px-5 pt-5 pb-3 rounded-[28px] bg-(--surface-raised) text-[16px]/[23px] font-normal text-(--ink-strong) shadow-[0_1px_2px_#0a0a0b0a,0_24px_60px_-28px_#0a0a0b38] [font-feature-settings:normal]"
+        class="w-[min(500px,100%)] px-5 pt-5 pb-3 rounded-[24px] bg-(--surface-raised) text-[16px]/[24px] font-normal text-(--ink-strong) shadow-[0_1px_2px_#0a0a0b0a,0_24px_60px_-28px_#0a0a0b38] [font-feature-settings:normal]"
         aria-label="Post on X by Sanne Verhoef"
       >
         <header class="flex items-center gap-3 [&>img]:size-11.5 [&>img]:rounded-full [&>img]:object-cover">
           <img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt="" width="46" height="46">
           <div
-            class="flex-1 min-w-0 text-[15px]/[20px] [&_b]:gap-1 [&_b]:flex [&_b]:items-center [&_b]:font-semibold [&_b]:tracking-[-0.01em] [&_small]:gap-[5px] [&_small]:flex [&_small]:text-[14px] [&_small]:text-(--ink-muted) [&_small_span]:overflow-hidden [&_small_span]:text-ellipsis [&_small_span]:whitespace-nowrap"
+            class="flex-1 min-w-0 text-[16px]/[20px] [&_b]:gap-1 [&_b]:flex [&_b]:items-center [&_b]:font-semibold [&_b]:tracking-[-.01em] [&_small]:gap-1 [&_small]:flex [&_small]:text-[14px] [&_small]:text-(--ink-muted) [&_small_span]:overflow-hidden [&_small_span]:text-ellipsis [&_small_span]:whitespace-nowrap"
           ><b>Sanne Verhoef <svg viewBox="0 0 24 24" width="17" height="17" role="img" aria-label="Verified">
                 <path
                   fill="#1d9bf0"
@@ -154,21 +154,21 @@ onBeforeUnmount(() => stop?.());
             ></path>
           </svg>
         </header>
-        <p class="mx-0 mt-3.5 mb-0 text-pretty">Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip, <a
+        <p class="mx-0 mt-3 mb-0 text-pretty">Closed the laptop at four and took the long way home. Same route as every day, only now I looked up. Thanks for the tip, <a
             class="text-[#1277c4] [:is(.dark,[data-theme=dark])_&]:text-[#5cb8f7]!"
             data-part="profile"
             href="#joris"
           >@jorisbakker</a>.</p>
         <img
-          class="block w-full aspect-[16/10] mt-3.5 rounded-[18px] object-cover object-[50%_62%]"
+          class="block w-full aspect-[16/10] mt-3 rounded-[16px] object-cover object-[50%_62%]"
           src="https://okkernoot.dev/lib/media/photos/canal-bike.jpg"
           alt="Someone cycling along an Amsterdam canal in autumn light"
         >
         <p
-          class="flex flex-wrap gap-y-0 gap-x-1.5 mx-0 mt-3.5 mb-1.5 text-[14px]/[20px] text-(--ink-muted) [&_b]:font-semibold [&_b]:text-(--ink-strong)"
+          class="flex flex-wrap gap-y-0 gap-x-1.5 mx-0 mt-3 mb-1.5 text-[14px]/[20px] text-(--ink-muted) [&_b]:font-semibold [&_b]:text-(--ink-strong)"
         ><time datetime="2026-11-12T16:24">4:24 PM · Nov 12, 2026</time>·<span><b>48.2K</b> views</span></p>
         <div
-          class="x-xp-a flex justify-between my-0 mx-[-9px] [&_button]:py-0 [&_button]:gap-[5px] [&_button]:rounded-full [&_button]:text-[13.5px]/[18px] [&_button]:[--c:29_155_240] [&_button]:relative [&_button]:flex [&_button]:items-center [&_button]:h-10 [&_button]:pr-2.5 [&_button]:pl-[9px] [&_button]:tabular-nums [&_button]:text-(--ink-muted) [&_button]:transition-[color,background-color] [&_button]:duration-200 [&_button]:ease-[ease] [&_svg]:overflow-visible [&_svg]:size-5 [&_svg]:fill-none [&_svg]:stroke-current [&_svg]:[stroke-width:1.7] [&_svg]:[stroke-linecap:round] [&_svg]:[stroke-linejoin:round] [&_i]:-m-0.5 [&_i]:size-1 [&_i]:rounded-full [&_i]:absolute [&_i]:left-[19px] [&_i]:top-5 [&_i]:bg-[rgb(var(--c))] [&_i]:pointer-events-none [&_span]:overflow-hidden [&_span]:inline-block [&_span]:h-4.5 [&_span_em]:block [&_span_em]:not-italic [&_[data-a=repost]]:[--c:0_150_100] [&_[data-a=like]]:[--c:224_36_94] [&_button:hover]:bg-[rgb(var(--c)_/_0.1)] [&_button:hover]:text-[rgb(var(--c))] [&_button[aria-pressed=true]]:text-[rgb(var(--c))]"
+          class="x-xp-a flex justify-between my-0 -mx-2 [&_button]:py-0 [&_button]:px-2 [&_button]:gap-1 [&_button]:rounded-full [&_button]:text-[14px]/[20px] [&_button]:[--c:29_155_240] [&_button]:relative [&_button]:flex [&_button]:items-center [&_button]:h-9 [&_button]:tabular-nums [&_button]:text-(--ink-muted) [&_button]:[transition:color_0.2s,background-color_0.2s,scale_.3s_var(--spring)] [&_svg]:overflow-visible [&_svg]:size-5 [&_svg]:fill-none [&_svg]:stroke-current [&_svg]:[stroke-width:1.7] [&_svg]:[stroke-linecap:round] [&_svg]:[stroke-linejoin:round] [&_i]:-m-0.5 [&_i]:size-1 [&_i]:rounded-full [&_i]:absolute [&_i]:left-[19px] [&_i]:top-5 [&_i]:bg-[rgb(var(--c))] [&_i]:pointer-events-none [&_span]:overflow-hidden [&_span]:inline-block [&_span]:h-4.5 [&_span_em]:block [&_span_em]:not-italic [&_[data-a=repost]]:[--c:0_150_100] [&_[data-a=like]]:[--c:224_36_94] [&_button:active]:scale-97 [&_button:hover]:bg-[rgb(var(--c)_/_0.1)] [&_button:hover]:text-[rgb(var(--c))] [&_button[aria-pressed=true]]:text-[rgb(var(--c))]"
         ><button
             data-part="reply"
             type="button"
@@ -244,7 +244,7 @@ onBeforeUnmount(() => stop?.());
             </svg>
           </button></div>
         <div
-          class="x-xp-r grid grid-rows-[0fr] transition-[grid-template-rows] duration-360 ease-(--ease-out) [&>div]:py-0 [&>div]:px-1 [&>div]:my-0 [&>div]:-mx-1 [&>div]:overflow-hidden [&>div]:min-h-0 [&_form]:py-[5px] [&_form]:my-2 [&_form]:mx-0 [&_form]:gap-2.5 [&_form]:rounded-full [&_form]:flex [&_form]:items-center [&_form]:pr-[5px] [&_form]:pl-4 [&_form]:bg-(--surface-sunk) [&_input]:border-0 [&_input]:text-[15px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-9 [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-muted) [&_form_button]:py-0 [&_form_button]:px-4 [&_form_button]:rounded-full [&_form_button]:h-9 [&_form_button]:bg-(--action) [&_form_button]:text-[14px] [&_form_button]:font-medium [&_form_button]:text-(--on-action) [&_form_button]:transition-opacity [&_form_button]:duration-200 [&_form_button]:ease-[ease] [&.is-open]:grid-rows-[1fr] [&_form_button:disabled]:opacity-35 [&_form_button:disabled]:cursor-default"
+          class="x-xp-r grid grid-rows-[0fr] transition-[grid-template-rows] duration-360 ease-(--ease-out) [&>div]:py-0 [&>div]:px-1 [&>div]:my-0 [&>div]:-mx-1 [&>div]:overflow-hidden [&>div]:min-h-0 [&_form]:py-1 [&_form]:my-2 [&_form]:mx-0 [&_form]:gap-2 [&_form]:rounded-full [&_form]:flex [&_form]:items-center [&_form]:pr-1 [&_form]:pl-4 [&_form]:bg-(--surface-sunk) [&_input]:border-0 [&_input]:text-[16px]/[20px] [&_input]:flex-1 [&_input]:min-w-0 [&_input]:h-9 [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-muted) [&_form_button]:py-0 [&_form_button]:px-4 [&_form_button]:rounded-full [&_form_button]:h-9 [&_form_button]:bg-(--action) [&_form_button]:text-[14px] [&_form_button]:font-medium [&_form_button]:text-(--on-action) [&_form_button]:transition-opacity [&_form_button]:duration-200 [&_form_button]:ease-[ease] [&.is-open]:grid-rows-[1fr] [&_form_button:disabled]:opacity-35 [&_form_button:disabled]:cursor-default"
         >
           <div>
             <form data-part="form">

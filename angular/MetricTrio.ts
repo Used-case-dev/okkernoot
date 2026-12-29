@@ -11,12 +11,12 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="x-mt grid grid-cols-3 gap-y-10 gap-x-12 w-full max-w-240 my-0 mx-auto py-13 px-8 text-[15.5px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:py-8 max-[760px]:px-6 max-[760px]:gap-11 max-[760px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
+      class="x-mt grid grid-cols-3 gap-y-10 gap-x-12 w-full max-w-240 my-0 mx-auto py-16 px-8 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:py-8 max-[760px]:px-6 max-[760px]:gap-12 max-[760px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
       id="x-mt"
     >
-      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6.5 max-[760px]:h-auto max-[760px]:mb-5">
+      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6 max-[760px]:h-auto max-[760px]:mb-5">
           <div
-            class="x-mt-c relative size-41 [&_line]:stroke-(--ink-strong) [&_line]:[stroke-linecap:round] [&_.t]:stroke-(--ink-faint) [&_.t]:[stroke-width:1.5]"
+            class="x-mt-c relative size-41 [&_line]:stroke-(--ink-strong) [&_line]:[stroke-linecap:round] [&_.t]:stroke-(--ink-faint) [&_.t]:stroke-1"
           >
             <svg class="size-full overflow-visible" viewBox="0 0 164 164" aria-hidden="true">
               <circle
@@ -33,24 +33,24 @@ import { mount } from "./okkernoot.js";
                 pathLength="1"
               ></circle>
               <g class="k"></g>
-              <line class="h" x1="82" y1="82" x2="82" y2="48" stroke-width="5"></line>
-              <line class="m" x1="82" y1="82" x2="82" y2="26" stroke-width="3"></line>
+              <line class="h" x1="82" y1="82" x2="82" y2="48" stroke-width="1"></line>
+              <line class="m" x1="82" y1="82" x2="82" y2="26" stroke-width="1"></line>
               <circle cx="82" cy="82" r="5" fill="var(--ink-strong)"></circle>
             </svg>
           </div>
-        </figure><b class="block mb-1.5 text-[21px]/[28px] font-medium tracking-[-.034em] text-(--ink-strong)">Three hours back, every day</b>The list that took all morning is done when you come in.</div>
-      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6.5 max-[760px]:h-auto max-[760px]:mb-5">
+        </figure><b class="block mb-1.5 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong)">Three hours back, every day</b>The list that took all morning is done when you come in.</div>
+      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6 max-[760px]:h-auto max-[760px]:mb-5">
           <div
             class="x-mt-p grid grid-cols-[repeat(5,1fr)] gap-2 w-full max-w-54.5 [&_img]:rounded-[50%] [&_img]:w-full [&_img]:aspect-square [&_img]:object-cover [&_img]:scale-0 [&_img]:[transition:scale_.6s_var(--spring),filter_.4s,opacity_.4s] [&&_img]:[transition-delay:calc(var(--i)_*_34ms)] [.x-mt.is-in_&_img]:scale-100"
             aria-hidden="true"
           ></div>
-        </figure><b class="block mb-1.5 text-[21px]/[28px] font-medium tracking-[-.034em] text-(--ink-strong)">18 of 20 come back</b>Within a month, without a discount or a reminder.</div>
-      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6.5 max-[760px]:h-auto max-[760px]:mb-5">
+        </figure><b class="block mb-1.5 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong)">18 of 20 come back</b>Within a month, without a discount or a reminder.</div>
+      <div><figure class="flex items-end h-42 mx-0 mt-0 mb-6 max-[760px]:h-auto max-[760px]:mb-5">
           <div
-            class="x-mt-s relative size-full max-[760px]:h-37.5 [&_div]:absolute [&_div]:bottom-0 [&_div]:w-16.5 [&_i]:absolute [&_i]:left-0 [&_i]:bottom-[calc(var(--k)_*_9px)] [&_i]:w-16.5 [&_i]:h-6 [&_i]:opacity-0 [&_i]:transform-[translateY(-70px)] [&_i]:[transition:transform_.5s_cubic-bezier(.4,0,.7,1),opacity_.15s] [&&_i]:[transition-delay:calc(var(--k)_*_46ms_+_var(--g)_*_180ms)] [&_span]:text-[13.5px]/[18px] [&_span]:absolute [&_span]:bottom-[calc(var(--n)_*_9px_+_28px)] [&_span]:w-16.5 [&_span]:text-center [&_span]:font-medium [&_span]:text-(--ink-strong) [&_span]:opacity-0 [&_span]:transition-opacity [&_span]:duration-400 [&_span]:ease-[ease] [&_span]:delay-1100 [&_i]:before:inset-0 [&_i]:before:rounded-[50%] [&_i]:before:absolute [&_i]:before:bg-[#c98f2c] [&_i]:before:[translate:0_6px] [&_i]:after:inset-0 [&_i]:after:rounded-[50%] [&_i]:after:absolute [&_i]:after:bg-[radial-gradient(ellipse_at_50%_50%,#f7cf73_0_52%,#e3aa40_54%_60%,#f3c564_62%)] [&_i]:after:bg-transparent [.x-mt.is-in_&_i]:opacity-100 [.x-mt.is-in_&_i]:transform-none [.x-mt.is-in_&_span]:opacity-100"
+            class="x-mt-s relative size-full max-[760px]:h-37.5 [&_div]:absolute [&_div]:bottom-0 [&_div]:w-16.5 [&_i]:absolute [&_i]:left-0 [&_i]:bottom-[calc(var(--k)_*_9px)] [&_i]:w-16.5 [&_i]:h-6 [&_i]:opacity-0 [&_i]:transform-[translateY(-70px)] [&_i]:[transition:transform_.5s_cubic-bezier(.4,0,.7,1),opacity_.15s] [&&_i]:[transition-delay:calc(var(--k)_*_46ms_+_var(--g)_*_180ms)] [&_span]:text-[14px]/[20px] [&_span]:absolute [&_span]:bottom-[calc(var(--n)_*_9px_+_28px)] [&_span]:w-16.5 [&_span]:text-center [&_span]:font-medium [&_span]:text-(--ink-strong) [&_span]:opacity-0 [&_span]:transition-opacity [&_span]:duration-400 [&_span]:ease-[ease] [&_span]:delay-1100 [&_i]:before:inset-0 [&_i]:before:rounded-[50%] [&_i]:before:absolute [&_i]:before:bg-[#c98f2c] [&_i]:before:[translate:0_6px] [&_i]:after:inset-0 [&_i]:after:rounded-[50%] [&_i]:after:absolute [&_i]:after:bg-[radial-gradient(ellipse_at_50%_50%,#f7cf73_0_52%,#e3aa40_54%_60%,#f3c564_62%)] [&_i]:after:bg-transparent [.x-mt.is-in_&_i]:opacity-100 [.x-mt.is-in_&_i]:transform-none [.x-mt.is-in_&_span]:opacity-100"
             aria-hidden="true"
           ></div>
-        </figure><b class="block mb-1.5 text-[21px]/[28px] font-medium tracking-[-.034em] text-(--ink-strong)">$14 more per order</b>From $32 to $46, since the matching parts are shown.</div>
+        </figure><b class="block mb-1.5 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong)">$14 more per order</b>From $32 to $46, since the matching parts are shown.</div>
     </div>
   `,
 })

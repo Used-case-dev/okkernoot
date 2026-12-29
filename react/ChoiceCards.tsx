@@ -13,21 +13,21 @@ export function ChoiceCards() {
   return (
     <div className="okk" data-okk="ChoiceCards" ref={root}>
       <fieldset
-        className="w-full max-w-130 my-0 mx-auto py-9 px-6 text-[14.5px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_input]:absolute [&_input]:opacity-0"
+        className="w-full max-w-130 my-0 mx-auto py-10 px-6 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_input]:absolute [&_input]:opacity-0"
         id="x-cc"
         style={{ border: "0" }}
       >
         <h2
-          className="mt-0 mr-0 mb-3.5 ml-4.5 text-[26px]/[34px] font-normal tracking-[-.044em] text-(--ink-strong) motion-reduce:transition-none!"
+          className="mt-0 mr-0 mb-3 ml-4 text-[24px]/[32px] font-normal tracking-[-.025em] text-(--ink-strong) motion-reduce:transition-none!"
         >
           How do you want it?
         </h2>
         <div className="x-cc-g relative motion-reduce:transition-none!" style={{ "--at": "1" }}>
           <i
-            className="absolute inset-x-0 top-0 h-21 rounded-[26px] bg-(--surface-raised) shadow-(--shadow-pop) transform-[translateY(calc(var(--at)_*_84px))] transition-[transform] duration-550 ease-(--spring) motion-reduce:transition-none!"
+            className="absolute inset-x-0 top-0 h-21 rounded-[24px] bg-(--surface-raised) shadow-(--shadow-pop) transform-[translateY(calc(var(--at)_*_84px))] transition-[transform] duration-550 ease-(--spring) motion-reduce:transition-none!"
           />{" "}
           <label
-            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-3 h-21 py-0 pr-5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[24px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
           >
             <input className="motion-reduce:transition-none!" data-part="option" type="radio" name="how" />
             <img
@@ -36,22 +36,22 @@ export function ChoiceCards() {
               alt=""
             />
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               <b
-                className="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+                className="block text-[16px]/[24px] font-medium tracking-[-.01em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
               >
                 By bike
               </b>Tonight before nine
             </span>
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               $6
             </span>
           </label>{" "}
           <label
-            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-3 h-21 py-0 pr-5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[24px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
           >
             <input
               className="motion-reduce:transition-none!"
@@ -66,22 +66,22 @@ export function ChoiceCards() {
               alt=""
             />
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               <b
-                className="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+                className="block text-[16px]/[24px] font-medium tracking-[-.01em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
               >
                 By van
               </b>Tomorrow, between ten and twelve
             </span>
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               $3
             </span>
           </label>{" "}
           <label
-            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-[15px] h-21 py-0 pr-5.5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[26px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
+            className="relative grid grid-cols-[54px_minmax(0,1fr)_auto] items-center gap-3 h-21 py-0 pr-5 pl-4 cursor-pointer [&:has(:focus-visible)]:rounded-[24px] [&:has(:focus-visible)]:[outline:1px_solid_var(--ink-strong)] [&&:has(:focus-visible)]:[outline-offset:-1px] motion-reduce:transition-none!"
           >
             <input className="motion-reduce:transition-none!" data-part="option" type="radio" name="how" />
             <img
@@ -90,16 +90,16 @@ export function ChoiceCards() {
               alt=""
             />
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               <b
-                className="block text-[16.5px]/[23px] font-medium tracking-[-.02em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
+                className="block text-[16px]/[24px] font-medium tracking-[-.01em] text-(--ink-strong) normal-nums motion-reduce:transition-none!"
               >
                 I come and get it
               </b>Ready in an hour
             </span>
             <span
-              className="last:text-[16px]/[22px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
+              className="last:text-[16px]/[24px] last:font-normal last:text-(--ink-strong) last:tabular-nums motion-reduce:transition-none!"
             >
               Free
             </span>

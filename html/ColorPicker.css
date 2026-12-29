@@ -1,10 +1,11 @@
 /* ColorPicker from Okkernoot, https://okkernoot.dev/lib/#/c/ColorPicker. Text, data and pictures are samples: put in your own. */
 
-.cf-select {display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; height: var(--control-height); padding: 0 10px 0 12px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 14px/20px var(--font-sans); color: var(--ink); cursor: pointer;}
+.cf-select {display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; height: var(--control-height); padding: 0 8px 0 12px; border: 0; border-radius: var(--radius-md); background: var(--surface-chip); font: 400 14px/20px var(--font-sans); color: var(--ink); cursor: pointer;}
+.cf-select:active {opacity: .72;}
 .cf-select svg {color: var(--ink-muted);}
 .cf-field {display: flex; flex-direction: column; gap: 6px;}
-.cf-field > label {font: 500 13px/18px var(--font-sans); color: var(--ink-strong);}
-.cf-field > small {font: 400 12.5px/16px var(--font-sans); color: var(--ink-muted);}
+.cf-field > label {font: 500 14px/20px var(--font-sans); color: var(--ink-strong);}
+.cf-field > small {font: 400 12px/16px var(--font-sans); color: var(--ink-muted);}
 :is(.cf-input, .cf-select, .cf-textarea):focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--accent-soft), 0 0 0 1px var(--accent);}
 .cf-dd {position: relative; width: 100%; max-width: 300px;}
 .cf-pop {position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); min-width: 100%; padding: 6px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: var(--shadow-pop); animation: cf-pop-in var(--dur-base) var(--ease-out) backwards; transform-origin: top left;}
@@ -20,14 +21,15 @@
 .cf-affix > span:last-child {padding: 0 12px 0 0;}
 .cf-affix input {flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 12px 0 6px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); font-variant-numeric: tabular-nums;}
 .cf-affix > span + input {padding-left: 4px;}
-.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 18px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
+.cf-affix select {-webkit-appearance: none; appearance: none; flex: none; height: 100%; border: 0; border-radius: 0; background: no-repeat right 2px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E"); padding: 0 16px 0 12px; font: 400 14px/20px var(--font-sans); color: var(--ink-strong); outline: 0; cursor: pointer;}
 .cf-cpick {width: 248px;}
 .cf-cpick__sv {position: relative; height: 150px; border-radius: var(--radius-md); cursor: crosshair; touch-action: none; background: linear-gradient(to top, #000, transparent), linear-gradient(to right, #fff, transparent), linear-gradient(var(--hue, #2f5fe0), var(--hue, #2f5fe0));}
-.cf-cpick__hue {position: relative; height: 12px; margin-top: 12px; border-radius: 6px; cursor: pointer; touch-action: none; background: linear-gradient(to right, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);}
-.cf-cpick__knob {position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 1px 4px rgba(0,0,0,.35); pointer-events: none;}
+.cf-cpick__hue {position: relative; height: 12px; margin-top: 12px; border-radius: 999px; cursor: pointer; touch-action: none; background: linear-gradient(to right, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);}
+.cf-cpick__knob {position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; box-shadow: 0 0 0 1px #fff, 0 1px 4px rgba(0,0,0,.5); pointer-events: none;}
 .cf-cpick__hue .cf-cpick__knob {top: 6px;}
 .cf-swatchrow {display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px;}
-.cf-swatchrow button {width: 24px; height: 24px; border: 0; border-radius: 7px; cursor: pointer; padding: 0; transition: transform var(--dur-base) var(--ease-spring), box-shadow var(--dur-fast);}
+.cf-swatchrow button {width: 24px; height: 24px; border: 0; border-radius: 8px; cursor: pointer; padding: 0; transition: transform var(--dur-base) var(--ease-spring), box-shadow var(--dur-fast), scale .3s var(--spring);}
+.cf-swatchrow button:active {scale: .97;}
 .cf-swatchrow button:hover {transform: scale(1.1);}
 .cf-swatchrow button[aria-checked="true"] {box-shadow: 0 0 0 2px var(--surface-raised), 0 0 0 3px var(--ink-strong);}
 .cf-cpick__hex {display: flex; align-items: center; gap: 8px; margin-top: 12px;}
@@ -36,5 +38,5 @@
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel) {transition: opacity .18s var(--ease-out), translate .42s var(--spring), display .18s allow-discrete;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-dialog, .cf-scrim, .cf-support__panel)[hidden] {display: none; opacity: 0; pointer-events: none;}
 :is(.cf-pop, .cf-menu, .cf-listbox, .cf-support__panel)[hidden] {translate: 0 -4px;}
-select.cf-select {-webkit-appearance: none; appearance: none; padding-right: 30px; background: var(--surface-chip) no-repeat right 10px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");}
+select.cf-select {-webkit-appearance: none; appearance: none; padding-right: 32px; background: var(--surface-chip) no-repeat right 10px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8b93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E");}
 @keyframes cf-pop-in { from { opacity: 0; transform: scale(.97) translateY(-4px); } }

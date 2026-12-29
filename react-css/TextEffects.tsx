@@ -55,12 +55,12 @@ export function TextEffects() {
       >
         <div className="cf-fxrow">
           <span className="cf-meta">Shine</span>
-          <span className="cf-shimmer" style={{ font: "400 15px/22px var(--font-sans)" }}>Checking your schedule</span>
+          <span className="cf-shimmer" style={{ font: "400 16px/24px var(--font-sans)" }}>Checking your schedule</span>
         </div>
         <div className="cf-fxrow">
           <span className="cf-meta">Switching</span>
           <span
-            style={{ font: "400 22px/30px var(--font-sans)", letterSpacing: "-0.02em", color: "var(--ink-strong)" }}
+            style={{ font: "400 24px/32px var(--font-sans)", letterSpacing: "-0.02em", color: "var(--ink-strong)" }}
           >
             A package for your{" "}<span className="cf-morphtext" id="fxm">
               <span className="on">yoga studio</span>
@@ -75,7 +75,7 @@ export function TextEffects() {
           <span
             className="cf-typed"
             id="fxt"
-            style={{ font: "400 15px/22px var(--font-sans)", color: "var(--ink-muted)" }}
+            style={{ font: "400 16px/24px var(--font-sans)", color: "var(--ink-muted)" }}
           />
         </div>
         <div className="cf-fxrow">
@@ -83,7 +83,7 @@ export function TextEffects() {
           <span
             className="cf-wavetext"
             id="fxw"
-            style={{ font: "400 15px/22px var(--font-sans)", color: "var(--ink-muted)" }}
+            style={{ font: "400 16px/24px var(--font-sans)", color: "var(--ink-muted)" }}
           >
             Connecting to your calendar
           </span>

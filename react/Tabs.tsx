@@ -53,12 +53,12 @@ export function Tabs() {
       <div
         style={{ padding: "28px", width: "100%", maxWidth: "312px", margin: "0 auto", boxSizing: "border-box" }}
       >
-        <div className="cf-tabline relative flex gap-5.5 shadow-none" role="tablist">
+        <div className="cf-tabline relative flex gap-5 shadow-none" role="tablist">
           <span
-            className="cf-tabline-bar absolute bottom-0 inset-x-0 h-[1.5px] w-auto rounded-[2px] bg-(--ink-strong) [transition:--pil-l_320ms_var(--ease-out),--pil-r_240ms_var(--ease-out)] [clip-path:inset(0_var(--pil-r)_0_var(--pil-l)_round_2px)] motion-reduce:transition-none!"
+            className="cf-tabline-bar absolute bottom-0 inset-x-0 h-px w-auto rounded-[2px] bg-(--ink-strong) [transition:--pil-l_320ms_var(--ease-out),--pil-r_240ms_var(--ease-out)] [clip-path:inset(0_var(--pil-r)_0_var(--pil-l)_round_2px)] motion-reduce:transition-none!"
           />
           <button
-            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
             data-part="tab"
             role="tab"
             aria-selected="true"
@@ -66,7 +66,7 @@ export function Tabs() {
             Overview
           </button>
           <button
-            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
             data-part="tab"
             role="tab"
             aria-selected="false"
@@ -74,7 +74,7 @@ export function Tabs() {
             Activity
           </button>
           <button
-            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
             data-part="tab"
             role="tab"
             aria-selected="false"
@@ -82,7 +82,7 @@ export function Tabs() {
             Files
           </button>
           <button
-            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+            className="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
             data-part="tab"
             role="tab"
             aria-selected="false"

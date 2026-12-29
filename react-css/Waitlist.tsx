@@ -18,7 +18,7 @@ export function Waitlist() {
         return;
       }
       w.innerHTML =
-        '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input data-part=your-link readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:13px"><button data-part=copy class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
+        '<div class="cf-wait__done"><div class="cf-meta">You are number</div><b>215</b><p class="cf-sub" style="font-size:14px;margin:6px 0 14px">Share your link. For every maker who signs up through you, you move up ten places.</p><div class="cf-affix"><input data-part=your-link readonly value="testlist.app/w/nora-7k2" aria-label="Your link" style="font-family:var(--font-mono);font-size:14px"><button data-part=copy class="cf-btn cf-btn--soft" type="button" id="wlc">Copy</button></div></div>';
       query("#wlc").onclick = function () {
         try {
           navigator.clipboard.writeText("https://testlist.app/w/nora-7k2");

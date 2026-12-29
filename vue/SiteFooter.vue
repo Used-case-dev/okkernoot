@@ -20,21 +20,21 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="SiteFooter" ref="root">
     <footer
-      class="x-sf w-full max-w-285 my-0 mx-auto px-9 pt-18 pb-8 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:px-5 max-[760px]:pt-11 max-[760px]:pb-6 [&_h3]:mx-0 [&_h3]:text-[15px]/[24px] [&_h3]:mt-0 [&_h3]:mb-3 [&_h3]:font-medium [&_h3]:tracking-[-.01em] [&_h3]:text-(--ink-strong) [&_ul]:p-0 [&_ul]:m-0 [&_ul]:gap-2 [&_ul]:grid [&_ul]:justify-items-start [&_ul]:list-none [&_a]:text-inherit [&_a]:no-underline [&_a]:transition-[color] [&_a]:duration-200 [&_a]:ease-[ease] [&_summary]:list-none min-[761px]:[&_summary]:pointer-events-none max-[760px]:[&_summary]:flex max-[760px]:[&_summary]:items-center max-[760px]:[&_summary]:justify-between max-[760px]:[&_summary]:cursor-pointer max-[760px]:[&_h3]:py-3 max-[760px]:[&_h3]:px-0 max-[760px]:[&&_h3]:m-0 max-[760px]:[&&_h3]:text-[17px] max-[760px]:[&&_ul]:gap-3 max-[760px]:[&&_ul]:pb-3.5 max-[760px]:[&_ul]:text-[16px] [&_summary::-webkit-details-marker]:hidden min-[761px]:[&_summary_svg]:hidden min-[761px]:[&_details::details-content]:[content-visibility:visible] min-[761px]:[&_details::details-content]:h-auto max-[760px]:[&_summary_svg]:w-5 max-[760px]:[&_summary_svg]:text-(--ink-faint) max-[760px]:[&_summary_svg]:transition-[transform] max-[760px]:[&_summary_svg]:duration-450 max-[760px]:[&_summary_svg]:ease-(--spring) [&_a:hover]:text-(--ink-strong) max-[760px]:[&_details[open]_summary_svg]:transform-[rotate(135deg)]"
+      class="x-sf w-full max-w-285 my-0 mx-auto px-10 pt-20 pb-8 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[760px]:px-5 max-[760px]:pt-12 max-[760px]:pb-6 [&_h3]:mx-0 [&_h3]:text-[16px]/[24px] [&_h3]:mt-0 [&_h3]:mb-3 [&_h3]:font-medium [&_h3]:tracking-[-.01em] [&_h3]:text-(--ink-strong) [&_ul]:p-0 [&_ul]:m-0 [&_ul]:gap-2 [&_ul]:grid [&_ul]:justify-items-start [&_ul]:list-none [&_a]:text-inherit [&_a]:no-underline [&_a]:transition-[color] [&_a]:duration-200 [&_a]:ease-[ease] [&_summary]:list-none min-[761px]:[&_summary]:pointer-events-none max-[760px]:[&_summary]:flex max-[760px]:[&_summary]:items-center max-[760px]:[&_summary]:justify-between max-[760px]:[&_summary]:cursor-pointer max-[760px]:[&_h3]:py-3 max-[760px]:[&_h3]:px-0 max-[760px]:[&&_h3]:m-0 max-[760px]:[&&_h3]:text-[16px] max-[760px]:[&&_ul]:gap-3 max-[760px]:[&&_ul]:pb-3 max-[760px]:[&_ul]:text-[16px] [&_summary::-webkit-details-marker]:hidden min-[761px]:[&_summary_svg]:hidden min-[761px]:[&_details::details-content]:[content-visibility:visible] min-[761px]:[&_details::details-content]:h-auto max-[760px]:[&_summary_svg]:w-5 max-[760px]:[&_summary_svg]:text-(--ink-faint) max-[760px]:[&_summary_svg]:transition-[transform] max-[760px]:[&_summary_svg]:duration-450 max-[760px]:[&_summary_svg]:ease-(--spring) [&_a:hover]:text-(--ink-strong) max-[760px]:[&_details[open]_summary_svg]:transform-[rotate(135deg)]"
       id="x-sf"
     >
       <div
         class="grid grid-cols-[minmax(0,2fr)_repeat(4,minmax(0,1fr))] gap-8 max-[760px]:gap-0 max-[760px]:grid-cols-[minmax(0,1fr)]"
       >
         <p
-          class="max-w-75 mx-0 -mt-1 mb-0 text-[27px]/[35px] font-normal tracking-[-.045em] text-(--ink-strong) text-balance max-[760px]:mb-7"
+          class="max-w-75 mx-0 -mt-1 mb-0 text-[24px]/[32px] font-normal tracking-[-.025em] text-(--ink-strong) text-balance max-[760px]:mb-8"
         >Rooms, hours and money of your studio in one place.</p>
       </div>
       <div
-        class="x-sf-b flex items-center justify-between gap-5 mt-21 text-[14px] max-[760px]:mt-10 [&_a]:size-9.5 [&_a]:rounded-[12px] [&_a]:grid [&_a]:items-center [&_a]:justify-items-center [&&_a]:[transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] [&_i]:size-4.5 [&_i]:bg-current [&_i]:[-webkit-mask:var(--m)_center_/_contain_no-repeat] [&_i]:[mask:var(--m)_center_/_contain_no-repeat] [&_a:hover]:bg-(--surface-chip) [&_a:active]:scale-92"
+        class="x-sf-b flex items-center justify-between gap-5 mt-24 text-[14px] max-[760px]:mt-10 [&_a]:size-9 [&_a]:rounded-[12px] [&_a]:grid [&_a]:items-center [&_a]:justify-items-center [&&_a]:[transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] [&_i]:size-4.5 [&_i]:bg-current [&_i]:[-webkit-mask:var(--m)_center_/_contain_no-repeat] [&_i]:[mask:var(--m)_center_/_contain_no-repeat] [&_a:hover]:bg-(--surface-chip) [&_a:active]:scale-92"
       >
         <span>Halfway, 2026</span>
-        <div class="flex gap-1 mr-[-9px]"></div>
+        <div class="flex gap-1 -mr-2"></div>
       </div>
     </footer>
   </div>

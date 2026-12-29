@@ -57,13 +57,13 @@ export function DeployList() {
       >
         <div style={{ display: "flex", alignItems: "center", marginBottom: "6px" }}>
           <h2
-            className="m-0 text-[19px]/[26px] font-medium font-(family-name:--font-sans) tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+            className="m-0 text-[20px]/[28px] font-medium font-(family-name:--font-sans) tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
             style={{ marginRight: "auto" }}
           >
             Deploys
           </h2>
           <div
-            className="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:font-(family-name:--font-sans) [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
+            className="cf-seg relative inline-flex justify-self-start w-fit p-1 rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:font-(family-name:--font-sans) [&_button]:h-7 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button:active]:scale-97 [&_button[aria-pressed=true]]:text-(--accent-ink)"
             role="group"
           >
             <button data-part="production" aria-pressed="true">Production</button>
@@ -72,10 +72,10 @@ export function DeployList() {
         </div>
         <div className="[&>*+*]:shadow-[0_-1px_0_var(--line)]">
           <div
-            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3.5 min-h-13 py-2 px-0 max-[480px]:gap-2.5 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
+            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3 min-h-13 py-2 px-0 max-[480px]:gap-2 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
           >
             <span
-              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-green-bg) text-[12.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-green-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
+              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-green-bg) text-[12px]/[16px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-green-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
             >
               Ready
             </span>
@@ -86,22 +86,22 @@ export function DeployList() {
                 Sign in animation and onboarding
               </div>
               <div
-                className="overflow-hidden text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
+                className="overflow-hidden text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
               >
                 a1f3c9e · main
               </div>
             </div>
             <span
-              className="text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[11.5px]"
+              className="text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[12px]"
             >
               2 min
             </span>
           </div>
           <div
-            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3.5 min-h-13 py-2 px-0 max-[480px]:gap-2.5 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
+            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3 min-h-13 py-2 px-0 max-[480px]:gap-2 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
           >
             <span
-              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-orange-bg) text-[12.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-orange-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
+              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-orange-bg) text-[12px]/[16px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-orange-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
             >
               Building
             </span>
@@ -112,22 +112,22 @@ export function DeployList() {
                 Calendar: week view
               </div>
               <div
-                className="overflow-hidden text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
+                className="overflow-hidden text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
               >
                 7bd20f4 · feat/calendar
               </div>
             </div>
             <span
-              className="text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[11.5px]"
+              className="text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[12px]"
             >
               now
             </span>
           </div>
           <div
-            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3.5 min-h-13 py-2 px-0 max-[480px]:gap-2.5 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
+            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3 min-h-13 py-2 px-0 max-[480px]:gap-2 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
           >
             <span
-              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-red-bg) text-[12.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-red-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
+              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-red-bg) text-[12px]/[16px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-red-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
             >
               Failed
             </span>
@@ -138,22 +138,22 @@ export function DeployList() {
                 Update tokens
               </div>
               <div
-                className="overflow-hidden text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
+                className="overflow-hidden text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
               >
                 c09e11a · fix/tokens
               </div>
             </div>
             <span
-              className="text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[11.5px]"
+              className="text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[12px]"
             >
               1 hour
             </span>
           </div>
           <div
-            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3.5 min-h-13 py-2 px-0 max-[480px]:gap-2.5 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
+            className="grid grid-cols-[92px_minmax(0,1fr)_auto] items-center gap-3 min-h-13 py-2 px-0 max-[480px]:gap-2 max-[480px]:grid-cols-[78px_minmax(0,1fr)_auto]"
           >
             <span
-              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-green-bg) text-[12.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-green-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
+              className="inline-flex items-center gap-1.5 h-5.5 py-0 px-2 rounded-(--radius-sm) bg-(--tag-green-bg) text-[12px]/[16px] font-medium font-(family-name:--font-sans) whitespace-nowrap text-(--tag-gray-ink) [font-feature-settings:normal] [--dot:var(--tag-green-ink)] before:size-1.5 before:rounded-full before:[background:var(--dot,var(--ink-faint))]"
             >
               Ready
             </span>
@@ -164,33 +164,33 @@ export function DeployList() {
                 Toast when archiving
               </div>
               <div
-                className="overflow-hidden text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
+                className="overflow-hidden text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) text-ellipsis whitespace-nowrap [font-feature-settings:normal] first:overflow-hidden first:text-[14px]/[20px] first:font-normal first:font-(family-name:--font-sans) first:text-(--ink-strong) first:text-ellipsis first:whitespace-nowrap"
               >
                 5e88b30 · main
               </div>
             </div>
             <span
-              className="text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[11.5px]"
+              className="text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:text-[12px]"
             >
               yesterday
             </span>
           </div>
         </div>
         <div
-          className="text-[13px]/[18px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal font-(family-name:--font-sans) tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style={{ marginTop: "22px" }}
         >
           API key
         </div>
-        <div className="flex items-center gap-2.5 py-3 px-0 max-[480px]:flex-wrap">
+        <div className="flex items-center gap-2 py-3 px-0 max-[480px]:flex-wrap">
           <code
-            className="text-[13px]/[20px] font-normal font-(family-name:--font-mono) text-(--ink-strong) [font-feature-settings:normal]"
+            className="text-[14px]/[20px] font-normal font-(family-name:--font-mono) text-(--ink-strong) [font-feature-settings:normal]"
           >
             sk_live_••••••••••••3f9a
           </code>
           <button
             data-part="copy"
-            className="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:font-(family-name:--font-sans) data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
+            className="cf-ib relative inline-grid items-center justify-items-center size-9 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-1 data-tip:after:px-2 data-tip:after:rounded-[8px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:font-(family-name:--font-sans) data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
             data-tip="Copy"
             aria-label="Copy"
             data-do="copy:code"
@@ -211,7 +211,7 @@ export function DeployList() {
             </svg>
           </button>
           <span
-            className="text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:w-full max-[480px]:ml-0!"
+            className="text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:w-full max-[480px]:ml-0!"
             style={{ marginLeft: "auto" }}
           >
             Made on November 12

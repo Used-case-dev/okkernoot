@@ -56,13 +56,13 @@
     style="min-height: 300px; align-content: end"
   >
     <nav
-      class="cf-dock flex items-end gap-2.5 h-17 max-w-full px-3 pt-0 pb-2.5 rounded-[22px] bg-(--surface-raised) shadow-(--shadow-pop) max-[520px]:gap-[7px] [&_button]:size-[var(--s,48px)] [&_button]:rounded-[26%] [&_button]:relative [&_button]:flex-none [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-(--surface-sunk) [&_button]:[transition:width_.14s_ease-out,height_.14s_ease-out,transform_.3s_var(--ease-out)] max-[520px]:[&_button]:[--s:42px] [&_button]:after:size-1 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:bottom-[-7px] [&_button]:after:left-1/2 [&_button]:after:-ml-0.5 [&_button]:after:bg-(--ink-muted) [&_button]:after:opacity-0 [&_button]:after:transition-opacity [&_button]:after:duration-300 [&_button]:after:ease-[ease] [&_button.is-hop]:animate-[cf-dockhop_.7s_var(--ease-out)] max-[520px]:[&_button:nth-child(n+7)]:hidden motion-reduce:[&&_button.is-hop]:animate-none [&_button.is-open]:after:opacity-100"
+      class="cf-dock flex items-end gap-2 h-17 max-w-full px-3 pt-0 pb-2 rounded-[24px] bg-(--surface-raised) shadow-(--shadow-pop) max-[520px]:gap-1.5 [&_button]:size-[var(--s,48px)] [&_button]:rounded-[26%] [&_button]:relative [&_button]:flex-none [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-(--surface-sunk) [&_button]:[transition:width_.14s_ease-out,height_.14s_ease-out,transform_.3s_var(--ease-out),scale_.3s_var(--spring)] max-[520px]:[&_button]:[--s:42px] [&_button]:after:size-1 [&_button]:after:rounded-full [&_button]:after:absolute [&_button]:after:bottom-[-7px] [&_button]:after:left-1/2 [&_button]:after:-ml-0.5 [&_button]:after:bg-(--ink-muted) [&_button]:after:opacity-0 [&_button]:after:transition-opacity [&_button]:after:duration-300 [&_button]:after:ease-[ease] [&_button:active]:scale-97 [&_button.is-hop]:animate-[cf-dockhop_.7s_var(--ease-out)] max-[520px]:[&_button:nth-child(n+7)]:hidden motion-reduce:[&&_button.is-hop]:animate-none [&_button.is-open]:after:opacity-100"
       id="dk"
       aria-label="Apps"
     >
       <button
         data-part="app"
-        class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -73,12 +73,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Notion</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -89,12 +89,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Slack</span>
       </button>
       <button
         data-part="app"
-        class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="is-open m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -105,12 +105,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Figma</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -121,12 +121,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Linear</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -137,12 +137,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >GitHub</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -153,12 +153,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Gmail</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -169,12 +169,12 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Stripe</span>
       </button>
       <button
         data-part="app"
-        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+        class="m-0 p-0 border-0 bg-transparent bg-none text-inherit [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] active:scale-97 focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
         type="button"
       >
         <img
@@ -185,7 +185,7 @@
           alt=""
         >
         <span
-          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-[5px] px-2.5 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
+          class="absolute bottom-[calc(100%_+_12px)] left-1/2 py-1 px-2 rounded-[8px] bg-(--action) text-[12px]/[16px] text-(--on-action) font-normal whitespace-nowrap transform-[translate(-50%,4px)] opacity-0 pointer-events-none transition-[opacity,transform] duration-150 ease-[ease] [.cf-dock_button:hover>&]:opacity-100 [.cf-dock_button:hover>&]:transform-[translate(-50%,0)] [.cf-dock_button:focus-visible>&]:opacity-100 [.cf-dock_button:focus-visible>&]:transform-[translate(-50%,0)]"
         >Zoom</span>
       </button>
     </nav>

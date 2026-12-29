@@ -1,7 +1,8 @@
 /* EmojiChoices from Okkernoot, https://okkernoot.dev/lib/#/c/EmojiChoices. Text, data and pictures are samples: put in your own. */
 
 :is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-toggle {position: relative; width: 34px; height: 20px; flex: none; border: 0; border-radius: var(--radius-pill); background: var(--surface-chip); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; transition: background-color var(--dur-base) var(--ease-out);}
+.cf-toggle {position: relative; width: 34px; height: 20px; flex: none; border: 0; border-radius: var(--radius-pill); background: var(--surface-chip); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; transition: background-color var(--dur-base) var(--ease-out), scale .3s var(--spring);}
+.cf-toggle:active {scale: .97;}
 .cf-toggle::after {content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-raised); background: var(--ink-faint); box-shadow: 0 1px 3px rgba(10,10,11,.2); transition: transform var(--dur-base) var(--ease-spring), background-color var(--dur-base);}
 .cf-toggle[aria-checked="true"]::after {background: var(--on-action);}
 .cf-toggle[aria-checked="true"] {background: var(--action); box-shadow: none;}
@@ -9,7 +10,7 @@
 .cf-toggle::after {transition: transform var(--dur-base) var(--ease-spring), width var(--dur-fast) var(--ease-out), background-color var(--dur-fast);}
 .cf-toggle:active::after {width: 21px;}
 .cf-toggle[aria-checked="true"]:active::after {transform: translateX(9px);}
-.cf-spin {width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid currentColor; border-right-color: transparent; animation: cf-spin .7s linear infinite;}
+.cf-spin {width: 14px; height: 14px; border-radius: 50%; border: 1px solid currentColor; border-right-color: transparent; animation: cf-spin .7s linear infinite;}
 :where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
 .cf-toggle {box-shadow: none;}
 .cf-toggle[aria-checked="true"] {background: var(--action);}
@@ -22,9 +23,9 @@
 .cf-eg > .s6 {grid-column: span 6;}
 .cf-eg > .s7 {grid-column: span 7;}
 .cf-eg > .s12 {grid-column: span 12;}
-.cf-ec {position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-width: 0; padding: 26px; border-radius: 28px; color: var(--ink);}
-.cf-ec h3 {margin: 0; font: 400 24px/29px var(--font-sans); letter-spacing: -.03em; color: var(--ink-strong); text-wrap: balance;}
-.cf-ec p {margin: 6px 0 0; font: 400 14.5px/21px var(--font-sans); color: var(--ink-muted);}
+.cf-ec {position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-width: 0; padding: 24px; border-radius: 24px; color: var(--ink);}
+.cf-ec h3 {margin: 0; font: 400 24px/28px var(--font-sans); letter-spacing: -.025em; color: var(--ink-strong); text-wrap: balance;}
+.cf-ec p {margin: 6px 0 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted);}
 .cf-ec > [data-when] {display: flex; flex-direction: column; flex: 1; animation: cf-em-in .42s var(--ease-out) both;}
 .cf-ec > [data-when][hidden] {display: none !important;}
 .cf-ec--plain {background: var(--surface-sunk);}
@@ -33,16 +34,17 @@
 .cf-ec:not(.cf-ec--plain)::after, .cf-ep__img::after {content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: var(--grain); opacity: .3; mix-blend-mode: soft-light;}
 .cf-ec :is(button, [role]):focus-visible, .cf-ep button:focus-visible, .cf-ecat button:focus-visible {outline: 1px solid #0a0a0b; outline-offset: 2px;}
 .cf-ec.is-nudge {animation: cf-em-nudge .4s var(--ease-out);}
-.cf-ec kbd {display: inline-block; min-width: 22px; padding: 1px 6px; border-radius: 6px; background: var(--surface-chip); font: 400 13px/19px var(--font-mono); color: var(--ink-strong); text-align: center;}
-.cf-el {list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 4px;}
-.cf-el li {display: flex; align-items: center; gap: 14px; min-height: 56px; font: 400 15.5px/21px var(--font-sans); color: var(--ink-strong); animation: cf-em-in .35s var(--ease-out) both;}
+.cf-ec kbd {display: inline-block; min-width: 22px; padding: 1px 6px; border-radius: 4px; background: var(--surface-chip); font: 400 14px/20px var(--font-mono); color: var(--ink-strong); text-align: center;}
+.cf-el {list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px;}
+.cf-el li {display: flex; align-items: center; gap: 12px; min-height: 56px; font: 400 16px/20px var(--font-sans); color: var(--ink-strong); animation: cf-em-in .35s var(--ease-out) both;}
 .cf-el li[hidden] {display: none;}
 .cf-el li > span {flex: 1; min-width: 0;}
 .cf-el li > b, .cf-el time {font-weight: 400; font-size: 14px; color: var(--ink-muted); white-space: nowrap;}
 .cf-ec__tiles [aria-checked="true"] .cf-em, .cf-ecat [aria-checked="true"] .cf-em {animation: cf-em-hop .5s var(--ease-spring);}
 .cf-ecat {display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px;}
 .cf-ecat::-webkit-scrollbar {display: none;}
-.cf-ecat button {flex: 1 0 96px; display: grid; justify-items: center; gap: 8px; padding: 16px 8px 14px; border: 0; border-radius: 22px; background: none; font: 400 14.5px/20px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: background-color .2s, color .2s;}
+.cf-ecat button {flex: 1 0 96px; display: grid; justify-items: center; gap: 8px; padding: 16px 8px 12px; border: 0; border-radius: 24px; background: none; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: background-color .2s, color .2s, scale .3s var(--spring);}
+.cf-ecat button:active {scale: .97;}
 .cf-ecat button:hover {background: var(--surface-sunk); color: var(--ink-strong);}
 .cf-ecat [aria-checked="true"], .cf-ecat [aria-checked="true"]:hover {background: var(--surface-sunk); color: var(--ink-strong);}
 @media (max-width: 960px) {

@@ -23,8 +23,8 @@ export function Slider() {
         style={{ width: "100%", maxWidth: "420px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div style={{ display: "flex", justifyContent: "space-between" }} className="cf-sub">
-          <span style={{ fontSize: "13.5px" }}>Original</span>
-          <span style={{ fontSize: "13.5px", color: "var(--ink-strong)" }} id="sv">40%</span>
+          <span style={{ fontSize: "14px" }}>Original</span>
+          <span style={{ fontSize: "14px", color: "var(--ink-strong)" }} id="sv">40%</span>
         </div>
         <input
           data-part="slider"

@@ -11,19 +11,19 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="x-ah w-full max-w-260 my-0 mx-auto py-9 px-7 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[700px]:py-6 max-[700px]:px-4 motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
+      class="x-ah w-full max-w-260 my-0 mx-auto py-10 px-8 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[700px]:py-6 max-[700px]:px-4 motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
       id="x-ah"
     >
       <div
-        class="flex items-baseline gap-3.5 min-h-12 max-[700px]:gap-0 max-[700px]:grid [&_b]:text-[40px]/[48px] [&_b]:font-normal [&_b]:tracking-[-.055em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums"
+        class="flex items-baseline gap-3 min-h-12 max-[700px]:gap-0 max-[700px]:grid [&_b]:text-[40px]/[48px] [&_b]:font-normal [&_b]:tracking-[-.04em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums"
         aria-live="polite"
       ><b></b><span></span></div>
       <div
-        class="x-ah-g grid grid-flow-col grid-rows-[repeat(7,auto)] gap-[3px] mt-5.5 touch-pan-y max-[700px]:gap-1 [&_i]:rounded-[28%] [&_i]:aspect-square [&_i]:bg-(--surface-chip) [&_i]:relative [&_i]:animate-[x-ah-in_.5s_var(--spring)_both] [&_i]:[animation-delay:calc(var(--d)_*_7ms)] [&_i]:transition-[scale] [&_i]:duration-350 [&_i]:ease-(--spring) [&_i]:after:inset-0 [&_i]:after:absolute [&_i]:after:[border-radius:inherit] [&_i]:after:bg-(--ink-strong) [&_i]:after:opacity-(--v) [&_i.on]:scale-142 [&_i.on]:z-1 [&_i.on]:shadow-[0_0_0_1.5px_var(--surface)]"
+        class="x-ah-g grid grid-flow-col grid-rows-[repeat(7,auto)] gap-0.5 mt-5 touch-pan-y max-[700px]:gap-1 [&_i]:rounded-[28%] [&_i]:aspect-square [&_i]:bg-(--surface-chip) [&_i]:relative [&_i]:animate-[x-ah-in_.5s_var(--spring)_both] [&_i]:[animation-delay:calc(var(--d)_*_7ms)] [&_i]:transition-[scale] [&_i]:duration-350 [&_i]:ease-(--spring) [&_i]:after:inset-0 [&_i]:after:absolute [&_i]:after:[border-radius:inherit] [&_i]:after:bg-(--data) [&_i]:after:opacity-(--v) [&_i.on]:scale-142 [&_i.on]:z-1 [&_i.on]:shadow-[0_0_0_1px_var(--surface)]"
         role="img"
       ></div>
       <div
-        class="x-ah-m flex mt-3 text-[13.5px]/[19px] [&_span]:overflow-hidden [&_span]:flex-none"
+        class="x-ah-m flex mt-3 text-[14px]/[20px] [&_span]:overflow-hidden [&_span]:flex-none"
         aria-hidden="true"
       ></div>
     </div>

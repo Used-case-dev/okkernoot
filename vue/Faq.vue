@@ -17,25 +17,25 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="Faq" ref="root">
     <section
-      class="grid grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-18 w-full max-w-260 my-0 mx-auto py-16 px-9 text-[16px]/[26px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-10 max-[800px]:px-5 max-[800px]:gap-8 max-[800px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
+      class="grid grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-20 w-full max-w-260 my-0 mx-auto py-16 px-10 text-[16px]/[28px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:py-10 max-[800px]:px-5 max-[800px]:gap-8 max-[800px]:grid-cols-[minmax(0,1fr)] motion-reduce:[&_*]:transition-none!"
       id="x-fq"
     >
       <div>
         <h2
-          class="mx-0 mt-0 mb-7.5 font-normal tracking-[-.057em] text-(--ink-strong) text-balance text-[length:clamp(34px,4.8vw,52px)]/[1.08] max-[800px]:mb-5.5"
+          class="mx-0 mt-0 mb-8 font-normal tracking-[-.04em] text-(--ink-strong) text-balance text-[length:clamp(32px,4.8vw,48px)]/[1.08] max-[800px]:mb-5"
         >What people ask before they start</h2>
         <a
           data-part="ask"
-          class="x-fq-p flex items-center gap-3.5 w-fit text-[15px]/[22px] text-inherit no-underline"
+          class="x-fq-p flex items-center gap-3 w-fit text-[16px]/[24px] text-inherit no-underline"
           href="#"
         ><img
             class="size-13 rounded-full object-cover transition-[scale] duration-500 ease-(--spring) [.x-fq-p:hover_&]:scale-108"
             src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg"
             alt=""
-          ><span><b class="block text-[16px]/[23px] font-medium tracking-[-.018em] text-(--ink-strong)">Ask Sanne</b>Answers within ten minutes, until six</span></a>
+          ><span><b class="block text-[16px]/[24px] font-medium tracking-[-.01em] text-(--ink-strong)">Ask Sanne</b>Answers within ten minutes, until six</span></a>
       </div>
       <div
-        class="x-fq-l [&>div]:my-0 [&>div]:-mx-5 [&>div]:rounded-[24px] [&>div]:transition-[background-color] [&>div]:duration-350 [&>div]:ease-[ease] [&_button]:py-[15px] [&_button]:px-5 [&_button]:border-0 [&_button]:text-[18px]/[27px] [&_button]:w-full [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:tracking-[-.024em] [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_p]:py-0 [&_p]:px-5 [&_p]:mx-0 [&_p]:overflow-hidden [&_p]:-mt-1 [&_p]:mb-0 [&_p]:max-w-130 [&_p]:text-(--ink) max-[800px]:[&>div]:my-0 max-[800px]:[&&>div]:-mx-2.5 max-[800px]:[&&_button]:py-[13px] max-[800px]:[&&_button]:px-2.5 max-[800px]:[&&_button]:text-[17px] max-[800px]:[&_p]:py-0 max-[800px]:[&&_p]:px-2.5 [&>div>div]:grid [&>div>div]:grid-rows-[0fr] [&>div>div]:transition-[grid-template-rows] [&>div>div]:duration-550 [&>div>div]:ease-(--spring) [&_p]:after:block [&_p]:after:h-5 [&>.on]:bg-(--surface-chip) [&_button:focus-visible]:rounded-[24px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:-2px]"
+        class="x-fq-l [&>div]:my-0 [&>div]:-mx-5 [&>div]:rounded-[24px] [&>div]:transition-[background-color] [&>div]:duration-350 [&>div]:ease-[ease] [&_button]:py-3 [&_button]:px-5 [&_button]:border-0 [&_button]:text-[20px]/[32px] [&_button]:w-full [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-medium [&_button]:tracking-[-.02em] [&_button]:text-(--ink-strong) [&_button]:text-left [&_button]:cursor-pointer [&_p]:py-0 [&_p]:px-5 [&_p]:mx-0 [&_p]:overflow-hidden [&_p]:-mt-1 [&_p]:mb-0 [&_p]:max-w-130 [&_p]:text-(--ink) max-[800px]:[&>div]:my-0 max-[800px]:[&&>div]:-mx-2 max-[800px]:[&_button]:py-3 max-[800px]:[&&_button]:px-2 max-[800px]:[&&_button]:text-[16px] max-[800px]:[&_p]:py-0 max-[800px]:[&&_p]:px-2 [&>div>div]:grid [&>div>div]:grid-rows-[0fr] [&>div>div]:transition-[grid-template-rows] [&>div>div]:duration-550 [&>div>div]:ease-(--spring) [&_p]:after:block [&_p]:after:h-5 [&>.on]:bg-(--surface-chip) [&_button:active]:opacity-72 [&_button:focus-visible]:rounded-[24px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:-2px]"
       ></div>
     </section>
   </div>

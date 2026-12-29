@@ -13,7 +13,7 @@ import { mount } from "./okkernoot.js";
     <div style="padding: 24px">
       <div class="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
         <div
-          class="flex col-span-12 gap-1.5 pb-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&_button]:px-2 [&_button]:gap-2 [&_button]:rounded-[22px] [&_button]:border-0 [&_button]:text-[14.5px]/[20px] [&_button]:flex-[1_0_96px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-4 [&_button]:pb-3.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:transition-[background-color,color] [&_button]:duration-200 [&_button]:ease-[ease] [&_button]:[font-feature-settings:normal] [&_[aria-checked=true]]:bg-(--surface-sunk) [&_[aria-checked=true]]:text-(--ink-strong) [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_[aria-checked=true]:hover]:bg-(--surface-sunk) [&_[aria-checked=true]:hover]:text-(--ink-strong) motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
+          class="flex col-span-12 gap-1.5 pb-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&_button]:px-2 [&_button]:gap-2 [&_button]:rounded-[24px] [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:flex-[1_0_96px] [&_button]:grid [&_button]:justify-items-center [&_button]:pt-4 [&_button]:pb-3 [&_button]:bg-transparent [&_button]:bg-none [&_button]:font-normal [&_button]:font-(family-name:--font-sans) [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:background-color_.2s,color_.2s,scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_[aria-checked=true]]:bg-(--surface-sunk) [&_[aria-checked=true]]:text-(--ink-strong) [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&_button:active]:scale-97 [&_button:hover]:bg-(--surface-sunk) [&_button:hover]:text-(--ink-strong) [&_[aria-checked=true]:hover]:bg-(--surface-sunk) [&_[aria-checked=true]:hover]:text-(--ink-strong) motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
           role="radiogroup"
           aria-label="Category"
           data-em-group
@@ -107,16 +107,16 @@ import { mount } from "./okkernoot.js";
             <span>Cafes</span>
           </button></div>
         <article
-          class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) isolate max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
         >
           <h3
-            class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+            class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
           >Settings</h3>
           <ul
-            class="cf-el--set grid gap-1 mx-0 mt-3.5 mb-0 p-0 list-none [&_li>span]:flex-1 [&_li>span]:min-w-0"
+            class="cf-el--set grid gap-1 mx-0 mt-3 mb-0 p-0 list-none [&_li>span]:flex-1 [&_li>span]:min-w-0"
           >
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -130,7 +130,7 @@ import { mount } from "./okkernoot.js";
               <span>Notifications</span>
               <button
                 data-part="toggle"
-                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
+                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out),scale_.3s_var(--spring)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] active:scale-97 aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                 type="button"
                 role="switch"
                 aria-checked="true"
@@ -139,7 +139,7 @@ import { mount } from "./okkernoot.js";
               ></button>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -153,7 +153,7 @@ import { mount } from "./okkernoot.js";
               <span>Sign in with a code</span>
               <button
                 data-part="toggle"
-                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
+                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out),scale_.3s_var(--spring)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] active:scale-97 aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                 type="button"
                 role="switch"
                 aria-checked="true"
@@ -162,7 +162,7 @@ import { mount } from "./okkernoot.js";
               ></button>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -176,7 +176,7 @@ import { mount } from "./okkernoot.js";
               <span>Backup every night</span>
               <button
                 data-part="toggle"
-                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
+                class="relative flex-none w-8.5 h-5 rounded-(--radius-pill) border-0 bg-(--surface-chip) cursor-pointer [transition:background-color_var(--dur-base)_var(--ease-out),scale_.3s_var(--spring)] shadow-none after:size-4 after:rounded-full after:absolute after:top-0.5 after:left-0.5 after:bg-(--ink-faint) after:shadow-[0_1px_3px_rgba(10,10,11,.2)] after:[transition:transform_var(--dur-base)_var(--ease-spring),width_var(--dur-fast)_var(--ease-out),background-color_var(--dur-fast)] active:scale-97 aria-checked:shadow-none aria-checked:bg-(--action) focus-visible:outline-none [&&]:focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] aria-checked:after:transform-[translateX(14px)] active:after:w-[21px] aria-checked:after:bg-(--on-accent) active:aria-checked:after:transform-[translateX(9px)]"
                 type="button"
                 role="switch"
                 aria-checked="false"
@@ -185,7 +185,7 @@ import { mount } from "./okkernoot.js";
               ></button>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -202,16 +202,16 @@ import { mount } from "./okkernoot.js";
           </ul>
         </article>
         <article
-          class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_0%_0%,#ffe6d4_0%,transparent_70%),radial-gradient(90%_90%_at_100%_100%,#bcdcff_0%,transparent_72%),linear-gradient(#f3e6ea,#f3e6ea)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+          class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(80%_80%_at_0%_0%,#ffe6d4_0%,transparent_70%),radial-gradient(90%_90%_at_100%_100%,#bcdcff_0%,transparent_72%),linear-gradient(#f3e6ea,#f3e6ea)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
         >
           <h3
-            class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
+            class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal]"
           >Today</h3>
           <ul
-            class="cf-el--note grid gap-1 mx-0 mt-3.5 mb-0 p-0 list-none [&_li>span]:flex-1 [&_li>span]:min-w-0"
+            class="cf-el--note grid gap-1 mx-0 mt-3 mb-0 p-0 list-none [&_li>span]:flex-1 [&_li>span]:min-w-0"
           >
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -226,7 +226,7 @@ import { mount } from "./okkernoot.js";
               <time class="font-normal text-[14px] text-(--ink-muted) whitespace-nowrap">5 min</time>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -241,7 +241,7 @@ import { mount } from "./okkernoot.js";
               <time class="font-normal text-[14px] text-(--ink-muted) whitespace-nowrap">22 min</time>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -256,7 +256,7 @@ import { mount } from "./okkernoot.js";
               <time class="font-normal text-[14px] text-(--ink-muted) whitespace-nowrap">1 hour</time>
             </li>
             <li
-              class="flex items-center gap-3.5 min-h-14 text-[15.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
+              class="flex items-center gap-3 min-h-14 text-[16px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-strong) animate-[cf-em-in_.35s_var(--ease-out)_both] [font-feature-settings:normal] [&[hidden]]:hidden"
             >
               <img
                 class="block flex-none object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -288,7 +288,7 @@ export class EmojiChoices {
             w = btn.offsetWidth;
           btn.dataset.busy = "1";
           btn.style.minWidth = w + "px";
-          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
           setTimeout(function () {
             btn.innerHTML = html;
             btn.style.minWidth = "";

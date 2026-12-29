@@ -9,7 +9,7 @@ const HTML = `
     style="
     padding: 28px;
     display: grid;
-    gap: 36px;
+    gap: 40px;
     width: 100%;
     max-width: 560px;
     margin: 0 auto;

@@ -46,7 +46,7 @@ export function InputGroup() {
   return (
     <div className="okk" data-okk="InputGroup" ref={root}>
       <div
-        style={{ padding: "20px 28px", display: "flex", flexDirection: "column", gap: "18px", width: "100%", maxWidth: "520px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "20px 28px", display: "flex", flexDirection: "column", gap: "16px", width: "100%", maxWidth: "520px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-field">
           <label htmlFor="igs">Address of your page</label>
@@ -72,7 +72,7 @@ export function InputGroup() {
               id="igk"
               readOnly
               defaultValue="pk_live_51Hx8sQ2eZvKYlo2C"
-              style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "var(--ink-muted)" }}
+              style={{ fontFamily: "var(--font-mono)", fontSize: "14px", color: "var(--ink-muted)" }}
             />
             <button
               data-part="copy"

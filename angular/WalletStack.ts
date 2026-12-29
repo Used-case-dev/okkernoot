@@ -24,7 +24,7 @@ import { mount } from "./okkernoot.js";
           <button
             data-part="account"
             type="button"
-            class="d absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-left font-medium font-(family-name:--font-sans) text-[#0a0a0b] cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
+            class="d absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 p-5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-left font-medium font-(family-name:--font-sans) text-[#0a0a0b] cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] [transition:transform_.75s_var(--spring),opacity_.2s] transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate active:opacity-72 [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
           >
             <img
               class="absolute inset-0 -z-1 size-full object-cover scale-145"
@@ -49,7 +49,7 @@ import { mount } from "./okkernoot.js";
             <span><small>9812</small><small>04/30</small></span>
           </button>
           <button
-            class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
+            class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 p-5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] [transition:transform_.75s_var(--spring),opacity_.2s] transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate active:opacity-72 [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
             data-part="account"
             type="button"
           >
@@ -76,7 +76,7 @@ import { mount } from "./okkernoot.js";
             <span><small>1880</small><small>11/28</small></span>
           </button>
           <button
-            class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 py-5 px-5.5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] transition-[transform] duration-750 ease-(--spring) transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
+            class="absolute inset-x-0 top-0 bottom-auto flex flex-col justify-between h-56 p-5 overflow-hidden rounded-[24px] border-0 text-[16px]/[20px] text-white text-left font-medium font-(family-name:--font-sans) cursor-pointer shadow-[0_-12px_30px_-18px_rgba(0,0,0,.5),inset_0_0_0_1px_rgba(255,255,255,.1)] [transition:transform_.75s_var(--spring),opacity_.2s] transform-[translateY(calc(var(--y)_*_1px))_scale(var(--k,1))] isolate active:opacity-72 [&:not([aria-pressed=true]):hover]:transform-[translateY(calc(var(--y)_*_1px_-_12px))_scale(var(--k,1))]"
             data-part="account"
             type="button"
           >
@@ -103,11 +103,11 @@ import { mount } from "./okkernoot.js";
             <span><small>4417</small><small>08/29</small></span>
           </button>
         </div>
-        <div class="cf-wst-b flex items-baseline justify-between px-1 pt-5.5 pb-2"><span></span><strong
-            class="text-[36px]/[40px] font-normal font-(family-name:--font-sans) tracking-[-.042em] text-(--ink-strong) tabular-nums"
+        <div class="cf-wst-b flex items-baseline justify-between px-1 pt-5 pb-2"><span></span><strong
+            class="text-[40px]/[44px] font-normal font-(family-name:--font-sans) tracking-[-.04em] text-(--ink-strong) tabular-nums"
           ></strong></div>
         <div
-          class="cf-wst-l grid [&>div]:py-[11px] [&>div]:px-1 [&>div]:gap-3 [&>div]:border-t [&>div]:[border-top-style:solid] [&>div]:border-t-(--line) [&>div]:flex [&>div]:items-center [&>div]:text-(--ink-strong) [&>div]:animate-[cfUp2_.5s_var(--ease-out)_backwards] [&>div]:[animation-delay:calc(var(--i)_*_45ms)] [&_small]:[font:inherit] [&_small]:text-(--ink-muted) [&>div_span]:ml-auto [&>div_span]:tabular-nums"
+          class="cf-wst-l grid [&>div]:py-2 [&>div]:px-1 [&>div]:gap-3 [&>div]:border-t [&>div]:[border-top-style:solid] [&>div]:border-t-(--line) [&>div]:flex [&>div]:items-center [&>div]:text-(--ink-strong) [&>div]:animate-[cfUp2_.5s_var(--ease-out)_backwards] [&>div]:[animation-delay:calc(var(--i)_*_45ms)] [&_small]:[font:inherit] [&_small]:text-(--ink-muted) [&>div_span]:ml-auto [&>div_span]:tabular-nums"
         ></div>
       </div>
     </div>

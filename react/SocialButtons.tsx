@@ -9,11 +9,11 @@ export function SocialButtons() {
   return (
     <div className="okk" data-okk="SocialButtons">
       <div
-        className="x-so grid grid-cols-[300px_auto] justify-center items-center gap-y-6.5 gap-x-16 py-8.5 px-5 max-[700px]:grid-cols-[minmax(0,320px)]"
+        className="x-so grid grid-cols-[300px_auto] justify-center items-center gap-y-6 gap-x-16 py-10 px-5 max-[700px]:grid-cols-[minmax(0,320px)]"
       >
         <div className="grid gap-2">
           <button
-            className="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+            className="flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
             data-part="continue-with-google"
             type="button"
             data-do="toast:Google opens"
@@ -27,7 +27,7 @@ export function SocialButtons() {
           <button
             data-part="continue-with-apple"
             type="button"
-            className="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-[#0a0a0b] text-[15.5px]/[20px] font-medium tracking-[-.01em] text-white cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] hover:bg-[#2c2c31]"
+            className="flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-[#0a0a0b] text-[16px]/[20px] font-medium tracking-[-.01em] text-white cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] hover:bg-[#2c2c31]"
             data-do="toast:Apple opens"
           >
             <img
@@ -39,7 +39,7 @@ export function SocialButtons() {
           <button
             data-part="continue-with-github"
             type="button"
-            className="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+            className="flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
             data-do="toast:GitHub opens"
           >
             <img
@@ -49,7 +49,7 @@ export function SocialButtons() {
             />Continue with GitHub
           </button>{" "}
           <button
-            className="flex items-center justify-center gap-[11px] h-12.5 py-0 px-5 rounded-[16px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
+            className="flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px]"
             data-part="use-passkey"
             type="button"
             data-do="toast:Your passkey opens"
@@ -85,7 +85,7 @@ export function SocialButtons() {
         </div>
         <div className="grid grid-cols-[repeat(3,58px)] gap-2 max-[700px]:grid-cols-[repeat(3,1fr)]">
           <button
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             data-part="google"
             type="button"
             aria-label="Google"
@@ -100,7 +100,7 @@ export function SocialButtons() {
           <button
             data-part="apple"
             type="button"
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             aria-label="Apple"
             data-tip="Apple"
           >
@@ -113,7 +113,7 @@ export function SocialButtons() {
           <button
             data-part="github"
             type="button"
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             aria-label="GitHub"
             data-tip="GitHub"
           >
@@ -126,7 +126,7 @@ export function SocialButtons() {
           <button
             data-part="x"
             type="button"
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             aria-label="X"
             data-tip="X"
           >
@@ -137,7 +137,7 @@ export function SocialButtons() {
             />
           </button>{" "}
           <button
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             data-part="slack"
             type="button"
             aria-label="Slack"
@@ -150,7 +150,7 @@ export function SocialButtons() {
             />
           </button>{" "}
           <button
-            className="flex items-center justify-center gap-[11px] size-14.5 p-0 rounded-[20px] border-0 bg-(--surface-chip) text-[15.5px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
+            className="flex items-center justify-center gap-2 size-14 p-0 rounded-[24px] border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium tracking-[-.01em] text-(--ink-strong) cursor-pointer [transition:background-color_.2s,transform_.16s] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.97)] focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:2px] max-[700px]:w-full"
             data-part="email"
             type="button"
             aria-label="Email"

@@ -98,7 +98,7 @@ export function TimePicker() {
   return (
     <div className="okk" data-okk="TimePicker" ref={root}>
       <div
-        style={{ padding: "28px", display: "flex", gap: "28px", flexWrap: "wrap", alignItems: "flex-start", width: "100%", maxWidth: "557px", margin: "0 auto", boxSizing: "border-box", minHeight: "340px" }}
+        style={{ padding: "28px", display: "flex", gap: "32px", flexWrap: "wrap", alignItems: "flex-start", width: "100%", maxWidth: "557px", margin: "0 auto", boxSizing: "border-box", minHeight: "340px" }}
       >
         <div className="cf-field" style={{ width: "180px" }}>
           <label id="tpl">Starts at</label>

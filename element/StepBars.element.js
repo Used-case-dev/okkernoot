@@ -30,7 +30,7 @@ customElements.define("okk-step-bars", class extends HTMLElement {
           ["Paid out", 410],
           ["Kept", 388],
         ],
-        C = ["--ink-strong", "--ink", "--ink-muted", "--ink-faint", "--surface-chip"],
+        C = [100, 82, 64, 46, 30],
         w = query("#sb"),
         b = w.querySelector(".cf-steps3__b"),
         p = w.querySelector("p"),
@@ -49,9 +49,9 @@ customElements.define("okk-step-bars", class extends HTMLElement {
           (i ? (D[i - 1][1] / 650) * M : h) +
           "px;--n:" +
           n +
-          ";--c:var(" +
+          ";--c:color-mix(in srgb, var(--data) " +
           C[i] +
-          ')"><i></i><s></s><span><b>' +
+          '%, var(--surface))"><i></i><s></s><span><b>' +
           Math.round(d[1] / 6.5) +
           "%</b>" +
           d[0] +

@@ -34,15 +34,15 @@ export function CompareLines() {
     for (var i = 0; i < 4; i++)
       g += '<path d="M0 ' + (20 + i * 66) + 'H760" stroke="var(--line)" vector-effect="non-scaling-stroke"/>';
     s.innerHTML =
-      '<defs><linearGradient id="clg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--ink-strong)" stop-opacity=".12"/><stop offset="1" stop-color="var(--ink-strong)" stop-opacity="0"/></linearGradient></defs>' +
+      '<defs><linearGradient id="clg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--data)" stop-opacity=".12"/><stop offset="1" stop-color="var(--data)" stop-opacity="0"/></linearGradient></defs>' +
       g +
       '<path d="' +
       p(A) +
       'V220H0Z" fill="url(#clg)"/><path d="' +
       p(B) +
-      '" fill="none" stroke="var(--ink-faint)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><path d="' +
+      '" fill="none" stroke="var(--ink-faint)" stroke-width="1" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><path d="' +
       p(A) +
-      '" fill="none" stroke="var(--ink-strong)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>';
+      '" fill="none" stroke="var(--data)" stroke-width="1" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>';
     function show(e) {
       var r = box.getBoundingClientRect(),
         i = Math.max(0, Math.min(n - 1, Math.round(((e.clientX - r.left) / r.width) * (n - 1)))),
@@ -64,7 +64,7 @@ export function CompareLines() {
         <div className="cf-duo" id="cl2">
           <div className="cf-h2">Customers</div>
           <div className="cf-duo__h">
-            <span><i style={{ background: "var(--ink-strong)" }} />New<b>534</b></span>
+            <span><i style={{ background: "var(--data)" }} />New<b>534</b></span>
             <span><i style={{ background: "var(--ink-faint)" }} />Returning<b>114</b></span>
           </div>
           <div className="cf-duo__c">

@@ -60,7 +60,7 @@ onBeforeUnmount(() => stop?.());
     >
       <span>Loaves baked since 1998</span>
       <div
-        class="cf-tick2-n flex font-normal tracking-[-.02em] text-(--ink-strong) tabular-nums text-[length:clamp(56px,12vw,128px)]/none [&>span]:my-0 [&>span]:mx-[-.03em] [&>span]:overflow-hidden [&>span]:block [&>span]:h-[1em] [&>span>i]:grid [&>span>i]:not-italic [&>span>i]:transition-[translate] [&>span>i]:duration-900 [&>span>i]:ease-[cubic-bezier(.2,.9,.2,1)] [&>span>i]:[transition-delay:calc(var(--i)_*_26ms)] [&>span>i_b]:font-normal [&>span>i_b]:h-[1em] [&>span>i_b]:leading-none"
+        class="cf-tick2-n flex font-normal tracking-[-.02em] text-(--ink-strong) tabular-nums text-[length:clamp(64px,12vw,128px)]/none [&>span]:my-0 [&>span]:mx-[-.03em] [&>span]:overflow-hidden [&>span]:block [&>span]:h-[1em] [&>span>i]:grid [&>span>i]:not-italic [&>span>i]:transition-[translate] [&>span>i]:duration-900 [&>span>i]:ease-[cubic-bezier(.2,.9,.2,1)] [&>span>i]:[transition-delay:calc(var(--i)_*_26ms)] [&>span>i_b]:font-normal [&>span>i_b]:h-[1em] [&>span>i_b]:leading-none"
         aria-hidden="true"
       ></div>
       <span><span class="up inline-block font-medium text-(--ink-strong)"></span> since you opened this page</span>

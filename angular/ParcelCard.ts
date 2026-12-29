@@ -11,10 +11,10 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <section
-      class="cf-k cf-kd x-pc grid items-center justify-items-center h-180 py-0 px-3.5 bg-(--surface) text-(--ink-strong) max-[480px]:p-0 max-[480px]:items-stretch max-[480px]:justify-items-stretch max-[480px]:h-160"
+      class="cf-k cf-kd x-pc grid items-center justify-items-center h-180 py-0 px-3 bg-(--surface) text-(--ink-strong) max-[480px]:p-0 max-[480px]:items-stretch max-[480px]:justify-items-stretch max-[480px]:h-160"
     >
       <div
-        class="relative w-[min(440px,100%)] h-140 overflow-hidden rounded-[26px] bg-(--surface-raised) shadow-[0_1px_3px_#0000000f,0_24px_40px_-30px_#00000038] max-[480px]:rounded-none max-[480px]:w-full max-[480px]:h-160 max-[480px]:shadow-none"
+        class="relative w-[min(440px,100%)] h-140 overflow-hidden rounded-[24px] bg-(--surface-raised) shadow-[0_1px_3px_#0000000f,0_24px_40px_-30px_#00000038] max-[480px]:rounded-none max-[480px]:w-full max-[480px]:h-160 max-[480px]:shadow-none"
       >
         <div
           class="absolute inset-x-0 top-0 bottom-50 bg-[linear-gradient(28deg,#fcfcfd_28%,#e2effa_44%,#cde4f7_58%,#e8f3fb_72%,#fcfcfd_88%)] before:inset-0 before:absolute before:bg-[repeating-linear-gradient(28deg,#fff0_0_9px,#ffffffb3_9px_11px)] before:[-webkit-mask:linear-gradient(#0000,#000_30%,#000_70%,#0000)] before:[mask:linear-gradient(#0000,#000_30%,#000_70%,#0000)] after:inset-x-0 after:absolute after:top-auto after:bottom-0 after:h-22.5 after:bg-[linear-gradient(#fcfcfd00,#fcfcfd)]"
@@ -26,7 +26,7 @@ import { mount } from "./okkernoot.js";
         >
         <button
           data-part="show-full-route"
-          class="x-pc-p absolute! left-1/2 top-5.5 z-3 flex items-center gap-3 h-12 py-0 pr-5 pl-3.5 rounded-full bg-(--surface-raised) text-[17px] text-(--ink-muted) whitespace-nowrap transform-[translateX(-50%)] shadow-[0_6px_14px_-8px_#2f5f8a66,0_0_3px_#0000000f] [&_svg]:size-4.5 [&_svg]:[stroke-width:1.8]"
+          class="x-pc-p absolute! left-1/2 top-5.5 z-3 flex items-center gap-3 h-11 py-0 pr-5 pl-3 rounded-full bg-(--surface-raised) text-[16px] text-(--ink-muted) whitespace-nowrap transform-[translateX(-50%)] shadow-[0_6px_14px_-8px_#2f5f8a66,0_0_3px_#0000000f] [&_svg]:size-4.5 [&_svg]:[stroke-width:1.8] active:scale-97"
           aria-expanded="false"
         >
           <i class="grid items-center justify-items-center size-5">
@@ -43,30 +43,30 @@ import { mount } from "./okkernoot.js";
           class="absolute inset-x-7 top-23 z-2 grid gap-0 opacity-0 transform-[translateY(-10px)] transition-all duration-350 ease-[cubic-bezier(0.2,0.8,0.2,1)] pointer-events-none [&_span]:text-(--ink-muted) [&_span]:text-[14px] [&_span]:tabular-nums [.x-pc.op_&]:opacity-100 [.x-pc.op_&]:transform-none"
         >
           <li
-            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-[9px] px-0 text-[15.5px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-[3px] last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
+            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-2 px-0 text-[16px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-0.5 last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
           >Packed in Ghent<span>Thu 16:20</span></li>
           <li
-            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-[9px] px-0 text-[15.5px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-[3px] last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
+            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-2 px-0 text-[16px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-0.5 last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
           >Sorted in Antwerp<span>Fri 2:45</span></li>
           <li
-            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-[9px] px-0 text-[15.5px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-[3px] last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
+            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-2 px-0 text-[16px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-0.5 last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
           >Arrived in Zwolle<span>Fri 7:10</span></li>
           <li
-            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-[9px] px-0 text-[15.5px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-[3px] last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
+            class="grid grid-cols-[16px_1fr_auto] items-center gap-3 py-2 px-0 text-[16px] before:size-[9px] before:rounded-full before:bg-[#1fc36a] before:ml-0.5 last:before:bg-(--surface-raised) last:before:shadow-[0_0_0_1px_#1fc36a]"
           >On Famke’s bike<span>now</span></li>
         </ul>
         <div
-          class="absolute inset-x-6.5 bottom-6.5 max-[420px]:left-5 max-[420px]:right-4.5 [&>span]:py-0 [&>span]:gap-2.5 [&>span]:rounded-[13px] [&>span]:inline-flex [&>span]:items-center [&>span]:h-10 [&>span]:pr-[15px] [&>span]:pl-3 [&>span]:bg-(--surface-raised) [&>span]:shadow-[0_5px_12px_-8px_#0004,0_0_3px_#00000012] [&>span]:text-[16px] [&>span]:text-(--ink-muted) [&>span]:-ml-1"
+          class="absolute inset-x-6.5 bottom-6.5 max-[420px]:left-5 max-[420px]:right-4.5 [&>span]:py-0 [&>span]:px-3 [&>span]:gap-2 [&>span]:rounded-[12px] [&>span]:inline-flex [&>span]:items-center [&>span]:h-10 [&>span]:bg-(--surface-raised) [&>span]:shadow-[0_5px_12px_-8px_#0004,0_0_3px_#00000012] [&>span]:text-[16px] [&>span]:text-(--ink-muted) [&>span]:-ml-1"
         >
           <span><i
               class="w-[25px] h-[17px] rounded-[3px] bg-[linear-gradient(#ae1c28_33%,#fff_33%_66%,#21468b_66%)] shadow-[0_0_1px_#0006]"
             ></i>Zwolle</span>
-          <h2 class="my-3.5 mx-0 text-[31px] font-medium tracking-[-0.042em] max-[420px]:text-[27px]">Arriving today</h2>
-          <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14.5px]">Parcel 4471 0963 2208</p>
-          <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14.5px]">Between three and five</p>
+          <h2 class="my-3 mx-0 text-[32px] font-medium tracking-[-.035em] max-[420px]:text-[24px]">Arriving today</h2>
+          <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14px]">Parcel 4471 0963 2208</p>
+          <p class="text-[16px]/[1.5] text-(--ink-muted) tabular-nums max-[420px]:text-[14px]">Between three and five</p>
           <button
             data-part="show-code-larger"
-            class="x-pc-q absolute right-0 bottom-0.5 z-4 size-29 p-[11px] rounded-[15px] bg-white shadow-[0_8px_16px_-10px_#0004,0_0_3px_#00000014] transition-[transform] duration-500 ease-[cubic-bezier(0.2,1.2,0.3,1)] origin-[100%_100%] max-[420px]:size-25 [&_svg]:size-full aria-pressed:transform-[scale(2.3)]"
+            class="x-pc-q absolute right-0 bottom-0.5 z-4 size-29 p-2 rounded-[16px] bg-white shadow-[0_8px_16px_-10px_#0004,0_0_3px_#00000014] [transition:transform_0.5s_cubic-bezier(0.2,1.2,0.3,1),scale_.3s_var(--spring)] origin-[100%_100%] max-[420px]:size-25 [&_svg]:size-full active:scale-97 aria-pressed:transform-[scale(2.3)]"
             aria-pressed="false"
             aria-label="Show the code larger"
             title="Enlarge"

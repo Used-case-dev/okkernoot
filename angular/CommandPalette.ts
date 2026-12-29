@@ -13,7 +13,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
       <div
         class="w-[min(560px,100%)] overflow-hidden rounded-(--radius-lg) bg-(--surface-raised) shadow-(--shadow-pop) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards]"
       >
-        <div class="flex items-center gap-2.5 h-13 py-0 px-4 text-(--ink-faint)">
+        <div class="flex items-center gap-2 h-13 py-0 px-4 text-(--ink-faint)">
           <svg
             viewBox="0 0 24 24"
             width="18"
@@ -29,22 +29,22 @@ import { Component, ViewEncapsulation } from "@angular/core";
             <path d="m20 20-4-4"></path>
           </svg>
           <input
-            class="flex-1 border-0 bg-transparent bg-none text-[15px]/[24px] font-normal font-(family-name:--font-sans) text-(--ink-strong) outline-none [font-feature-settings:normal] placeholder:text-(--ink-faint)"
+            class="flex-1 border-0 bg-transparent bg-none text-[16px]/[24px] font-normal font-(family-name:--font-sans) text-(--ink-strong) outline-none [font-feature-settings:normal] placeholder:text-(--ink-faint)"
             data-part="search-type-command"
             placeholder="Search or type a command"
             value="pro"
           >
           <span
-            class="text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint) [font-feature-settings:normal]"
+            class="text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint) [font-feature-settings:normal]"
           >esc</span>
         </div>
         <div class="p-1.5 shadow-[0_-1px_0_var(--line)]">
           <div
-            class="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
+            class="px-2 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
           >Projects</div>
           <div
             data-part="menu-item"
-            class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+            class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) bg-(--surface-hover) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -59,11 +59,11 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
             </svg>Opening in March<span
-              class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+              class="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >↵</span></div>
           <div
             data-part="menu-item"
-            class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+            class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -79,11 +79,11 @@ import { Component, ViewEncapsulation } from "@angular/core";
               <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
             </svg>Harbor Bikes</div>
           <div
-            class="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
+            class="px-2 pt-2 pb-1 text-[12px]/[16px] font-medium font-(family-name:--font-sans) text-(--ink-faint) [font-feature-settings:normal]"
           >Actions</div>
           <div
             data-part="menu-item"
-            class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+            class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -98,11 +98,11 @@ import { Component, ViewEncapsulation } from "@angular/core";
             >
               <path d="M12 5v14M5 12h14"></path>
             </svg>New project<span
-              class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+              class="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘N</span></div>
           <div
             data-part="menu-item"
-            class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+            class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -120,7 +120,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
             </svg>Invite someone</div>
           <div
             data-part="menu-item"
-            class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+            class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -138,7 +138,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
                 d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"
               ></path>
             </svg>Open settings<span
-              class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+              class="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
             >⌘,</span></div>
         </div>
       </div>

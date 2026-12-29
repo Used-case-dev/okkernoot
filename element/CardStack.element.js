@@ -5,7 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "CardStack.css");
 
 const HTML = `
-  <div style="padding: 28px; display: flex; flex-direction: column; align-items: center; gap: 18px">
+  <div style="padding: 28px; display: flex; flex-direction: column; align-items: center; gap: 16px">
     <div class="cf-cstack" id="cs">
       <figure class="cf-cstack__c" data-part="card" data-drag style="margin: 0">
         <img src="https://okkernoot.dev/lib/media/photos/sun-woman.jpg" alt="">

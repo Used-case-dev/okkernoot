@@ -178,7 +178,7 @@ export function Sidebar() {
             className="cf-input"
             aria-label="Search"
             placeholder="Search"
-            style={{ height: "32px", fontSize: "13.5px" }}
+            style={{ height: "36px", fontSize: "14px" }}
           />
         </label>
         <a data-part="dashboard" className="cf-nav" aria-current="page">

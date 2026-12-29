@@ -18,15 +18,15 @@ import { mount } from "./okkernoot.js";
       aria-label="Works on paper"
     >
       <div
-        class="cf-lbx-s relative flex-1 min-h-0 touch-pan-y [&_figure]:m-0 [&_figure]:inset-7 [&_figure]:absolute [&_figure]:grid [&_figure]:items-center [&_figure]:justify-items-center [&_figure]:[transition:transform_.8s_var(--spring),opacity_.45s,filter_.45s] [&_img]:rounded-[6px] [&_img]:max-w-full [&_img]:max-h-full [&_img]:object-contain [&_img]:select-none [&_img]:[-webkit-user-drag:none] [&_img]:min-h-0 [&_figure[data-p='-1']]:transform-[translateX(-62%)_scale(.8)] [&_figure[data-p='1']]:transform-[translateX(62%)_scale(.8)] [&_figure:not([data-p='0'])]:opacity-25 [&_figure:not([data-p='0'])]:blur-[3px] [&_figure:not([data-p='0'])]:cursor-pointer [&_figure[data-p=x]]:opacity-0 [&_figure[data-p=x]]:transform-[scale(.7)] [&_figure[data-p=x]]:pointer-events-none"
+        class="cf-lbx-s relative flex-1 min-h-0 touch-pan-y [&_figure]:m-0 [&_figure]:inset-7 [&_figure]:absolute [&_figure]:grid [&_figure]:items-center [&_figure]:justify-items-center [&_figure]:[transition:transform_.8s_var(--spring),opacity_.45s,filter_.45s] [&_img]:rounded-[4px] [&_img]:max-w-full [&_img]:max-h-full [&_img]:object-contain [&_img]:select-none [&_img]:[-webkit-user-drag:none] [&_img]:min-h-0 [&_figure[data-p='-1']]:transform-[translateX(-62%)_scale(.8)] [&_figure[data-p='1']]:transform-[translateX(62%)_scale(.8)] [&_figure:not([data-p='0'])]:opacity-25 [&_figure:not([data-p='0'])]:blur-[3px] [&_figure:not([data-p='0'])]:cursor-pointer [&_figure[data-p=x]]:opacity-0 [&_figure[data-p=x]]:transform-[scale(.7)] [&_figure[data-p=x]]:pointer-events-none"
       ></div>
       <div
-        class="cf-lbx-b flex items-center gap-3.5 px-7 pt-0 pb-5.5 [&_b]:text-[16px]/[22px] [&_b]:block [&_b]:font-medium [&_button]:p-0 [&_button]:border-0 [&_button]:cursor-pointer"
+        class="cf-lbx-b flex items-center gap-3 px-8 pt-0 pb-5 [&_b]:text-[16px]/[24px] [&_b]:block [&_b]:font-medium [&_button]:p-0 [&_button]:border-0 [&_button]:cursor-pointer"
       >
         <div class="flex-1" aria-live="polite"><b></b><span class="text-[rgba(255,255,255,.55)] tabular-nums"></span></div>
         <button
           data-part="previous"
-          class="cf-rbn grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
+          class="cf-rbn grid items-center justify-items-center size-11 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
           type="button"
           aria-label="Previous"
         >
@@ -46,7 +46,7 @@ import { mount } from "./okkernoot.js";
         </button>
         <button
           data-part="next"
-          class="cf-rbn grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
+          class="cf-rbn grid items-center justify-items-center size-11 p-0 rounded-full border-0 bg-[rgba(255,255,255,.1)] text-white cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-[rgba(255,255,255,.2)]"
           type="button"
           aria-label="Next"
         >
@@ -66,7 +66,7 @@ import { mount } from "./okkernoot.js";
         </button>
       </div>
       <div
-        class="cf-lbx-t flex justify-center gap-2 pb-5.5 [&_button]:p-0 [&_button]:border-0 [&_button]:cursor-pointer [&_button]:overflow-hidden [&_button]:size-10 [&_button]:rounded-[8px] [&_button]:opacity-40 [&_button]:bg-transparent [&_button]:bg-none [&_button]:[transition:opacity_.3s,width_.6s_var(--spring)] [&_img]:size-full [&_img]:object-cover [&_img]:block [&_button[aria-current]]:opacity-100 [&_button[aria-current]]:w-16"
+        class="cf-lbx-t flex justify-center gap-2 pb-5 [&_button]:p-0 [&_button]:border-0 [&_button]:cursor-pointer [&_button]:overflow-hidden [&_button]:size-11 [&_button]:rounded-[8px] [&_button]:opacity-40 [&_button]:bg-transparent [&_button]:bg-none [&_button]:[transition:opacity_.3s,width_.6s_var(--spring),scale_.3s_var(--spring)] [&_img]:size-full [&_img]:object-cover [&_img]:block [&_button:active]:scale-97 [&_button[aria-current]]:opacity-100 [&_button[aria-current]]:w-16"
       ></div>
     </div>
   `,

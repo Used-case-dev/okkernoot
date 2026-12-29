@@ -9,7 +9,7 @@ const HTML = `
     style="
     padding: 28px;
     display: flex;
-    gap: 28px;
+    gap: 32px;
     flex-wrap: wrap;
     align-items: flex-start;
     width: 100%;

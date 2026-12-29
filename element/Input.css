@@ -7,7 +7,7 @@
 .cf-input:focus {background: var(--surface-raised); box-shadow: 0 0 0 1px var(--control-line);}
 .cf-search {position: relative; display: block; cursor: pointer;}
 .cf-search svg {position: absolute; z-index: 1; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-muted); pointer-events: none; transition: transform var(--dur-base) var(--ease-out), color var(--dur-fast);}
-.cf-search .cf-input {padding-left: 34px; clip-path: inset(0 0 0 0 round var(--radius-md)); transition: clip-path var(--dur-base) var(--ease-out), background-color var(--dur-base), box-shadow var(--dur-base);}
+.cf-search .cf-input {padding-left: 32px; clip-path: inset(0 0 0 0 round var(--radius-md)); transition: clip-path var(--dur-base) var(--ease-out), background-color var(--dur-base), box-shadow var(--dur-base);}
 .cf-search .cf-input::placeholder {transition: opacity var(--dur-fast);}
 .cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input {background: transparent; cursor: pointer;}
 .cf-search:not(:focus-within):has(.cf-input:placeholder-shown) .cf-input::placeholder {color: var(--ink-muted);}

@@ -22,17 +22,17 @@ export function NotFound() {
   return (
     <div className="okk" data-okk="NotFound" ref={root}>
       <section
-        className="x-nf grid grid-cols-[minmax(0,1fr)] content-center w-full max-w-215 min-h-120 my-0 mx-auto py-12 px-8 text-[17px]/[27px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 motion-reduce:[&_*]:animate-none!"
+        className="x-nf grid grid-cols-[minmax(0,1fr)] content-center w-full max-w-215 min-h-120 my-0 mx-auto py-12 px-8 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 motion-reduce:[&_*]:animate-none!"
         id="x-nf"
       >
         <h1
-          className="m-0 font-normal tracking-[-.06em] text-(--ink-strong) text-balance text-[length:clamp(38px,6.4vw,64px)]/[1.06]"
+          className="m-0 font-normal tracking-[-.045em] text-(--ink-strong) text-balance text-[length:clamp(40px,6.4vw,64px)]/[1.06]"
         >
           This page is not here
         </h1>
         <form
           data-part="form"
-          className="flex items-center w-fit max-w-full h-16 mt-8.5 mr-0 mb-0 -ml-5 py-0 pr-2 pl-5 rounded-[22px] border-0 bg-(--surface-chip) font-normal tracking-[-.02em] text-(--ink-muted) text-[length:clamp(17px,2.6vw,21px)]/[28px] max-[600px]:ml-0 max-[600px]:w-full [&_input]:p-0 [&_input]:border-0 [&_input]:[font:inherit] [&_input]:w-[calc(var(--n)_*_1ch)] [&_input]:min-w-[3ch] [&_input]:max-w-[42vw] [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:[letter-spacing:inherit] [&_input]:text-(--ink-strong) [&_button]:ml-3.5 max-[600px]:[&_input]:flex-1 max-[600px]:[&&_input]:w-0 max-[600px]:[&&_input]:min-w-0 max-[600px]:[&&_input]:max-w-none"
+          className="flex items-center w-fit max-w-full h-15 mt-10 mr-0 mb-0 -ml-5 py-0 pr-2 pl-5 rounded-full border-0 bg-(--surface-chip) font-normal tracking-[-.02em] text-(--ink-muted) text-[length:clamp(16px,2.6vw,20px)]/[28px] max-[600px]:ml-0 max-[600px]:w-full [&_input]:p-0 [&_input]:border-0 [&_input]:[font:inherit] [&_input]:w-[calc(var(--n)_*_1ch)] [&_input]:min-w-[3ch] [&_input]:max-w-[42vw] [&_input]:h-full [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:[letter-spacing:inherit] [&_input]:text-(--ink-strong) [&_button]:ml-3 max-[600px]:[&_input]:flex-1 max-[600px]:[&&_input]:w-0 max-[600px]:[&&_input]:min-w-0 max-[600px]:[&&_input]:max-w-none"
         >
           <span>halfway.app/</span>
           <input
@@ -45,14 +45,14 @@ export function NotFound() {
           />
           <button
             data-part="go-there"
-            className="relative inline-flex items-center justify-center gap-[9px] h-12 py-0 px-5.5 rounded-[15px] border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] max-[600px]:py-0 max-[600px]:px-[15px] [&&]:max-[600px]:ml-1.5"
+            className="relative inline-flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--action) text-[16px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] max-[600px]:py-0 max-[600px]:px-3 [&&]:max-[600px]:ml-1.5"
             type="submit"
           >
             Go there
           </button>
         </form>
         <p
-          className="x-nf-s min-h-[27px] mx-0 mt-5.5 mb-0 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_mark]:bg-transparent [&_mark]:bg-none [&_mark]:text-inherit [&_mark]:font-semibold [&_mark]:shadow-[inset_0_-.42em_0_var(--surface-hover)] [&_span]:animate-[x-nf-in_.45s_var(--ease-out)] [&_span]:inline-block"
+          className="x-nf-s min-h-[27px] mx-0 mt-5 mb-0 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_mark]:bg-transparent [&_mark]:bg-none [&_mark]:text-inherit [&_mark]:font-semibold [&_mark]:shadow-[inset_0_-.42em_0_var(--surface-hover)] [&_span]:animate-[x-nf-in_.45s_var(--ease-out)] [&_span]:inline-block [&_button:active]:scale-97"
           aria-live="polite"
         />
       </section>

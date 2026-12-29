@@ -25,7 +25,7 @@ onMounted(() => {
           "i",
           "<b>Sanne</b> put three photos in <b>New menu</b>",
           "9:55",
-          '<img class="p [.cf-act-i_&]:rounded-[20px] [.cf-act-i_&]:block [.cf-act-i_&]:w-47.5 [.cf-act-i_&]:h-31 [.cf-act-i_&]:mt-[9px] [.cf-act-i_&]:object-cover" src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt="Bread">',
+          '<img class="p [.cf-act-i_&]:rounded-[24px] [.cf-act-i_&]:block [.cf-act-i_&]:w-47.5 [.cf-act-i_&]:h-31 [.cf-act-i_&]:mt-2 [.cf-act-i_&]:object-cover" src="https://okkernoot.dev/lib/media/photos/bread.jpg" alt="Bread">',
         ],
         [
           "david",
@@ -46,7 +46,7 @@ onMounted(() => {
     function row(a, n) {
       return a.length === 1
         ? "<h3>" + a[0] + "</h3>"
-        : '<div class="cf-act-i grid grid-cols-[44px_minmax(0,1fr)_auto] items-start gap-3.5 my-0 -mx-3 p-3 rounded-[22px] transition-[background-color] duration-200 ease-[ease] [&_b]:font-medium [&_b]:text-(--ink-strong) [&_time]:text-[14px]/[22px] [&_time]:font-normal [&_q]:py-[11px] [&_q]:px-[15px] [&_q]:rounded-b-[20px] [&_q]:rounded-tl-[6px] [&_q]:rounded-tr-[20px] [&_q]:block [&_q]:mt-[7px] [&_q]:bg-(--surface-chip) [&_q]:text-(--ink-strong) [&_q]:[quotes:none] [&_q]:w-fit hover:bg-(--surface-sunk) [&.is-new]:animate-[cfActN_.7s_var(--ease-out)_both] motion-reduce:[&&.is-new]:animate-none' +
+        : '<div class="cf-act-i grid grid-cols-[44px_minmax(0,1fr)_auto] items-start gap-3 my-0 -mx-3 p-3 rounded-[24px] transition-[background-color] duration-200 ease-[ease] [&_b]:font-medium [&_b]:text-(--ink-strong) [&_time]:text-[14px]/[24px] [&_time]:font-normal [&_q]:py-2 [&_q]:px-3 [&_q]:rounded-b-[24px] [&_q]:rounded-tl-[4px] [&_q]:rounded-tr-[24px] [&_q]:block [&_q]:mt-1.5 [&_q]:bg-(--surface-chip) [&_q]:text-(--ink-strong) [&_q]:[quotes:none] [&_q]:w-fit hover:bg-(--surface-sunk) [&.is-new]:animate-[cfActN_.7s_var(--ease-out)_both] motion-reduce:[&&.is-new]:animate-none' +
             (n ? " is-new" : "") +
             '"><span class="cf-face relative inline-grid flex-none items-center justify-items-center size-[var(--s,48px)] rounded-full bg-(--surface-chip) text-(--ink-strong) font-medium tracking-[-.02em] text-[length:calc(var(--s,48px)_*_.36)]/none [&_img]:[border-radius:inherit] [&_img]:object-cover [&_img]:block [&_i]:size-[26%] [&_i]:rounded-full [&_i]:absolute [&_i]:right-[2%] [&_i]:bottom-[2%] [&_i]:[background:var(--dot,#1f9d61)] [&_i]:shadow-[0_0_0_2.5px_var(--surface)] [&_img]:inset-0 [&_img]:size-full [&_img]:absolute [&_i_img]:static [.cf-act-i_&]:[--s:44px] [&_i.b]:size-[38%] [&_i.b]:right-[-8%] [&_i.b]:bottom-[-8%] [&_i.b]:bg-(--surface-raised) [&_i.b]:grid [&_i.b]:items-center [&_i.b]:justify-items-center [.cf-act-i_&_u]:size-[23px] [.cf-act-i_&_u]:rounded-full [.cf-act-i_&_u]:absolute [.cf-act-i_&_u]:right-[-5px] [.cf-act-i_&_u]:-bottom-1 [.cf-act-i_&_u]:bg-(--action) [.cf-act-i_&_u]:text-(--on-action) [.cf-act-i_&_u]:shadow-[0_0_0_3px_var(--surface)] [.cf-act-i_&_u]:grid [.cf-act-i_&_u]:items-center [.cf-act-i_&_u]:justify-items-center"><img src="https://okkernoot.dev/lib/media/photos/head-' +
             a[0] +
@@ -85,14 +85,14 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="ActivityFeed" ref="root">
     <div
-      class="w-full max-w-150 my-0 mx-auto py-0 px-3.5 text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_h3]:mx-0 [&_h3]:text-[14.5px]/[20px] [&_h3]:mt-4.5 [&_h3]:mb-0.5 [&_h3]:font-medium [&_h3]:text-(--ink-muted)"
+      class="w-full max-w-150 my-0 mx-auto py-0 px-3 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_h3]:mx-0 [&_h3]:text-[14px]/[20px] [&_h3]:mt-4 [&_h3]:mb-0.5 [&_h3]:font-medium [&_h3]:text-(--ink-muted)"
       id="af"
     >
       <header class="flex items-center justify-between gap-3 mb-3">
-        <h2 class="m-0 text-[32px]/[38px] font-normal tracking-[-.055em] text-(--ink-strong)">What happened</h2>
+        <h2 class="m-0 text-[32px]/[40px] font-normal tracking-[-.035em] text-(--ink-strong)">What happened</h2>
         <button
           data-part="everything"
-          class="relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+          class="relative inline-flex items-center justify-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[14px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
           type="button"
           data-do="menu:Everything|Only people|Only money"
         >Everything</button>

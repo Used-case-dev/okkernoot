@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "Breadcrumb.css");
 
 const HTML = `
   <div
-    style="padding:24px 28px;display:flex;flex-direction:column;gap:22px;width:100%;max-width:508px;margin:0 auto;box-sizing:border-box"
+    style="padding:24px 28px;display:flex;flex-direction:column;gap:20px;width:100%;max-width:508px;margin:0 auto;box-sizing:border-box"
   >
     <nav class="cf-bc" aria-label="Breadcrumb">
       <a data-part="level" href="#">Projects</a>

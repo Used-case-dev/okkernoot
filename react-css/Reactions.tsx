@@ -125,12 +125,12 @@ export function Reactions() {
           <div style={{ flex: "1" }}>
             <div style={{ font: "500 14px/20px var(--font-sans)", color: "var(--ink-strong)" }}>
               Lina Bakker{" "}<span
-                style={{ fontWeight: "400", color: "var(--ink-faint)", fontSize: "12.5px", marginLeft: "4px" }}
+                style={{ fontWeight: "400", color: "var(--ink-faint)", fontSize: "12px", marginLeft: "4px" }}
               >
                 10:42
               </span>
             </div>
-            <p style={{ margin: "2px 0 12px", font: "400 14.5px/23px var(--font-sans)", color: "var(--ink)" }}>
+            <p style={{ margin: "2px 0 12px", font: "400 14px/20px var(--font-sans)", color: "var(--ink)" }}>
               The schedule for January is in. Two extra morning classes on Thursday, and yin on Sunday moves to 19:30.
             </p>
             <div className="cf-react" id="rx" style={{ position: "relative" }} />

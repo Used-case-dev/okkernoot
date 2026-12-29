@@ -44,7 +44,7 @@ export function Upload() {
             <path d="M12 16V5M8 9l4-4 4 4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" />
           </svg>
           <div style={{ font: "500 14px/20px var(--font-sans)", color: "var(--ink-strong)" }}>Drop files here</div>
-          <div className="cf-sub" style={{ fontSize: "13px" }}>
+          <div className="cf-sub" style={{ fontSize: "14px" }}>
             or{" "}<a data-part="choose-computer" className="cf-link">choose from your computer</a>
           </div>
         </div>

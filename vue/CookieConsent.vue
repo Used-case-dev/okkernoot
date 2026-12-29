@@ -22,7 +22,7 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="CookieConsent" ref="root">
     <div
-      class="x-ck relative w-full h-130 overflow-hidden bg-[#cfd6da] text-[15px]/[23px] font-normal [font-feature-settings:normal] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:2px]"
+      class="x-ck relative w-full h-130 overflow-hidden bg-[#cfd6da] text-[16px]/[24px] font-normal [font-feature-settings:normal] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:2px]"
       id="x-ck"
     >
       <img
@@ -31,22 +31,22 @@ onBeforeUnmount(() => stop?.());
         alt=""
       >
       <section
-        class="x-ck-c absolute left-6 bottom-6 w-94 max-w-[calc(100%_-_48px)] px-5.5 pt-5.5 pb-5 rounded-[30px] bg-(--surface-raised) text-(--ink) shadow-[0_1px_2px_rgba(10,10,11,.08),0_20px_60px_rgba(10,10,11,.24)] [transition:transform_.6s_var(--spring),opacity_.3s] animate-[x-ck-in_.9s_var(--spring)_both_.3s] max-[480px]:left-3 max-[480px]:bottom-3 max-[480px]:max-w-[calc(100%_-_24px)] [[data-theme=glass]_&]:bg-[#3c3c41] [&.bye]:transform-[translateY(80px)_scale(.94)] [&.bye]:opacity-0 [&.bye]:pointer-events-none motion-reduce:animate-none! motion-reduce:transition-none!"
+        class="x-ck-c absolute left-6 bottom-6 w-94 max-w-[calc(100%_-_48px)] p-5 rounded-[32px] bg-(--surface-raised) text-(--ink) shadow-(--shadow-pop) [transition:transform_.6s_var(--spring),opacity_.3s] animate-[x-ck-in_.9s_var(--spring)_both_.3s] max-[480px]:left-3 max-[480px]:bottom-3 max-[480px]:max-w-[calc(100%_-_24px)] [[data-theme=glass]_&]:bg-[#3c3c41] [&.bye]:transform-[translateY(80px)_scale(.94)] [&.bye]:opacity-0 [&.bye]:pointer-events-none motion-reduce:animate-none! motion-reduce:transition-none!"
         aria-label="Cookies"
       >
         <p class="my-0 mx-1 motion-reduce:animate-none! motion-reduce:transition-none!">May we count how people use this shop? It helps us see what is hard to find.</p>
         <div
-          class="x-ck-m grid grid-rows-[0fr] transition-[grid-template-rows] duration-550 ease-(--spring) [&_button]:p-0 [&_button]:rounded-[14px] [&_button]:border-0 [&_button]:relative [&_button]:flex-none [&_button]:w-11.5 [&_button]:h-7 [&_button]:bg-(--surface-hover) [&_button]:cursor-pointer [&_button]:transition-[background-color] [&_button]:duration-300 [&_button]:ease-[ease] [&_button]:before:size-5.5 [&_button]:before:rounded-full [&_button]:before:absolute [&_button]:before:left-[3px] [&_button]:before:top-[3px] [&_button]:before:bg-white [&_button]:before:shadow-[0_1px_4px_rgba(10,10,11,.22)] [&_button]:before:transition-[transform] [&_button]:before:duration-500 [&_button]:before:ease-(--spring) [&.on]:grid-rows-[1fr] motion-reduce:animate-none! motion-reduce:transition-none!"
+          class="x-ck-m grid grid-rows-[0fr] transition-[grid-template-rows] duration-550 ease-(--spring) [&_button]:p-0 [&_button]:rounded-full [&_button]:border-0 [&_button]:relative [&_button]:flex-none [&_button]:w-11.5 [&_button]:h-7 [&_button]:bg-(--surface-hover) [&_button]:cursor-pointer [&_button]:[transition:background-color_.3s,scale_.3s_var(--spring)] [&_button]:before:size-5.5 [&_button]:before:rounded-full [&_button]:before:absolute [&_button]:before:left-[3px] [&_button]:before:top-[3px] [&_button]:before:bg-white [&_button]:before:shadow-[0_1px_4px_rgba(10,10,11,.22)] [&_button]:before:transition-[transform] [&_button]:before:duration-500 [&_button]:before:ease-(--spring) [&.on]:grid-rows-[1fr] [&_button:active]:scale-97 motion-reduce:animate-none! motion-reduce:transition-none!"
         >
           <div
             class="overflow-hidden aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
           ><label
-              class="flex items-center justify-between gap-5 my-0 mx-1 py-2.5 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+              class="flex items-center justify-between gap-5 my-0 mx-1 py-2 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
             >
               <span
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
               >Count visits<small
-                  class="block text-[13.5px]/[19px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  class="block text-[14px]/[20px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
                 >Without your name</small></span>
               <button
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -56,12 +56,12 @@ onBeforeUnmount(() => stop?.());
                 aria-checked="false"
               ></button>
             </label><label
-              class="flex items-center justify-between gap-5 my-0 mx-1 py-2.5 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+              class="flex items-center justify-between gap-5 my-0 mx-1 py-2 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
             >
               <span
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
               >Remember what you looked at<small
-                  class="block text-[13.5px]/[19px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  class="block text-[14px]/[20px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
                 >To show it again next time</small></span>
               <button
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -71,12 +71,12 @@ onBeforeUnmount(() => stop?.());
                 aria-checked="false"
               ></button>
             </label><label
-              class="flex items-center justify-between gap-5 my-0 mx-1 py-2.5 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+              class="flex items-center justify-between gap-5 my-0 mx-1 py-2 px-0 text-(--ink-strong) cursor-pointer aria-checked:bg-(--action) first:mt-3 aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
             >
               <span
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
               >Ads on other sites<small
-                  class="block text-[13.5px]/[19px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
+                  class="block text-[14px]/[20px] text-(--ink-muted) aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
                 >Shared with Meta and Google</small></span>
               <button
                 class="aria-checked:bg-(--action) aria-checked:before:transform-[translateX(18px)] [[data-theme=dark]_&[aria-checked=true]]:before:bg-[#111113] motion-reduce:animate-none! motion-reduce:transition-none!"
@@ -87,22 +87,22 @@ onBeforeUnmount(() => stop?.());
               ></button>
             </label></div>
         </div>
-        <div class="flex gap-2 mt-4.5 motion-reduce:animate-none! motion-reduce:transition-none!">
+        <div class="flex gap-2 mt-4 motion-reduce:animate-none! motion-reduce:transition-none!">
           <button
             data-part="no"
-            class="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
+            class="relative inline-flex flex-1 items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
             type="button"
             data-e
           >No</button>
           <button
             data-part="yes-all"
-            class="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-(--surface-chip) text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
+            class="relative inline-flex flex-1 items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
             type="button"
             data-e
           >Yes, all</button>
           <button
             data-part="choose"
-            class="relative inline-flex flex-1 items-center justify-center gap-[9px] h-11 py-0 px-3 rounded-[15px] border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
+            class="relative inline-flex flex-1 items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-transparent bg-none text-[16px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s] last:flex-none motion-reduce:animate-none! motion-reduce:transition-none!"
             type="button"
             data-c
             aria-expanded="false"
@@ -111,7 +111,7 @@ onBeforeUnmount(() => stop?.());
       </section>
       <button
         data-part="cookies"
-        class="x-ck-a absolute left-6 bottom-6 h-10.5 py-0 px-[17px] rounded-[14px] border-0 bg-[rgba(255,255,255,.86)] text-[14.5px]/[20px] font-medium text-[#111113] backdrop-blur-[16px] cursor-pointer opacity-0 pointer-events-none transition-opacity duration-300 ease-[ease] delay-300 [.bye+&]:opacity-100 [.bye+&]:pointer-events-auto motion-reduce:animate-none! motion-reduce:transition-none!"
+        class="x-ck-a absolute left-6 bottom-6 h-11 py-0 px-5 rounded-[16px] border-0 bg-[rgba(255,255,255,.86)] text-[16px]/[20px] font-medium text-[#111113] backdrop-blur-[16px] cursor-pointer opacity-0 pointer-events-none [transition:opacity_.3s_.3s,scale_.3s_var(--spring)] active:scale-97 [.bye+&]:opacity-100 [.bye+&]:pointer-events-auto motion-reduce:animate-none! motion-reduce:transition-none!"
         type="button"
       >Cookies</button>
     </div>

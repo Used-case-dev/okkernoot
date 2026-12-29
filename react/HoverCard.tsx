@@ -45,7 +45,7 @@ export function HoverCard() {
       <div
         style={{ padding: "30px 28px", width: "100%", maxWidth: "600px", margin: "0 auto", boxSizing: "border-box", minHeight: "287px" }}
       >
-        <p style={{ margin: "0", font: "400 15px/27px var(--font-sans)", color: "var(--ink)" }}>
+        <p style={{ margin: "0", font: "400 16px/24px var(--font-sans)", color: "var(--ink)" }}>
           The new intake was written by{" "}<span className="cf-hc is-open relative inline">
             <a
               className="text-(--ink-strong) font-medium [text-decoration:underline] [text-underline-offset:3px] cursor-pointer [&&]:[text-decoration-color:var(--line)]"
@@ -55,10 +55,10 @@ export function HoverCard() {
               Sanne Visser
             </a>
             <span
-              className="cf-hc-card absolute -left-3 top-[calc(100%_+_8px)] z-20 w-75 p-4 rounded-(--radius-lg) bg-(--surface-raised) text-[13.5px]/[20px] font-normal text-(--ink-muted) text-left shadow-(--shadow-pop) opacity-0 transform-[translateY(-4px)_scale(.98)] pointer-events-none [transition:opacity_var(--dur-base)_var(--ease-out),transform_var(--dur-base)_var(--ease-out)] [font-feature-settings:normal] [&&]:[transition-delay:0s] [.cf-hc:hover_&]:opacity-100 [.cf-hc:hover_&]:transform-none [.cf-hc:hover_&]:pointer-events-auto [.cf-hc:hover_&]:[transition-delay:300ms] [.cf-hc.is-open_&]:opacity-100 [.cf-hc.is-open_&]:transform-none [.cf-hc.is-open_&]:pointer-events-auto [.cf-hc.is-open_&&]:[transition-delay:0s]"
+              className="cf-hc-card absolute -left-3 top-[calc(100%_+_8px)] z-20 w-75 p-4 rounded-(--radius-lg) bg-(--surface-raised) text-[14px]/[20px] font-normal text-(--ink-muted) text-left shadow-(--shadow-pop) opacity-0 transform-[translateY(-4px)_scale(.98)] pointer-events-none [transition:opacity_var(--dur-base)_var(--ease-out),transform_var(--dur-base)_var(--ease-out)] [font-feature-settings:normal] [&&]:[transition-delay:0s] [.cf-hc:hover_&]:opacity-100 [.cf-hc:hover_&]:transform-none [.cf-hc:hover_&]:pointer-events-auto [.cf-hc:hover_&]:[transition-delay:300ms] [.cf-hc.is-open_&]:opacity-100 [.cf-hc.is-open_&]:transform-none [.cf-hc.is-open_&]:pointer-events-auto [.cf-hc.is-open_&&]:[transition-delay:0s]"
               role="tooltip"
             >
-              <span className="flex items-center gap-3 mb-2.5">
+              <span className="flex items-center gap-3 mb-2">
                 <span
                   className="relative flex-none block size-14 overflow-hidden rounded-full bg-(--surface-chip)"
                 >
@@ -69,11 +69,11 @@ export function HoverCard() {
                   />
                 </span>
                 <span>
-                  <b className="block text-[14.5px]/[20px] font-medium text-(--ink-strong)">Sanne Visser</b>Customer care, Studio North
+                  <b className="block text-[14px]/[20px] font-medium text-(--ink-strong)">Sanne Visser</b>Customer care, Studio North
                 </span>
               </span>
               <span style={{ display: "block" }}>Usually answers within an hour.</span>
-              <span className="flex flex-wrap gap-y-1 gap-x-3.5 mt-2.5 text-[12.5px] text-(--ink-faint)">
+              <span className="flex flex-wrap gap-y-1 gap-x-3 mt-2 text-[12px] text-(--ink-faint)">
                 <span className="inline-flex items-center gap-1.5">
                   <svg
                     viewBox="0 0 24 24"
@@ -107,10 +107,10 @@ export function HoverCard() {
                   </svg>Utrecht
                 </span>
               </span>
-              <span className="flex gap-1.5 mt-3.5">
+              <span className="flex gap-1.5 mt-3">
                 <button
                   data-part="send-message"
-                  className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                  className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                   type="button"
                 >
                   Send a message

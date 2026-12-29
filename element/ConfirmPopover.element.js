@@ -13,7 +13,7 @@ const HTML = `
       <div class="cf-rowx">
         <div style="flex: 1">
           <div class="cf-item__t">Website</div>
-          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12.5px">sk_live_…4f2a</div>
+          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12px">sk_live_…4f2a</div>
         </div>
         <span class="cf-item__s">used yesterday</span>
         <div style="position: relative">
@@ -37,7 +37,7 @@ const HTML = `
       <div class="cf-rowx">
         <div style="flex: 1">
           <div class="cf-item__t">Zapier</div>
-          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12.5px">sk_live_…9c71</div>
+          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12px">sk_live_…9c71</div>
         </div>
         <span class="cf-item__s">never used</span>
         <div style="position: relative">
@@ -65,7 +65,7 @@ const HTML = `
       <div class="cf-rowx">
         <div style="flex: 1">
           <div class="cf-item__t">Test</div>
-          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12.5px">sk_test_…01be</div>
+          <div class="cf-item__s" style="font-family: var(--font-mono); font-size: 12px">sk_test_…01be</div>
         </div>
         <span class="cf-item__s">3 days ago</span>
         <div style="position: relative">

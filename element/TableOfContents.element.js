@@ -16,7 +16,7 @@ const HTML = `
         max-width: 560px;
         height: 150px;
         object-fit: cover;
-        border-radius: 14px;
+        border-radius: 16px;
         display: block;
         margin-bottom: 12px;
       "
@@ -31,7 +31,7 @@ const HTML = `
         max-width: 560px;
         height: 150px;
         object-fit: cover;
-        border-radius: 14px;
+        border-radius: 16px;
         display: block;
         margin-bottom: 12px;
       "
@@ -46,7 +46,7 @@ const HTML = `
         max-width: 560px;
         height: 150px;
         object-fit: cover;
-        border-radius: 14px;
+        border-radius: 16px;
         display: block;
         margin-bottom: 12px;
       "
@@ -61,7 +61,7 @@ const HTML = `
         max-width: 560px;
         height: 150px;
         object-fit: cover;
-        border-radius: 14px;
+        border-radius: 16px;
         display: block;
         margin-bottom: 12px;
       "

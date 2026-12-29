@@ -8,7 +8,7 @@ const HTML = `
   <div class="cf-fpanel" id="fp">
     <div class="cf-fpanel__bg">
       <div class="cf-scr__h">
-        <h2 style="margin: 0 auto 0 0; font: 400 26px/32px var(--font-sans); letter-spacing: -0.04em">Companies</h2>
+        <h2 style="margin: 0 auto 0 0; font: 400 24px/28px var(--font-sans); letter-spacing: -0.04em">Companies</h2>
         <button data-part="add-company" class="cf-btn cf-btn--primary" type="button" data-o>Add a company</button>
       </div>
       <div class="cf-rows" id="fpl"></div>

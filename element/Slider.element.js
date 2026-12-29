@@ -7,8 +7,8 @@ const ready = styles(import.meta.url, "okkernoot.css", "Slider.css");
 const HTML = `
   <div class="cf-col" style="width: 100%; max-width: 420px; margin: 0 auto; box-sizing: border-box">
     <div style="display: flex; justify-content: space-between" class="cf-sub">
-      <span style="font-size: 13.5px">Original</span>
-      <span style="font-size: 13.5px; color: var(--ink-strong)" id="sv">40%</span>
+      <span style="font-size: 14px">Original</span>
+      <span style="font-size: 14px; color: var(--ink-strong)" id="sv">40%</span>
     </div>
     <input
       data-part="slider"

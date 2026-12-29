@@ -18,11 +18,11 @@ export function TextShimmer() {
   return (
     <div className="okk" data-okk="TextShimmer" ref={root}>
       <div
-        className="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:focus-visible]:rounded-[10px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
+        className="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:active]:opacity-72 [&_button:focus-visible]:rounded-[8px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
         id="x-wp"
       >
         <p
-          className="w-full max-w-225 m-0 font-normal tracking-[-.05em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,60px)]/[1.26] motion-reduce:transition-none!"
+          className="w-full max-w-225 m-0 font-normal tracking-[-.045em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,64px)]/[1.26] motion-reduce:transition-none!"
         >
           A small{" "}<button
             className="motion-reduce:transition-none!"

@@ -12,7 +12,7 @@ export function ThankYou() {
         style={{ minHeight: "640px" }}
       >
         <div
-          className="cf-thx w-[min(420px,100%)] px-7.5 pt-8.5 pb-6.5 rounded-[38px] bg-(--surface-raised) text-[15px]/[22px] text-center font-normal text-(--ink-muted) shadow-(--shadow-pop) [font-feature-settings:normal] max-[480px]:rounded-none max-[480px]:w-full max-[480px]:shadow-none max-[480px]:px-6 max-[480px]:min-h-160 max-[480px]:pt-10 max-[480px]:pb-7 max-[480px]:flex max-[480px]:flex-col max-[480px]:items-center max-[480px]:justify-center max-[480px]:bg-transparent max-[480px]:bg-none"
+          className="cf-thx w-[min(420px,100%)] px-8 pt-10 pb-6 rounded-[38px] bg-(--surface-raised) text-[16px]/[24px] text-center font-normal text-(--ink-muted) shadow-(--shadow-pop) [font-feature-settings:normal] max-[480px]:rounded-none max-[480px]:w-full max-[480px]:shadow-none max-[480px]:px-6 max-[480px]:min-h-160 max-[480px]:pt-10 max-[480px]:pb-8 max-[480px]:flex max-[480px]:flex-col max-[480px]:items-center max-[480px]:justify-center max-[480px]:bg-transparent max-[480px]:bg-none"
         >
           <svg className="size-21.5" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <circle
@@ -26,19 +26,19 @@ export function ThankYou() {
               pathLength="1"
               d="m15.500 24.500 6 6L33 18.500"
               stroke="var(--on-action)"
-              strokeWidth="2.800"
+              strokeWidth=".8"
               strokeLinecap="round"
               strokeLinejoin="round"
             />
           </svg>
           <h1
-            className="mx-0 mt-5 mb-1.5 text-[34px]/[38px] font-normal tracking-[-.042em] text-(--ink-strong)"
+            className="mx-0 mt-5 mb-1.5 text-[32px]/[36px] font-normal tracking-[-.035em] text-(--ink-strong)"
           >
             You are in
           </h1>
-          <p className="mx-0 mt-0 mb-5.5">We sent the receipt to sanne@studionorth.com.</p>
+          <p className="mx-0 mt-0 mb-5">We sent the receipt to sanne@studionorth.com.</p>
           <dl
-            className="grid grid-cols-[auto_1fr] gap-y-[9px] gap-x-5 mx-0 mt-0 mb-5.5 py-4.5 px-5 rounded-[22px] bg-(--surface-sunk) text-left max-[480px]:w-full"
+            className="grid grid-cols-[auto_1fr] gap-y-2 gap-x-5 mx-0 mt-0 mb-5 py-4 px-5 rounded-[24px] bg-(--surface-sunk) text-left max-[480px]:w-full"
           >
             <dt>Studio, one year</dt>
             <dd className="m-0 text-right text-(--ink-strong)">$384.00</dd>
@@ -49,7 +49,7 @@ export function ThankYou() {
           </dl>
           <button
             data-part="open-your-studio"
-            className="relative inline-flex items-center justify-center gap-[9px] h-11.5 w-auto py-0 px-7 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+            className="relative inline-flex items-center justify-center gap-2 h-11 w-auto py-0 px-8 rounded-full border-0 bg-(--action) text-[16px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
             type="button"
             data-do="toast:Opens your studio"
           >
@@ -57,7 +57,7 @@ export function ThankYou() {
           </button>
           <button
             data-part="download-receipt"
-            className="relative inline-flex items-center justify-center gap-[9px] h-11.5 w-full py-0 px-2 rounded-full border-0 bg-transparent bg-none text-[15px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+            className="relative inline-flex items-center justify-center gap-2 h-11 w-full py-0 px-2 rounded-full border-0 bg-transparent bg-none text-[16px]/[20px] font-medium text-(--ink-strong) whitespace-nowrap cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:text-(--ink-muted) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
             type="button"
             style={{ marginTop: "4px" }}
             data-do="toast:receipt-20481.pdf is saved"

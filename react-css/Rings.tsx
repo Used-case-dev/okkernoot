@@ -25,7 +25,7 @@ export function Rings() {
             </svg>
             <b>78%</b>
           </div>
-          <span className="cf-sub" style={{ fontSize: "13px" }}>Set up</span>
+          <span className="cf-sub" style={{ fontSize: "14px" }}>Set up</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="cf-ring">
@@ -41,7 +41,7 @@ export function Rings() {
             </svg>
             <b>45%</b>
           </div>
-          <span className="cf-sub" style={{ fontSize: "13px" }}>Connected</span>
+          <span className="cf-sub" style={{ fontSize: "14px" }}>Connected</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="cf-ring">
@@ -57,7 +57,7 @@ export function Rings() {
             </svg>
             <b>12%</b>
           </div>
-          <span className="cf-sub" style={{ fontSize: "13px" }}>Live</span>
+          <span className="cf-sub" style={{ fontSize: "14px" }}>Live</span>
         </div>
       </div>
     </div>

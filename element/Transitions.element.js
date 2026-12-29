@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "Transitions.css");
 
 const HTML = `
   <div style="padding: 24px 28px; width: 100%; max-width: 680px; margin: 0 auto; box-sizing: border-box">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px">
       <div class="cf-seg" role="group" id="tm">
         <button data-part="option" aria-pressed="true" data-m="blur">Blur up</button>
         <button data-part="option" aria-pressed="false" data-m="grow">Shape grows</button>

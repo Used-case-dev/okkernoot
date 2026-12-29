@@ -12,11 +12,11 @@ import { mount } from "./okkernoot.js";
   template: `
     <div style="padding: 20px 28px; width: 100%; max-width: 560px; margin: 0 auto; box-sizing: border-box">
       <div
-        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[112px_minmax(0,1fr)]"
       >
-        <label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Places per class</label>
+        <label class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Places per class</label>
         <div
-          class="inline-flex items-center gap-0.5 p-[3px] rounded-(--radius-md) bg-(--surface-chip) [&_span]:text-[15px]/[20px] [&_span]:min-w-11 [&_span]:text-center [&_span]:font-normal [&_span]:text-(--ink-strong) [&_span]:tabular-nums [&_span]:[font-feature-settings:normal] [&_button:not(.cf-ib)]:size-7.5 [&_button:not(.cf-ib)]:rounded-[7px] [&_button:not(.cf-ib)]:border-0 [&_button:not(.cf-ib)]:grid [&_button:not(.cf-ib)]:items-center [&_button:not(.cf-ib)]:justify-items-center [&_button:not(.cf-ib)]:bg-transparent [&_button:not(.cf-ib)]:bg-none [&_button:not(.cf-ib)]:text-(--ink-muted) [&_button:not(.cf-ib)]:cursor-pointer [&_button:not(.cf-ib)]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button:not(.cf-ib):hover]:bg-(--surface-raised) [&_button:not(.cf-ib):hover]:text-(--ink-strong) [&_button:not(.cf-ib):disabled]:opacity-35 [&_button:not(.cf-ib):disabled]:pointer-events-none"
+          class="inline-flex items-center gap-0.5 p-1 rounded-(--radius-md) bg-(--surface-chip) [&_span]:text-[16px]/[20px] [&_span]:min-w-11 [&_span]:text-center [&_span]:font-normal [&_span]:text-(--ink-strong) [&_span]:tabular-nums [&_span]:[font-feature-settings:normal] [&_button:not(.cf-ib)]:size-7 [&_button:not(.cf-ib)]:rounded-[8px] [&_button:not(.cf-ib)]:border-0 [&_button:not(.cf-ib)]:grid [&_button:not(.cf-ib)]:items-center [&_button:not(.cf-ib)]:justify-items-center [&_button:not(.cf-ib)]:bg-transparent [&_button:not(.cf-ib)]:bg-none [&_button:not(.cf-ib)]:text-(--ink-muted) [&_button:not(.cf-ib)]:cursor-pointer [&_button:not(.cf-ib)]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button:not(.cf-ib):hover]:bg-(--surface-raised) [&_button:not(.cf-ib):hover]:text-(--ink-strong) [&_button:not(.cf-ib):disabled]:opacity-35 [&_button:not(.cf-ib):disabled]:pointer-events-none"
           id="stp"
         >
           <button data-part="less" type="button" aria-label="Less" data-d="-1">
@@ -51,10 +51,10 @@ import { mount } from "./okkernoot.js";
         </div>
       </div>
       <div
-        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[112px_minmax(0,1fr)]"
       >
         <label
-          class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
           for="nmo"
         >Price per class</label>
         <div
@@ -67,10 +67,10 @@ import { mount } from "./okkernoot.js";
         </div>
       </div>
       <div
-        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[112px_minmax(0,1fr)]"
       >
         <label
-          class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
           for="ntel"
         >Phone</label>
         <div
@@ -78,7 +78,7 @@ import { mount } from "./okkernoot.js";
           style="max-width: 260px"
         >
           <select
-            class="flex-none h-full py-0 pr-4.5 pl-3 rounded-none border-0 text-[14px]/[20px] font-normal text-(--ink-strong) appearance-none outline-none cursor-pointer [font-feature-settings:normal]"
+            class="flex-none h-full py-0 pr-4 pl-3 rounded-none border-0 text-[14px]/[20px] font-normal text-(--ink-strong) appearance-none outline-none cursor-pointer [font-feature-settings:normal]"
             data-part="country-code"
             aria-label="Country code"
           >
@@ -91,12 +91,12 @@ import { mount } from "./okkernoot.js";
         </div>
       </div>
       <div
-        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[100px_minmax(0,1fr)]"
+        class="grid grid-cols-[150px_1fr] items-center gap-4 min-h-12 max-[480px]:gap-3 max-[480px]:grid-cols-[112px_minmax(0,1fr)]"
       >
-        <label class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
+        <label class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Length</label>
         <div
           data-part="length-in-minutes"
-          class="inline-flex items-center gap-2.5 h-(--control-height) py-0 px-3 rounded-(--radius-md) bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink-strong) tabular-nums cursor-ew-resize select-none touch-none [font-feature-settings:normal] [&.is-drag]:bg-(--surface-hover)"
+          class="inline-flex items-center gap-2 h-(--control-height) py-0 px-3 rounded-(--radius-md) bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink-strong) tabular-nums cursor-ew-resize select-none touch-none [font-feature-settings:normal] [&.is-drag]:bg-(--surface-hover)"
           id="scr"
           role="slider"
           tabindex="0"

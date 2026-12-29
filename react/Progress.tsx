@@ -33,23 +33,23 @@ export function Progress() {
   return (
     <div className="okk" data-okk="Progress" ref={root}>
       <div
-        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "26px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "24px 28px", display: "flex", flexDirection: "column", gap: "24px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="flex flex-col gap-2">
           <div
-            className="flex items-baseline justify-between gap-3 text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+            className="flex items-baseline justify-between gap-3 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
           >
             Storage<span className="text-(--ink-muted) tabular-nums">7 of 10 GB</span>
           </div>
           <div
-            className="cf-pbar-track flex gap-0.5 h-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+            className="cf-pbar-track flex gap-0.5 h-px overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
           >
             <i style={{ width: "41%" }} />
             <i className="[&&]:bg-(--ink-muted)" style={{ width: "23%" }} />
             <i className="[&&]:bg-(--ink-faint)" style={{ width: "6%" }} />
           </div>
           <div
-            className="flex flex-wrap gap-y-1 gap-x-4 text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex flex-wrap gap-y-1 gap-x-4 text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             <span
               className="inline-flex items-center gap-1.5 before:size-2 before:rounded-[2px] before:bg-(--c)"
@@ -73,31 +73,31 @@ export function Progress() {
         </div>
         <div className="flex flex-col gap-2">
           <div
-            className="flex items-baseline justify-between gap-3 text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+            className="flex items-baseline justify-between gap-3 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
           >
             AI credit this month<span className="text-(--ink-muted) tabular-nums">8,420 of 10,000</span>
           </div>
           <div
-            className="cf-pbar-track flex gap-0.5 h-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out) [&_i]:bg-(--chart-mark)"
+            className="cf-pbar-track flex gap-0.5 h-px overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out) [&_i]:bg-(--chart-mark)"
           >
             <i style={{ width: "84.2%" }} />
           </div>
           <div
-            className="flex flex-wrap gap-y-1 gap-x-4 text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="flex flex-wrap gap-y-1 gap-x-4 text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             Full again on January 1. After that a new question waits until next month.
           </div>
         </div>
         <div>
           <div
-            className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
             style={{ marginBottom: "4px" }}
           >
             Uploading
           </div>
           <div className="[&[hidden]]:hidden" id="pgu">
             <div
-              className="cf-upfile flex items-center gap-3 min-h-13 [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+              className="cf-upfile flex items-center gap-3 min-h-13 [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
             >
               <svg
                 className="text-(--ink-muted)"
@@ -116,14 +116,14 @@ export function Progress() {
               </svg>
               <div className="flex-1 min-w-0">
                 <b
-                  className="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   spring-brief.pdf<small>Ready</small>
                 </b>
               </div>
             </div>
             <div
-              className="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+              className="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
             >
               <svg
                 className="text-(--ink-muted)"
@@ -143,19 +143,19 @@ export function Progress() {
               </svg>
               <div className="flex-1 min-w-0">
                 <b
-                  className="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   morning-room.jpg<small data-p="">38%</small>
                 </b>
                 <div
-                  className="cf-pbar-track flex gap-0.5 h-[3px] mt-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+                  className="cf-pbar-track flex gap-0.5 h-px mt-1.5 overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
                 >
                   <i style={{ width: "38%" }} />
                 </div>
               </div>
             </div>
             <div
-              className="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+              className="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
             >
               <svg
                 className="text-(--ink-muted)"
@@ -174,12 +174,12 @@ export function Progress() {
               </svg>
               <div className="flex-1 min-w-0">
                 <b
-                  className="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   vinyasa-class.mp4<small>Waiting</small>
                 </b>
                 <div
-                  className="cf-pbar-track flex gap-0.5 h-[3px] mt-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+                  className="cf-pbar-track flex gap-0.5 h-px mt-1.5 overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
                 >
                   <i style={{ width: "0" }} />
                 </div>

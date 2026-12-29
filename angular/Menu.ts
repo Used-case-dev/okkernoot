@@ -15,7 +15,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
       >
         <div
           data-part="menu-item"
-          class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+          class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
             viewBox="0 0 24 24"
@@ -30,11 +30,11 @@ import { Component, ViewEncapsulation } from "@angular/core";
           >
             <path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3"></path>
           </svg>Rename<span
-            class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+            class="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
           >R</span></div>
         <div
           data-part="menu-item"
-          class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) bg-(--surface-hover) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+          class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) bg-(--surface-hover) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
             viewBox="0 0 24 24"
@@ -50,11 +50,11 @@ import { Component, ViewEncapsulation } from "@angular/core";
             <rect x="8" y="8" width="12" height="12" rx="2.5"></rect>
             <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
           </svg>Duplicate<span
-            class="ml-auto pl-4 text-[11px]/[18px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
+            class="ml-auto pl-4 text-[12px]/[16px] font-medium font-(family-name:--font-mono) text-(--ink-faint)"
           >⌘D</span></div>
         <div
           data-part="menu-item"
-          class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+          class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
             viewBox="0 0 24 24"
@@ -71,7 +71,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
           </svg>Share</div>
         <div
           data-part="menu-item"
-          class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+          class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--ink-muted)"
             viewBox="0 0 24 24"
@@ -89,7 +89,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
         <hr class="h-px my-1.5 mx-1 border-0 [background:var(--line)]">
         <div
           data-part="menu-item"
-          class="flex items-center gap-2.5 w-full h-8 py-0 px-2.5 rounded-(--radius-md) text-[13.5px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
+          class="flex items-center gap-2 w-full h-8 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--danger) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) aria-disabled:text-(--ink-faint) aria-disabled:pointer-events-none"
         ><svg
             class="text-(--danger)"
             viewBox="0 0 24 24"

@@ -122,7 +122,7 @@ export function SidePanel() {
         '</button><button data-part=close class="cf-ib" type="button" data-tip="Close" data-tip-side="bottom" data-tip-align="end" aria-label="Close" data-x>' +
         I('<path d="M6 6l12 12M18 6 6 18"/>') +
         "</button></div>" +
-        '<div style="display:flex;align-items:center;gap:14px"><span class="cf-av cf-av--lg"><img src="' +
+        '<div style="display:flex;align-items:center;gap:12px"><span class="cf-av cf-av--lg"><img src="' +
         M +
         c[2] +
         '" alt=""></span><div><div class="cf-h2">' +

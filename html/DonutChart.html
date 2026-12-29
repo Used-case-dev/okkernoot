@@ -17,10 +17,10 @@
 
   mount(document.getElementById("okk-donutchart"), ({ query }) => {
     var D = [
-        ["Class cards", 5240, "var(--ink-strong)"],
-        ["Plans", 4180, "var(--ink-muted)"],
-        ["Single classes", 2110, "var(--chart-amber)"],
-        ["Workshops", 950, "var(--chart-green)"],
+        ["Class cards", 5240, "var(--data)"],
+        ["Plans", 4180, "var(--data-2)"],
+        ["Single classes", 2110, "var(--data-3)"],
+        ["Workshops", 950, "var(--data-4)"],
       ],
       tot = D.reduce(function (a, b) {
         return a + b[1];
@@ -28,34 +28,36 @@
     var w = query("#dn"),
       s = w.querySelector("svg"),
       L = w.querySelector(".cf-donut__l"),
-      R = 78,
-      a0 = -Math.PI / 2,
-      gap = 0.025,
+      N = 160,
+      k = 0,
       eur = function (n) {
         return "$" + n.toLocaleString("en-US");
       };
-    function arc(a, b) {
-      var x0 = 100 + R * Math.cos(a),
-        y0 = 100 + R * Math.sin(a),
-        x1 = 100 + R * Math.cos(b),
-        y1 = 100 + R * Math.sin(b);
-      return "M" + x0 + " " + y0 + "A" + R + " " + R + " 0 " + (b - a > Math.PI ? 1 : 0) + " 1 " + x1 + " " + y1;
+    function fan(a, b, r0, r1) {
+      for (var q = "", i = a; i < b; i++) {
+        var t = (i / N) * Math.PI * 2 - Math.PI / 2,
+          c = Math.cos(t),
+          s = Math.sin(t);
+        q += "M" + (100 + r0 * c).toFixed(2) + " " + (100 + r0 * s).toFixed(2) + "L" + (100 + r1 * c).toFixed(2) + " " + (100 + r1 * s).toFixed(2);
+      }
+      return q;
     }
     var h = "";
     D.forEach(function (d) {
-      var a = a0 + gap,
-        b = a0 + (d[1] / tot) * Math.PI * 2 - gap;
+      var n = Math.round((d[1] / tot) * N);
       h +=
-        '<path d="' +
-        arc(a, b) +
-        '" fill="none" stroke="' +
-        d[2] +
-        '" stroke-width="16" stroke-linecap="round" data-v="' +
+        '<g data-v="' +
         d[1] +
         '" data-n="' +
         d[0] +
-        '" style="stroke-dasharray:600;stroke-dashoffset:600;animation:cf-draw 1s var(--ease-out) forwards"/>';
-      a0 += (d[1] / tot) * Math.PI * 2;
+        '"><path d="' +
+        fan(k, k + n, 66, 92) +
+        '" stroke="transparent" stroke-width="5"/><path d="' +
+        fan(k, k + n - 1, 68, 90) +
+        '" stroke="' +
+        d[2] +
+        '" stroke-width="1" vector-effect="non-scaling-stroke"/></g>';
+      k += n;
     });
     s.innerHTML =
       h +
@@ -68,7 +70,7 @@
     var c = s.querySelector(".cf-donut__c"),
       l = s.querySelector("#dnl");
     s.addEventListener("mouseover", function (e) {
-      var p = e.target.closest("path");
+      var p = e.target.closest("g");
       if (!p) return;
       c.textContent = eur(+p.dataset.v);
       l.textContent = p.dataset.n.toLowerCase() + ", " + Math.round((p.dataset.v / tot) * 100) + "%";

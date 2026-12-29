@@ -30,73 +30,73 @@ export function Countdown() {
   return (
     <div className="okk" data-okk="Countdown" ref={root}>
       <div
-        style={{ padding: "28px", width: "100%", maxWidth: "451px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", width: "100%", maxWidth: "496px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style={{ marginBottom: "14px" }}
         >
           The class in the Vondelpark starts in
         </div>
         <div
-          className="flex items-start gap-4.5 max-[480px]:gap-1.5 [&_b]:overflow-hidden [&_b]:text-[52px]/[56px] [&_b]:block [&_b]:relative [&_b]:h-14 [&_b]:font-light [&_b]:tracking-[-.04em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:[font-feature-settings:normal] max-[480px]:[&&_b]:text-[36px]/[42px] max-[480px]:[&&_b]:h-10.5 [&_b_span]:block [&_b_span.is-in]:animate-[cf-cd-in_420ms_var(--ease-out)_backwards]"
+          className="flex items-start gap-4 max-[480px]:gap-1.5 [&_b]:overflow-hidden [&_b]:text-[48px]/[56px] [&_b]:block [&_b]:relative [&_b]:h-14 [&_b]:font-light [&_b]:tracking-[-.04em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:[font-feature-settings:normal] max-[480px]:[&&_b]:text-[40px]/[42px] max-[480px]:[&&_b]:h-10.5 [&_b_span]:block [&_b_span.is-in]:animate-[cf-cd-in_420ms_var(--ease-out)_backwards]"
           id="cd"
         >
           <div className="flex flex-col items-center gap-1 min-w-16 max-[480px]:min-w-0">
             <b><span>00</span></b>
             <small
-              className="text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               days
             </small>
           </div>
           <i
-            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[26px]/[42px]"
+            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[24px]/[36px]"
           >
             :
           </i>
           <div className="flex flex-col items-center gap-1 min-w-16 max-[480px]:min-w-0">
             <b><span>00</span></b>
             <small
-              className="text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               hours
             </small>
           </div>
           <i
-            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[26px]/[42px]"
+            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[24px]/[36px]"
           >
             :
           </i>
           <div className="flex flex-col items-center gap-1 min-w-16 max-[480px]:min-w-0">
             <b><span>00</span></b>
             <small
-              className="text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               minutes
             </small>
           </div>
           <i
-            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[26px]/[42px]"
+            className="text-[40px]/[56px] font-light text-(--ink-faint) not-italic [font-feature-settings:normal] max-[480px]:text-[24px]/[36px]"
           >
             :
           </i>
           <div className="flex flex-col items-center gap-1 min-w-16 max-[480px]:min-w-0">
             <b><span>00</span></b>
             <small
-              className="text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               seconds
             </small>
           </div>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "16px", marginTop: "22px" }}>
-          <span className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">
+          <span className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">
             Saturday January 9, 10:00 Amsterdam
           </span>
           <button
             data-part="add-to-calendar"
-            className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+            className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             type="button"
             data-do="busy:In your calendar"
           >

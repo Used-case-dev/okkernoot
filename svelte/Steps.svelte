@@ -9,11 +9,11 @@
     style="width: 100%; max-width: 420px; margin: 0 auto; box-sizing: border-box"
   >
     <div
-      class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
     >Step 2 of 4</div>
     <div
-      class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+      class="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
     >Choose your apps</div>
-    <div class="flex gap-2"><i class="flex-1 h-[3px] rounded-[2px] bg-(--accent)"></i><i class="flex-1 h-[3px] rounded-[2px] bg-(--accent)"></i><i class="flex-1 h-[3px] rounded-[2px] bg-(--surface-chip)"></i><i class="flex-1 h-[3px] rounded-[2px] bg-(--surface-chip)"></i></div>
+    <div class="flex gap-2"><i class="flex-1 h-px rounded-full bg-(--accent)"></i><i class="flex-1 h-px rounded-full bg-(--accent)"></i><i class="flex-1 h-px rounded-full bg-(--surface-chip)"></i><i class="flex-1 h-px rounded-full bg-(--surface-chip)"></i></div>
   </div>
 </div>

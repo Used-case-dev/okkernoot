@@ -30,15 +30,15 @@ export function PaymentDone() {
         style={{ minHeight: "800px" }}
       >
         <div
-          className="cf-ph relative w-88 h-179 p-[11px] rounded-[54px] bg-[#0a0a0b] shadow-[0_30px_70px_rgba(10,10,11,.24)] max-[480px]:p-0 max-[480px]:rounded-none max-[480px]:w-full max-[480px]:h-[max(100vh,700px)] max-[480px]:shadow-none"
+          className="cf-ph relative w-88 h-179 p-2 rounded-[54px] bg-[#0a0a0b] shadow-(--shadow-high) max-[480px]:p-0 max-[480px]:rounded-none max-[480px]:w-full max-[480px]:h-[max(100vh,700px)] max-[480px]:shadow-none"
           id="pd"
         >
           <div
-            className="relative flex flex-col h-full px-5 pt-12.5 pb-5.5 overflow-hidden rounded-[43px] bg-(--surface) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:px-5 max-[480px]:rounded-none max-[480px]:pt-6.5 max-[480px]:pb-6 before:rounded-[20px] before:absolute before:z-9 before:left-1/2 before:top-2.5 before:w-23 before:h-[27px] before:-ml-11.5 before:bg-[#0a0a0b] max-[480px]:before:hidden before:hidden"
-            style={{ alignItems: "center", textAlign: "center" }}
+            className="relative flex flex-col h-full px-5 pt-16 pb-5 overflow-hidden rounded-[43px] bg-(--surface) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal] max-[480px]:py-6 max-[480px]:px-5 max-[480px]:rounded-none before:rounded-full before:absolute before:z-9 before:left-1/2 before:top-2.5 before:w-23 before:h-[27px] before:-ml-11.5 before:bg-[#0a0a0b] max-[480px]:before:hidden before:hidden"
+            style={{ alignItems: "center", textAlign: "center", paddingBottom: "32px" }}
           >
             <div
-              className="absolute inset-x-0 top-0 bottom-auto z-20 flex justify-between items-center h-12 pt-1.5 pr-6 pb-0 pl-7 text-[15px]/[20px] font-semibold font-(family-name:--font-sans) text-(--ink-strong) pointer-events-none before:rounded-[20px] before:absolute before:left-1/2 before:w-23 before:h-[27px] before:[translate:-50%_0] before:bg-black max-[480px]:hidden before:top-2.5"
+              className="absolute inset-x-0 top-0 bottom-auto z-20 flex justify-between items-center h-12 pt-1.5 pr-6 pb-0 pl-8 text-[16px]/[20px] font-semibold font-(family-name:--font-sans) text-(--ink-strong) pointer-events-none before:rounded-full before:absolute before:left-1/2 before:w-23 before:h-[27px] before:[translate:-50%_0] before:bg-black max-[480px]:hidden before:top-2.5"
               aria-hidden="true"
             >
               <span>9:41</span>
@@ -61,12 +61,12 @@ export function PaymentDone() {
               </svg>
             </div>
             <i
-              className="absolute left-1/2 bottom-[7px] z-20 w-31 h-[5px] rounded-[5px] bg-current text-(--ink-strong) [translate:-50%_0] pointer-events-none max-[480px]:hidden"
+              className="absolute left-1/2 bottom-[7px] z-20 w-31 h-[5px] rounded-full bg-current text-(--ink-strong) [translate:-50%_0] pointer-events-none max-[480px]:hidden"
               aria-hidden="true"
             />
             <button
               data-part="paid"
-              className="cf-okc grid items-center justify-items-center size-23 m-0 p-0 rounded-full border-0 bg-(--action) text-(--on-action) [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] animate-[cf-okpop_.6s_cubic-bezier(.3,1.6,.5,1)_backwards] motion-reduce:animate-none [&_path]:[stroke-dasharray:1] [&_path]:animate-[cf-drawl_.5s_.3s_var(--ease-out)_both] motion-reduce:[&&_path]:animate-none focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px]"
+              className="cf-okc grid items-center justify-items-center size-23 m-0 p-0 rounded-full border-0 bg-(--action) text-(--on-action) [font:inherit] appearance-none cursor-pointer [-webkit-tap-highlight-color:transparent] animate-[cf-okpop_.6s_cubic-bezier(.3,1.6,.5,1)_backwards] motion-reduce:animate-none [&_path]:[stroke-dasharray:1] [&_path]:animate-[cf-drawl_.5s_.3s_var(--ease-out)_both] motion-reduce:[&&_path]:animate-none focus-visible:[outline:1px_solid_var(--ink-strong)] [&&]:focus-visible:[outline-offset:3px] active:scale-97"
               type="button"
               aria-label="Paid"
               style={{ marginTop: "70px" }}
@@ -77,7 +77,7 @@ export function PaymentDone() {
                 height="42"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2"
+                strokeWidth=".8"
                 strokeLinecap="round"
                 strokeLinejoin="round"
               >
@@ -85,14 +85,14 @@ export function PaymentDone() {
               </svg>
             </button>
             <div
-              className="text-[48px]/[54px] font-normal font-(family-name:--font-sans) tracking-[-.042em] text-(--ink-strong) tabular-nums"
+              className="text-[48px]/[56px] font-normal font-(family-name:--font-sans) tracking-[-.04em] text-(--ink-strong) tabular-nums"
               style={{ marginTop: "22px" }}
             >
               $36.75
             </div>
             <p style={{ margin: "4px 0 28px", maxWidth: "230px" }}>Sent to Emma Jansen. She sees it right away.</p>
-            <div className="w-full p-4.5 rounded-[24px] bg-(--surface-sunk)" style={{ textAlign: "left" }}>
-              <dl className="grid grid-cols-[1fr_auto] gap-2.5 m-0">
+            <div className="w-full p-4 rounded-[24px] bg-(--surface-sunk)" style={{ textAlign: "left" }}>
+              <dl className="grid grid-cols-[1fr_auto] gap-2 m-0">
                 <dt>For</dt>
                 <dd className="m-0 text-(--ink-strong)">Dinner on Saturday</dd>
                 <dt>From</dt>
@@ -101,7 +101,7 @@ export function PaymentDone() {
                 <dd className="m-0 text-(--ink-strong)">Today, 21:14</dd>
                 <dt>Number</dt>
                 <dd
-                  className="m-0 text-[12.5px]/[18px] font-normal font-(family-name:--font-mono) text-(--ink-strong)"
+                  className="m-0 text-[12px]/[16px] font-normal font-(family-name:--font-mono) text-(--ink-strong)"
                 >
                   QQ-20418
                 </dd>
@@ -110,7 +110,7 @@ export function PaymentDone() {
             <div style={{ width: "100%", display: "grid", gap: "8px", marginTop: "auto" }}>
               <button
                 data-part="share-receipt"
-                className="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-12 py-0 px-8.5! rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                className="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-11 py-0 px-10! rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-do="copy:https://studionorth.com/r/QQ-20418"
               >
@@ -118,7 +118,7 @@ export function PaymentDone() {
               </button>
               <button
                 data-part="done"
-                className="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-12 py-0 px-8.5! rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+                className="inline-flex items-center justify-center justify-self-center gap-(--space-2) h-11 py-0 px-10! rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
                 type="button"
                 data-do="toast:Back to your home screen"
               >

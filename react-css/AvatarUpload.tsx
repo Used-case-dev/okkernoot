@@ -57,7 +57,7 @@ export function AvatarUpload() {
   return (
     <div className="okk" data-okk="AvatarUpload" ref={root}>
       <div
-        style={{ padding: "28px", width: "100%", maxWidth: "290px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", width: "100%", maxWidth: "316px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-avup" id="avu">
           <button data-part="change-photo" className="cf-avup__ph" type="button" aria-label="Change photo">

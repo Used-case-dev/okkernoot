@@ -202,12 +202,12 @@ onBeforeUnmount(() => stop?.());
             class="cf-tune-c relative aspect-square overflow-hidden rounded-[24px] bg-(--surface-chip) [&_img]:inset-0 [&_img]:size-full [&_img]:absolute [&_img]:object-cover [&_img]:animate-[cfPlayC_.7s_var(--spring)_backwards]"
           ></div>
           <div
-            class="cf-tune-t flex items-center gap-3 px-2 pt-4.5 pb-0 [&_b]:text-[20px]/[26px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.025em] [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal]"
+            class="cf-tune-t flex items-center gap-3 px-2 pt-4 pb-0 [&_b]:text-[20px]/[28px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.02em] [&_b]:text-(--ink-strong) [&_b]:[font-feature-settings:normal]"
           >
             <div class="flex-1 min-w-0"><b></b><span></span></div>
             <button
               data-part="keep"
-              class="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-(--surface-sunk) text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-92"
+              class="grid items-center justify-items-center size-11 p-0 rounded-full border-0 bg-(--surface-sunk) text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] hover:bg-(--surface-hover) active:scale-92"
               type="button"
               aria-label="Keep"
               aria-pressed="false"
@@ -232,17 +232,17 @@ onBeforeUnmount(() => stop?.());
           </div>
           <div
             data-part="place-song"
-            class="cf-tune-w relative flex items-center gap-0.5 h-12 mx-2 mt-3.5 mb-0 cursor-pointer touch-none [outline-offset:6px] [&_i]:rounded-[3px] [&_i]:flex-1 [&_i]:bg-(--ink-strong) [&_i]:opacity-16 [&_i]:min-h-[3px] [&_i]:transition-opacity [&_i]:duration-200 [&_i]:ease-[ease] [&_i.on]:opacity-100"
+            class="cf-tune-w relative flex items-center justify-between h-12 mx-2 mt-3 mb-0 cursor-pointer touch-none [outline-offset:6px] [&_i]:flex-[0_0_1px] [&_i]:bg-(--ink-strong) [&_i]:opacity-30 [&_i]:min-h-[3px] [&_i]:transition-opacity [&_i]:duration-200 [&_i]:ease-[ease] [&_i.on]:opacity-100"
             role="slider"
             tabindex="0"
             aria-label="Place in the song"
             aria-valuemin="0"
           ></div>
-          <div class="cf-tune-s flex justify-between px-2 pt-1.5 pb-0 text-[13px] tabular-nums"><span></span><span></span></div>
-          <div class="cf-tune-b flex items-center justify-center gap-3.5 py-1.5 px-0">
+          <div class="cf-tune-s flex justify-between px-2 pt-1.5 pb-0 text-[14px] tabular-nums"><span></span><span></span></div>
+          <div class="cf-tune-b flex items-center justify-center gap-3 py-1.5 px-0">
             <button
               data-part="previous"
-              class="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
+              class="grid items-center justify-items-center size-11 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
               type="button"
               aria-label="Previous"
             >
@@ -268,7 +268,7 @@ onBeforeUnmount(() => stop?.());
             ></button>
             <button
               data-part="next"
-              class="grid items-center justify-items-center size-11.5 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
+              class="grid items-center justify-items-center size-11 p-0 rounded-full border-0 bg-transparent bg-none text-(--ink-strong) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.4s_var(--spring)] active:scale-92 hover:bg-(--surface-sunk)"
               type="button"
               aria-label="Next"
             >
@@ -289,7 +289,7 @@ onBeforeUnmount(() => stop?.());
           </div>
         </div>
         <div
-          class="cf-tune-v relative w-[min(420px,100%)] aspect-[16/10] overflow-hidden rounded-[30px] bg-black shadow-[0_30px_60px_-30px_rgba(10,10,11,.5)] [&_video]:size-full [&_video]:object-cover [&_video]:block [&_button]:p-0 [&_button]:size-9.5 [&_button]:rounded-full [&_button]:border-0 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-white [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_input]:flex-1 [&_input]:min-w-0 [&_input]:m-0 [&_input]:appearance-none [&_input]:h-6 [&_input]:bg-transparent [&_input]:bg-none [&_input]:cursor-pointer [&_input::-webkit-slider-runnable-track]:rounded-[6px] [&_input::-webkit-slider-runnable-track]:h-1.5 [&_input::-webkit-slider-runnable-track]:bg-[linear-gradient(90deg,#fff_calc(var(--p,0)_*_100%),rgba(255,255,255,.3)_calc(var(--p,0)_*_100%))] [&_input::-webkit-slider-runnable-track]:bg-transparent [&_input::-webkit-slider-runnable-track]:transition-[height] [&_input::-webkit-slider-runnable-track]:duration-250 [&_input::-webkit-slider-runnable-track]:ease-(--ease-out) [&_input::-moz-range-track]:rounded-[6px] [&_input::-moz-range-track]:h-1.5 [&_input::-moz-range-track]:bg-[linear-gradient(90deg,#fff_calc(var(--p,0)_*_100%),rgba(255,255,255,.3)_calc(var(--p,0)_*_100%))] [&_input::-moz-range-track]:bg-transparent [&_input::-webkit-slider-thumb]:[-webkit-appearance:none] [&_input::-webkit-slider-thumb]:w-px [&_input::-webkit-slider-thumb]:h-full [&_input::-webkit-slider-thumb]:bg-transparent [&_input::-webkit-slider-thumb]:bg-none [&_input::-moz-range-thumb]:size-px [&_input::-moz-range-thumb]:border-0 [&_input::-moz-range-thumb]:bg-transparent [&_input::-moz-range-thumb]:bg-none [&_button:hover]:bg-[rgba(255,255,255,.16)] [&_input:hover::-webkit-slider-runnable-track]:h-2.5 [&_input:active::-webkit-slider-runnable-track]:h-2.5 [&_input:focus-visible::-webkit-slider-runnable-track]:h-2.5"
+          class="cf-tune-v relative w-[min(420px,100%)] aspect-[16/10] overflow-hidden rounded-[32px] bg-black shadow-(--shadow-high) [&_video]:size-full [&_video]:object-cover [&_video]:block [&_button]:p-0 [&_button]:size-9 [&_button]:rounded-full [&_button]:border-0 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-white [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_input]:flex-1 [&_input]:min-w-0 [&_input]:m-0 [&_input]:appearance-none [&_input]:h-6 [&_input]:bg-transparent [&_input]:bg-none [&_input]:cursor-pointer [&_input::-webkit-slider-runnable-track]:h-px [&_input::-webkit-slider-runnable-track]:bg-[linear-gradient(90deg,#fff_calc(var(--p,0)_*_100%),rgba(255,255,255,.3)_calc(var(--p,0)_*_100%))] [&_input::-webkit-slider-runnable-track]:bg-transparent [&_input::-webkit-slider-runnable-track]:transition-[height] [&_input::-webkit-slider-runnable-track]:duration-250 [&_input::-webkit-slider-runnable-track]:ease-(--ease-out) [&_input::-moz-range-track]:h-px [&_input::-moz-range-track]:bg-[linear-gradient(90deg,#fff_calc(var(--p,0)_*_100%),rgba(255,255,255,.3)_calc(var(--p,0)_*_100%))] [&_input::-moz-range-track]:bg-transparent [&_input::-webkit-slider-thumb]:[-webkit-appearance:none] [&_input::-webkit-slider-thumb]:w-px [&_input::-webkit-slider-thumb]:h-full [&_input::-webkit-slider-thumb]:bg-transparent [&_input::-webkit-slider-thumb]:bg-none [&_input::-moz-range-thumb]:size-px [&_input::-moz-range-thumb]:border-0 [&_input::-moz-range-thumb]:bg-transparent [&_input::-moz-range-thumb]:bg-none [&_button:active]:scale-97 [&_button:hover]:bg-[rgba(255,255,255,.16)] [&_input:hover::-webkit-slider-runnable-track]:h-px [&_input:active::-webkit-slider-runnable-track]:h-px [&_input:focus-visible::-webkit-slider-runnable-track]:h-px"
           id="pv"
         >
           <video
@@ -300,7 +300,7 @@ onBeforeUnmount(() => stop?.());
             playsinline
           ></video>
           <div
-            class="absolute inset-x-3.5 bottom-3.5 flex items-center gap-2.5 h-13 py-0 px-2 rounded-[26px] bg-[rgba(28,28,32,.42)] text-[13px]/[18px] text-white font-normal tabular-nums [backdrop-filter:blur(20px)_saturate(1.5)] shadow-[inset_0_0_0_1px_rgba(255,255,255,.12)] [transition:opacity_.4s,translate_.6s_var(--spring)] [font-feature-settings:normal] [.cf-tune-v.is-idle>&]:opacity-0 [.cf-tune-v.is-idle>&]:[translate:0_14px]"
+            class="absolute inset-x-3.5 bottom-3.5 flex items-center gap-2 h-13 py-0 px-2 rounded-full bg-[rgba(28,28,32,.42)] text-[14px]/[20px] text-white font-normal tabular-nums [backdrop-filter:blur(20px)_saturate(1.5)] shadow-[inset_0_0_0_1px_rgba(255,255,255,.12)] [transition:opacity_.4s,translate_.6s_var(--spring)] [font-feature-settings:normal] [.cf-tune-v.is-idle>&]:opacity-0 [.cf-tune-v.is-idle>&]:[translate:0_14px]"
           >
             <button data-part="play" type="button" aria-label="Play"></button>
             <span>0:00</span>

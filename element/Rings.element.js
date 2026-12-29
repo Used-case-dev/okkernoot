@@ -17,7 +17,7 @@ const HTML = `
         </svg>
         <b>78%</b>
       </div>
-      <span class="cf-sub" style="font-size: 13px">Set up</span>
+      <span class="cf-sub" style="font-size: 14px">Set up</span>
     </div>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
       <div class="cf-ring">
@@ -27,7 +27,7 @@ const HTML = `
         </svg>
         <b>45%</b>
       </div>
-      <span class="cf-sub" style="font-size: 13px">Connected</span>
+      <span class="cf-sub" style="font-size: 14px">Connected</span>
     </div>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
       <div class="cf-ring">
@@ -37,7 +37,7 @@ const HTML = `
         </svg>
         <b>12%</b>
       </div>
-      <span class="cf-sub" style="font-size: 13px">Live</span>
+      <span class="cf-sub" style="font-size: 14px">Live</span>
     </div>
   </div>
 `;

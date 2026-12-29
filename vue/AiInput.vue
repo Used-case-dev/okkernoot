@@ -33,14 +33,14 @@ onBeforeUnmount(() => stop?.());
   <div class="okk" data-okk="AiInput" ref="root">
     <div style="padding: 32px 28px; max-width: 720px; margin: 0 auto" class="cf-aihome text-center">
       <h2
-        class="mx-0 mt-0 mb-5.5 text-[26px]/[32px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+        class="mx-0 mt-0 mb-5 text-[24px]/[28px] font-normal tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
       >How can I help, Nora?</h2>
       <div
-        class="cf-aibar flex items-center gap-1.5 h-14 py-0 px-2 rounded-[20px] bg-(--surface-raised) text-left shadow-[0_0_0_1px_var(--line),0_6px_24px_-14px_rgba(10,10,11,.18)]"
+        class="cf-aibar flex items-center gap-1.5 h-14 py-0 px-2 rounded-[24px] bg-(--surface-raised) text-left shadow-(--shadow-card)"
       >
         <button
           data-part="add"
-          class="cf-aibar-plus grid items-center justify-items-center size-10 rounded-[12px] border-0 bg-(--surface-chip) text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)]"
+          class="cf-aibar-plus grid items-center justify-items-center size-11 rounded-[12px] border-0 bg-(--surface-chip) text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast),scale_.3s_var(--spring)] active:scale-97"
           aria-expanded="true"
           aria-label="Add"
         >
@@ -60,13 +60,13 @@ onBeforeUnmount(() => stop?.());
           </svg>
         </button>
         <input
-          class="flex-1 min-w-0 h-10 border-0 bg-transparent bg-none text-[15px]/[22px] font-normal text-(--ink-strong) outline-none [font-feature-settings:normal]"
+          class="flex-1 min-w-0 h-11 border-0 bg-transparent bg-none text-[16px]/[24px] font-normal text-(--ink-strong) outline-none [font-feature-settings:normal]"
           data-part="ask-question"
           placeholder="Ask a question"
         >
         <button
           data-part="think-longer"
-          class="cf-aibar-opt inline-flex items-center gap-1.5 h-8.5 py-0 px-2.5 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] aria-pressed:bg-(--surface-chip) aria-pressed:text-(--ink-strong)"
+          class="cf-aibar-opt inline-flex items-center gap-1.5 h-9 py-0 px-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [font-feature-settings:normal] active:scale-97 aria-pressed:bg-(--surface-chip) aria-pressed:text-(--ink-strong)"
           aria-pressed="false"
         >
           <svg
@@ -89,7 +89,7 @@ onBeforeUnmount(() => stop?.());
         </button>
         <button
           data-part="dictate"
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
+          class="cf-ib relative inline-grid items-center justify-items-center size-9 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-1 data-tip:after:px-2 data-tip:after:rounded-[8px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
           data-tip="Dictate"
           aria-label="Dictate"
           data-do="press"
@@ -111,7 +111,7 @@ onBeforeUnmount(() => stop?.());
         </button>
         <button
           data-part="voice"
-          class="grid items-center justify-items-center size-10 rounded-[12px] border-0 bg-(--action) text-(--on-action) cursor-pointer"
+          class="grid items-center justify-items-center size-11 rounded-[12px] border-0 bg-(--action) text-(--on-action) cursor-pointer active:scale-97"
           aria-label="Voice"
           data-do="press"
         >
@@ -131,12 +131,12 @@ onBeforeUnmount(() => stop?.());
         </button>
       </div>
       <div
-        class="cf-aimenu mt-2 p-1.5 rounded-[20px] bg-(--surface-raised) text-left shadow-[0_0_0_1px_var(--line),var(--shadow-pop)] origin-[top] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&[hidden]]:hidden [&:not([hidden])]:transition-[opacity,translate,filter] [&:not([hidden])]:duration-260 [&:not([hidden])]:ease-(--ease-out)"
+        class="cf-aimenu mt-2 p-1.5 rounded-[24px] bg-(--surface-raised) text-left shadow-[0_0_0_1px_var(--line),var(--shadow-pop)] origin-[top] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&[hidden]]:hidden [&:not([hidden])]:transition-[opacity,translate,filter] [&:not([hidden])]:duration-260 [&:not([hidden])]:ease-(--ease-out)"
       >
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -157,7 +157,7 @@ onBeforeUnmount(() => stop?.());
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -176,7 +176,7 @@ onBeforeUnmount(() => stop?.());
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -197,7 +197,7 @@ onBeforeUnmount(() => stop?.());
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -217,7 +217,7 @@ onBeforeUnmount(() => stop?.());
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><svg
               class="text-(--ink-muted)"
               viewBox="0 0 24 24"
@@ -239,7 +239,7 @@ onBeforeUnmount(() => stop?.());
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><img
               class="block flex-none object-contain"
               src="https://okkernoot.dev/lib/media/brands-color/gmail.svg"
@@ -249,14 +249,14 @@ onBeforeUnmount(() => stop?.());
             >Gmail<span class="text-(--ink-faint) max-[480px]:hidden">Read and manage your mail</span></div>
           <button
             data-part="connect"
-            class="inline-flex items-center gap-(--space-2) h-7.5 ml-auto py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+            class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[14px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             data-do="busy:Connected"
           >Connect</button>
         </div>
         <div class="flex items-center">
           <div
             data-part="menu-item"
-            class="flex items-center gap-3 w-full h-9.5 py-0 px-2.5 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
+            class="flex items-center gap-3 w-full h-9.5 py-0 px-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-strong) cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover)"
           ><img
               class="block flex-none object-contain"
               src="https://okkernoot.dev/lib/media/brands-color/github.svg"
@@ -266,7 +266,7 @@ onBeforeUnmount(() => stop?.());
             >GitHub<span class="text-(--ink-faint) max-[480px]:hidden">Repositories and pull requests</span></div>
           <button
             data-part="connect"
-            class="inline-flex items-center gap-(--space-2) h-7.5 ml-auto py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[13px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+            class="inline-flex items-center gap-(--space-2) h-7 ml-auto py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent font-medium text-(--ink) whitespace-nowrap no-underline text-[14px]/[20px] cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             data-do="busy:Connected"
           >Connect</button>
         </div>

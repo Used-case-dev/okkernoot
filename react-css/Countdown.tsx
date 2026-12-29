@@ -31,7 +31,7 @@ export function Countdown() {
   return (
     <div className="okk" data-okk="Countdown" ref={root}>
       <div
-        style={{ padding: "28px", width: "100%", maxWidth: "451px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", width: "100%", maxWidth: "496px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-meta" style={{ marginBottom: "14px" }}>The class in the Vondelpark starts in</div>
         <div className="cf-countdown" id="cd">

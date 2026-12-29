@@ -170,7 +170,7 @@ export function AmountKeypad() {
           </div>
           <i className="cf-phn__h" aria-hidden="true" />
           <div className="cf-topup">
-            <div style={{ textAlign: "center", font: "500 16px/22px var(--font-sans)" }}>Add money</div>
+            <div style={{ textAlign: "center", font: "500 16px/24px var(--font-sans)" }}>Add money</div>
             <div className="cf-topup__a is-0" aria-live="polite" />
             <div style={{ textAlign: "center", color: "rgba(255, 255, 255, 0.5)" }} data-n="">Arrives right away</div>
             <div className="cf-topup__k" />

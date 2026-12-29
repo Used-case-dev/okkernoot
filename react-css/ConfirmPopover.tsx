@@ -62,7 +62,7 @@ export function ConfirmPopover() {
           <div className="cf-rowx">
             <div style={{ flex: "1" }}>
               <div className="cf-item__t">Website</div>
-              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12.5px" }}>sk_live_…4f2a</div>
+              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12px" }}>sk_live_…4f2a</div>
             </div>
             <span className="cf-item__s">used yesterday</span>
             <div style={{ position: "relative" }}>
@@ -86,7 +86,7 @@ export function ConfirmPopover() {
           <div className="cf-rowx">
             <div style={{ flex: "1" }}>
               <div className="cf-item__t">Zapier</div>
-              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12.5px" }}>sk_live_…9c71</div>
+              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12px" }}>sk_live_…9c71</div>
             </div>
             <span className="cf-item__s">never used</span>
             <div style={{ position: "relative" }}>
@@ -122,7 +122,7 @@ export function ConfirmPopover() {
           <div className="cf-rowx">
             <div style={{ flex: "1" }}>
               <div className="cf-item__t">Test</div>
-              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12.5px" }}>sk_test_…01be</div>
+              <div className="cf-item__s" style={{ fontFamily: "var(--font-mono)", fontSize: "12px" }}>sk_test_…01be</div>
             </div>
             <span className="cf-item__s">3 days ago</span>
             <div style={{ position: "relative" }}>

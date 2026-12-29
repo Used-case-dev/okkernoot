@@ -60,7 +60,7 @@ export function Rating() {
   return (
     <div className="okk" data-okk="Rating" ref={root}>
       <div
-        style={{ padding: "28px", display: "grid", gap: "36px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", display: "grid", gap: "40px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div>
           <div className="cf-h2" style={{ fontSize: "16px" }}>How was your class with Sanne?</div>

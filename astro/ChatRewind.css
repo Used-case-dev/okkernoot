@@ -1,0 +1,14 @@
+/* ChatRewind from Okkernoot, https://okkernoot.dev/lib/#/c/ChatRewind. Text, data and pictures are samples: put in your own. */
+
+.cf-toast { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 40px; padding: 0 16px; border-radius: var(--radius-md); background: var(--action); color: var(--on-action); font: 400 14px/20px var(--font-sans); box-shadow: var(--shadow-pop); animation: cf-toast-in var(--dur-slow) var(--ease-out) backwards; }
+.cf-toast:has(button) { padding-right: 6px; }
+.cf-toast button { font: 500 14px/20px var(--font-sans); height: 28px; padding: 0 8px; border: 0; border-radius: 4px; background: transparent; color: var(--on-action); opacity: .7; cursor: pointer; }
+.cf-toast button:active { scale: .97; }
+.cf-toast button:hover { opacity: 1; background: rgba(127,127,127,.18); }
+.cf-toaster { position: fixed; left: 50%; bottom: 24px; z-index: 90; display: grid; justify-items: center; gap: 8px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); pointer-events: none; }
+.cf-toaster .cf-toast { pointer-events: auto; transition: opacity .2s ease, transform .2s ease; }
+@media (prefers-reduced-motion: reduce) { .cf-toaster .cf-toast { transition: none; } }
+.cf-toaster .cf-toast { grid-area: 1 / 1; transition: opacity .2s ease, transform .2s ease, translate .32s var(--ease-out); }
+.cf-toaster .cf-toast:not(:last-child) { translate: 0 -48px; }
+@media (prefers-reduced-motion: reduce) { .cf-toaster .cf-toast { transition: none !important; } }
+@keyframes cf-toast-in { from { opacity: 0; transform: translateY(12px) scale(.98); filter: blur(4px); } }

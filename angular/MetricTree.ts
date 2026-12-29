@@ -11,27 +11,27 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="w-full max-w-240 my-0 mx-auto py-0 px-3.5 text-[14.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-      id="mt"
+      class="x-mx grid content-center min-h-[100svh] py-[clamp(28px,4vw,56px)] px-[clamp(16px,4vw,56px)] overflow-x-clip bg-(--pg) font-normal tracking-[-.01em] text-(--fg) text-[16px]/[24px] [--pg:#fafaf8] [--fg:#171716] [--mu:#72716b] [--ln:#dcdad4] [-webkit-font-smoothing:antialiased] [font-feature-settings:normal] [&_button]:p-0 [&_button]:m-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-inherit [&_button]:text-left [&_button]:cursor-pointer [&_h1]:p-0 [&_h1]:m-0 [&_h2]:p-0 [&_h2]:m-0 [&_p]:p-0 [&_p]:m-0 [&_svg]:block [&>div]:my-0 [&>div]:mx-auto [&>div]:w-[min(1180px,100%)] [&>div]:min-w-0 [&_path]:fill-none [&_path]:stroke-(--ln) [&_path]:stroke-1 [&>div>svg]:mx-0 [&>div>svg]:overflow-visible [&>div>svg]:block [&>div>svg]:w-full [&>div>svg]:h-26 [&>div>svg]:mt-4 [&>div>svg]:mb-3 max-[820px]:[&&>div>svg]:hidden [[data-theme=dark]_&]:[--pg:#121211] [[data-theme=dark]_&]:[--fg:#f3f2ee] [[data-theme=dark]_&]:[--mu:#9b9992] [[data-theme=dark]_&]:[--ln:#3a3834] [&_button:focus-visible]:[outline:1px_solid_currentColor] [&&_button:focus-visible]:[outline-offset:3px] [&_input:focus-visible]:[outline:1px_solid_currentColor] [&&_input:focus-visible]:[outline-offset:3px] [&&_[tabindex]:focus-visible]:[outline:1px_solid_currentColor] [&&_[tabindex]:focus-visible]:[outline-offset:3px] motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none!"
+      id="mx"
     >
-      <div
-        class="cf-mtr-t text-center [&_strong]:text-[length:clamp(56px,9vw,92px)]/none [&_strong]:block [&_strong]:font-normal [&_strong]:tracking-[-.075em] [&_strong]:text-(--ink-strong) [&_strong]:tabular-nums"
-      ><strong></strong><span class="block mt-2.5 text-[16px]" aria-live="polite"></span></div>
-      <svg
-        class="block w-full h-16 max-[680px]:hidden"
-        viewBox="0 0 900 64"
-        preserveAspectRatio="none"
-        aria-hidden="true"
-      >
-        <path
-          class="fill-none stroke-(--ink-faint) stroke-2"
-          vector-effect="non-scaling-stroke"
-          d="M450 8V26Q450 38 438 38H162Q150 38 150 50V64M450 8V64M450 8V26Q450 38 462 38H738Q750 38 750 50V64"
-        ></path>
-      </svg>
-      <div
-        class="cf-mtr-g grid grid-cols-3 gap-3 max-[680px]:gap-2 max-[680px]:grid-cols-[minmax(0,1fr)] max-[680px]:mt-6 [&>div]:px-5.5 [&>div]:rounded-[28px] [&>div]:pt-5 [&>div]:pb-4.5 [&>div]:bg-(--surface-sunk) [&_b]:text-[15px]/[21px] [&_b]:font-medium [&_b]:text-(--ink-strong) [&_strong]:mx-0 [&_strong]:text-[38px]/[42px] [&_strong]:block [&_strong]:mt-[5px] [&_strong]:mb-2.5 [&_strong]:font-normal [&_strong]:tracking-[-.06em] [&_strong]:text-(--ink-strong) [&_strong]:tabular-nums [&_small]:[font:inherit] max-[680px]:[&&>div]:px-4.5 max-[680px]:[&>div]:grid max-[680px]:[&>div]:grid-cols-[minmax(0,1fr)_auto] max-[680px]:[&&>div]:pt-3.5 max-[680px]:[&&>div]:pb-3 max-[680px]:[&&_strong]:m-0 max-[680px]:[&_strong]:col-2 max-[680px]:[&_strong]:row-[1_/_3] max-[680px]:[&&_strong]:text-[32px] max-[680px]:[&_input]:col-span-full"
-      ></div>
+      <div>
+        <div
+          class="x-mx-n text-center [&_h1]:text-[length:clamp(76px,13vw,176px)]/[.84] [&_h1]:font-medium [&_h1]:tracking-[-.078em] [&_h1]:tabular-nums [&&_p]:mt-[clamp(16px,2vw,28px)] [&_p]:text-(--mu) max-[820px]:[&&_h1]:text-[23vw] [&_p_b]:font-medium [&_p_b]:text-(--fg)"
+        >
+          <h1 aria-live="polite"></h1>
+          <p></p>
+          <div
+            class="x-mx-g relative w-[min(560px,100%)] h-px mx-auto mt-6 mb-0 bg-(--ln) [&_i]:inset-y-0 [&_i]:absolute [&_i]:right-auto [&_i]:left-0 [&_i]:w-[calc(var(--p)_*_1%)] [&_i]:bg-(--fg) [&_i]:transition-[width] [&_i]:duration-200 [&_i]:ease-[ease] [&_i]:after:size-[9px] [&_i]:after:rounded-full [&_i]:after:absolute [&_i]:after:-right-1 [&_i]:after:-top-1 [&_i]:after:bg-(--fg)"
+            aria-hidden="true"
+          >
+            <i></i>
+          </div>
+        </div>
+        <svg viewBox="0 0 1180 104" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div
+          class="x-mx-c relative grid grid-cols-3 gap-[clamp(28px,5vw,76px)] max-[820px]:grid-cols-[minmax(0,1fr)] max-[820px]:gap-16 max-[820px]:mt-16 [&_section]:flex [&_section]:flex-col [&_section]:min-w-0 [&_h2]:gap-2 [&_h2]:text-[16px]/[24px] [&_h2]:flex [&_h2]:items-baseline [&_h2]:justify-between [&_h2]:font-normal [&_h2]:tracking-[-.01em] [&_strong]:text-[length:clamp(48px,5vw,64px)]/none [&_strong]:font-medium [&_strong]:tracking-[-.045em] [&_strong]:tabular-nums [&&_button]:py-2 [&&_button]:px-4 [&_button]:rounded-full [&_button]:self-start [&_button]:min-h-11 [&&_button]:mt-2 [&&_button]:bg-[color-mix(in_srgb,currentColor_7%,transparent)] [&&_button]:font-medium [&_h2_em]:not-italic [&_h2_em]:font-medium [&_h2_em]:tabular-nums [&_section>p]:text-(--mu) [&_button:active]:scale-97 [&&_button:hover]:bg-[color-mix(in_srgb,currentColor_12%,transparent)] [&&_button[disabled]]:bg-transparent [&_button[disabled]]:bg-none [&&_button[disabled]]:pl-0 [&&_button[disabled]]:font-normal [&_button[disabled]]:cursor-default [&_button[disabled]]:text-(--mu)"
+        ></div>
+      </div>
     </div>
   `,
 })
@@ -39,90 +39,27 @@ export class MetricTree {
   root = inject(ElementRef).nativeElement;
 
   ngAfterViewInit() {
-    this.stop = mount(this.root, ({ query }) => {
-      var w = query("#mt"),
-        g = w.querySelector(".cf-mtr-g"),
-        big = w.querySelector(".cf-mtr-t strong"),
-        s = w.querySelector(".cf-mtr-t span"),
-        B = [
-          [4200, 2500, 7000, 100, "Visitors", "people a month"],
-          [3.2, 1, 7, 0.1, "Buy something", "out of 100 people"],
-          [38, 20, 70, 1, "Spend", "dollars each time"],
-        ],
-        V = B.map(function (b) {
-          return b[0];
-        }),
-        shown = 0,
-        raf;
-      function f(i, v) {
-        return i === 0 ? v.toLocaleString("en-US") : i === 1 ? v.toFixed(1) + "%" : "$" + v;
-      }
-      function tot(v) {
-        return ((v[0] * v[1]) / 100) * v[2];
-      }
-      g.innerHTML = B.map(function (b, i) {
-        return (
-          "<div><b>" +
-          b[4] +
-          '</b><strong></strong><small></small><input data-part=slider class="cf-slider block w-full h-8 m-0 bg-transparent bg-none appearance-none cursor-grab outline-none touch-pan-y [&::-webkit-slider-runnable-track]:rounded-[3px] [&::-webkit-slider-runnable-track]:h-1.5 [&::-webkit-slider-runnable-track]:[background:linear-gradient(var(--ink-strong),var(--ink-strong))_0_0_/_calc(16px_+_(100%_-_32px)_*_var(--v,50)_/_100)_100%_no-repeat,color-mix(in_srgb,var(--ink-strong)_11%,transparent)] [&::-moz-range-track]:rounded-[3px] [&::-moz-range-track]:h-1.5 [&::-moz-range-track]:[background:linear-gradient(var(--ink-strong),var(--ink-strong))_0_0_/_calc(16px_+_(100%_-_32px)_*_var(--v,50)_/_100)_100%_no-repeat,color-mix(in_srgb,var(--ink-strong)_11%,transparent)] [&::-webkit-slider-thumb]:rounded-[11px] [&::-webkit-slider-thumb]:[-webkit-appearance:none] [&::-webkit-slider-thumb]:w-8 [&::-webkit-slider-thumb]:h-5.5 [&::-webkit-slider-thumb]:-mt-2 [&::-webkit-slider-thumb]:bg-white [&::-webkit-slider-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.1),0_1px_2px_rgba(10,10,11,.1),0_4px_12px_rgba(10,10,11,.16)] [&::-webkit-slider-thumb]:[transition:transform_.35s_var(--ease-spring),box-shadow_.2s] [&::-moz-range-thumb]:rounded-[11px] [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:w-8 [&::-moz-range-thumb]:h-5.5 [&::-moz-range-thumb]:bg-white [&::-moz-range-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.1),0_1px_2px_rgba(10,10,11,.1),0_4px_12px_rgba(10,10,11,.16)] [&::-moz-range-thumb]:[transition:transform_.35s_var(--ease-spring),box-shadow_.2s] active:cursor-grabbing disabled:opacity-40 disabled:cursor-default [&:active::-webkit-slider-thumb]:transform-[scale(1.16)] [&:active::-webkit-slider-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.08),0_6px_18px_rgba(10,10,11,.2)] [&:active::-moz-range-thumb]:transform-[scale(1.16)] [&:active::-moz-range-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.08),0_6px_18px_rgba(10,10,11,.2)] [&:focus-visible::-webkit-slider-thumb]:shadow-[0_0_0_1px_var(--ink-strong),0_4px_12px_rgba(10,10,11,.16)] [&:focus-visible::-moz-range-thumb]:shadow-[0_0_0_1px_var(--ink-strong),0_4px_12px_rgba(10,10,11,.16)]" type="range" min="' +
-          b[1] +
-          '" max="' +
-          b[2] +
-          '" step="' +
-          b[3] +
-          '" value="' +
-          b[0] +
-          '" aria-label="' +
-          b[4] +
-          '"></div>'
-        );
-      }).join("");
-      function draw(q) {
-        V.forEach(function (v, i) {
-          var e = g.children[i],
-            n = e.querySelector("input"),
-            p = (v / B[i][0] - 1) * 100;
-          e.querySelector("strong").textContent = f(i, v);
-          e.querySelector("small").textContent =
-            Math.abs(p) < 0.5 ? B[i][5] : (p > 0 ? "+" : "") + Math.round(p) + "% from now";
-          n.style.setProperty("--v", ((v - B[i][1]) / (B[i][2] - B[i][1])) * 100);
+    this.stop = mount(this.root, ({ query, onPage, repeat }) => {
+      var w = query("#mx"), pickOne = function (q) { return w.querySelector(q); }, GOAL = 8000;
+      /* dot: what one of the hundred dots stands for. The three multiplied make the number on top. */
+      var L = [{ n: "Visitors", v: 4200, lo: 500, hi: 10000, st: 50, dot: 100, one: "One dot is 100 people", f: function (v) { return Math.round(v).toLocaleString("en-US"); } }, { n: "Out of 100, who buy", v: 3.2, lo: .5, hi: 10, st: .1, dot: 1, one: "One dot is one person", f: function (v) { return (Math.round(v * 10) / 10).toFixed(1); } }, { n: "What they spend", v: 38, lo: 10, hi: 100, st: 1, dot: 1, one: "One dot is one dollar", f: function (v) { return "$" + Math.round(v); } }];
+      L.forEach(function (x) { x.was = x.v; });
+      function total() { return L[0].v * L[1].v / 100 * L[2].v; }
+      pickOne(".x-mx-c").innerHTML = L.map(function (x, i) { var d = ""; for (var j = 0; j < 100; j++) d += "<i></i>"; return '<section><h2>' + x.n + "<em></em></h2><strong></strong><div class=\"x-mx-d grid grid-cols-[repeat(20,1fr)] gap-1 mx-0 mt-5 mb-3 max-[820px]:max-w-110 [&_i]:rounded-[50%] [&_i]:aspect-square [&_i]:shadow-[inset_0_0_0_1px_var(--ln)] [&&_i]:transition-[background-color] [&&_i]:duration-200 [&&_i]:ease-[ease] [&_i.on]:bg-(--fg) [&_i.on]:shadow-none\" aria-hidden=\"true\">" + d + "</div><p>" + x.one + '</p><div class="x-mx-r relative mt-4 [&_input]:m-0 [&_input]:appearance-none [&_input]:block [&_input]:w-full [&_input]:h-11 [&_input]:[background:linear-gradient(currentColor_0_0)_0_50%_/_var(--v)_1px_no-repeat,linear-gradient(var(--ln)_0_0)_0_50%_/_100%_1px_no-repeat] [&_input]:text-inherit [&_input]:cursor-ew-resize [&_input::-webkit-slider-thumb]:size-5.5 [&_input::-webkit-slider-thumb]:rounded-full [&_input::-webkit-slider-thumb]:border-0 [&_input::-webkit-slider-thumb]:appearance-none [&_input::-webkit-slider-thumb]:bg-current [&_input::-webkit-slider-thumb]:shadow-[0_0_0_5px_var(--pg)] [&_input::-moz-range-thumb]:size-5.5 [&_input::-moz-range-thumb]:rounded-full [&_input::-moz-range-thumb]:border-0 [&_input::-moz-range-thumb]:bg-current [&_input::-moz-range-thumb]:shadow-[0_0_0_5px_var(--pg)]"><input data-part="pull" type="range" min="' + x.lo + '" max="' + x.hi + '" step="' + x.st + '" data-i="' + i + '" aria-label="' + x.n + '"></div><button data-part="go-to-goal" type="button" data-i="' + i + '"></button></section>'; }).join("");
+      var C = [].slice.call(w.querySelectorAll("section"));
+      function draw() {
+        var T = total(), was = L.reduce(function (a, x) { return a * x.was; }, 1) / 100; pickOne("h1").textContent = "$" + Math.round(T).toLocaleString("en-US");
+        pickOne(".x-mx-n p").innerHTML = T >= GOAL ? "<b>a month. That’s more than $8,000.</b>" : "a month. <b>$" + Math.round(GOAL - T).toLocaleString("en-US") + " to go</b> until $8,000"; pickOne(".x-mx-g i").style.setProperty("--p", Math.min(100, T / GOAL * 100));
+        pickOne("svg").innerHTML = L.map(function (x, i) { var X = innerWidth > 820 ? C[i].offsetLeft / C[0].parentNode.clientWidth * 1180 + 5 : 0, d = "M" + X + " 104C" + X + " 48 590 60 590 0"; return '<path d="' + d + '" vector-effect="non-scaling-stroke"/><path class="f [.x-mx_&]:stroke-(--fg) [.x-mx_&]:stroke-5 [.x-mx_&]:[stroke-linecap:round] [.x-mx_&]:[stroke-dasharray:0_var(--g)] [.x-mx_&]:animate-[mxF_1.6s_linear_infinite]" style="--g:' + Math.max(9, Math.min(60, 26 * x.was / x.v)).toFixed(1) + '" d="' + d + '" vector-effect="non-scaling-stroke"/>'; }).join("");
+        L.forEach(function (x, i) {
+          var s = C[i], p = Math.round((x.v / x.was - 1) * 100), need = GOAL / (T / x.v), b = s.querySelector("button"); s.querySelector("strong").textContent = x.f(x.v); s.querySelector("em").textContent = p ? (p > 0 ? "+" : "−") + Math.abs(p) + "%" : "";
+          [].forEach.call(s.querySelectorAll(".x-mx-d i"), function (o, j) { o.classList.toggle("on", j < Math.round(x.v / x.dot)); }); var r = s.querySelector("input"); r.value = x.v; r.style.setProperty("--v", (x.v - x.lo) / (x.hi - x.lo) * 100 + "%"); r.setAttribute("aria-valuetext", x.f(x.v));
+          b.disabled = T >= GOAL || need > x.hi; b.textContent = T >= GOAL ? "Enough for $8,000" : need > x.hi ? "Not enough on its own" : "With " + x.f(Math.ceil(need / x.st) * x.st) + " you’re there"; x.need = Math.ceil(need / x.st) * x.st;
         });
-        var t = tot(V),
-          o = tot(
-            B.map(function (b) {
-              return b[0];
-            }),
-          ),
-          d = t - o;
-        s.textContent =
-          Math.abs(d) < 1
-            ? "a month. Pull at one of the three"
-            : (d > 0
-                ? "$" + Math.round(d).toLocaleString("en-US") + " more"
-                : "$" + Math.round(-d).toLocaleString("en-US") + " less") + " than now, every month";
-        cancelAnimationFrame(raf);
-        var a = shown || t;
-        (function go() {
-          a += (t - a) * 0.25;
-          if (Math.abs(t - a) < 1) a = t;
-          shown = a;
-          big.textContent = "$" + Math.round(a).toLocaleString("en-US");
-          if (a !== t) raf = requestAnimationFrame(go);
-        })();
       }
-      g.oninput = function (e) {
-        V[[].indexOf.call(g.children, e.target.parentNode)] = +e.target.value;
-        draw();
-      };
-      g.ondblclick = function (e) {
-        if (e.target.matches("input")) {
-          var i = [].indexOf.call(g.children, e.target.parentNode);
-          V[i] = B[i][0];
-          e.target.value = V[i];
-          draw();
-        }
-      };
-      draw();
+      w.addEventListener("input", function (e) { var i = e.target.dataset.i; if (i == null) return; L[i].v = +e.target.value; draw(); });
+      w.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b || b.disabled) return; var x = L[+b.dataset.i], a = x.v, to = x.need, s = performance.now(); if (matchMedia("(prefers-reduced-motion: reduce)").matches) { x.v = to; draw(); return; } (function go(n) { var k = Math.min(1, (n - s) / 700), q = 1 - Math.pow(1 - k, 3); x.v = k < 1 ? a + (to - a) * q : to; draw(); if (k < 1) requestAnimationFrame(go); })(s); });
+      draw(); onPage(window, "resize", draw);
     });
   }
 

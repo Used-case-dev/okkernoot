@@ -19,13 +19,13 @@ import "./okkernoot.js";
         >
         <button
           data-part="invite"
-          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           data-do="busy:Invited"
         >Invite</button>
       </div>
       <button
         data-part="team-login"
-        class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--surface-chip) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--surface-hover) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         style="margin-bottom: 10px"
         data-do="busy:3 people found"
       ><img
@@ -36,7 +36,7 @@ import "./okkernoot.js";
           height="15"
         >Team from Google Workspace</button>
       <div>
-        <div class="cf-item flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 [&[hidden]]:hidden">
+        <div class="cf-item flex items-center gap-(--space-3) min-h-14 py-2 px-0 [&[hidden]]:hidden">
           <span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
             <img
               class="block size-full rounded-full object-cover"
@@ -46,11 +46,11 @@ import "./okkernoot.js";
           </span>
           <div class="flex-1 min-w-0">
             <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Nora</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">nora&#64;studionorth.com</div>
+            <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">nora&#64;studionorth.com</div>
           </div>
           <button
             data-part="role"
-            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
             style="width: auto"
             data-do="menu:Owner|Admin|Member"
             data-set
@@ -70,7 +70,7 @@ import "./okkernoot.js";
             </svg></button>
         </div>
         <div
-          class="cf-item flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
+          class="cf-item flex items-center gap-(--space-3) min-h-14 py-2 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
         >
           <span class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip)">
             <img
@@ -81,11 +81,11 @@ import "./okkernoot.js";
           </span>
           <div class="flex-1 min-w-0">
             <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Mila de Vries</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">mila&#64;example.com</div>
+            <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">mila&#64;example.com</div>
           </div>
           <button
             data-part="role"
-            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
             style="width: auto"
             data-do="menu:Owner|Admin|Member"
             data-set
@@ -105,18 +105,18 @@ import "./okkernoot.js";
             </svg></button>
         </div>
         <div
-          class="cf-item flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
+          class="cf-item flex items-center gap-(--space-3) min-h-14 py-2 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
         >
           <span
             class="relative flex-none block size-8 overflow-hidden rounded-full bg-(--surface-chip) before:size-[34%] before:rounded-full before:absolute before:left-1/2 before:top-[22%] before:transform-[translateX(-50%)] before:bg-[#a9a9b3] before:opacity-80 after:rounded-t-[50%] after:rounded-b-none after:absolute after:left-1/2 after:bottom-[-18%] after:w-[72%] after:h-[52%] after:transform-[translateX(-50%)] after:bg-[#a9a9b3] after:opacity-80"
           ></span>
           <div class="flex-1 min-w-0">
             <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Invited</div>
-            <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">sam&#64;example.com</div>
+            <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">sam&#64;example.com</div>
           </div>
           <button
             data-part="role"
-            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+            class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
             style="width: auto"
             data-do="menu:Owner|Admin|Member"
             data-set

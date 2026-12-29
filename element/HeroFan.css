@@ -1,7 +1,7 @@
 /* HeroFan from Okkernoot, https://okkernoot.dev/lib/#/c/HeroFan. Text, data and pictures are samples: put in your own. */
 
-.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
-:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k {text-wrap: pretty; font: 400 16px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #686870; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #1f7a49; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-knob: 0 0 0 .5px rgba(10,10,11,0.06), 0 1px 2px rgba(10,10,11,0.12), 0 3px 8px rgba(10,10,11,0.12); --shadow-card: 0 0 0 1px rgba(10,10,11,0.04), 0 1px 2px rgba(10,10,11,0.04), 0 8px 24px -4px rgba(10,10,11,0.07); --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --shadow-high: 0 0 0 1px rgba(10,10,11,0.05), 0 8px 20px rgba(10,10,11,0.08), 0 32px 64px -8px rgba(10,10,11,0.20); --secondary: #ececee; --on-secondary: #1d1d20;}
 .cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
@@ -13,7 +13,7 @@
 :where(.cf-k) input:focus-visible {outline: 1px solid currentColor; outline-offset: 2px;}
 .cf-k form:has(input:focus-visible):not(:has(input ~ input, label ~ label)) {outline: 1px solid color-mix(in srgb, currentColor 40%, transparent); outline-offset: 2px;}
 .cf-k form:not(:has(input ~ input, label ~ label)) input:focus-visible {outline: none;}
-.cf-kbtn, .cf-k .cf-kbtn {display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; background: var(--secondary); color: var(--on-secondary); font-weight: 500; font-size: 14.5px; white-space: nowrap; transition: opacity .2s var(--ease-out), background-color .2s var(--ease-out), transform .45s var(--spring);}
+.cf-kbtn, .cf-k .cf-kbtn {display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 999px; background: var(--secondary); color: var(--on-secondary); font-weight: 500; font-size: 16px; white-space: nowrap; transition: opacity .2s var(--ease-out), background-color .2s var(--ease-out), transform .45s var(--spring);}
 .cf-kbtn:hover {opacity: .86;}
 .cf-kbtn:active {transform: scale(.97);}
 .cf-k .cf-kbtn--ink {background: var(--action); color: var(--on-action);}
@@ -30,7 +30,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 22px;
+  padding: 20px;
   color: var(--ink-strong);
 }
 .x-waai nav {
@@ -45,9 +45,9 @@
   font-weight: 500;
 }
 .x-waai h1 {
-  font-size: clamp(34px, 5vw, 58px);
+  font-size: clamp(32px, 5vw, 64px);
   line-height: 1.04;
-  letter-spacing: -0.04em;
+  letter-spacing: -.045em;
   font-weight: 500;
   margin-top: 48px;
 }
@@ -55,7 +55,7 @@
   position: relative;
   height: 230px;
   width: 100%;
-  margin-top: 50px;
+  margin-top: 64px;
 }
 .x-waai__w figure {
   position: absolute;
@@ -64,10 +64,10 @@
   width: 164px;
   height: 164px;
   margin-left: -82px;
-  border-radius: 26px;
+  border-radius: 24px;
   overflow: hidden;
   box-shadow:
-    0 0 0 5px #fff,
+    0 0 0 1px #fff,
     0 14px 30px -12px #0005;
   transform: translate(calc(var(--n) * var(--g, 118px)), calc(var(--n) * var(--n) * 7px))
     rotate(calc(var(--n) * 5deg));
@@ -93,9 +93,9 @@
   position: absolute;
   left: 50%;
   top: -28px;
-  padding: 5px 12px;
+  padding: 4px 12px;
   border-radius: 99px 99px 99px 4px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   color: #fff;
   z-index: 3;
@@ -110,7 +110,7 @@
 .x-waai p {
   max-width: 380px;
   color: var(--ink-muted);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 @media (max-width: 700px) {
   .x-waai nav a {

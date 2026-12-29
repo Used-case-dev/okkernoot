@@ -1,7 +1,7 @@
 /* QuoteCards from Okkernoot, https://okkernoot.dev/lib/#/c/QuoteCards. Text, data and pictures are samples: put in your own. */
 
-.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
-:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k {text-wrap: pretty; font: 400 16px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #686870; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #1f7a49; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-knob: 0 0 0 .5px rgba(10,10,11,0.06), 0 1px 2px rgba(10,10,11,0.12), 0 3px 8px rgba(10,10,11,0.12); --shadow-card: 0 0 0 1px rgba(10,10,11,0.04), 0 1px 2px rgba(10,10,11,0.04), 0 8px 24px -4px rgba(10,10,11,0.07); --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --shadow-high: 0 0 0 1px rgba(10,10,11,0.05), 0 8px 20px rgba(10,10,11,0.08), 0 32px 64px -8px rgba(10,10,11,0.20); --secondary: #ececee; --on-secondary: #1d1d20;}
 .cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
@@ -20,7 +20,7 @@
 .x-qc {
   background: var(--surface);
   color: #fff;
-  padding: 56px 0;
+  padding: 64px 0;
 }
 .x-qc__r {
   display: flex;
@@ -35,12 +35,12 @@
   position: relative;
   flex: 1 0 300px;
   height: 508px;
-  border-radius: 26px;
+  border-radius: 24px;
   overflow: hidden;
   text-align: left;
   scroll-snap-align: start;
   isolation: isolate;
-}
+} .x-qc button:active { opacity: .72; }
 .x-qc img {
   position: absolute;
   inset: -6%;
@@ -77,8 +77,8 @@
   top: 20px;
   display: flex;
   align-items: center;
-  gap: 9px;
-  font-size: 14.5px;
+  gap: 8px;
+  font-size: 14px;
 }
 .x-qc span::before {
   content: "";
@@ -94,14 +94,14 @@
   bottom: 24px;
   font-size: 20px;
   line-height: 1.25;
-  letter-spacing: -0.025em;
+  letter-spacing: -.02em;
 }
 .x-qc small {
   display: grid;
   grid-template-rows: 0fr;
   opacity: 0;
   transition: 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
-  font-size: 14.5px;
+  font-size: 14px;
   letter-spacing: 0;
   line-height: 1.45;
   color: #ffffffd9;

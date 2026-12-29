@@ -110,7 +110,7 @@ const HTML = `
           </svg>
         </i>
         <div style="flex: 1">
-          <div class="cf-item__t" style="font-size: 13.5px">Everyone with the link</div>
+          <div class="cf-item__t" style="font-size: 14px">Everyone with the link</div>
           <div class="cf-item__s">Also without an account</div>
         </div>
         <button data-part="can-view" class="cf-rolebtn" type="button" data-role>Can view<svg

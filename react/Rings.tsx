@@ -13,9 +13,9 @@ export function Rings() {
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="relative size-24">
             <svg className="transform-[rotate(-90deg)]" width="96" height="96">
-              <circle className="fill-none stroke-3 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
+              <circle className="fill-none stroke-1 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
               <circle
-                className="fill-none stroke-3 stroke-(--ink-strong) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
+                className="fill-none stroke-1 stroke-(--data) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
                 cx="48"
                 cy="48"
                 r="44"
@@ -23,14 +23,14 @@ export function Rings() {
               />
             </svg>
             <b
-              className="absolute inset-0 grid items-center justify-items-center text-[22px]/none font-light tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+              className="absolute inset-0 grid items-center justify-items-center text-[24px]/none font-light tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
             >
               78%
             </b>
           </div>
           <span
-            className="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-            style={{ fontSize: "13px" }}
+            className="m-0 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            style={{ fontSize: "14px" }}
           >
             Set up
           </span>
@@ -38,9 +38,9 @@ export function Rings() {
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="relative size-24">
             <svg className="transform-[rotate(-90deg)]" width="96" height="96">
-              <circle className="fill-none stroke-3 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
+              <circle className="fill-none stroke-1 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
               <circle
-                className="fill-none stroke-3 stroke-(--ink-strong) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
+                className="fill-none stroke-1 stroke-(--data) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
                 cx="48"
                 cy="48"
                 r="44"
@@ -48,14 +48,14 @@ export function Rings() {
               />
             </svg>
             <b
-              className="absolute inset-0 grid items-center justify-items-center text-[22px]/none font-light tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+              className="absolute inset-0 grid items-center justify-items-center text-[24px]/none font-light tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
             >
               45%
             </b>
           </div>
           <span
-            className="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-            style={{ fontSize: "13px" }}
+            className="m-0 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            style={{ fontSize: "14px" }}
           >
             Connected
           </span>
@@ -63,9 +63,9 @@ export function Rings() {
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div className="relative size-24">
             <svg className="transform-[rotate(-90deg)]" width="96" height="96">
-              <circle className="fill-none stroke-3 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
+              <circle className="fill-none stroke-1 stroke-(--surface-chip)" cx="48" cy="48" r="44" />
               <circle
-                className="fill-none stroke-3 stroke-(--ink-strong) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
+                className="fill-none stroke-1 stroke-(--data) [stroke-linecap:round] [stroke-dasharray:276] animate-[cf-ring_1.4s_var(--ease-out)_backwards]"
                 cx="48"
                 cy="48"
                 r="44"
@@ -73,14 +73,14 @@ export function Rings() {
               />
             </svg>
             <b
-              className="absolute inset-0 grid items-center justify-items-center text-[22px]/none font-light tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+              className="absolute inset-0 grid items-center justify-items-center text-[24px]/none font-light tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
             >
               12%
             </b>
           </div>
           <span
-            className="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
-            style={{ fontSize: "13px" }}
+            className="m-0 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            style={{ fontSize: "14px" }}
           >
             Live
           </span>

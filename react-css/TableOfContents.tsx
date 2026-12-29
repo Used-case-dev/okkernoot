@@ -48,28 +48,28 @@ export function TableOfContents() {
           <img
             src="https://okkernoot.dev/lib/media/photos/desk-laptop.jpg"
             alt=""
-            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "12px" }}
+            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "16px", display: "block", marginBottom: "12px" }}
           />
           <p>Pick the client and the campaign. The link works for seven days and asks for no account.</p>
           <h2 id="t2">What the client sees</h2>
           <img
             src="https://okkernoot.dev/lib/media/photos/cafe-latte.jpg"
             alt=""
-            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "12px" }}
+            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "16px", display: "block", marginBottom: "12px" }}
           />
           <p>A page with your logo, the questions from the brief and a place for images.</p>
           <h2 id="t3">Files and sizes</h2>
           <img
             src="https://okkernoot.dev/lib/media/photos/home-living.jpg"
             alt=""
-            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "12px" }}
+            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "16px", display: "block", marginBottom: "12px" }}
           />
           <p>Photos, videos and PDFs up to 2 GB. The sizes 9:16, 4:5 and 1:1 come from the same image.</p>
           <h2 id="t4">Lining up the ads</h2>
           <img
             src="https://okkernoot.dev/lib/media/photos/sun-woman.jpg"
             alt=""
-            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "12px" }}
+            style={{ width: "100%", maxWidth: "560px", height: "150px", objectFit: "cover", borderRadius: "16px", display: "block", marginBottom: "12px" }}
           />
           <p>The ads wait, paused. You turn them on yourself.</p>
           <h2 id="t5">Cancelling</h2>

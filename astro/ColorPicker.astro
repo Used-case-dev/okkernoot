@@ -10,13 +10,13 @@ import "./ColorPicker.css";
   >
     <div class="flex flex-col gap-1.5 [&[hidden]]:hidden" style="width: 274px">
       <label
-        class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+        class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
         id="cpl"
       >Accent color</label>
       <div class="relative w-full max-w-75" style="max-width: none">
         <button
           data-part="select"
-          class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+          class="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
           type="button"
           aria-expanded="true"
           aria-labelledby="cpl"
@@ -24,7 +24,7 @@ import "./ColorPicker.css";
           <span
             class="overflow-hidden text-ellipsis whitespace-nowrap"
             style="display: flex; align-items: center; gap: 8px"
-          ><i id="cpi" style="width: 16px; height: 16px; border-radius: 5px"></i><b style="font-weight: 400" id="cpt"></b></span>
+          ><i id="cpi" style="width: 16px; height: 16px; border-radius: 4px"></i><b style="font-weight: 400" id="cpt"></b></span>
           <svg
             class="text-(--ink-muted) last:[transition:transform_var(--dur-base)_var(--ease-out)] [.cf-select[aria-expanded=true]_&:last-child]:transform-[rotate(180deg)]"
             viewBox="0 0 24 24"
@@ -53,21 +53,21 @@ import "./ColorPicker.css";
               aria-label="Saturation and brightness"
             >
               <span
-                class="cf-cpick-knob absolute size-3.5 mt-[-7px] mr-0 mb-0 ml-[-7px] rounded-full shadow-[0_0_0_2px_#fff,0_1px_4px_rgba(0,0,0,.35)] pointer-events-none"
+                class="cf-cpick-knob absolute size-3.5 mt-[-7px] mr-0 mb-0 ml-[-7px] rounded-full shadow-[0_0_0_1px_#fff,0_1px_4px_rgba(0,0,0,.5)] pointer-events-none"
               ></span>
             </div>
             <div
               data-part="hue"
-              class="relative h-3 mt-3 rounded-[6px] bg-[linear-gradient(to_right,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)] cursor-pointer touch-none"
+              class="relative h-3 mt-3 rounded-full bg-[linear-gradient(to_right,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)] cursor-pointer touch-none"
               id="cphu"
               aria-label="Hue"
             >
               <span
-                class="cf-cpick-knob absolute top-1.5 size-3.5 mt-[-7px] mr-0 mb-0 ml-[-7px] rounded-full shadow-[0_0_0_2px_#fff,0_1px_4px_rgba(0,0,0,.35)] pointer-events-none"
+                class="cf-cpick-knob absolute top-1.5 size-3.5 mt-[-7px] mr-0 mb-0 ml-[-7px] rounded-full shadow-[0_0_0_1px_#fff,0_1px_4px_rgba(0,0,0,.5)] pointer-events-none"
               ></span>
             </div>
             <div
-              class="flex flex-wrap gap-1.5 mt-3 [&_button]:p-0 [&_button]:size-6 [&_button]:rounded-[7px] [&_button]:border-0 [&_button]:cursor-pointer [&_button]:[transition:transform_var(--dur-base)_var(--ease-spring),box-shadow_var(--dur-fast)] [&_button:hover]:transform-[scale(1.1)] [&_button[aria-checked=true]]:shadow-[0_0_0_2px_var(--surface-raised),0_0_0_3px_var(--ink-strong)]"
+              class="flex flex-wrap gap-1.5 mt-3 [&_button]:p-0 [&_button]:size-6 [&_button]:rounded-[8px] [&_button]:border-0 [&_button]:cursor-pointer [&_button]:[transition:transform_var(--dur-base)_var(--ease-spring),box-shadow_var(--dur-fast),scale_.3s_var(--spring)] [&_button:active]:scale-97 [&_button:hover]:transform-[scale(1.1)] [&_button[aria-checked=true]]:shadow-[0_0_0_2px_var(--surface-raised),0_0_0_3px_var(--ink-strong)]"
               id="cpsw"
               role="radiogroup"
               aria-label="Fixed colors"

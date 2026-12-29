@@ -94,9 +94,9 @@ onMounted(() => {
       svg.innerHTML =
         '<path class="rule [.cf-line_&]:stroke-(--line) [.cf-line_&]:stroke-1" vector-effect="non-scaling-stroke" d="M0 0H600M0 100H600M0 200H600"/><path d="' +
         p +
-        'L600 200L0 200Z" fill="var(--ink-strong)" opacity=".05"/><path class="was [.cf-line_&]:fill-none [.cf-line_&]:stroke-(--ink-faint) [.cf-line_&]:[stroke-width:1.5] [.cf-line_&]:[stroke-dasharray:2_5] [.cf-line_&]:[stroke-linecap:round] [.cf-line_&]:opacity-75" vector-effect="non-scaling-stroke" d="' +
+        'L600 200L0 200Z" fill="var(--data)" opacity=".05"/><path class="was [.cf-line_&]:fill-none [.cf-line_&]:stroke-(--ink-faint) [.cf-line_&]:stroke-1 [.cf-line_&]:[stroke-dasharray:2_5] [.cf-line_&]:[stroke-linecap:round] [.cf-line_&]:opacity-75" vector-effect="non-scaling-stroke" d="' +
         path(cur.was) +
-        '"/><path class="path [.cf-line_&]:fill-none [.cf-line_&]:stroke-(--ink-strong) [.cf-line_&]:[stroke-width:1.5] [.cf-line_&]:[stroke-linejoin:round] [.cf-line_&]:[stroke-dasharray:2000] [.cf-line_&]:[stroke-dashoffset:2000] [.cf-line_&]:animate-[cf-draw_1.6s_var(--ease-out)_forwards]" vector-effect="non-scaling-stroke" d="' +
+        '"/><path class="path [.cf-line_&]:fill-none [.cf-line_&]:stroke-(--data) [.cf-line_&]:stroke-1 [.cf-line_&]:[stroke-linejoin:round] [.cf-line_&]:[stroke-dasharray:2000] [.cf-line_&]:[stroke-dashoffset:2000] [.cf-line_&]:animate-[cf-draw_1.6s_var(--ease-out)_forwards]" vector-effect="non-scaling-stroke" d="' +
         p +
         '"/>';
       box.querySelectorAll(".cf-line-y, .cf-line-d").forEach(function (e) {
@@ -104,14 +104,14 @@ onMounted(() => {
       });
       [1, 0.5].forEach(function (f) {
         var y = document.createElement("span");
-        y.className = "cf-line-y absolute left-0 pr-1.5 bg-(--surface) text-[12.5px]/[16px] font-normal text-(--ink-muted) tabular-nums whitespace-nowrap pointer-events-none [font-feature-settings:normal] [translate:0_calc(-100%_-_3px)]";
+        y.className = "cf-line-y absolute left-0 pr-1.5 bg-(--surface) text-[12px]/[16px] font-normal text-(--ink-muted) tabular-nums whitespace-nowrap pointer-events-none [font-feature-settings:normal] [translate:0_calc(-100%_-_3px)]";
         y.style.top = (1 - f) * 100 + "%";
         y.textContent = num(top * f);
         box.append(y);
       });
       marks.forEach(function (i, j) {
         var d = document.createElement("span");
-        d.className = "cf-line-d absolute top-[calc(100%_+_10px)] text-[12.5px]/[16px] font-normal text-(--ink-muted) tabular-nums whitespace-nowrap pointer-events-none [font-feature-settings:normal] [translate:-50%_0] [&.is-first]:[translate:0_0] [&.is-last]:[translate:-100%_0]" + (j ? (j === marks.length - 1 ? " is-last" : "") : " is-first");
+        d.className = "cf-line-d absolute top-[calc(100%_+_10px)] text-[12px]/[16px] font-normal text-(--ink-muted) tabular-nums whitespace-nowrap pointer-events-none [font-feature-settings:normal] [translate:-50%_0] [&.is-first]:[translate:0_0] [&.is-last]:[translate:-100%_0]" + (j ? (j === marks.length - 1 ? " is-last" : "") : " is-first");
         d.style.left = (i / (n - 1)) * 100 + "%";
         d.textContent = when(i);
         box.append(d);
@@ -154,13 +154,13 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="LineChart" ref="root">
     <div style="padding: 28px; width: 100%; max-width: 660px; margin: 0 auto; box-sizing: border-box">
-      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 24px; margin-bottom: 34px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 24px; margin-bottom: 34px">
         <div style="margin-right: auto">
           <div
-            class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+            class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           >Sign-ups</div>
-          <div class="flex flex-wrap items-baseline gap-y-0.5 gap-x-2.5" aria-live="polite"><span
-              class="text-[44px]/[48px] font-light tracking-[-.035em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+          <div class="flex flex-wrap items-baseline gap-y-0.5 gap-x-2" aria-live="polite"><span
+              class="text-[48px]/[52px] font-light tracking-[-.04em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
               id="lnv"
             ></span><small
               class="text-[14px]/[20px] font-normal text-(--ink-muted) tabular-nums [font-feature-settings:normal]"
@@ -168,7 +168,7 @@ onBeforeUnmount(() => stop?.());
             ></small></div>
         </div>
         <div
-          class="cf-tabs flex gap-(--space-6) [&_button]:p-0 [&_button]:border-0 [&_button]:text-[13px]/[18px] [&_button]:relative [&_button]:font-medium [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_button]:before:inset-y-[-13px] [&_button]:before:inset-x-[-11px] [&_button]:before:absolute [&_button:hover]:text-(--ink-strong) [&_button[aria-pressed=true]]:text-(--accent-ink)"
+          class="cf-tabs flex gap-(--space-6) [&_button]:p-0 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:font-medium [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-fast),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:before:inset-y-[-13px] [&_button]:before:inset-x-[-11px] [&_button]:before:absolute [&_button:active]:scale-97 [&_button:hover]:text-(--ink-strong) [&_button[aria-pressed=true]]:text-(--accent-ink)"
           role="group"
           aria-label="Period"
         >
@@ -178,7 +178,7 @@ onBeforeUnmount(() => stop?.());
         </div>
       </div>
       <div
-        class="cf-line relative h-50 mb-7.5 rounded-[6px] [outline-offset:8px] touch-pan-y cursor-crosshair"
+        class="cf-line relative h-50 mb-8 rounded-[4px] [outline-offset:8px] touch-pan-y cursor-crosshair"
         id="lnb"
         tabindex="0"
         role="group"
@@ -192,7 +192,7 @@ onBeforeUnmount(() => stop?.());
           aria-hidden="true"
         ></svg>
         <div
-          class="cf-line-x absolute inset-y-0 w-px bg-(--ink-faint) opacity-0 [transition:opacity_var(--dur-fast)] pointer-events-none after:size-[11px] after:rounded-full after:absolute after:left-[-5px] after:top-[var(--y,0)] after:mt-[-5.5px] after:bg-(--ink-strong) after:shadow-[0_0_0_3px_var(--surface)] [.cf-line.is-on_&]:opacity-100"
+          class="cf-line-x absolute inset-y-0 w-px bg-(--ink-faint) opacity-0 [transition:opacity_var(--dur-fast)] pointer-events-none after:size-[11px] after:rounded-full after:absolute after:left-[-5px] after:top-[var(--y,0)] after:mt-[-5.5px] after:bg-(--data) after:shadow-[0_0_0_3px_var(--surface)] [.cf-line.is-on_&]:opacity-100"
         ></div>
       </div>
     </div>

@@ -31,7 +31,7 @@ export function FormPanel() {
     function row() {
       l.innerHTML = L.map(function (c) {
         return (
-          '<div class="cf-item flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 [&>div]:flex-1 [&>div]:min-w-0 [&>svg]:text-(--ink-strong) [&[hidden]]:hidden">' +
+          '<div class="cf-item flex items-center gap-(--space-3) min-h-14 py-2 px-0 [&>div]:flex-1 [&>div]:min-w-0 [&>svg]:text-(--ink-strong) [&[hidden]]:hidden">' +
           (c[1]
             ? '<img src="https://okkernoot.dev/lib/media/brands-color/' + c[1] + '.svg" width="22" height="22" alt="">'
             : '<span class="relative flex-none block size-6 overflow-hidden rounded-full bg-(--surface-chip) [&_img]:size-full [&_img]:object-cover [&_img]:block [&_img]:rounded-full">' + c[0][0] + "</span>") +
@@ -101,18 +101,18 @@ export function FormPanel() {
     <div className="okk" data-okk="FormPanel" ref={root}>
       <div className="cf-fpanel relative h-160 overflow-hidden bg-(--surface)" id="fp">
         <div
-          className="py-6 px-6.5 transition-[filter,opacity] duration-300 ease-[ease] [.cf-fpanel:not(.is-shut)_&]:opacity-50"
+          className="p-6 transition-[filter,opacity] duration-300 ease-[ease] [.cf-fpanel:not(.is-shut)_&]:opacity-50"
         >
           <div className="flex flex-wrap items-center gap-2 mb-5">
             <h2
-              className="my-0 mr-auto ml-0 text-[26px]/[32px] font-normal tracking-[-.04em] text-(--ink-strong) [font-feature-settings:normal]"
-              style={{ margin: "0 auto 0 0", font: "400 26px/32px var(--font-sans)", letterSpacing: "-0.04em" }}
+              className="my-0 mr-auto ml-0 text-[24px]/[28px] font-normal tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
+              style={{ margin: "0 auto 0 0", font: "400 24px/28px var(--font-sans)", letterSpacing: "-0.04em" }}
             >
               Companies
             </h2>
             <button
               data-part="add-company"
-              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
               data-o=""
             >
@@ -123,19 +123,19 @@ export function FormPanel() {
         </div>
         <form
           data-part="add-company"
-          className="absolute inset-y-3 right-3 flex flex-col gap-3.5 w-[min(420px,calc(100%_-_24px))] p-6 overflow-auto rounded-[28px] bg-(--surface-raised) shadow-[0_0_80px_rgba(10,10,11,.18)] transition-[transform] duration-450 ease-[cubic-bezier(.3,1.1,.35,1)] max-[480px]:inset-0 max-[480px]:rounded-none max-[480px]:w-full max-[480px]:shadow-none [.cf-fpanel.is-shut_&]:transform-[translateX(calc(100%_+_30px))]"
+          className="absolute inset-y-3 right-3 flex flex-col gap-3 w-[min(420px,calc(100%_-_24px))] p-6 overflow-auto rounded-[24px] bg-(--surface-raised) shadow-(--shadow-pop) transition-[transform] duration-450 ease-[cubic-bezier(.3,1.1,.35,1)] max-[480px]:inset-0 max-[480px]:rounded-none max-[480px]:w-full max-[480px]:shadow-none [.cf-fpanel.is-shut_&]:transform-[translateX(calc(100%_+_30px))]"
           aria-label="Add a company"
         >
           <div style={{ display: "flex", alignItems: "center" }}>
             <div
-              className="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+              className="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
               style={{ marginRight: "auto" }}
             >
               New company
             </div>
             <button
               data-part="close"
-              className="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
+              className="cf-ib relative inline-grid items-center justify-items-center size-9 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-1 data-tip:after:px-2 data-tip:after:rounded-[8px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
               type="button"
               aria-label="Close"
               data-x=""
@@ -156,7 +156,7 @@ export function FormPanel() {
             </button>
           </div>
           <label
-            className="grid gap-1.5 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="grid gap-1.5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             Website<input
               data-part="url"
@@ -167,11 +167,11 @@ export function FormPanel() {
             />
           </label>
           <div
-            className="cf-fpanel-hit flex items-center gap-3 py-3 px-3.5 rounded-[16px] bg-(--surface-sunk) text-[14px]/[19px] font-medium text-(--ink-strong) [font-feature-settings:normal] [&_small]:text-[12.5px]/[17px] [&_small]:block [&_small]:font-normal [&_small]:text-(--ink-muted) [&_small]:[font-feature-settings:normal]"
+            className="cf-fpanel-hit flex items-center gap-3 p-3 rounded-[16px] bg-(--surface-sunk) text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal] [&_small]:text-[12px]/[16px] [&_small]:block [&_small]:font-normal [&_small]:text-(--ink-muted) [&_small]:[font-feature-settings:normal]"
           />
           <div className="grid grid-cols-[1fr_1fr] gap-3">
             <label
-              className="grid gap-1.5 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="grid gap-1.5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               Name<input
                 data-part="name"
@@ -181,11 +181,11 @@ export function FormPanel() {
               />
             </label>
             <label
-              className="grid gap-1.5 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="grid gap-1.5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               People<button
                 data-part="more-than"
-                className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+                className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
                 type="button"
                 data-do="menu:1 to 10|11 to 50|51 to 200|More than 200"
                 data-set=""
@@ -208,11 +208,11 @@ export function FormPanel() {
             </label>
           </div>
           <label
-            className="grid gap-1.5 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="grid gap-1.5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             Who looks after them<button
               data-part="person"
-              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               data-do="menu:Emma Jansen|David Smith|Lina Baker"
               data-set=""
@@ -234,11 +234,11 @@ export function FormPanel() {
             </button>
           </label>
           <label
-            className="grid gap-1.5 text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            className="grid gap-1.5 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
             Note<textarea
               data-part="note"
-              className="block w-full min-h-24 py-2.5 px-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[22px] font-normal text-(--ink) resize-y outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] placeholder:text-(--ink-faint) focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
+              className="block w-full min-h-24 py-2 px-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[24px] font-normal text-(--ink) resize-y outline-none [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] placeholder:text-(--ink-faint) focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)]"
               rows={3}
               placeholder="How did you meet them?"
             />
@@ -246,7 +246,7 @@ export function FormPanel() {
           <div style={{ display: "flex", gap: "8px", marginTop: "auto", justifyContent: "flex-end" }}>
             <button
               data-part="cancel"
-              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[14px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="button"
               data-x=""
             >
@@ -254,7 +254,7 @@ export function FormPanel() {
             </button>
             <button
               data-part="add"
-              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
               type="submit"
             >
               Add

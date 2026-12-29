@@ -35,7 +35,7 @@ export function Sparkline() {
     query("#spr").innerHTML = D.map(function (d) {
       var p = path(d[4]);
       return (
-        '<div class="cf-sparkrow grid grid-cols-[minmax(0,1fr)_120px_90px_70px] items-center gap-4 h-13 max-[520px]:grid-cols-[minmax(0,1fr)_70px_64px] [&_b]:overflow-hidden [&_b]:text-[14px]/[20px] [&_b]:font-normal [&_b]:text-(--ink-strong) [&_b]:text-ellipsis [&_b]:whitespace-nowrap [&_b]:[font-feature-settings:normal] [&_svg]:overflow-visible [&_svg]:w-30 [&_svg]:h-7 [&_path]:fill-none [&_path]:stroke-(--ink-strong) [&_path]:[stroke-width:1.4] [&_path]:[stroke-linecap:round] [&_path]:[stroke-linejoin:round] max-[520px]:[&&_svg]:w-17.5 [.cf-sparkrow+&]:shadow-[0_-1px_0_var(--line)]"><b>' +
+        '<div class="cf-sparkrow grid grid-cols-[minmax(0,1fr)_120px_90px_70px] items-center gap-4 h-13 max-[520px]:grid-cols-[minmax(0,1fr)_70px_64px] [&_b]:overflow-hidden [&_b]:text-[14px]/[20px] [&_b]:font-normal [&_b]:text-(--ink-strong) [&_b]:text-ellipsis [&_b]:whitespace-nowrap [&_b]:[font-feature-settings:normal] [&_svg]:overflow-visible [&_svg]:w-30 [&_svg]:h-7 [&_path]:fill-none [&_path]:stroke-(--data) [&_path]:stroke-1 [&_path]:[stroke-linecap:round] [&_path]:[stroke-linejoin:round] max-[520px]:[&&_svg]:w-17.5 [.cf-sparkrow+&]:shadow-[0_-1px_0_var(--line)]"><b>' +
         d[0] +
         '</b><svg viewBox="0 0 ' +
         W +
@@ -53,7 +53,7 @@ export function Sparkline() {
         p +
         '"/></svg><span class="v [.cf-sparkrow_&]:text-[14px]/[20px] [.cf-sparkrow_&]:text-right [.cf-sparkrow_&]:font-normal [.cf-sparkrow_&]:text-(--ink-strong) [.cf-sparkrow_&]:tabular-nums [.cf-sparkrow_&]:[font-feature-settings:normal]">' +
         d[1] +
-        '</span><span class="d [.cf-sparkrow_&]:text-[12.5px]/[16px] [.cf-sparkrow_&]:text-right [.cf-sparkrow_&]:font-medium [.cf-sparkrow_&]:text-(--success) [.cf-sparkrow_&]:tabular-nums [.cf-sparkrow_&]:[font-feature-settings:normal] max-[520px]:[.cf-sparkrow_&]:hidden [.cf-sparkrow_&.is-down]:text-(--danger)' +
+        '</span><span class="d [.cf-sparkrow_&]:text-[12px]/[16px] [.cf-sparkrow_&]:text-right [.cf-sparkrow_&]:font-medium [.cf-sparkrow_&]:text-(--success) [.cf-sparkrow_&]:tabular-nums [.cf-sparkrow_&]:[font-feature-settings:normal] max-[520px]:[.cf-sparkrow_&]:hidden [.cf-sparkrow_&.is-down]:text-(--danger)' +
         (d[3] ? " is-down" : "") +
         '">' +
         d[2] +
@@ -67,7 +67,7 @@ export function Sparkline() {
         style={{ padding: "22px 28px", width: "100%", maxWidth: "676px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style={{ marginBottom: "4px" }}
         >
           Last 30 days
@@ -75,8 +75,8 @@ export function Sparkline() {
         <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
           <defs>
             <linearGradient id="spf" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="var(--ink-strong)" stopOpacity=".14" />
-              <stop offset="1" stopColor="var(--ink-strong)" stopOpacity="0" />
+              <stop offset="0" stopColor="var(--data)" stopOpacity=".14" />
+              <stop offset="1" stopColor="var(--data)" stopOpacity="0" />
             </linearGradient>
           </defs>
         </svg>

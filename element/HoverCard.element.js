@@ -8,7 +8,7 @@ const HTML = `
   <div
     style="padding: 30px 28px; width: 100%; max-width: 600px; margin: 0 auto; box-sizing: border-box; min-height: 287px"
   >
-    <p style="margin: 0; font: 400 15px/27px var(--font-sans); color: var(--ink)">The new intake was written by <span class="cf-hc is-open"><a data-part="person" tabindex="0">Sanne Visser</a><span class="cf-hc__card" role="tooltip"><span class="cf-hc__top"><span class="cf-av cf-av--lg"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span><span><b>Sanne Visser</b>Customer care, Studio North</span></span><span style="display: block">Usually answers within an hour.</span><span class="cf-hc__meta"><span><svg
+    <p style="margin: 0; font: 400 16px/24px var(--font-sans); color: var(--ink)">The new intake was written by <span class="cf-hc is-open"><a data-part="person" tabindex="0">Sanne Visser</a><span class="cf-hc__card" role="tooltip"><span class="cf-hc__top"><span class="cf-av cf-av--lg"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span><span><b>Sanne Visser</b>Customer care, Studio North</span></span><span style="display: block">Usually answers within an hour.</span><span class="cf-hc__meta"><span><svg
                 viewBox="0 0 24 24"
                 width="13"
                 height="13"

@@ -19,34 +19,34 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="Navbars" ref="root">
     <div
-      class="x-nb grid gap-3.5 w-full max-w-280 my-0 mx-auto py-7 px-5 text-[15px]/[20px] font-medium tracking-[-.012em] [font-feature-settings:normal] max-[760px]:py-4 max-[760px]:px-3 [&_a]:text-inherit [&_a]:no-underline [&_button]:border-0 [&_button]:[font:inherit] [&_button]:text-inherit [&_button]:cursor-pointer [&_button]:[transition:scale_.4s_var(--spring),background-color_.2s] [&_button:active]:scale-94 [&_a:focus-visible]:rounded-[12px] [&_a:focus-visible]:[outline:1px_solid_currentColor] [&&_a:focus-visible]:[outline-offset:2px] [&_button:focus-visible]:rounded-[12px] [&_button:focus-visible]:[outline:1px_solid_currentColor] [&&_button:focus-visible]:[outline-offset:2px]"
+      class="x-nb grid gap-3 w-full max-w-280 my-0 mx-auto py-8 px-5 text-[16px]/[20px] font-medium tracking-[-.01em] [font-feature-settings:normal] max-[760px]:py-4 max-[760px]:px-3 [&_a]:text-inherit [&_a]:no-underline [&_button]:border-0 [&_button]:[font:inherit] [&_button]:text-inherit [&_button]:cursor-pointer [&_button]:[transition:scale_.4s_var(--spring),background-color_.2s] [&_button:active]:scale-94 [&_a:focus-visible]:rounded-[12px] [&_a:focus-visible]:[outline:1px_solid_currentColor] [&&_a:focus-visible]:[outline-offset:2px] [&_button:focus-visible]:rounded-[12px] [&_button:focus-visible]:[outline:1px_solid_currentColor] [&&_button:focus-visible]:[outline-offset:2px]"
       id="x-nb"
     >
       <header
-        class="relative h-29 py-5.5 px-6.5 overflow-hidden rounded-[32px] bg-(--surface-chip) text-(--ink-strong) max-[760px]:p-4.5 max-[760px]:rounded-[28px] max-[760px]:h-26 motion-reduce:transition-none!"
+        class="relative h-21 py-5 px-6 overflow-hidden rounded-[32px] bg-(--surface-chip) text-(--ink-strong) max-[760px]:p-4 max-[760px]:rounded-[24px] max-[760px]:h-19 motion-reduce:transition-none!"
       >
         <nav
           class="relative grid grid-cols-[1fr_auto_1fr] items-center h-11 max-[760px]:grid-cols-[1fr_auto] motion-reduce:transition-none!"
         >
           <b
-            class="text-[19px]/[26px] font-medium tracking-[-.034em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="text-[20px]/[28px] font-medium tracking-[-.02em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Studio North</b>
           <div
-            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-2 [&_a]:px-3 [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
-              class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
+              class="absolute left-0 top-0 h-10.5 w-0 rounded-full bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
             ></i><a class="motion-reduce:transition-none!" data-part="work" href="#">Work</a><a class="motion-reduce:transition-none!" data-part="prices" href="#">Prices</a><a class="motion-reduce:transition-none!" data-part="people" href="#">People</a><a class="motion-reduce:transition-none!" data-part="journal" href="#">Journal</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
               data-part="plan-call"
-              class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
+              class="h-11 py-0 px-5 rounded-full bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Plan a call</button>
             <button
               data-part="menu"
-              class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
+              class="hidden! items-center justify-items-center size-11 p-0 rounded-full bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
             >
@@ -61,7 +61,7 @@ onBeforeUnmount(() => stop?.());
         </nav>
       </header>
       <header
-        class="relative h-29 py-5.5 px-6.5 overflow-hidden rounded-[32px] bg-(--surface-chip) text-white max-[760px]:p-4.5 max-[760px]:rounded-[28px] max-[760px]:h-26 after:inset-0 after:absolute after:bg-[linear-gradient(rgba(10,16,24,.44),transparent)] motion-reduce:transition-none!"
+        class="relative h-21 py-5 px-6 overflow-hidden rounded-[32px] bg-(--surface-chip) text-white max-[760px]:p-4 max-[760px]:rounded-[24px] max-[760px]:h-19 after:inset-0 after:absolute after:bg-[linear-gradient(rgba(10,16,24,.44),transparent)] motion-reduce:transition-none!"
       >
         <img
           class="absolute inset-0 size-full object-cover motion-reduce:transition-none!"
@@ -72,24 +72,24 @@ onBeforeUnmount(() => stop?.());
           class="relative z-1 grid grid-cols-[1fr_auto_1fr] items-center h-11 max-[760px]:grid-cols-[1fr_auto] motion-reduce:transition-none!"
         >
           <div
-            class="x-nb-l relative flex ml-[-15px] max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="x-nb-l relative flex -ml-3 max-[760px]:hidden [&_a]:py-2 [&_a]:px-3 [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
-              class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-[rgba(255,255,255,.18)] opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
+              class="absolute left-0 top-0 h-10.5 w-0 rounded-full bg-[rgba(255,255,255,.18)] opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
             ></i><a class="motion-reduce:transition-none!" data-part="cabins" href="#">Cabins</a><a class="motion-reduce:transition-none!" data-part="getting-there" href="#">Getting there</a></div>
           <b
-            class="text-[19px]/[26px] font-medium tracking-[-.034em] max-[760px]:-order-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="text-[20px]/[28px] font-medium tracking-[-.02em] max-[760px]:-order-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Norr</b>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
               data-part="see-the-dates"
-              class="h-10.5 py-0 px-[17px] rounded-[14px] bg-white [&&]:text-[#111113] [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
+              class="h-11 py-0 px-5 rounded-full bg-white [&&]:text-[#111113] [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >See the dates</button>
             <button
               data-part="menu"
-              class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-[rgba(255,255,255,.18)] max-[760px]:grid! motion-reduce:transition-none!"
+              class="hidden! items-center justify-items-center size-11 p-0 rounded-full bg-transparent bg-none hover:bg-[rgba(255,255,255,.18)] max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
             >
@@ -104,24 +104,24 @@ onBeforeUnmount(() => stop?.());
         </nav>
       </header>
       <header
-        class="relative h-29 py-5.5 px-6.5 overflow-hidden rounded-[32px] bg-(--surface-chip) text-(--ink-strong) max-[760px]:p-4.5 max-[760px]:rounded-[28px] max-[760px]:h-26 motion-reduce:transition-none!"
+        class="relative h-21 py-5 px-6 overflow-hidden rounded-[32px] bg-(--surface-chip) text-(--ink-strong) max-[760px]:p-4 max-[760px]:rounded-[24px] max-[760px]:h-19 motion-reduce:transition-none!"
       >
         <nav
           class="relative grid grid-cols-[1fr_auto_1fr] items-center h-11 max-[760px]:grid-cols-[1fr_auto] motion-reduce:transition-none!"
         >
           <b
-            class="text-[19px]/[26px] font-medium tracking-[-.034em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="text-[20px]/[28px] font-medium tracking-[-.02em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Harbor</b>
           <div
-            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-2 [&_a]:px-3 [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
-              class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
+              class="absolute left-0 top-0 h-10.5 w-0 rounded-full bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
             ></i><a class="motion-reduce:transition-none!" data-part="bikes" href="#">Bikes</a><a class="motion-reduce:transition-none!" data-part="parts" href="#">Parts</a><a class="motion-reduce:transition-none!" data-part="repairs" href="#">Repairs</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <div
-              class="x-nb-q flex items-center h-10.5 rounded-[14px] transition-[background-color] duration-300 ease-[ease] [&_input]:p-0 [&_input]:border-0 [&_input]:text-[15px]/[20px] [&_input]:w-0 [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:transition-[width,padding] [&_input]:duration-550 [&_input]:ease-(--spring) [&.on]:bg-(--surface-raised) [&.on_input]:w-52.5 [&.on_input]:pl-4 max-[760px]:[&&.on_input]:w-30 motion-reduce:transition-none!"
+              class="x-nb-q flex items-center h-10.5 rounded-full transition-[background-color] duration-300 ease-[ease] [&_input]:p-0 [&_input]:border-0 [&_input]:text-[16px]/[20px] [&_input]:w-0 [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:transition-[width,padding] [&_input]:duration-550 [&_input]:ease-(--spring) [&.on]:bg-(--surface-raised) [&.on_input]:w-52.5 [&.on_input]:pl-4 max-[760px]:[&&.on_input]:w-30 motion-reduce:transition-none!"
             >
               <input
                 class="motion-reduce:transition-none!"
@@ -132,7 +132,7 @@ onBeforeUnmount(() => stop?.());
               >
               <button
                 data-part="search"
-                class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
+                class="grid items-center justify-items-center size-11 p-0 rounded-full bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
                 type="button"
                 aria-label="Search"
                 title="Search"
@@ -148,7 +148,7 @@ onBeforeUnmount(() => stop?.());
             </div>
             <button
               data-part="bag"
-              class="grid items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
+              class="grid items-center justify-items-center size-11 p-0 rounded-full bg-transparent bg-none hover:bg-(--surface-hover) motion-reduce:transition-none!"
               type="button"
               aria-label="Bag"
               title="Bag"
@@ -173,30 +173,30 @@ onBeforeUnmount(() => stop?.());
         </nav>
       </header>
       <header
-        class="dark relative h-29 py-5.5 px-6.5 overflow-hidden rounded-[32px] bg-[#111113] text-white max-[760px]:p-4.5 max-[760px]:rounded-[28px] max-[760px]:h-26 [[data-theme=dark]_&]:bg-black motion-reduce:transition-none!"
+        class="dark relative h-21 py-5 px-6 overflow-hidden rounded-[32px] bg-[#111113] text-white max-[760px]:p-4 max-[760px]:rounded-[24px] max-[760px]:h-19 [[data-theme=dark]_&]:bg-black motion-reduce:transition-none!"
       >
         <nav
           class="relative grid grid-cols-[1fr_auto_1fr] items-center h-11 max-[760px]:grid-cols-[1fr_auto] motion-reduce:transition-none!"
         >
           <b
-            class="text-[19px]/[26px] font-medium tracking-[-.034em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="text-[20px]/[28px] font-medium tracking-[-.02em] last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >Half Light</b>
           <div
-            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-[11px] [&_a]:px-[15px] [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
+            class="x-nb-l relative flex max-[760px]:hidden [&_a]:py-2 [&_a]:px-3 [&_a]:relative [&_a]:z-1 last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           ><i
-              class="absolute left-0 top-0 h-10.5 w-0 rounded-[14px] bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
+              class="absolute left-0 top-0 h-10.5 w-0 rounded-full bg-(--surface-hover) opacity-0 [transition:transform_.5s_var(--spring),width_.5s_var(--spring),opacity_.2s] [.x-nb-l:hover_&]:opacity-100 [.x-nb_.dark_.x-nb-l_&]:bg-[rgba(255,255,255,.14)] motion-reduce:transition-none!"
             ></i><a class="motion-reduce:transition-none!" data-part="tonight" href="#">Tonight</a><a class="motion-reduce:transition-none!" data-part="program" href="#">Program</a><a class="motion-reduce:transition-none!" data-part="bar" href="#">Bar</a></div>
           <div
             class="last:gap-1.5 last:justify-self-end last:flex last:items-center motion-reduce:transition-none!"
           >
             <button
               data-part="tickets"
-              class="h-10.5 py-0 px-[17px] rounded-[14px] bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
+              class="h-11 py-0 px-5 rounded-full bg-(--action) [&&]:text-(--on-action) [.x-nb_.dark_&]:bg-white [.x-nb_.dark_&]:text-[#111113] motion-reduce:transition-none!"
               type="button"
             >Tickets</button>
             <button
               data-part="menu"
-              class="hidden! items-center justify-items-center size-10.5 p-0 rounded-[14px] bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
+              class="hidden! items-center justify-items-center size-11 p-0 rounded-full bg-transparent bg-none hover:bg-(--surface-hover) max-[760px]:grid! motion-reduce:transition-none!"
               type="button"
               aria-label="Menu"
             >

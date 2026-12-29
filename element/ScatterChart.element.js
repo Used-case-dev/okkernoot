@@ -128,7 +128,7 @@ customElements.define("okk-scatter-chart", class extends HTMLElement {
             '" r="' +
             (odd ? 5 : 4.5) +
             '" fill="' +
-            (odd ? "var(--chart-mark)" : "var(--ink-strong)") +
+            (odd ? "var(--data)" : "var(--data)") +
             '" fill-opacity="' +
             (odd ? 1 : 0.7) +
             '" data-n="' +

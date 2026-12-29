@@ -1,0 +1,20 @@
+/* RightToLeft from Okkernoot, https://okkernoot.dev/lib/#/c/RightToLeft. Text, data and pictures are samples: put in your own. */
+
+:is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
+.cf-seg {position: relative; display: inline-flex; padding: 4px; border-radius: 8px; background: var(--surface-chip);}
+.cf-seg button {position: relative; z-index: 1; font: 500 14px/20px var(--font-sans); height: 28px; padding: 0 12px; border: 0; border-radius: 8px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base), scale .3s var(--spring);}
+.cf-seg button:active {scale: .97;}
+.cf-seg button[aria-pressed="true"] {color: var(--ink-strong);}
+:where(.okk) :is(.cf-btn, .cf-ib, .cf-seg button, .cf-toggle, .cf-provider, .cf-choice, .cf-link, a):focus-visible {outline: 1px solid var(--ink-strong); outline-offset: 2px;}
+.cf-seg {border-radius: var(--radius-pill); width: fit-content; justify-self: start;}
+.cf-seg button {border-radius: var(--radius-pill);}
+.cf-seg button[aria-pressed="true"] {color: var(--accent-ink);}
+@media (max-width: 720px) {
+  .cf-seg {max-width: 100%; overflow-x: auto; scrollbar-width: none;}
+  .cf-seg button {white-space: nowrap; flex: none;}
+}
+
+.x-rl { width: 100%; max-width: 480px; margin: 0 auto; padding: 40px 20px 48px; box-sizing: border-box; font: 400 16px/28px var(--font-sans); color: var(--ink-muted); } .x-rl > .cf-seg { margin-bottom: 32px; }
+/* No left and no right in here, only start and end. That is all it takes. */
+.x-rl__c { font-family: var(--font-sans), "Segoe UI", "Geeza Pro", "Noto Sans Arabic", "Noto Sans Hebrew", sans-serif; text-align: start; } .x-rl__c h2 { margin: 0 0 4px; font: 400 clamp(24px, 7vw, 40px)/1.2 var(--font-sans); font-family: inherit; letter-spacing: -.04em; text-wrap: balance; color: var(--ink-strong); } .x-rl__c:lang(ar) h2, .x-rl__c:lang(he) h2 { letter-spacing: 0; line-height: 1.35; } .x-rl__p { height: 1px; margin-block: 24px 8px;  background: var(--surface-chip); overflow: hidden; } .x-rl__p i { display: block; width: 68%; height: 100%; border-radius: 4px; background: var(--ink-strong); } .x-rl__t { display: flex; justify-content: space-between; font-size: 16px; }
+.x-rl__r { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 12px; margin-top: 24px; } .x-rl__r img { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; } .x-rl__r b { display: block; font-weight: 500; color: var(--ink-strong); } .x-rl__r bdi { font-variant-numeric: tabular-nums; } .x-rl__c :is(button, a) { display: inline-flex; align-items: center; gap: 8px; } .x-rl__r a { justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: var(--surface-chip); color: var(--ink-strong); cursor: pointer; } .x-rl__r a:hover { background: var(--surface-hover); } .x-rl__m { height: 44px; margin-top: 32px; padding-inline: 24px 16px; border: 0; border-radius: 999px; background: var(--action); font: 500 16px/20px var(--font-sans); font-family: inherit; color: var(--on-action); cursor: pointer; } .x-rl__m:active { scale: .97; } .x-rl__m:hover { opacity: .86; } .x-rl__m svg { width: 18px; height: 18px; } [dir="rtl"] .x-rl__m svg { transform: scaleX(-1); } .x-rl :is(button, a):focus-visible { outline: 1px solid var(--ink-strong); outline-offset: 2px; }

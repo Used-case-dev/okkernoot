@@ -5,7 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "ReferralCard.css");
 
 const HTML = `
-  <div class="cf-sbx cf-refc" id="rf" style="max-width: 640px">
+  <div class="cf-sbx cf-refc" id="rf" style="max-width: 680px">
     <div>
       <h2>A month for them, a month for you</h2>
       <p aria-live="polite">Lina and Joris came through you. That is two months free.</p>

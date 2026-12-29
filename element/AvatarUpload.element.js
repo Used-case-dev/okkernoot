@@ -5,7 +5,7 @@ import { mount, styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "AvatarUpload.css");
 
 const HTML = `
-  <div style="padding: 28px; width: 100%; max-width: 290px; margin: 0 auto; box-sizing: border-box">
+  <div style="padding: 28px; width: 100%; max-width: 316px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-avup" id="avu">
       <button data-part="change-photo" class="cf-avup__ph" type="button" aria-label="Change photo">
         <img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt="Emma Jansen">

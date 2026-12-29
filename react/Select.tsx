@@ -82,7 +82,7 @@ export function Select() {
       >
         <div className="flex flex-col gap-1.5 [&[hidden]]:hidden" style={{ width: "260px" }}>
           <label
-            className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+            className="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
             id="sl1"
           >
             Time zone
@@ -90,7 +90,7 @@ export function Select() {
           <div className="relative w-full max-w-75" data-select="">
             <button
               data-part="city"
-              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-haspopup="listbox"
               aria-expanded="false"
@@ -119,13 +119,13 @@ export function Select() {
             >
               <div className="max-h-54 overflow-auto [scrollbar-width:thin]">
                 <div
-                  className="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium text-(--ink-faint) [font-feature-settings:normal]"
+                  className="px-2 pt-2 pb-1 text-[12px]/[16px] font-medium text-(--ink-faint) [font-feature-settings:normal]"
                 >
                   Europe
                 </div>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
                   data-v="Londen"
@@ -141,11 +141,11 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>London{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">GMT</small>
+                  </svg>London{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">GMT</small>
                 </button>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="true"
                   data-v="Amsterdam"
@@ -161,11 +161,11 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>Amsterdam{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">CET</small>
+                  </svg>Amsterdam{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">CET</small>
                 </button>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
                   data-v="Berlijn"
@@ -181,11 +181,11 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>Berlin{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">CET</small>
+                  </svg>Berlin{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">CET</small>
                 </button>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
                   data-v="Helsinki"
@@ -201,16 +201,16 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>Helsinki{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">EET</small>
+                  </svg>Helsinki{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">EET</small>
                 </button>
                 <div
-                  className="px-2.5 pt-2 pb-1 text-[12px]/[16px] font-medium text-(--ink-faint) [font-feature-settings:normal]"
+                  className="px-2 pt-2 pb-1 text-[12px]/[16px] font-medium text-(--ink-faint) [font-feature-settings:normal]"
                 >
                   America
                 </div>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
                   data-v="New York"
@@ -226,11 +226,11 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>New York{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">EST</small>
+                  </svg>New York{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">EST</small>
                 </button>
                 <button
                   data-part="option"
-                  className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                  className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                   role="option"
                   aria-selected="false"
                   data-v="San Francisco"
@@ -246,7 +246,7 @@ export function Select() {
                     aria-hidden="true"
                   >
                     <path d="m5 12 4 4 10-10" />
-                  </svg>San Francisco{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">PST</small>
+                  </svg>San Francisco{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">PST</small>
                 </button>
               </div>
             </div>
@@ -254,7 +254,7 @@ export function Select() {
         </div>
         <div className="flex flex-col gap-1.5 [&[hidden]]:hidden" style={{ width: "260px" }}>
           <label
-            className="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+            className="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
             id="sl2"
           >
             Role
@@ -262,7 +262,7 @@ export function Select() {
           <div className="relative w-full max-w-75" data-select="">
             <button
               data-part="role"
-              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2.5 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
+              className="cf-select inline-flex items-center justify-between gap-2 w-full h-(--control-height) py-0 pr-2 pl-3 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal text-(--ink) cursor-pointer [font-feature-settings:normal] [&>span]:overflow-hidden [&>span]:text-ellipsis [&>span]:whitespace-nowrap active:opacity-72 focus:bg-(--surface-raised) focus:shadow-[0_0_0_1px_var(--accent-soft),0_0_0_1px_var(--accent)] aria-expanded:bg-(--surface-raised) aria-expanded:shadow-[0_0_0_1px_var(--control-line)]"
               type="button"
               aria-haspopup="listbox"
               aria-expanded="true"
@@ -290,7 +290,7 @@ export function Select() {
             >
               <button
                 data-part="option"
-                className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"
                 data-v="Eigenaar"
@@ -306,11 +306,11 @@ export function Select() {
                   aria-hidden="true"
                 >
                   <path d="m5 12 4 4 10-10" />
-                </svg>Owner{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">payments too</small>
+                </svg>Owner{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">payments too</small>
               </button>
               <button
                 data-part="option"
-                className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"
                 data-v="Beheerder"
@@ -326,11 +326,11 @@ export function Select() {
                   aria-hidden="true"
                 >
                   <path d="m5 12 4 4 10-10" />
-                </svg>Admin{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">members and settings</small>
+                </svg>Admin{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">members and settings</small>
               </button>
               <button
                 data-part="option"
-                className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="true"
                 data-v="Bewerker"
@@ -346,11 +346,11 @@ export function Select() {
                   aria-hidden="true"
                 >
                   <path d="m5 12 4 4 10-10" />
-                </svg>Editor{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">make and change</small>
+                </svg>Editor{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">make and change</small>
               </button>
               <button
                 data-part="option"
-                className="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
+                className="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)"
                 role="option"
                 aria-selected="false"
                 data-v="Lezer"
@@ -366,7 +366,7 @@ export function Select() {
                   aria-hidden="true"
                 >
                   <path d="m5 12 4 4 10-10" />
-                </svg>Viewer{" "}<small className="text-[12.5px]/[16px] font-normal text-(--ink-faint)">only look</small>
+                </svg>Viewer{" "}<small className="text-[12px]/[16px] font-normal text-(--ink-faint)">only look</small>
               </button>
             </div>
           </div>

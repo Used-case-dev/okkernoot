@@ -183,7 +183,7 @@ export function ShareDialog() {
               </svg>
             </i>
             <div style={{ flex: "1" }}>
-              <div className="cf-item__t" style={{ fontSize: "13.5px" }}>Everyone with the link</div>
+              <div className="cf-item__t" style={{ fontSize: "14px" }}>Everyone with the link</div>
               <div className="cf-item__s">Also without an account</div>
             </div>
             <button data-part="can-view" className="cf-rolebtn" type="button" data-role="">

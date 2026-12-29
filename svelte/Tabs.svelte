@@ -51,30 +51,30 @@
 
 <div class="okk" data-okk="Tabs" use:start>
   <div style="padding: 28px; width: 100%; max-width: 312px; margin: 0 auto; box-sizing: border-box">
-    <div class="cf-tabline relative flex gap-5.5 shadow-none" role="tablist">
+    <div class="cf-tabline relative flex gap-5 shadow-none" role="tablist">
       <span
-        class="cf-tabline-bar absolute bottom-0 inset-x-0 h-[1.5px] w-auto rounded-[2px] bg-(--ink-strong) [transition:--pil-l_320ms_var(--ease-out),--pil-r_240ms_var(--ease-out)] [clip-path:inset(0_var(--pil-r)_0_var(--pil-l)_round_2px)] motion-reduce:transition-none!"
+        class="cf-tabline-bar absolute bottom-0 inset-x-0 h-px w-auto rounded-[2px] bg-(--ink-strong) [transition:--pil-l_320ms_var(--ease-out),--pil-r_240ms_var(--ease-out)] [clip-path:inset(0_var(--pil-r)_0_var(--pil-l)_round_2px)] motion-reduce:transition-none!"
       ></span>
       <button
-        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
         data-part="tab"
         role="tab"
         aria-selected="true"
       >Overview</button>
       <button
-        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
         data-part="tab"
         role="tab"
         aria-selected="false"
       >Activity</button>
       <button
-        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
         data-part="tab"
         role="tab"
         aria-selected="false"
       >Files</button>
       <button
-        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast)] [font-feature-settings:normal] hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
+        class="relative px-0 pt-0 pb-3 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:color_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong) aria-selected:text-(--accent-ink)"
         data-part="tab"
         role="tab"
         aria-selected="false"

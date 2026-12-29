@@ -16,30 +16,30 @@ import { mount } from "./okkernoot.js";
         id="rz"
       >
         <div
-          class="cf-resize-p min-w-0 py-4.5 px-5 overflow-auto max-[480px]:first:hidden"
+          class="cf-resize-p min-w-0 py-4 px-5 overflow-auto max-[480px]:first:hidden"
           style="flex-basis: 220px"
         >
           <div
-            class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+            class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
             style="margin-bottom: 10px"
           >Files</div>
           <div
-            class="flex flex-col gap-px text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+            class="flex flex-col gap-px text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           >
-            <span class="flex items-center gap-[7px] w-fit py-1 px-2 rounded-[6px] whitespace-nowrap">light-room</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-5.5 rounded-[6px] whitespace-nowrap">app</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 px-2 rounded-[4px] whitespace-nowrap">light-room</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-5 rounded-[4px] whitespace-nowrap">app</span>
             <span
-              class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-9 rounded-[6px] bg-(--surface-hover) whitespace-nowrap text-(--ink-strong)"
+              class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-10 rounded-[4px] bg-(--surface-hover) whitespace-nowrap text-(--ink-strong)"
             >schedule.md</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-9 rounded-[6px] whitespace-nowrap">members.md</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-5.5 rounded-[6px] whitespace-nowrap">design</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-9 rounded-[6px] whitespace-nowrap">content-first.css</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-5.5 rounded-[6px] whitespace-nowrap">docs</span>
-            <span class="flex items-center gap-[7px] w-fit py-1 pr-2 pl-9 rounded-[6px] whitespace-nowrap">design.md</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-10 rounded-[4px] whitespace-nowrap">members.md</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-5 rounded-[4px] whitespace-nowrap">design</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-10 rounded-[4px] whitespace-nowrap">content-first.css</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-5 rounded-[4px] whitespace-nowrap">docs</span>
+            <span class="flex items-center gap-1.5 w-fit py-1 pr-2 pl-10 rounded-[4px] whitespace-nowrap">design.md</span>
           </div>
         </div>
         <div
-          class="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-[5px] max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-[3px] hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-[3px] [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
+          class="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-full max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-px hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-px [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
           data-part="edge"
           data-drag
           role="separator"
@@ -47,16 +47,13 @@ import { mount } from "./okkernoot.js";
           tabindex="0"
           aria-label="Change width"
         ></div>
-        <div
-          class="cf-resize-p min-w-0 py-4.5 px-5 overflow-auto max-[480px]:first:hidden"
-          style="flex: 1 1 0"
-        >
+        <div class="cf-resize-p min-w-0 py-4 px-5 overflow-auto max-[480px]:first:hidden" style="flex: 1 1 0">
           <div
-            class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+            class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
             style="margin-bottom: 10px"
           >schedule.md</div>
           <pre
-            style="margin: 0; font: 400 13px/22px var(--font-mono); color: var(--ink); white-space: pre-wrap"
+            style="margin: 0; font: 400 14px/20px var(--font-mono); color: var(--ink); white-space: pre-wrap"
           ># Schedule January
 
 - di 07:30 Vinyasa flow, Sanne
@@ -65,7 +62,7 @@ import { mount } from "./okkernoot.js";
 - do 18:30 Meditation, 30 min</pre>
         </div>
         <div
-          class="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-[5px] max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-[3px] hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-[3px] [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
+          class="cf-resize-h relative z-2 flex-none w-[9px] my-0 -mx-1 cursor-col-resize touch-none max-[480px]:-my-3 max-[480px]:mx-0 max-[480px]:w-full max-[480px]:h-[25px] max-[480px]:[cursor:row-resize] after:inset-y-0 after:absolute after:left-1 after:w-px after:[background:var(--line)] after:[transition:background-color_var(--dur-fast),width_var(--dur-fast),left_var(--dur-fast)] max-[480px]:after:inset-x-0 max-[480px]:after:top-3 max-[480px]:after:bottom-auto max-[480px]:after:w-auto max-[480px]:after:h-px max-[480px]:after:[background:var(--line)] max-[480px]:before:rounded-full max-[480px]:before:absolute max-[480px]:before:left-1/2 max-[480px]:before:top-2.5 max-[480px]:before:z-1 max-[480px]:before:w-8.5 max-[480px]:before:h-[5px] max-[480px]:before:ml-[-17px] max-[480px]:before:bg-(--ink-faint) hover:after:left-[3px] hover:after:w-px hover:after:bg-(--accent) [&.is-drag]:after:left-[3px] [&.is-drag]:after:w-px [&.is-drag]:after:bg-(--accent) [&&]:max-[480px]:hover:after:inset-x-0 max-[480px]:hover:after:top-3 max-[480px]:hover:after:bottom-auto [&&]:max-[480px]:hover:after:w-auto max-[480px]:hover:after:h-px [&&]:max-[480px]:hover:after:[background:var(--line)] max-[480px]:[&&.is-drag]:after:inset-x-0 max-[480px]:[&.is-drag]:after:top-3 max-[480px]:[&.is-drag]:after:bottom-auto max-[480px]:[&&.is-drag]:after:w-auto max-[480px]:[&.is-drag]:after:h-px max-[480px]:[&&.is-drag]:after:[background:var(--line)] max-[480px]:[.cf-resize-p:first-child+&]:hidden"
           data-part="edge"
           data-drag
           role="separator"
@@ -74,43 +71,43 @@ import { mount } from "./okkernoot.js";
           aria-label="Change width"
         ></div>
         <div
-          class="cf-resize-p min-w-0 py-4.5 px-5 overflow-auto bg-(--surface-raised) max-[480px]:first:hidden"
+          class="cf-resize-p min-w-0 py-4 px-5 overflow-auto bg-(--surface-raised) max-[480px]:first:hidden"
           style="flex-basis: 340px"
         >
           <div
-            class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+            class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
             style="margin-bottom: 10px"
           >Example</div>
           <div
-            class="m-0 text-[28px]/[34px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+            class="m-0 text-[24px]/[28px] font-normal tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
             style="margin-bottom: 10px"
           >Schedule January</div>
           <div class="[&[hidden]]:hidden">
             <div
-              class="flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 [&[hidden]]:hidden"
+              class="flex items-center gap-(--space-3) min-h-14 py-2 px-0 [&[hidden]]:hidden"
               style="min-height: 44px"
             >
               <div class="flex-1 min-w-0">
                 <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Vinyasa flow</div>
-                <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Tue 07:30, Sanne</div>
+                <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Tue 07:30, Sanne</div>
               </div>
             </div>
             <div
-              class="flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
+              class="flex items-center gap-(--space-3) min-h-14 py-2 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
               style="min-height: 44px"
             >
               <div class="flex-1 min-w-0">
                 <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Yin yoga</div>
-                <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Tue 19:00, Lina</div>
+                <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Tue 19:00, Lina</div>
               </div>
             </div>
             <div
-              class="flex items-center gap-(--space-3) min-h-14 py-2.5 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
+              class="flex items-center gap-(--space-3) min-h-14 py-2 px-0 shadow-[0_-1px_0_var(--line)] [&[hidden]]:hidden"
               style="min-height: 44px"
             >
               <div class="flex-1 min-w-0">
                 <div class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]">Hatha for beginners</div>
-                <div class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Wed 09:00</div>
+                <div class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Wed 09:00</div>
               </div>
             </div>
           </div>

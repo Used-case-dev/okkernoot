@@ -84,7 +84,7 @@ export function ResizablePanels() {
           <div className="cf-resize__p" style={{ flex: "1 1 0" }}>
             <div className="cf-meta" style={{ marginBottom: "10px" }}>schedule.md</div>
             <pre
-              style={{ margin: "0", font: "400 13px/22px var(--font-mono)", color: "var(--ink)", whiteSpace: "pre-wrap" }}
+              style={{ margin: "0", font: "400 14px/20px var(--font-mono)", color: "var(--ink)", whiteSpace: "pre-wrap" }}
             >{"# Schedule January\n\n- di 07:30 Vinyasa flow, Sanne\n- di 19:00 Yin yoga, Lina\n- wo 09:00 Hatha for beginners\n- do 18:30 Meditation, 30 min"}</pre>
           </div>
           <div

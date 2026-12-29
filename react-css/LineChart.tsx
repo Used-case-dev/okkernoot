@@ -95,7 +95,7 @@ export function LineChart() {
       svg.innerHTML =
         '<path class="rule" vector-effect="non-scaling-stroke" d="M0 0H600M0 100H600M0 200H600"/><path d="' +
         p +
-        'L600 200L0 200Z" fill="var(--ink-strong)" opacity=".05"/><path class="was" vector-effect="non-scaling-stroke" d="' +
+        'L600 200L0 200Z" fill="var(--data)" opacity=".05"/><path class="was" vector-effect="non-scaling-stroke" d="' +
         path(cur.was) +
         '"/><path class="path" vector-effect="non-scaling-stroke" d="' +
         p +
@@ -154,7 +154,7 @@ export function LineChart() {
         style={{ padding: "28px", width: "100%", maxWidth: "660px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", gap: "14px 24px", marginBottom: "34px" }}
+          style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", gap: "12px 24px", marginBottom: "34px" }}
         >
           <div style={{ marginRight: "auto" }}>
             <div className="cf-meta">Sign-ups</div>

@@ -33,12 +33,12 @@ onMounted(() => {
       if (u === cur) return;
       cur = u;
       clearTimeout(tm);
-      d.innerHTML = '<div class="cf-lkp-k relative overflow-hidden rounded-[24px] bg-(--surface-sunk) [&>img]:block [&>img]:w-full [&>img]:h-49 [&>img]:object-cover [&>u]:block [&>u]:w-full [&>u]:h-49 [&>u]:object-cover [&>u]:[background:linear-gradient(100deg,var(--surface-chip)_30%,var(--surface-hover)_50%,var(--surface-chip)_70%)_0_0_/_240%_100%] [&>u]:animate-[cfSk_1.1s_linear_infinite] [&>div]:px-4.5 [&>div]:pt-3.5 [&>div]:pb-4 [&_b]:text-[17px]/[23px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.02em] [&_b]:text-(--ink-strong) [&>button]:p-0 [&>button]:size-8.5 [&>button]:rounded-full [&>button]:border-0 [&>button]:absolute [&>button]:right-2.5 [&>button]:top-2.5 [&>button]:bg-[rgba(255,255,255,.9)] [&>button]:text-[#101012] [&>button]:grid [&>button]:items-center [&>button]:justify-items-center [&>button]:cursor-pointer motion-reduce:[&&>u]:animate-none"><u></u><div><b>' + u.split("/")[0] + "</b>Looking</div></div>";
+      d.innerHTML = '<div class="cf-lkp-k relative overflow-hidden rounded-[24px] bg-(--surface-sunk) [&>img]:block [&>img]:w-full [&>img]:h-49 [&>img]:object-cover [&>u]:block [&>u]:w-full [&>u]:h-49 [&>u]:object-cover [&>u]:[background:linear-gradient(100deg,var(--surface-chip)_30%,var(--surface-hover)_50%,var(--surface-chip)_70%)_0_0_/_240%_100%] [&>u]:animate-[cfSk_1.1s_linear_infinite] [&>div]:px-4 [&>div]:pt-3 [&>div]:pb-4 [&_b]:text-[16px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.01em] [&_b]:text-(--ink-strong) [&>button]:p-0 [&>button]:size-9 [&>button]:rounded-full [&>button]:border-0 [&>button]:absolute [&>button]:right-2.5 [&>button]:top-2.5 [&>button]:bg-[rgba(255,255,255,.9)] [&>button]:text-[#101012] [&>button]:grid [&>button]:items-center [&>button]:justify-items-center [&>button]:cursor-pointer motion-reduce:[&&>u]:animate-none"><u></u><div><b>' + u.split("/")[0] + "</b>Looking</div></div>";
       c.classList.add("on");
       tm = setTimeout(function () {
         var x = L[u] || ["fjord", u.split("/")[0], "A page without its own picture"];
         d.innerHTML =
-          '<div class="cf-lkp-k relative overflow-hidden rounded-[24px] bg-(--surface-sunk) [&>img]:block [&>img]:w-full [&>img]:h-49 [&>img]:object-cover [&>u]:block [&>u]:w-full [&>u]:h-49 [&>u]:object-cover [&>u]:[background:linear-gradient(100deg,var(--surface-chip)_30%,var(--surface-hover)_50%,var(--surface-chip)_70%)_0_0_/_240%_100%] [&>u]:animate-[cfSk_1.1s_linear_infinite] [&>div]:px-4.5 [&>div]:pt-3.5 [&>div]:pb-4 [&_b]:text-[17px]/[23px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.02em] [&_b]:text-(--ink-strong) [&>button]:p-0 [&>button]:size-8.5 [&>button]:rounded-full [&>button]:border-0 [&>button]:absolute [&>button]:right-2.5 [&>button]:top-2.5 [&>button]:bg-[rgba(255,255,255,.9)] [&>button]:text-[#101012] [&>button]:grid [&>button]:items-center [&>button]:justify-items-center [&>button]:cursor-pointer motion-reduce:[&&>u]:animate-none"><img src="https://okkernoot.dev/lib/media/photos/' +
+          '<div class="cf-lkp-k relative overflow-hidden rounded-[24px] bg-(--surface-sunk) [&>img]:block [&>img]:w-full [&>img]:h-49 [&>img]:object-cover [&>u]:block [&>u]:w-full [&>u]:h-49 [&>u]:object-cover [&>u]:[background:linear-gradient(100deg,var(--surface-chip)_30%,var(--surface-hover)_50%,var(--surface-chip)_70%)_0_0_/_240%_100%] [&>u]:animate-[cfSk_1.1s_linear_infinite] [&>div]:px-4 [&>div]:pt-3 [&>div]:pb-4 [&_b]:text-[16px]/[20px] [&_b]:block [&_b]:font-medium [&_b]:tracking-[-.01em] [&_b]:text-(--ink-strong) [&>button]:p-0 [&>button]:size-9 [&>button]:rounded-full [&>button]:border-0 [&>button]:absolute [&>button]:right-2.5 [&>button]:top-2.5 [&>button]:bg-[rgba(255,255,255,.9)] [&>button]:text-[#101012] [&>button]:grid [&>button]:items-center [&>button]:justify-items-center [&>button]:cursor-pointer motion-reduce:[&&>u]:animate-none"><img src="https://okkernoot.dev/lib/media/photos/' +
           x[0] +
           '.jpg" alt=""><div><b>' +
           x[1] +
@@ -81,11 +81,11 @@ onBeforeUnmount(() => stop?.());
 <template>
   <div class="okk" data-okk="LinkPreview" ref="root">
     <div
-      class="w-full max-w-120 my-0 mx-auto py-0 px-3.5 text-[14.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="w-full max-w-120 my-0 mx-auto py-0 px-3 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       id="lp"
     >
       <div
-        class="p-2.5 rounded-[32px] bg-(--surface-raised) shadow-[0_0_0_1px_var(--line),0_26px_50px_-36px_rgba(10,10,11,.4)] [&_textarea]:px-3.5 [&_textarea]:border-0 [&_textarea]:text-[17px]/[25px] [&_textarea]:block [&_textarea]:w-full [&_textarea]:h-19 [&_textarea]:pt-3 [&_textarea]:pb-0 [&_textarea]:outline-none [&_textarea]:resize-none [&_textarea]:bg-transparent [&_textarea]:bg-none [&_textarea]:font-normal [&_textarea]:tracking-[-.015em] [&_textarea]:text-(--ink-strong)"
+        class="p-2 rounded-[32px] bg-(--surface-raised) shadow-(--shadow-pop) [&_textarea]:px-3 [&_textarea]:border-0 [&_textarea]:text-[16px]/[24px] [&_textarea]:block [&_textarea]:w-full [&_textarea]:h-19 [&_textarea]:pt-3 [&_textarea]:pb-0 [&_textarea]:outline-none [&_textarea]:resize-none [&_textarea]:bg-transparent [&_textarea]:bg-none [&_textarea]:font-normal [&_textarea]:tracking-[-.01em] [&_textarea]:text-(--ink-strong)"
       >
         <textarea data-part="message" aria-label="Message">Look at this house, for the summer? </textarea>
         <div
@@ -93,17 +93,17 @@ onBeforeUnmount(() => stop?.());
         >
           <div></div>
         </div>
-        <div class="flex items-center justify-end mt-2.5">
+        <div class="flex items-center justify-end mt-2">
           <button
             data-part="paste-link"
-            class="relative inline-flex items-center justify-center gap-[7px] h-8.5 py-0 px-[15px] rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[13.5px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+            class="relative inline-flex items-center justify-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-(--surface-chip) font-medium text-(--ink-strong) whitespace-nowrap text-[14px]/[20px] cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
             type="button"
             data-p
             style="margin-right: auto"
           >Paste a link</button>
           <button
             data-part="send"
-            class="relative inline-flex items-center justify-center gap-[9px] size-11.5 p-0 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+            class="relative inline-flex items-center justify-center gap-2 size-11 p-0 rounded-full border-0 bg-(--action) text-[16px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
             type="button"
             aria-label="Send"
             data-do="toast:Sent"

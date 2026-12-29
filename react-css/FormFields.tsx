@@ -10,7 +10,7 @@ export function FormFields() {
     <div className="okk" data-okk="FormFields">
       <div
         className="cf-col"
-        style={{ gap: "18px", width: "100%", maxWidth: "400px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ gap: "16px", width: "100%", maxWidth: "400px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div className="cf-field">
           <label>Name</label>

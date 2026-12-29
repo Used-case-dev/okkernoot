@@ -9,13 +9,13 @@ export function Todo() {
     <div className="okk" data-okk="Todo">
       <div
         className="flex flex-col gap-(--space-3) max-w-95 p-(--space-6)"
-        style={{ width: "100%", maxWidth: "294px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ width: "100%", maxWidth: "320px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <label
-          className="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
+          className="cf-todo flex items-start gap-2 text-[16px]/[24px] font-normal cursor-pointer [font-feature-settings:normal]"
         >
           <input
-            className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            className="flex-none size-4 mx-0 mt-1 mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
             data-part="option"
             type="checkbox"
             defaultChecked
@@ -27,10 +27,10 @@ export function Todo() {
           </span>
         </label>
         <label
-          className="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
+          className="cf-todo flex items-start gap-2 text-[16px]/[24px] font-normal cursor-pointer [font-feature-settings:normal]"
         >
           <input
-            className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            className="flex-none size-4 mx-0 mt-1 mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
             data-part="option"
             type="checkbox"
           />
@@ -41,10 +41,10 @@ export function Todo() {
           </span>
         </label>
         <label
-          className="cf-todo flex items-start gap-2.5 text-[15px]/[25px] font-normal cursor-pointer [font-feature-settings:normal]"
+          className="cf-todo flex items-start gap-2 text-[16px]/[24px] font-normal cursor-pointer [font-feature-settings:normal]"
         >
           <input
-            className="flex-none size-4 mx-0 mt-[4.5px] mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
+            className="flex-none size-4 mx-0 mt-1 mb-0 rounded-(--radius-sm) bg-transparent appearance-none shadow-[inset_0_0_0_1px_var(--ink-strong)] cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] checked:shadow-none"
             data-part="option"
             type="checkbox"
           />

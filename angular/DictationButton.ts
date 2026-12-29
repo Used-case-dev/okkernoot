@@ -11,14 +11,14 @@ import { mount } from "./okkernoot.js";
   styleUrls: ["./okkernoot.css"],
   template: `
     <div
-      class="cf-dct grid justify-items-center gap-7.5 w-full max-w-155 my-0 mx-auto py-0 px-3.5 text-[15px]/[21px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_p]:m-0 [&_p]:text-[length:clamp(22px,3.4vw,30px)]/[1.34] [&_p]:min-h-35 [&_p]:w-full [&_p]:font-normal [&_p]:tracking-[-.042em] [&_p]:text-(--ink-strong) [&_p]:text-center [&_p]:text-balance [&_p]:grid [&_p]:[align-content:end] [&_p>span]:block [&_p_s]:no-underline [&_p_s]:text-(--ink-faint) [&_p_s]:transition-opacity [&_p_s]:duration-300 [&_p_s]:ease-[ease] [&_p_b]:font-normal [&_p_b]:animate-[cfTone_.3s_both]"
+      class="cf-dct grid justify-items-center gap-8 w-full max-w-155 my-0 mx-auto py-0 px-3 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] [&_p]:m-0 [&_p]:text-[length:clamp(24px,3.4vw,32px)]/[1.34] [&_p]:min-h-35 [&_p]:w-full [&_p]:font-normal [&_p]:tracking-[-.035em] [&_p]:text-(--ink-strong) [&_p]:text-center [&_p]:text-balance [&_p]:grid [&_p]:[align-content:end] [&_p>span]:block [&_p_s]:no-underline [&_p_s]:text-(--ink-faint) [&_p_s]:transition-opacity [&_p_s]:duration-300 [&_p_s]:ease-[ease] [&_p_b]:font-normal [&_p_b]:animate-[cfTone_.3s_both]"
       id="di"
     >
       <p aria-live="polite">
         <span><s>Press and tell what has to happen</s></span>
       </p>
       <div
-        class="flex items-center h-17 overflow-hidden rounded-[34px] bg-(--surface-chip) [&_canvas]:w-0 [&_canvas]:h-10 [&_canvas]:transition-[width,margin] [&_canvas]:duration-500 [&_canvas]:ease-(--spring) [&_time]:overflow-hidden [&_time]:text-[15px]/[20px] [&_time]:w-0 [&_time]:transition-[width] [&_time]:duration-500 [&_time]:ease-(--spring) [&_time]:font-medium [&_time]:text-(--ink-strong) [&_time]:tabular-nums [&_button]:p-0 [&_button]:size-17 [&_button]:rounded-full [&_button]:border-0 [&_button]:bg-(--action) [&_button]:text-(--on-action) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button_i]:size-5 [&_button_i]:rounded-[6px] [&_button_i]:bg-current [.cf-dct.is-on_&_canvas]:my-0 [.cf-dct.is-on_&_canvas]:w-42.5 [.cf-dct.is-on_&_canvas]:mr-2 [.cf-dct.is-on_&_canvas]:ml-6.5 [.cf-dct.is-on_&_time]:w-12"
+        class="flex items-center h-17 overflow-hidden rounded-full bg-(--surface-chip) [&_canvas]:w-0 [&_canvas]:h-10 [&_canvas]:transition-[width,margin] [&_canvas]:duration-500 [&_canvas]:ease-(--spring) [&_time]:overflow-hidden [&_time]:text-[16px]/[20px] [&_time]:w-0 [&_time]:transition-[width] [&_time]:duration-500 [&_time]:ease-(--spring) [&_time]:font-medium [&_time]:text-(--ink-strong) [&_time]:tabular-nums [&_button]:p-0 [&_button]:size-17 [&_button]:rounded-full [&_button]:border-0 [&_button]:bg-(--action) [&_button]:text-(--on-action) [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:cursor-pointer [&_button_i]:size-5 [&_button_i]:rounded-[4px] [&_button_i]:bg-current [&_button:active]:scale-97 [.cf-dct.is-on_&_canvas]:my-0 [.cf-dct.is-on_&_canvas]:w-42.5 [.cf-dct.is-on_&_canvas]:mr-2 [.cf-dct.is-on_&_canvas]:ml-6 [.cf-dct.is-on_&_time]:w-12"
       >
         <canvas width="340" height="80" aria-hidden="true"></canvas>
         <time>0:00</time>

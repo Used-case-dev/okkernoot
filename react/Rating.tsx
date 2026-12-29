@@ -60,24 +60,24 @@ export function Rating() {
   return (
     <div className="okk" data-okk="Rating" ref={root}>
       <div
-        style={{ padding: "28px", display: "grid", gap: "36px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
+        style={{ padding: "28px", display: "grid", gap: "40px", width: "100%", maxWidth: "560px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div>
           <div
-            className="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+            className="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
             style={{ fontSize: "16px" }}
           >
             How was your class with Sanne?
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "12px", marginTop: "8px" }}>
             <div
-              className="cf-stars inline-flex gap-0.5 [&_button]:p-0 [&_button]:size-7.5 [&_button]:border-0 [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:transform_var(--dur-base)_var(--ease-spring),color_var(--dur-fast)] [&_button_svg]:fill-transparent [&_button_svg]:[transition:fill_var(--dur-fast)] [&_button.on]:text-(--ink-strong) [&_button:active]:transform-[scale(.88)]"
+              className="cf-stars inline-flex gap-0.5 [&_button]:p-0 [&_button]:size-7 [&_button]:border-0 [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-faint) [&_button]:cursor-pointer [&_button]:[transition:transform_var(--dur-base)_var(--ease-spring),color_var(--dur-fast)] [&_button_svg]:fill-transparent [&_button_svg]:[transition:fill_var(--dur-fast)] [&_button.on]:text-(--ink-strong) [&_button:active]:transform-[scale(.88)]"
               id="stars"
               role="radiogroup"
               aria-label="Rating"
             />
             <span
-              className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               id="starl"
             >
               Good
@@ -86,20 +86,20 @@ export function Rating() {
         </div>
         <div>
           <div
-            className="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+            className="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
             style={{ fontSize: "16px" }}
           >
             How likely are you to recommend us to a friend?
           </div>
           <div
-            className="grid grid-cols-11 gap-1 [&_button]:rounded-(--radius-md) [&_button]:border-0 [&_button]:text-[13.5px]/none [&_button]:h-9 [&_button]:bg-(--surface-chip) [&_button]:font-normal [&_button]:text-(--ink) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:[transition:background-color_var(--dur-fast),color_var(--dur-fast)] [&_button]:[font-feature-settings:normal] [&_button:hover]:bg-(--surface-hover) [&_button[aria-checked=true]]:bg-(--action) [&_button[aria-checked=true]]:text-(--on-action)"
+            className="grid grid-cols-11 gap-1 [&_button]:rounded-(--radius-md) [&_button]:border-0 [&_button]:text-[14px]/none [&_button]:h-9 [&_button]:bg-(--surface-chip) [&_button]:font-normal [&_button]:text-(--ink) [&_button]:cursor-pointer [&_button]:tabular-nums [&_button]:[transition:background-color_var(--dur-fast),color_var(--dur-fast),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button:active]:scale-97 [&_button:hover]:bg-(--surface-hover) [&_button[aria-checked=true]]:bg-(--action) [&_button[aria-checked=true]]:text-(--on-action)"
             id="nps"
             role="radiogroup"
             aria-label="Recommend"
             style={{ marginTop: "12px" }}
           />
           <div
-            className="flex justify-between mt-2 text-[12.5px]/[16px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
+            className="flex justify-between mt-2 text-[12px]/[16px] font-normal text-(--ink-faint) [font-feature-settings:normal]"
           >
             <span>Not likely</span>
             <span>Very likely</span>

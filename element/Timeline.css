@@ -2,17 +2,18 @@
 
 @property --pil-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
 @property --pil-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
-.cf-h1 {font: 400 28px/34px var(--font-sans); letter-spacing: -.02em; color: var(--ink-strong); margin: 0;}
+.cf-h1 {font: 400 24px/28px var(--font-sans); letter-spacing: -.025em; color: var(--ink-strong); margin: 0;}
 :is(.cf-btn, .cf-ib, .cf-seg button, .cf-nav, .cf-toggle):focus-visible {outline: 0; box-shadow: 0 0 0 1px var(--ink-strong);}
-.cf-seg {position: relative; display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-chip);}
-.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 7px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
-.cf-seg button {position: relative; z-index: 1; font: 500 13px/20px var(--font-sans); height: 30px; padding: 0 14px; border: 0; border-radius: 7px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base);}
+.cf-seg {position: relative; display: inline-flex; padding: 4px; border-radius: 8px; background: var(--surface-chip);}
+.cf-seg__pill {position: absolute; top: 3px; bottom: 3px; left: 3px; right: auto; border-radius: 8px; background: var(--surface-raised); box-shadow: 0 1px 2px rgba(10,10,11,.08); transition: transform var(--dur-base) var(--ease-out), width var(--dur-base) var(--ease-out);}
+.cf-seg button {position: relative; z-index: 1; font: 500 14px/20px var(--font-sans); height: 28px; padding: 0 12px; border: 0; border-radius: 8px; background: none; color: var(--ink-muted); cursor: pointer; transition: color var(--dur-base), scale .3s var(--spring);}
+.cf-seg button:active {scale: .97;}
 .cf-seg button[aria-pressed="true"] {color: var(--ink-strong);}
-.cf-tl {position: relative; padding-left: 28px;}
+.cf-tl {position: relative; padding-left: 32px;}
 .cf-tl::before {content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 1px; background: var(--line);}
-.cf-tl__day {position: relative; font: 500 15px/24px var(--font-sans); color: var(--ink-strong); padding: 14px 0 6px;}
+.cf-tl__day {position: relative; font: 500 16px/24px var(--font-sans); color: var(--ink-strong); padding: 12px 0 6px;}
 .cf-tl__day::before {content: ""; position: absolute; left: -24px; top: 23px; width: 7px; height: 7px; border-radius: 50%; background: var(--ink-faint);}
-.cf-tl__item {position: relative; display: flex; width: fit-content; max-width: calc(100% + 10px); align-items: center; gap: 12px; margin-left: -10px; padding: 9px 10px; border-radius: var(--radius-md); font: 400 14.5px/22px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
+.cf-tl__item {position: relative; display: flex; width: fit-content; max-width: calc(100% + 8px); align-items: center; gap: 12px; margin-left: -8px; padding: 8px 8px; border-radius: var(--radius-md); font: 400 14px/20px var(--font-sans); color: var(--ink-muted); cursor: pointer; transition: background-color var(--dur-fast), color var(--dur-fast);}
 .cf-tl__item::before {content: ""; position: absolute; left: -15px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: var(--ink-faint); transition: background-color var(--dur-fast), transform var(--dur-base) var(--ease-spring);}
 .cf-tl__item:hover {background: var(--surface-hover); color: var(--ink-strong);}
 .cf-tl__item:hover::before, .cf-tl__item.on::before {background: var(--ink-strong); transform: scale(1.5);}

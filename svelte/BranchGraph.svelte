@@ -82,7 +82,7 @@
           "</svg>" +
           L.map(function (c, i) {
             return (
-              '<div class="cf-brg-r grid grid-cols-[minmax(0,1fr)_auto_30px] items-center gap-3 h-13 ml-18.5 py-0 pr-2.5 pl-3.5 rounded-[18px] transition-[background-color] duration-200 ease-[ease] animate-[cfBrg_.5s_var(--ease-out)_both] [animation-delay:calc(var(--i)_*_70ms)] motion-reduce:animate-none [&_b]:overflow-hidden [&_b]:text-[15px]/[21px] [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:whitespace-nowrap [&_b]:text-ellipsis hover:bg-(--surface-sunk)" style="--i:' +
+              '<div class="cf-brg-r grid grid-cols-[minmax(0,1fr)_auto_30px] items-center gap-3 h-13 ml-20 py-0 pr-2 pl-3 rounded-[16px] transition-[background-color] duration-200 ease-[ease] animate-[cfBrg_.5s_var(--ease-out)_both] [animation-delay:calc(var(--i)_*_70ms)] motion-reduce:animate-none [&_b]:overflow-hidden [&_b]:text-[16px]/[24px] [&_b]:font-medium [&_b]:text-(--ink-strong) [&_b]:whitespace-nowrap [&_b]:text-ellipsis hover:bg-(--surface-sunk)" style="--i:' +
               (first ? L.length - i : 0) +
               '"><b>' +
               c[1] +
@@ -125,16 +125,16 @@
 
 <div class="okk" data-okk="BranchGraph" use:start>
   <div
-    class="w-full max-w-245 my-0 mx-auto py-0 px-3.5 text-[14.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+    class="w-full max-w-245 my-0 mx-auto py-0 px-3 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
     id="bg"
   >
     <div
-      class="cf-brg relative max-w-155 my-0 mx-auto [&_svg]:overflow-visible [&_svg]:absolute [&_svg]:left-0 [&_svg]:top-0 [&_svg_path]:fill-none [&_svg_path]:stroke-3 [&_svg_path]:[stroke-linecap:round] [&_svg_path]:stroke-(--ink-strong) [&_svg_circle]:fill-(--ink-strong) [&_svg_circle]:stroke-(--surface) [&_svg_circle]:stroke-4 [&_svg_path.b]:stroke-(--ink-faint) [&_svg_circle.b]:fill-(--ink-faint)"
+      class="cf-brg relative max-w-155 my-0 mx-auto [&_svg]:overflow-visible [&_svg]:absolute [&_svg]:left-0 [&_svg]:top-0 [&_svg_path]:fill-none [&_svg_path]:stroke-1 [&_svg_path]:[stroke-linecap:round] [&_svg_path]:stroke-(--ink-strong) [&_svg_circle]:fill-(--ink-strong) [&_svg_circle]:stroke-(--surface) [&_svg_circle]:stroke-1 [&_svg_path.b]:stroke-(--ink-faint) [&_svg_circle.b]:fill-(--ink-faint)"
     ></div>
-    <div class="flex flex-wrap justify-center gap-2 mt-3.5">
+    <div class="flex flex-wrap justify-center gap-2 mt-3">
       <button
         data-part="bring-it-together"
-        class="relative inline-flex items-center justify-center gap-[9px] h-11.5 py-0 px-5.5 rounded-full border-0 bg-(--action) text-[15px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
+        class="relative inline-flex items-center justify-center gap-2 h-11 py-0 px-5 rounded-full border-0 bg-(--action) text-[16px]/[20px] font-medium whitespace-nowrap text-(--on-action) cursor-pointer [transition:background-color_.2s,color_.2s,box-shadow_.2s,opacity_.2s,scale_.4s_var(--spring)] active:scale-97 hover:opacity-86 disabled:opacity-35 disabled:cursor-not-allowed active:[transition-duration:.09s]"
         type="button"
       >Bring it together</button>
     </div>

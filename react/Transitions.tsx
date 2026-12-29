@@ -146,10 +146,10 @@ export function Transitions() {
         style={{ padding: "24px 28px", width: "100%", maxWidth: "680px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px", marginBottom: "14px" }}
+          style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px", marginBottom: "14px" }}
         >
           <div
-            className="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
+            className="cf-seg relative inline-flex justify-self-start w-fit p-1 rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button:active]:scale-97 [&_button[aria-pressed=true]]:text-(--accent-ink)"
             role="group"
             id="tm"
           >
@@ -160,7 +160,7 @@ export function Transitions() {
           </div>
           <button
             data-part="play"
-            className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+            className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[14px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             id="tp"
             style={{ marginLeft: "auto" }}
           >
@@ -182,7 +182,7 @@ export function Transitions() {
         <div className="relative h-75 overflow-hidden rounded-(--radius-xl) bg-(--surface-sunk)" id="ts">
           <div className="ta absolute inset-0 p-6">
             <div
-              className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
               style={{ marginBottom: "12px" }}
             >
               Projects
@@ -190,77 +190,77 @@ export function Transitions() {
             <div className="grid grid-cols-3 gap-3">
               <div
                 data-part="card"
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2 max-[480px]:tracking-[-.02em]"
               >
                 <span
-                  className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+                  className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
                 >
                   Campaign
                 </span>
                 <b
-                  className="text-[15px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="text-[16px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   Winter deal
                 </b>
               </div>
               <div
                 data-part="card"
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2 max-[480px]:tracking-[-.02em]"
               >
                 <span
-                  className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+                  className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
                 >
                   Website
                 </span>
                 <b
-                  className="text-[15px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="text-[16px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   Northlight
                 </b>
               </div>
               <div
                 data-part="card"
-                className="cf-tcard flex flex-col justify-between h-27.5 p-3.5 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2.5 max-[480px]:tracking-[-.02em]"
+                className="cf-tcard flex flex-col justify-between h-27.5 p-3 rounded-[16px] bg-(--surface-raised) cursor-pointer origin-[top_left] max-[480px]:px-2 max-[480px]:tracking-[-.02em]"
               >
                 <span
-                  className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+                  className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
                 >
                   Onboarding
                 </span>
                 <b
-                  className="text-[15px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                  className="text-[16px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
                 >
                   Time
                 </b>
               </div>
             </div>
             <p
-              className="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               style={{ marginTop: "16px" }}
             >
               Click a card or Play.
             </p>
           </div>
-          <div className="tb absolute inset-4 p-6 rounded-[20px] bg-(--surface-raised) origin-[top_left]">
+          <div className="tb absolute inset-4 p-6 rounded-[24px] bg-(--surface-raised) origin-[top_left]">
             <span
-              className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
             >
               Campaign
             </span>
             <h3
-              className="mx-0 mt-0 mb-2 text-[28px]/[32px] font-normal tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
+              className="mx-0 mt-0 mb-2 text-[24px]/[28px] font-normal tracking-[-.025em] text-(--ink-strong) [font-feature-settings:normal]"
             >
               Winter deal
             </h3>
             <p
-              className="m-0 text-[15px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+              className="m-0 text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
               style={{ fontSize: "14px", marginBottom: "16px" }}
             >
               Four ads on Meta and Google, live from December 8.
             </p>
             <button
               data-part="back"
-              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[13.5px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+              className="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-transparent text-[14px]/[20px] font-medium text-(--ink) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] hover:bg-(--surface-hover) active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
             >
               <svg
                 viewBox="0 0 24 24"

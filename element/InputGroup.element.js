@@ -10,7 +10,7 @@ const HTML = `
     padding: 20px 28px;
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 16px;
     width: 100%;
     max-width: 520px;
     margin: 0 auto;
@@ -41,7 +41,7 @@ const HTML = `
           id="igk"
           readonly
           value="pk_live_51Hx8sQ2eZvKYlo2C"
-          style="font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted)"
+          style="font-family: var(--font-mono); font-size: 14px; color: var(--ink-muted)"
         >
         <button
           data-part="copy"

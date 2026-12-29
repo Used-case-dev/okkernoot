@@ -18,13 +18,13 @@ import { mount } from "./okkernoot.js";
           >New task</span>
           <button
             data-part="record"
-            class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
+            class="cf-shortcut-rec inline-flex items-center gap-2 h-9 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >
             <span class="cf-keys inline-flex items-center gap-1"><span
-                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
+                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
               >⌘</span><span
-                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
+                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
               >N</span></span>
           </button>
         </div>
@@ -34,13 +34,13 @@ import { mount } from "./okkernoot.js";
           >Search</span>
           <button
             data-part="record"
-            class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
+            class="cf-shortcut-rec inline-flex items-center gap-2 h-9 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >
             <span class="cf-keys inline-flex items-center gap-1"><span
-                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
+                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
               >⌘</span><span
-                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
+                class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]"
               >K</span></span>
           </button>
         </div>
@@ -50,13 +50,13 @@ import { mount } from "./okkernoot.js";
           >Start timer</span>
           <button
             data-part="record"
-            class="cf-shortcut-rec inline-flex items-center gap-2 h-8.5 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [font-feature-settings:normal] hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
+            class="cf-shortcut-rec inline-flex items-center gap-2 h-9 min-w-33 py-0 px-2 rounded-(--radius-md) border-0 bg-(--surface-chip) text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast),scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:bg-(--surface-hover) [&.is-rec]:bg-(--surface-raised) [&.is-rec]:shadow-[0_0_0_1px_var(--control-line)] [&.is-rec]:text-(--ink-strong) [&.is-rec]:before:size-[7px] [&.is-rec]:before:rounded-full [&.is-rec]:before:[background:var(--danger)] [&.is-rec]:before:animate-[cf-caret_1s_steps(1)_infinite]"
             type="button"
           >Click to record</button>
         </div>
       </div>
       <p
-        class="text-[13px]/[18px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
+        class="text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
         id="scm"
         style="margin: 10px 0 0; min-height: 18px"
       ></p>
@@ -89,7 +89,7 @@ export class ShortcutRecorder {
           '<span class="cf-keys inline-flex items-center gap-1">' +
           a
             .map(function (k) {
-              return '<span class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-[7px] rounded-[6px] bg-(--surface-raised) text-[12.5px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]">' + k + "</span>";
+              return '<span class="cf-key-c inline-grid items-center justify-items-center min-w-6.5 h-6.5 py-0 px-1.5 rounded-[4px] bg-(--surface-raised) text-[12px]/none font-medium font-(family-name:--font-mono) text-(--ink-strong) animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [&&]:shadow-[0_0_0_1px_var(--line),0_1px_0_var(--line)]">' + k + "</span>";
             })
             .join("") +
           "</span>"

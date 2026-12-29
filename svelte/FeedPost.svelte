@@ -24,19 +24,19 @@
     style="min-height: 640px"
   >
     <article
-      class="w-[min(480px,100%)] text-[15px]/[23px] font-normal text-(--ink) [font-feature-settings:normal]"
+      class="w-[min(480px,100%)] text-[16px]/[24px] font-normal text-(--ink) [font-feature-settings:normal]"
       id="fp"
     >
-      <div class="flex items-center gap-[11px] mb-3">
+      <div class="flex items-center gap-2 mb-3">
         <img
           class="size-10.5 rounded-full object-cover"
           src="https://okkernoot.dev/lib/media/photos/head-joris.jpg"
           alt=""
         >
-        <div style="flex: 1"><b class="block text-[15px]/[20px] font-medium text-(--ink-strong)">Joris Bakker</b><small class="text-[13px]/[18px] font-normal text-(--ink-muted)">2 hours ago</small></div>
+        <div style="flex: 1"><b class="block text-[16px]/[20px] font-medium text-(--ink-strong)">Joris Bakker</b><small class="text-[14px]/[20px] font-normal text-(--ink-muted)">2 hours ago</small></div>
         <button
           data-part="more"
-          class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
+          class="cf-ib relative inline-grid items-center justify-items-center size-9 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-1 data-tip:after:px-2 data-tip:after:rounded-[8px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
           type="button"
           aria-label="More"
           data-do="menu:Save|Copy link|Mute Joris"
@@ -60,7 +60,7 @@
           </svg>
         </button>
       </div>
-      <p class="mx-0 mt-0 mb-3.5">First week with the new oven. The crust finally does what I want, and the apple pie sold out before noon.</p>
+      <p class="mx-0 mt-0 mb-3">First week with the new oven. The crust finally does what I want, and the apple pie sold out before noon.</p>
       <div class="grid grid-cols-[2fr_1fr] grid-rows-[1fr_1fr] gap-1.5 h-82.5 overflow-hidden rounded-[24px]">
         <img
           class="block size-full object-cover first:row-[1_/_3]"
@@ -78,9 +78,9 @@
           alt="Coffee in the shop"
         >
       </div>
-      <div class="flex gap-1 -mx-2.5 mt-2.5 mb-0">
+      <div class="flex gap-1 -mx-2 mt-2 mb-0">
         <button
-          class="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+          class="inline-flex items-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
           data-part="like"
           type="button"
           aria-pressed="false"
@@ -106,7 +106,7 @@
           <span>128</span>
         </button>
         <button
-          class="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+          class="inline-flex items-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
           data-part="comments"
           type="button"
           data-do="toast:Opens the comments"
@@ -127,7 +127,7 @@
             ></path>
           </svg>24</button>
         <button
-          class="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+          class="inline-flex items-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
           data-part="share"
           type="button"
           data-do="copy:https://example.com/p/118"
@@ -146,7 +146,7 @@
             <path d="M20 4 10.5 13.500M20 4l-6 16-3.5-6.500L4 10z"></path>
           </svg>Share</button>
         <button
-          class="inline-flex items-center gap-[7px] h-9.5 py-0 px-3 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer transition-[background-color,color] duration-200 ease-[ease] hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
+          class="inline-flex items-center gap-1.5 h-9 py-0 px-4 rounded-full border-0 bg-transparent bg-none text-[14px]/[20px] font-medium tabular-nums text-(--ink-muted) cursor-pointer [transition:background-color_.2s,color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-sunk) hover:text-(--ink-strong) aria-pressed:text-[#e5484d] last:ml-auto last:aria-pressed:text-(--ink-strong)"
           data-part="save"
           type="button"
           aria-pressed="false"

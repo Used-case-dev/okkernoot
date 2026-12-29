@@ -1,7 +1,7 @@
 /* StepStrip from Okkernoot, https://okkernoot.dev/lib/#/c/StepStrip. Text, data and pictures are samples: put in your own. */
 
-.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
-:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k {text-wrap: pretty; font: 400 16px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #686870; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #1f7a49; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-knob: 0 0 0 .5px rgba(10,10,11,0.06), 0 1px 2px rgba(10,10,11,0.12), 0 3px 8px rgba(10,10,11,0.12); --shadow-card: 0 0 0 1px rgba(10,10,11,0.04), 0 1px 2px rgba(10,10,11,0.04), 0 8px 24px -4px rgba(10,10,11,0.07); --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --shadow-high: 0 0 0 1px rgba(10,10,11,0.05), 0 8px 20px rgba(10,10,11,0.08), 0 32px 64px -8px rgba(10,10,11,0.20); --secondary: #ececee; --on-secondary: #1d1d20;}
 .cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
@@ -20,7 +20,7 @@
 
 .x-strip {
   background: var(--surface);
-  padding: 44px 24px;
+  padding: 48px 24px;
   color: var(--ink-strong);
 }
 .x-strip__v {
@@ -28,7 +28,7 @@
   height: 552px;
   margin: auto;
   background: var(--surface-sunk);
-  border-radius: 20px;
+  border-radius: 24px;
   display: grid;
   grid-template: auto 1fr/210px minmax(0, 1fr);
   overflow: hidden;
@@ -41,16 +41,16 @@
   display: flex;
   align-items: center;
   gap: 20px;
-  font-size: 14.5px;
+  font-size: 14px;
 }
 .x-strip nav b {
   position: absolute;
   left: 0;
   right: 0;
   text-align: center;
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: -.025em;
   pointer-events: none;
 }
 .x-strip nav button:last-child {
@@ -67,7 +67,7 @@
   background: #58d65c;
   display: grid;
   place-items: center;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 500;
 }
 .x-strip__l {
@@ -77,12 +77,12 @@
   justify-content: space-between;
 }
 .x-strip h2 {
-  font-size: 30px;
+  font-size: 32px;
   line-height: 1.1;
 }
 .x-strip__n {
   background: #fbf6a4;
-  padding: 14px;
+  padding: 12px;
   font-size: 14px;
   line-height: 1.4;
   width: 186px;
@@ -119,7 +119,7 @@
 }
 .x-strip li {
   flex: 0 0 calc(100% / var(--c, 3));
-  padding: 26px 20px 78px;
+  padding: 24px 20px 80px;
   display: flex;
   flex-direction: column;
   box-shadow: inset 1px 0 0 #00000012;
@@ -128,10 +128,10 @@
   display: block;
   font-size: 16px;
   font-weight: 500;
-  margin-bottom: 9px;
+  margin-bottom: 8px;
 }
 .x-strip li p {
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.42;
   color: var(--ink-muted);
 }
@@ -150,16 +150,16 @@
   gap: 6px;
 }
 .x-strip__p button {
-  width: 46px;
-  height: 46px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   background: var(--surface-sunk);
   transition:
     opacity 0.3s,
-    background 0.2s;
-}
+    background 0.2s, scale .3s var(--spring);
+} .x-strip__p button:active { scale: .97; }
 .x-strip__p button:hover {
   background: var(--surface-chip);
 }
@@ -174,21 +174,21 @@
 }
 @media (max-width: 760px) {
   .x-strip {
-    padding: 14px 12px;
+    padding: 12px 12px;
   }
   .x-strip__v {
     height: auto;
     grid-template: auto auto auto/1fr;
-    padding-bottom: 22px;
+    padding-bottom: 20px;
   }
   .x-strip nav {
-    padding: 0 18px;
+    padding: 0 16px;
   }
   .x-strip nav [data-w] {
     display: none;
   }
   .x-strip__l {
-    padding: 14px 18px 6px;
+    padding: 12px 16px 6px;
   }
   .x-strip__n {
     display: none;
@@ -199,12 +199,12 @@
   }
   .x-strip li {
     flex: none;
-    padding: 22px 18px;
+    padding: 20px 16px;
     box-shadow: none;
   }
   .x-strip li img {
     height: 190px;
-    margin-top: 18px;
+    margin-top: 16px;
     object-position: 50% 50%;
   }
   .x-strip__p {

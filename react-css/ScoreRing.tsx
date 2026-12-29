@@ -45,18 +45,25 @@ export function ScoreRing() {
       C = 145,
       a = -Math.PI / 2 + 0.16,
       cur = -1,
-      gap = 0.3;
-    function p(t) {
-      return (C + R * Math.cos(t)).toFixed(1) + " " + (C + R * Math.sin(t)).toFixed(1);
+      gap = 0.1;
+    function fan(a, e, m, o) {
+      for (var n = Math.round((e - a) / 0.028), q = "", i = 0; i <= n; i++) {
+        var t = a + ((e - a) * i) / n,
+          c = Math.cos(t),
+          s = Math.sin(t);
+        if (!o && Math.abs(t - m) < 0.13) continue;
+        q += "M" + (C + (R - 14) * c).toFixed(1) + " " + (C + (R - 14) * s).toFixed(1) + "L" + (C + (R + 14) * c).toFixed(1) + " " + (C + (R + 14) * s).toFixed(1);
+      }
+      return q;
     }
     function col(v) {
       return v > 9
-        ? "var(--ink-strong)"
+        ? "var(--data)"
         : v > 8.5
-          ? "var(--ink-muted)"
+          ? "color-mix(in srgb, var(--data) 62%, var(--surface))"
           : v > 7
-            ? "var(--ink-faint)"
-            : "var(--surface-chip)";
+            ? "color-mix(in srgb, var(--data) 40%, var(--surface))"
+            : "var(--ink-faint)";
     }
     s.innerHTML = D.map(function (d, i) {
       var len = ((Math.PI * 2 - gap * D.length) * d[1]) / 100,
@@ -65,27 +72,20 @@ export function ScoreRing() {
         x = C + R * Math.cos(m) - 9,
         y = C + R * Math.sin(m) - 9,
         h =
-          '<path data-part=part data-i="' +
+          '<g data-part=part data-i="' +
           i +
           '" tabindex="0" role="button" aria-label="' +
           d[0] +
           " " +
           d[2] +
-          '" d="M' +
-          p(a) +
-          "A" +
-          R +
-          " " +
-          R +
-          " 0 " +
-          (len > Math.PI ? 1 : 0) +
-          " 1 " +
-          p(e) +
+          '"><path class="hit" d="' +
+          fan(a, e, m, 1) +
+          '"/><path d="' +
+          fan(a, e, m) +
           '" stroke="' +
           col(d[2]) +
-          '"/><g class="ic" stroke="' +
-          (d[2] > 8.5 ? "var(--surface)" : "var(--ink-strong)") +
-          '" transform="translate(' +
+          '"/></g><g class="ic" stroke="var(--ink-strong)" ' +
+          'transform="translate(' +
           x.toFixed(1) +
           " " +
           y.toFixed(1) +
@@ -115,7 +115,7 @@ export function ScoreRing() {
   }), []);
   return (
     <div className="okk" data-okk="ScoreRing" ref={root}>
-      <div className="cf-mid" style={{ minHeight: "460px", gap: "14px" }}>
+      <div className="cf-mid" style={{ minHeight: "460px", gap: "12px" }}>
         <div className="cf-hscore" id="hs">
           <svg viewBox="0 0 290 290" />
           <div className="cf-hscore__c" aria-live="polite">

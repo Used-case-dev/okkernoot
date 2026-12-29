@@ -18,11 +18,11 @@
 
 <div class="okk" data-okk="TextShimmer" use:start>
   <div
-    class="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:focus-visible]:rounded-[10px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
+    class="x-wp grid items-center justify-items-center w-full min-h-120 py-12 px-8 max-[600px]:py-8 max-[600px]:px-5 max-[600px]:min-h-105 [&_button]:p-0 [&_button]:border-0 [&_button]:[font:inherit] [&_button]:inline [&_button]:bg-transparent [&_button]:bg-none [&_button]:[letter-spacing:inherit] [&_button]:text-(--ink-strong) [&_button]:cursor-pointer [&_button]:whitespace-nowrap [&_button]:[-webkit-tap-highlight-color:transparent] [&_p.is-on]:text-(--ink-faint) [&_button:active]:opacity-72 [&_button:focus-visible]:rounded-[8px] [&_button:focus-visible]:[outline:1px_solid_var(--ink-strong)] [&&_button:focus-visible]:[outline-offset:4px]"
     id="x-wp"
   >
     <p
-      class="w-full max-w-225 m-0 font-normal tracking-[-.05em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,60px)]/[1.26] motion-reduce:transition-none!"
+      class="w-full max-w-225 m-0 font-normal tracking-[-.045em] text-(--ink-strong) transition-[color] duration-500 ease-[ease] [font-feature-settings:normal] text-[length:clamp(32px,5.4vw,64px)]/[1.26] motion-reduce:transition-none!"
     >A small <button class="motion-reduce:transition-none!" data-part="photo" type="button" aria-expanded="false"><i
           class="relative inline-block w-0 h-[.92em] m-0 overflow-hidden rounded-[.2em] [vertical-align:-.13em] transition-[width,margin] duration-700 ease-(--spring) [button[aria-expanded=true]_&]:my-0 [button[aria-expanded=true]_&]:w-[1.72em] [button[aria-expanded=true]_&]:mr-[.16em] [button[aria-expanded=true]_&]:ml-[.04em] motion-reduce:transition-none!"
         >

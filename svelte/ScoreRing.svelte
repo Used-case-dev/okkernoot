@@ -2,6 +2,7 @@
 <script>
   import { mount } from "./okkernoot.js";
   import "./okkernoot.css";
+  import "./ScoreRing.css";
 
   /* Runs when the element is on the page, and stops when it is gone. */
   function start(root) {
@@ -42,18 +43,25 @@
         C = 145,
         a = -Math.PI / 2 + 0.16,
         cur = -1,
-        gap = 0.3;
-      function p(t) {
-        return (C + R * Math.cos(t)).toFixed(1) + " " + (C + R * Math.sin(t)).toFixed(1);
+        gap = 0.1;
+      function fan(a, e, m, o) {
+        for (var n = Math.round((e - a) / 0.028), q = "", i = 0; i <= n; i++) {
+          var t = a + ((e - a) * i) / n,
+            c = Math.cos(t),
+            s = Math.sin(t);
+          if (!o && Math.abs(t - m) < 0.13) continue;
+          q += "M" + (C + (R - 14) * c).toFixed(1) + " " + (C + (R - 14) * s).toFixed(1) + "L" + (C + (R + 14) * c).toFixed(1) + " " + (C + (R + 14) * s).toFixed(1);
+        }
+        return q;
       }
       function col(v) {
         return v > 9
-          ? "var(--ink-strong)"
+          ? "var(--data)"
           : v > 8.5
-            ? "var(--ink-muted)"
+            ? "color-mix(in srgb, var(--data) 62%, var(--surface))"
             : v > 7
-              ? "var(--ink-faint)"
-              : "var(--surface-chip)";
+              ? "color-mix(in srgb, var(--data) 40%, var(--surface))"
+              : "var(--ink-faint)";
       }
       s.innerHTML = D.map(function (d, i) {
         var len = ((Math.PI * 2 - gap * D.length) * d[1]) / 100,
@@ -62,27 +70,20 @@
           x = C + R * Math.cos(m) - 9,
           y = C + R * Math.sin(m) - 9,
           h =
-            '<path data-part=part data-i="' +
+            '<g data-part=part data-i="' +
             i +
             '" tabindex="0" role="button" aria-label="' +
             d[0] +
             " " +
             d[2] +
-            '" d="M' +
-            p(a) +
-            "A" +
-            R +
-            " " +
-            R +
-            " 0 " +
-            (len > Math.PI ? 1 : 0) +
-            " 1 " +
-            p(e) +
+            '"><path class="hit [.cf-hscore_[data-i]_&]:stroke-transparent [.cf-hscore_[data-i]_&]:stroke-6" d="' +
+            fan(a, e, m, 1) +
+            '"/><path d="' +
+            fan(a, e, m) +
             '" stroke="' +
             col(d[2]) +
-            '"/><g class="ic [.cf-hscore_&]:pointer-events-none [.cf-hscore_&]:fill-none [.cf-hscore_&]:[stroke-width:1.8] [.cf-hscore_&]:[stroke-linecap:round] [.cf-hscore_&]:[stroke-linejoin:round]" stroke="' +
-            (d[2] > 8.5 ? "var(--surface)" : "var(--ink-strong)") +
-            '" transform="translate(' +
+            '"/></g><g class="ic [.cf-hscore_&]:pointer-events-none [.cf-hscore_&]:fill-none [.cf-hscore_&]:[stroke-width:1.8] [.cf-hscore_&]:[stroke-linecap:round] [.cf-hscore_&]:[stroke-linejoin:round]" stroke="var(--ink-strong)" ' +
+            'transform="translate(' +
             x.toFixed(1) +
             " " +
             y.toFixed(1) +
@@ -116,28 +117,28 @@
 <div class="okk" data-okk="ScoreRing" use:start>
   <div
     class="grid grid-cols-[minmax(0,1fr)] items-center justify-items-center content-center gap-6 py-10 px-5 overflow-x-clip"
-    style="min-height: 460px; gap: 14px"
+    style="min-height: 460px; gap: 12px"
   >
     <div
-      class="cf-hscore relative size-72.5 [&_svg]:overflow-visible [&_svg]:size-full [&_path[data-i]]:fill-none [&_path[data-i]]:stroke-30 [&_path[data-i]]:[stroke-linecap:round] [&_path[data-i]]:cursor-pointer [&_path[data-i]]:[transition:stroke_.2s,stroke-width_.25s] [&_path.on[data-i]]:stroke-35"
+      class="cf-hscore relative size-72.5 [&_svg]:overflow-visible [&_svg]:size-full [&_[data-i]]:cursor-pointer [&_[data-i]]:outline-none [&_[data-i]_path]:fill-none [&_[data-i]_path]:stroke-1 [&_[data-i]_path]:origin-[145px_145px] [&_[data-i]_path]:transition-[scale] [&_[data-i]_path]:duration-300 [&_[data-i]_path]:ease-(--ease-out)"
       id="hs"
     >
       <svg viewBox="0 0 290 290"></svg>
       <div
-        class="absolute inset-0 grid justify-items-center text-[14px]/[20px] font-normal text-(--ink-muted) [place-content:center] pointer-events-none [font-feature-settings:normal] [&_b]:text-[64px]/[64px] [&_b]:font-normal [&_b]:tracking-[-.042em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:[font-feature-settings:normal]"
+        class="absolute inset-0 grid justify-items-center text-[14px]/[20px] font-normal text-(--ink-muted) [place-content:center] pointer-events-none [font-feature-settings:normal] [&_b]:text-[64px]/[64px] [&_b]:font-normal [&_b]:tracking-[-.045em] [&_b]:text-(--ink-strong) [&_b]:tabular-nums [&_b]:[font-feature-settings:normal]"
         aria-live="polite"
       ><b></b><span></span></div>
     </div>
     <div style="display: flex; gap: 8px">
       <button
         data-part="plan-check-up"
-        class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+        class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
         type="button"
         data-do="busy:Planned for Monday"
       >Plan a check-up</button>
       <button
         data-part="share"
-        class="cf-ib relative inline-grid items-center justify-items-center size-8 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease] hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-[5px] data-tip:after:px-[9px] data-tip:after:rounded-[7px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
+        class="cf-ib relative inline-grid items-center justify-items-center size-9 rounded-(--radius-md) border-0 bg-transparent text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast)_ease,color_var(--dur-fast)_ease,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover) hover:text-(--ink-strong) aria-pressed:bg-(--surface-hover) aria-pressed:text-(--ink-strong) focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] data-tip:after:py-1 data-tip:after:px-2 data-tip:after:rounded-[8px] data-tip:after:text-[12px]/[16px] data-tip:after:content-[attr(data-tip)] data-tip:after:absolute data-tip:after:left-1/2 data-tip:after:bottom-[calc(100%_+_8px)] data-tip:after:transform-[translate(-50%,4px)] data-tip:after:bg-(--action) data-tip:after:text-(--on-action) data-tip:after:font-medium data-tip:after:whitespace-nowrap data-tip:after:opacity-0 data-tip:after:pointer-events-none data-tip:after:[transition:opacity_var(--dur-fast)_ease,transform_var(--dur-base)_var(--ease-out)] [&&]:data-tip:after:[transition-delay:0s] data-tip:after:z-5 data-tip:after:[font-feature-settings:normal] [&.is-tip]:after:opacity-100 [&.is-tip]:after:transform-[translate(-50%,0)] [&.is-tip]:after:[transition-delay:0s] [&&]:data-[tip-side=bottom]:after:transform-[translate(-50%,-4px)] [&&]:data-[tip-side=bottom]:after:bottom-auto data-[tip-side=bottom]:after:top-[calc(100%_+_8px)] [&&]:data-[tip-align=start]:after:left-0 [&&&]:data-[tip-align=start]:after:transform-[translate(0,4px)] [&&]:data-[tip-align=end]:after:left-auto data-[tip-align=end]:after:right-0 [&&&]:data-[tip-align=end]:after:transform-[translate(0,4px)] hover:data-tip:after:opacity-100 [&&]:hover:data-tip:after:transform-[translate(-50%,0)] [&&]:hover:data-tip:after:[transition-delay:350ms] focus-visible:data-tip:after:opacity-100 [&&]:focus-visible:data-tip:after:transform-[translate(-50%,0)] [&&]:focus-visible:data-tip:after:[transition-delay:350ms] [&&&]:hover:data-tip-align:after:transform-[translate(0,0)] [&&&]:focus-visible:data-tip-align:after:transform-[translate(0,0)] [[data-touch]_&[data-tip]]:after:hidden [[data-tips]_&[data-tip]:not(.is-tip)]:after:hidden"
         type="button"
         data-do="copy:https://score.example.com/sophie"
         aria-label="Share"

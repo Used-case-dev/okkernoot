@@ -5,7 +5,7 @@ import { styles } from "./okkernoot.js";
 const ready = styles(import.meta.url, "okkernoot.css", "FormFields.css");
 
 const HTML = `
-  <div class="cf-col" style="gap: 18px; width: 100%; max-width: 400px; margin: 0 auto; box-sizing: border-box">
+  <div class="cf-col" style="gap: 16px; width: 100%; max-width: 400px; margin: 0 auto; box-sizing: border-box">
     <div class="cf-field"><label>Name</label><input data-part="name" class="cf-input" value="Project framework"></div>
     <div class="cf-field">
       <label>Category</label>

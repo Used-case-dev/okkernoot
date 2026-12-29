@@ -38,7 +38,7 @@ export function UptimeStatus() {
           "</title></rect>";
       }
       return (
-        '<div class="cf-svc py-3 px-0 [.cf-svc+&]:shadow-[0_-1px_0_var(--line)]"><div class="cf-svc-h flex items-center justify-between mb-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [&_span]:text-[12.5px] [&_span]:text-(--ink-muted) [&_span]:tabular-nums">' +
+        '<div class="cf-svc py-3 px-0 [.cf-svc+&]:shadow-[0_-1px_0_var(--line)]"><div class="cf-svc-h flex items-center justify-between mb-2 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal] [&_span]:text-[12px] [&_span]:text-(--ink-muted) [&_span]:tabular-nums">' +
         s[0] +
         "<span>" +
         s[1] +
@@ -56,30 +56,30 @@ export function UptimeStatus() {
         style={{ padding: "22px 28px", width: "100%", maxWidth: "820px", margin: "0 auto", boxSizing: "border-box" }}
       >
         <div
-          className="flex items-center gap-3 mb-5.5 py-4.5 px-5 rounded-(--radius-xl) bg-(--surface-sunk) text-[17px]/[24px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+          className="flex items-center gap-3 mb-5 py-4 px-5 rounded-(--radius-xl) bg-(--surface-sunk) text-[16px]/[24px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
         >
           <i
             className="size-2.5 rounded-full bg-(--success) shadow-[0_0_0_1px_color-mix(in_srgb,var(--success)_20%,transparent)]"
-          />Everything works<small className="ml-auto text-[12.5px] text-(--ink-muted)">Updated 19:58</small>
+          />Everything works<small className="ml-auto text-[12px] text-(--ink-muted)">Updated 19:58</small>
         </div>
         <div id="upl" />
         <div
-          className="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          className="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style={{ margin: "22px 0 6px" }}
         >
           Last problem
         </div>
         <div
-          className="relative pl-7 before:inset-y-2.5 before:absolute before:left-[7px] before:w-px before:[background:var(--line)]"
+          className="relative pl-8 before:inset-y-2.5 before:absolute before:left-[7px] before:w-px before:[background:var(--line)]"
         >
           <div
-            className="relative px-0 pt-3.5 pb-1.5 text-[15px]/[24px] font-medium text-(--ink-strong) [font-feature-settings:normal] before:size-[7px] before:rounded-full before:absolute before:-left-6 before:top-[23px] before:bg-(--ink-faint)"
+            className="relative px-0 pt-3 pb-1.5 text-[16px]/[24px] font-medium text-(--ink-strong) [font-feature-settings:normal] before:size-[7px] before:rounded-full before:absolute before:-left-6 before:top-[23px] before:bg-(--ink-faint)"
           >
             December 12
           </div>
           <div
             data-part="event"
-            className="relative flex items-center gap-3 w-fit max-w-[calc(100%_+_10px)] -ml-2.5 py-[9px] px-2.5 rounded-(--radius-md) text-[14.5px]/[22px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] before:size-[5px] before:rounded-full before:absolute before:left-[-15px] before:top-1/2 before:mt-[-2.5px] before:bg-(--ink-faint) before:[transition:background-color_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:before:bg-(--ink-strong) hover:before:transform-[scale(1.5)]"
+            className="relative flex items-center gap-3 w-fit max-w-[calc(100%_+_8px)] -ml-2 p-2 rounded-(--radius-md) text-[14px]/[20px] font-normal text-(--ink-muted) cursor-pointer [transition:background-color_var(--dur-fast),color_var(--dur-fast)] [font-feature-settings:normal] before:size-[5px] before:rounded-full before:absolute before:left-[-15px] before:top-1/2 before:mt-[-2.5px] before:bg-(--ink-faint) before:[transition:background-color_var(--dur-fast),transform_var(--dur-base)_var(--ease-spring)] hover:bg-(--surface-hover) hover:text-(--ink-strong) hover:before:bg-(--ink-strong) hover:before:transform-[scale(1.5)]"
           >
             Bookings were slow for 14 minutes. Solved by clearing a full queue.<time className="ml-1 text-[12px]/[16px] font-normal text-(--ink-faint) tabular-nums">09:12</time>
           </div>

@@ -35,7 +35,7 @@ export function BoardingPass() {
           "B 07",
           "4C",
           "10:50",
-          "#e4572e",
+          "#c64c28",
           "#fff",
           "SL 902",
           "Economy plus",
@@ -177,7 +177,7 @@ export function BoardingPass() {
         d[3] +
         ", " +
         d[12] +
-        '<br><button data-part=add-to-wallet type="button" class="cf-btn cf-btn--soft" style="margin-top:10px;height:32px" data-do="toast:Added to your wallet">Add to wallet</button></span></div>';
+        '<br><button data-part=add-to-wallet type="button" class="cf-btn cf-btn--soft" style="margin-top:10px;height:36px" data-do="toast:Added to your wallet">Add to wallet</button></span></div>';
       s.appendChild(c);
     }
     f.onclick = function () {

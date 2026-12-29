@@ -29,7 +29,7 @@ export function ReferralCard() {
   }), []);
   return (
     <div className="okk" data-okk="ReferralCard" ref={root}>
-      <div className="cf-sbx cf-refc" id="rf" style={{ maxWidth: "640px" }}>
+      <div className="cf-sbx cf-refc" id="rf" style={{ maxWidth: "680px" }}>
         <div>
           <h2>A month for them, a month for you</h2>
           <p aria-live="polite">Lina and Joris came through you. That is two months free.</p>

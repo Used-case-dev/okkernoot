@@ -6,7 +6,7 @@ const ready = styles(import.meta.url, "okkernoot.css", "HoldToConfirm.css");
 
 const HTML = `
   <div class="cf-mid" style="min-height: 340px">
-    <div style="display: grid; gap: 18px; justify-items: center">
+    <div style="display: grid; gap: 16px; justify-items: center">
       <div class="cf-holdc" data-ic="trash" data-l="Delete project" data-ok="Deleted"></div>
       <div class="cf-holdc" data-ic="globe" data-l="Hold to publish" data-ok="Live" style="--c: var(--action)"></div>
     </div>

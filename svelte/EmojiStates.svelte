@@ -14,7 +14,7 @@
             w = btn.offsetWidth;
           btn.dataset.busy = "1";
           btn.style.minWidth = w + "px";
-          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+          btn.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
           setTimeout(function () {
             btn.innerHTML = html;
             btn.style.minWidth = "";
@@ -143,7 +143,7 @@
   <div style="padding: 24px">
     <div class="grid grid-cols-12 gap-4 font-(family-name:--font-sans) max-[560px]:gap-3">
       <article
-        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
       >
         <div class="flex [&&&]:flex-col [&&&]:flex-1">
           <img
@@ -156,12 +156,12 @@
             draggable="false"
           >
           <h3
-            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[26px] tracking-[-.022em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
+            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
           >All read</h3>
         </div>
       </article>
       <article
-        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
         data-em-state="empty"
       >
         <div class="flex [&&&]:flex-col [&&&]:flex-1" data-when="empty">
@@ -175,12 +175,12 @@
             draggable="false"
           >
           <h3
-            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[26px] tracking-[-.022em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
+            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
           >Nothing found for lamp</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
               data-part="clear-the-search"
-              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
               type="button"
               data-em-to="clear"
             >Clear the search</button>
@@ -197,12 +197,12 @@
             draggable="false"
           >
           <h3
-            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[26px] tracking-[-.022em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
+            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
           >48 products</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
               data-part="search-again"
-              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
               type="button"
               data-em-to="empty"
             >Search again</button>
@@ -210,7 +210,7 @@
         </div>
       </article>
       <article
-        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6.5 overflow-hidden rounded-[28px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+        class="cf-ec cf-ec--mid relative flex flex-col col-span-4 min-w-0 min-h-74 p-6 overflow-hidden rounded-[24px] bg-(--surface-sunk) text-(--ink) text-center isolate max-[960px]:min-h-62.5 max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
         data-em-state="off"
       >
         <div class="flex [&&&]:flex-col [&&&]:flex-1" data-when="off">
@@ -224,12 +224,12 @@
             draggable="false"
           >
           <h3
-            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[26px] tracking-[-.022em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
+            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
           >No connection</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
               data-part="option"
-              class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
+              class="inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
               type="button"
               data-em-to="on"
               data-em-busy
@@ -247,12 +247,12 @@
             draggable="false"
           >
           <h3
-            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[26px] tracking-[-.022em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
+            class="mx-0 mb-auto mt-4 font-normal font-(family-name:--font-sans) text-(--ink-strong) text-balance text-[20px]/[28px] tracking-[-.02em] [font-feature-settings:normal] [&:has(+.cf-ec-acts)]:mb-0"
           >You are online again</h3>
           <div class="cf-ec-acts flex flex-wrap items-center justify-center gap-4 min-h-9.5 mt-3 mb-auto">
             <button
               data-part="disconnect"
-              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer transition-[color] duration-150 ease-[ease] [font-feature-settings:normal] hover:text-(--ink-strong)"
+              class="py-1 px-0 border-0 bg-transparent bg-none text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) cursor-pointer [transition:color_.15s,scale_.3s_var(--spring)] [font-feature-settings:normal] active:scale-97 hover:text-(--ink-strong)"
               type="button"
               data-em-to="off"
             >Disconnect</button>
@@ -260,9 +260,9 @@
         </div>
       </article>
       <article
-        class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_0%_100%,#ffc983_0%,transparent_70%),radial-gradient(80%_80%_at_100%_0%,#fff3cf_0%,transparent_70%),linear-gradient(#ffe3ae,#ffe3ae)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+        class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_0%_100%,#ffc983_0%,transparent_70%),radial-gradient(80%_80%_at_100%_0%,#fff3cf_0%,transparent_70%),linear-gradient(#ffe3ae,#ffe3ae)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
       >
-        <div class="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5">
+        <div class="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3">
           <img
             class="block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
             src="https://okkernoot.dev/lib/media/emoji3d/glass/map.webp"
@@ -274,12 +274,12 @@
           >
           <div class="flex-1 min-w-0">
             <h3
-              class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] max-[560px]:text-[20px]/[25px]"
+              class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] max-[560px]:text-[20px]/[24px]"
             >This page has moved</h3>
-            <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
+            <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4">
               <button
                 data-part="option"
-                class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
+                class="inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                 type="button"
                 aria-pressed="false"
                 data-em-press
@@ -289,9 +289,9 @@
         </div>
       </article>
       <article
-        class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6.5 overflow-hidden rounded-[28px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_100%_100%,#8fd9c4_0%,transparent_72%),radial-gradient(80%_80%_at_0%_0%,#f3f8d8_0%,transparent_70%),linear-gradient(#cdeee1,#cdeee1)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
+        class="cf-ec relative flex flex-col col-span-6 min-w-0 p-6 overflow-hidden rounded-[24px] text-(--ink) isolate [--ink:#1d1d20] [--ink-strong:#0a0a0b] [--ink-muted:rgba(10,10,11,.64)] [--surface-chip:rgba(255,255,255,.62)] [--surface-hover:rgba(255,255,255,.9)] [background:radial-gradient(90%_80%_at_100%_100%,#8fd9c4_0%,transparent_72%),radial-gradient(80%_80%_at_0%_0%,#f3f8d8_0%,transparent_70%),linear-gradient(#cdeee1,#cdeee1)] max-[560px]:p-5 max-[560px]:rounded-[24px] [&&>[data-when]]:flex [&>[data-when]]:flex-col [&>[data-when]]:flex-1 [&>[data-when]]:animate-[cf-em-in_.42s_var(--ease-out)_both] [&.is-nudge]:animate-[cf-em-nudge_.4s_var(--ease-out)] max-[960px]:col-span-12 after:inset-0 after:absolute after:-z-1 after:pointer-events-none after:[background-image:var(--grain)] after:opacity-30 after:mix-blend-soft-light [&_button:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_button:focus-visible]:[outline-offset:2px] [&&_[role]:focus-visible]:[outline:1px_solid_#0a0a0b] [&&_[role]:focus-visible]:[outline-offset:2px] motion-reduce:animate-none! motion-reduce:transition-none! motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! [&>[data-when][hidden]]:hidden!"
       >
-        <div class="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3.5">
+        <div class="flex-1 flex! flex-row! items-center gap-6 max-[560px]:gap-3">
           <img
             class="block flex-none my-0 mr-0 -ml-2 object-contain select-none pointer-events-none [transition:transform_.5s_var(--ease-out),opacity_.2s,filter_.5s] max-[560px]:size-24 motion-reduce:animate-none! motion-reduce:transition-none!"
             src="https://okkernoot.dev/lib/media/emoji3d/glass/receipt.webp"
@@ -303,15 +303,15 @@
           >
           <div class="flex-1 min-w-0">
             <h3
-              class="m-0 text-[24px]/[29px] font-normal font-(family-name:--font-sans) tracking-[-.03em] text-(--ink-strong) text-balance [font-feature-settings:normal] max-[560px]:text-[20px]/[25px]"
+              class="m-0 text-[24px]/[28px] font-normal font-(family-name:--font-sans) tracking-[-.025em] text-(--ink-strong) text-balance [font-feature-settings:normal] max-[560px]:text-[20px]/[24px]"
             >Paid</h3>
             <p
-              class="mx-0 mt-1.5 mb-0 text-[14.5px]/[21px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
+              class="mx-0 mt-1.5 mb-0 text-[14px]/[20px] font-normal font-(family-name:--font-sans) text-(--ink-muted) [font-feature-settings:normal]"
             >$64.00 on December 21.</p>
-            <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4.5">
+            <div class="cf-ec-acts flex flex-wrap items-center gap-4 mt-4">
               <button
                 data-part="option"
-                class="inline-flex items-center justify-center gap-(--space-2) h-9.5 py-0 px-4 rounded-(--radius-pill) border-0 text-[13.5px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
+                class="inline-flex items-center justify-center gap-(--space-2) h-9 py-0 px-4 rounded-(--radius-pill) border-0 text-[14px]/[20px] font-medium font-(family-name:--font-sans) whitespace-nowrap no-underline cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none [&.is-done]:bg-(--accent-soft) [&.is-done]:text-(--accent-ink) [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)] [&&&]:bg-(--surface-chip) [&&&]:text-(--ink-strong) [&&]:hover:bg-(--surface-hover)"
                 type="button"
                 aria-pressed="false"
                 data-em-press

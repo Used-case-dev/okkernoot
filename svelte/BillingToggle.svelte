@@ -42,9 +42,9 @@
 </script>
 
 <div class="okk" data-okk="BillingToggle" use:start>
-  <div style="padding: 32px 28px" class="flex flex-col items-center gap-4.5" id="bil">
+  <div style="padding: 32px 28px" class="flex flex-col items-center gap-4" id="bil">
     <div
-      class="cf-seg relative inline-flex justify-self-start w-fit p-[3px] rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3.5 [&_button]:border-0 [&_button]:text-[13px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7.5 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button[aria-pressed=true]]:text-(--accent-ink)"
+      class="cf-seg relative inline-flex justify-self-start w-fit p-1 rounded-(--radius-pill) bg-(--surface-chip) max-[720px]:max-w-full max-[720px]:overflow-x-auto max-[720px]:[scrollbar-width:none] [&_button]:py-0 [&_button]:px-3 [&_button]:border-0 [&_button]:text-[14px]/[20px] [&_button]:relative [&_button]:z-1 [&_button]:font-medium [&_button]:h-7 [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button]:[transition:color_var(--dur-base),scale_.3s_var(--spring)] [&_button]:[font-feature-settings:normal] [&_button]:rounded-(--radius-pill) max-[720px]:[&_button]:whitespace-nowrap max-[720px]:[&_button]:flex-none [&_button:focus-visible]:outline-none [&_button:focus-visible]:shadow-[0_0_0_1px_var(--ink-strong)] [&_button:active]:scale-97 [&_button[aria-pressed=true]]:text-(--accent-ink)"
       role="group"
     >
       <button data-part="monthly" aria-pressed="true" data-p="m">Monthly</button>
@@ -53,11 +53,11 @@
     <div
       class="flex items-baseline gap-2 [&_span]:text-[14px]/[20px] [&_span]:font-normal [&_span]:text-(--ink-muted) [&_span]:[font-feature-settings:normal] [&_b.is-out]:animate-[cf-num-out_180ms_var(--ease-out)_forwards] [&&_b.is-in]:animate-[cf-num-in_360ms_var(--ease-out)_backwards]"
     ><b
-        class="inline-block text-[56px]/none font-light tracking-[-.04em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
+        class="inline-block text-[64px]/none font-light tracking-[-.045em] text-(--ink-strong) tabular-nums [font-feature-settings:normal]"
         id="bilp"
       >$24</b><span>per month</span></div>
     <p
-      class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+      class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
       id="bils"
       style="margin: 0"
     >Cancel any month</p>

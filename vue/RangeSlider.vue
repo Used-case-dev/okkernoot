@@ -69,32 +69,32 @@ onBeforeUnmount(() => stop?.());
     <div style="padding: 28px; width: 100%; max-width: 460px; margin: 0 auto; box-sizing: border-box">
       <div style="display: flex; align-items: baseline; margin-bottom: 14px">
         <div
-          class="m-0 text-[19px]/[26px] font-medium tracking-[-.01em] text-(--ink-strong) [font-feature-settings:normal]"
+          class="m-0 text-[20px]/[28px] font-medium tracking-[-.02em] text-(--ink-strong) [font-feature-settings:normal]"
           style="font-size: 16px; margin-right: auto"
         >Price per night</div>
         <span
-          class="text-[13px]/[18px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
           id="rgv"
         ></span>
       </div>
       <div
-        class="flex items-end gap-[3px] h-16 mb-1.5 [&_i]:rounded-t-[2px] [&_i]:rounded-b-none [&_i]:flex-1 [&_i]:bg-(--surface-chip) [&_i]:[transition:background-color_var(--dur-base)] [&_i.in]:bg-(--ink-muted)"
+        class="flex items-end gap-0.5 h-16 mb-1.5 [&_i]:rounded-t-[2px] [&_i]:rounded-b-none [&_i]:flex-1 [&_i]:bg-(--surface-chip) [&_i]:[transition:background-color_var(--dur-base)] [&_i]:[-webkit-mask:linear-gradient(#000_0_0)_50%_0_/_1px_100%_no-repeat] [&_i]:[mask:linear-gradient(#000_0_0)_50%_0_/_1px_100%_no-repeat] [&_i.in]:bg-(--ink-muted)"
         id="hist"
       ></div>
       <div
-        class="relative h-8 [&_input]:m-0 [&_input]:inset-0 [&_input]:absolute [&_input]:w-full [&_input]:appearance-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pointer-events-none [&_input::-webkit-slider-thumb]:rounded-[11px] [&_input::-webkit-slider-thumb]:[-webkit-appearance:none] [&_input::-webkit-slider-thumb]:pointer-events-auto [&_input::-webkit-slider-thumb]:w-8 [&_input::-webkit-slider-thumb]:h-5.5 [&_input::-webkit-slider-thumb]:bg-white [&_input::-webkit-slider-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.1),0_1px_2px_rgba(10,10,11,.1),0_4px_12px_rgba(10,10,11,.16)] [&_input::-webkit-slider-thumb]:cursor-grab [&_input::-webkit-slider-thumb]:transition-[transform] [&_input::-webkit-slider-thumb]:duration-350 [&_input::-webkit-slider-thumb]:ease-(--ease-spring) [&_input::-webkit-slider-thumb:active]:transform-[scale(1.16)] [&_input::-webkit-slider-thumb:active]:cursor-grabbing [&_input::-moz-range-thumb]:rounded-[11px] [&_input::-moz-range-thumb]:border-0 [&_input::-moz-range-thumb]:pointer-events-auto [&_input::-moz-range-thumb]:w-8 [&_input::-moz-range-thumb]:h-5.5 [&_input::-moz-range-thumb]:bg-white [&_input::-moz-range-thumb]:shadow-[0_0_0_.5px_rgba(10,10,11,.1),0_1px_2px_rgba(10,10,11,.1),0_4px_12px_rgba(10,10,11,.16)] [&_input::-moz-range-thumb]:cursor-grab"
+        class="relative h-8 [&_input]:m-0 [&_input]:inset-0 [&_input]:absolute [&_input]:w-full [&_input]:appearance-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:pointer-events-none [&_input::-webkit-slider-thumb]:rounded-full [&_input::-webkit-slider-thumb]:[-webkit-appearance:none] [&_input::-webkit-slider-thumb]:pointer-events-auto [&_input::-webkit-slider-thumb]:w-8 [&_input::-webkit-slider-thumb]:h-5.5 [&_input::-webkit-slider-thumb]:bg-white [&_input::-webkit-slider-thumb]:shadow-(--shadow-knob) [&_input::-webkit-slider-thumb]:cursor-grab [&_input::-webkit-slider-thumb]:transition-[transform] [&_input::-webkit-slider-thumb]:duration-350 [&_input::-webkit-slider-thumb]:ease-(--ease-spring) [&_input::-webkit-slider-thumb:active]:transform-[scale(1.16)] [&_input::-webkit-slider-thumb:active]:cursor-grabbing [&_input::-moz-range-thumb]:rounded-full [&_input::-moz-range-thumb]:border-0 [&_input::-moz-range-thumb]:pointer-events-auto [&_input::-moz-range-thumb]:w-8 [&_input::-moz-range-thumb]:h-5.5 [&_input::-moz-range-thumb]:bg-white [&_input::-moz-range-thumb]:shadow-(--shadow-knob) [&_input::-moz-range-thumb]:cursor-grab"
         id="rg"
       >
         <div
-          class="absolute inset-x-0 top-[13px] h-1.5 rounded-[3px] bg-[color-mix(in_srgb,var(--ink-strong)_11%,transparent)]"
+          class="absolute inset-x-0 top-[15px] h-px bg-[color-mix(in_srgb,var(--ink-strong)_24%,transparent)]"
         ></div>
-        <div class="cf-range-fill absolute top-[13px] h-1.5 bg-(--ink-strong)"></div>
+        <div class="cf-range-fill absolute top-[15px] h-px bg-(--ink-strong)"></div>
         <input data-part="minimum" type="range" min="0" max="300" step="5" value="60" aria-label="Minimum">
         <input data-part="maximum" type="range" min="0" max="300" step="5" value="180" aria-label="Maximum">
       </div>
       <div
         style="display: flex; justify-content: space-between; margin-top: 6px"
-        class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+        class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
       >
         <span>$0</span>
         <span>$300 or more</span>
@@ -102,14 +102,14 @@ onBeforeUnmount(() => stop?.());
       <div style="display: flex; align-items: center; gap: 16px; margin-top: 22px">
         <button
           data-part="clear"
-          class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+          class="inline-flex items-center gap-(--space-2) h-auto py-0.5 px-0 rounded-(--radius-pill) border-0 bg-transparent bg-none text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--ink-strong) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-transparent hover:bg-none hover:[text-decoration:underline] hover:[text-underline-offset:3px] [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           id="rgx"
           style="margin-right: auto"
         >Clear</button>
         <button
           data-part="show"
-          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[13.5px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
+          class="inline-flex items-center gap-(--space-2) h-(--control-height) py-0 px-4 rounded-(--radius-pill) border-0 bg-(--action) text-[14px]/[20px] font-medium whitespace-nowrap no-underline text-(--on-action) cursor-pointer [transition:background-color_.2s_var(--ease-out),opacity_.2s_var(--ease-out),transform_.45s_var(--spring)] [font-feature-settings:normal] active:transform-[scale(.98)] disabled:opacity-40 disabled:pointer-events-none hover:bg-(--action) [&&]:hover:opacity-88 [&[hidden]]:hidden active:[transition-duration:.09s] focus-visible:outline-none focus-visible:shadow-[0_0_0_1px_var(--ink-strong)]"
           type="button"
           id="rgb"
           data-do="toast:Shows the stays"

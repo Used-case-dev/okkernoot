@@ -24,7 +24,7 @@ export function PageLogin() {
         return i[1].focus();
       }
       o.textContent = "";
-      b.innerHTML = '<span class="cf-spin size-3.5 rounded-full border-[length:1.5px] border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
+      b.innerHTML = '<span class="cf-spin size-3.5 rounded-full border border-solid border-t-current border-r-transparent border-b-current border-l-current animate-[cf-spin_.7s_linear_infinite]"></span>';
       setTimeout(function () {
         b.textContent = "Welcome back";
         setTimeout(function () {
@@ -36,23 +36,23 @@ export function PageLogin() {
   return (
     <div className="okk" data-okk="PageLogin" ref={root}>
       <main
-        className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] min-h-screen p-3.5 bg-(--surface) text-[15px]/[22px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:grid-cols-[1fr] [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-[16px] [&_input]:border-0 [&_input]:text-[15px]/[20px] [&_input]:h-12 [&_input]:bg-(--surface-chip) [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:transition-[background-color,box-shadow] [&_input]:duration-200 [&_input]:ease-[ease] [&_output]:text-(--danger) [&_output]:text-[14px] [&_input:focus]:bg-(--surface-raised) [&_input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
+        className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] min-h-screen p-3 bg-(--surface) text-[16px]/[24px] font-normal text-(--ink-muted) [font-feature-settings:normal] max-[800px]:grid-cols-[1fr] [&_input]:py-0 [&_input]:px-4 [&_input]:rounded-[16px] [&_input]:border-0 [&_input]:text-[16px]/[20px] [&_input]:h-11 [&_input]:bg-(--surface-chip) [&_input]:font-normal [&_input]:text-(--ink-strong) [&_input]:outline-none [&_input]:transition-[background-color,box-shadow] [&_input]:duration-200 [&_input]:ease-[ease] [&_output]:text-(--danger) [&_output]:text-[14px] [&_input:focus]:bg-(--surface-raised) [&_input:focus]:shadow-[0_0_0_1px_var(--ink-strong)]"
       >
         <div className="grid content-center justify-items-center py-10 px-5">
-          <form className="grid gap-2.5 w-[min(340px,100%)]" data-part="form" id="lf" noValidate>
+          <form className="grid gap-2 w-[min(340px,100%)]" data-part="form" id="lf" noValidate>
             <b
               style={{ font: "600 20px/24px var(--font-sans)", letterSpacing: "-0.04em", color: "var(--ink-strong)" }}
             >
               Studio North
             </b>
             <h1
-              className="mx-0 mt-6.5 mb-4.5 text-[36px]/[40px] font-normal tracking-[-.042em] text-(--ink-strong)"
+              className="mx-0 mt-6 mb-4 text-[40px]/[44px] font-normal tracking-[-.04em] text-(--ink-strong)"
             >
               Welcome back
             </h1>
             <button
               data-part="continue-with-google"
-              className="flex items-center justify-self-start self-start justify-start gap-2.5 h-12 w-57.5 px-4.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] text-(--ink-strong) font-medium cursor-pointer transition-[background-color] duration-200 ease-[ease] hover:bg-(--surface-hover)"
+              className="flex items-center justify-self-start self-start justify-start gap-2 h-11 w-57.5 px-4 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] text-(--ink-strong) font-medium cursor-pointer [transition:background-color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover)"
               type="button"
               data-do="toast:Opens Google"
             >
@@ -60,7 +60,7 @@ export function PageLogin() {
             </button>
             <button
               data-part="continue-with-github"
-              className="flex items-center justify-self-start self-start justify-start gap-2.5 h-12 w-57.5 px-4.5 rounded-full border-0 bg-(--surface-chip) text-[15px]/[20px] text-(--ink-strong) font-medium cursor-pointer transition-[background-color] duration-200 ease-[ease] hover:bg-(--surface-hover)"
+              className="flex items-center justify-self-start self-start justify-start gap-2 h-11 w-57.5 px-4 rounded-full border-0 bg-(--surface-chip) text-[16px]/[20px] text-(--ink-strong) font-medium cursor-pointer [transition:background-color_.2s,scale_.3s_var(--spring)] active:scale-97 hover:bg-(--surface-hover)"
               type="button"
               data-do="toast:Opens GitHub"
             >
@@ -81,7 +81,7 @@ export function PageLogin() {
             <output aria-live="polite" />
             <button
               data-part="sign"
-              className="inline-flex items-center justify-center justify-self-start self-start gap-2 h-12 w-auto mt-2 py-0 px-6 rounded-full border-0 bg-(--action) text-[15px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
+              className="inline-flex items-center justify-center justify-self-start self-start gap-2 h-11 w-auto mt-2 py-0 px-6 rounded-full border-0 bg-(--action) text-[16px]/[20px] text-(--on-action) font-medium no-underline whitespace-nowrap cursor-pointer [transition:opacity_.2s,background-color_.2s,scale_.4s_var(--spring)] hover:opacity-88 active:scale-97"
               type="submit"
             >
               Sign in

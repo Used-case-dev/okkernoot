@@ -26,7 +26,7 @@ const HTML = `
           class="cf-input"
           aria-label="Search"
           placeholder="Search"
-          style="height: 32px"
+          style="height: 36px"
         ></label>
       <button data-part="filter" class="cf-ib" data-tip="Filter" aria-label="Filter">
         <svg
@@ -81,7 +81,7 @@ const HTML = `
             <td>
               <div class="cf-who">
                 <span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-emma.jpg" alt=""></span>
-                <div>Nora <div style="font-size: 12.5px; color: var(--ink-muted)">nora@studionorth.com</div></div>
+                <div>Nora <div style="font-size: 12px; color: var(--ink-muted)">nora@studionorth.com</div></div>
               </div>
             </td>
             <td>Pro</td>
@@ -93,7 +93,7 @@ const HTML = `
             <td>
               <div class="cf-who">
                 <span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span>
-                <div>Studio <div style="font-size: 12.5px; color: var(--ink-muted)">team@studionorth.com</div></div>
+                <div>Studio <div style="font-size: 12px; color: var(--ink-muted)">team@studionorth.com</div></div>
               </div>
             </td>
             <td>Team</td>
@@ -105,7 +105,7 @@ const HTML = `
             <td>
               <div class="cf-who">
                 <span class="cf-av cf-av--sm"><img src="https://okkernoot.dev/lib/media/photos/head-sanne.jpg" alt=""></span>
-                <div>Mila de Vries <div style="font-size: 12.5px; color: var(--ink-muted)">mila@example.com</div></div>
+                <div>Mila de Vries <div style="font-size: 12px; color: var(--ink-muted)">mila@example.com</div></div>
               </div>
             </td>
             <td>Pro</td>
@@ -117,7 +117,7 @@ const HTML = `
             <td>
               <div class="cf-who">
                 <span class="cf-av cf-av--sm cf-av--chrome"></span>
-                <div>Guest <div style="font-size: 12.5px; color: var(--ink-muted)">no mail</div></div>
+                <div>Guest <div style="font-size: 12px; color: var(--ink-muted)">no mail</div></div>
               </div>
             </td>
             <td>Free</td>

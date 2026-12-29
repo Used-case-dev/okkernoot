@@ -28,7 +28,10 @@ export function PaymentDone() {
     <div className="okk" data-okk="PaymentDone" ref={root}>
       <div className="cf-mid" style={{ minHeight: "800px" }}>
         <div className="cf-ph" id="pd">
-          <div className="cf-ph__s" style={{ alignItems: "center", textAlign: "center" }}>
+          <div
+            className="cf-ph__s"
+            style={{ alignItems: "center", textAlign: "center", paddingBottom: "32px" }}
+          >
             <div className="cf-phn__s" aria-hidden="true">
               <span>9:41</span>
               <svg viewBox="0 0 78 13" fill="currentColor">
@@ -63,7 +66,7 @@ export function PaymentDone() {
                 height="42"
                 fill="none"
                 stroke="currentColor"
-                strokeWidth="2"
+                strokeWidth=".8"
                 strokeLinecap="round"
                 strokeLinejoin="round"
               >

@@ -103,7 +103,7 @@ export function HoldToConfirm() {
   return (
     <div className="okk" data-okk="HoldToConfirm" ref={root}>
       <div className="cf-mid" style={{ minHeight: "340px" }}>
-        <div style={{ display: "grid", gap: "18px", justifyItems: "center" }}>
+        <div style={{ display: "grid", gap: "16px", justifyItems: "center" }}>
           <div className="cf-holdc" data-ic="trash" data-l="Delete project" data-ok="Deleted" />
           <div
             className="cf-holdc"

@@ -15,12 +15,12 @@ import { mount } from "./okkernoot.js";
     >
       <div class="flex flex-col gap-1.5 [&[hidden]]:hidden">
         <label
-          class="text-[13px]/[18px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-medium text-(--ink-strong) [font-feature-settings:normal]"
           for="msi"
         >Labels</label>
         <div class="relative w-full max-w-75" id="ms" style="max-width: none">
           <div
-            class="cf-ms relative flex flex-wrap items-center gap-1 min-h-(--control-height) py-1 pr-8.5 pl-1 rounded-(--radius-md) bg-(--surface-chip) cursor-text [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>svg]:absolute [&>svg]:right-[11px] [&>svg]:top-2.5 [&>svg]:text-(--ink-muted) [&_input]:py-0 [&_input]:px-1.5 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-15 [&_input]:h-7 [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink) [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-faint) focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)]"
+            class="cf-ms relative flex flex-wrap items-center gap-1 min-h-(--control-height) py-1 pr-10 pl-1 rounded-(--radius-md) bg-(--surface-chip) cursor-text [transition:background-color_var(--dur-fast),box-shadow_var(--dur-fast)] [&>svg]:absolute [&>svg]:right-[11px] [&>svg]:top-2.5 [&>svg]:text-(--ink-muted) [&_input]:py-0 [&_input]:px-1.5 [&_input]:border-0 [&_input]:text-[14px]/[20px] [&_input]:flex-1 [&_input]:min-w-15 [&_input]:h-7 [&_input]:outline-none [&_input]:bg-transparent [&_input]:bg-none [&_input]:font-normal [&_input]:text-(--ink) [&_input]:[font-feature-settings:normal] [&_input]:placeholder:text-(--ink-faint) focus-within:bg-(--surface-raised) focus-within:shadow-[0_0_0_1px_var(--control-line)]"
           >
             <input data-part="labels" id="msi" placeholder="Search or make a label" autocomplete="off">
             <svg
@@ -73,7 +73,7 @@ export class MultiSelect {
         });
         on.forEach(function (v) {
           var c = document.createElement("span");
-          c.className = "cf-chipx inline-flex items-center gap-1 h-6.5 py-0 pr-1 pl-2 rounded-(--radius-sm) bg-(--surface-raised) text-[13px]/[18px] font-normal text-(--ink-strong) shadow-[0_1px_2px_rgba(10,10,11,.06)] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [&_button]:p-0 [&_button]:size-4.5 [&_button]:rounded-[4px] [&_button]:border-0 [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button:hover]:bg-(--surface-hover) [&_button:hover]:text-(--ink-strong) [.cf-ms:focus-within_&]:bg-(--surface-chip) [.cf-ms:focus-within_&]:shadow-none";
+          c.className = "cf-chipx inline-flex items-center gap-1 h-6.5 py-0 pr-1 pl-2 rounded-(--radius-sm) bg-(--surface-raised) text-[14px]/[20px] font-normal text-(--ink-strong) shadow-[0_1px_2px_rgba(10,10,11,.06)] animate-[cf-pop-in_var(--dur-base)_var(--ease-out)_backwards] [font-feature-settings:normal] [&_button]:p-0 [&_button]:size-4.5 [&_button]:rounded-[4px] [&_button]:border-0 [&_button]:grid [&_button]:items-center [&_button]:justify-items-center [&_button]:bg-transparent [&_button]:bg-none [&_button]:text-(--ink-muted) [&_button]:cursor-pointer [&_button:active]:scale-97 [&_button:hover]:bg-(--surface-hover) [&_button:hover]:text-(--ink-strong) [.cf-ms:focus-within_&]:bg-(--surface-chip) [.cf-ms:focus-within_&]:shadow-none";
           c.innerHTML = v + '<button data-part=take-away type="button" aria-label="' + v + ' remove">' + X + "</button>";
           c.querySelector("button").onclick = function (e) {
             e.stopPropagation();
@@ -92,7 +92,7 @@ export class MultiSelect {
           ? hits
               .map(function (v, i) {
                 return (
-                  '<button data-part=option class="cf-listbox__o flex items-center gap-2 w-full h-8 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[13.5px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast)] [font-feature-settings:normal] [&_small]:text-[12.5px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)' +
+                  '<button data-part=option class="cf-listbox__o flex items-center gap-2 w-full h-9 py-0 pr-3 pl-2 rounded-(--radius-md) border-0 bg-transparent bg-none text-[14px]/[20px] font-normal text-(--ink) text-left cursor-pointer [transition:background-color_var(--dur-fast),opacity_.2s] [font-feature-settings:normal] [&_small]:text-[12px]/[16px] [&_small]:font-normal [&_small]:text-(--ink-faint) [&_small]:[font-feature-settings:normal] [&_img]:size-5 [&_img]:rounded-full [&_img]:object-cover active:opacity-72 hover:bg-(--surface-hover) [&.is-active]:bg-(--surface-hover) aria-selected:text-(--ink-strong)' +
                   (i === ai ? " is-active" : "") +
                   '" role="option" aria-selected="' +
                   (on.indexOf(v) > -1) +
@@ -105,7 +105,7 @@ export class MultiSelect {
                 );
               })
               .join("")
-          : '<div class="cf-listbox__none py-2 px-2.5 text-[13.5px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Enter makes the label "' + inp.value.replace(/</g, "&lt;") + '"</div>';
+          : '<div class="cf-listbox__none p-2 text-[14px]/[20px] font-normal text-(--ink-muted) [font-feature-settings:normal]">Enter makes the label "' + inp.value.replace(/</g, "&lt;") + '"</div>';
       }
       function toggle(v) {
         var i = on.indexOf(v);

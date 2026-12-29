@@ -1,7 +1,7 @@
 /* ParcelCard from Okkernoot, https://okkernoot.dev/lib/#/c/ParcelCard. Text, data and pictures are samples: put in your own. */
 
-.cf-k {text-wrap: pretty; font: 400 15px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
-:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #8b8b94; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #23834f; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --secondary: #ececee; --on-secondary: #1d1d20;}
+.cf-k {text-wrap: pretty; font: 400 16px/1.45 var(--font-sans); color: var(--ink); -webkit-font-smoothing: antialiased; position: relative;}
+:is([data-theme="dark"], [data-theme="glass"]) .cf-k:not(.cf-kd) {--surface: #fafafa; --surface-sunk: #f4f4f5; --surface-hover: #ececee; --surface-chip: #ebebed; --surface-raised: #ffffff; --ink: #1d1d20; --ink-strong: #0a0a0b; --ink-muted: #66666e; --ink-faint: #686870; --line: #e6e6e9; --control-line: #8c8c94; --action: #111113; --on-action: #ffffff; --accent: #111113; --accent-soft: #ececee; --accent-ink: #0a0a0b; --on-accent: #ffffff; --focus: rgba(10,10,11,.2); --danger: #c4332d; --success: #2f7d55; --grad-sky: #dedee3; --grad-mist: #ebebee; --grad-blush: #f6f6f7; --grad-deep: #b9b9c2; --chart-green: #8c8c95; --chart-amber: #bdbdc5; --chart-rose: #d9544b; --chart-mark: #111113; --tag-gray-bg: #efeff1; --tag-gray-ink: #4b4b52; --tag-blue-bg: #efeff1; --tag-blue-ink: #2d5fd6; --tag-green-bg: #efeff1; --tag-green-ink: #1f7a49; --tag-orange-bg: #efeff1; --tag-orange-ink: #c2610c; --tag-red-bg: #efeff1; --tag-red-ink: #c4332d; --shadow-knob: 0 0 0 .5px rgba(10,10,11,0.06), 0 1px 2px rgba(10,10,11,0.12), 0 3px 8px rgba(10,10,11,0.12); --shadow-card: 0 0 0 1px rgba(10,10,11,0.04), 0 1px 2px rgba(10,10,11,0.04), 0 8px 24px -4px rgba(10,10,11,0.07); --shadow-pop: 0 0 0 1px rgba(10,10,11,0.05), 0 4px 10px rgba(10,10,11,0.06), 0 16px 36px rgba(10,10,11,0.10); --shadow-high: 0 0 0 1px rgba(10,10,11,0.05), 0 8px 20px rgba(10,10,11,0.08), 0 32px 64px -8px rgba(10,10,11,0.20); --secondary: #ececee; --on-secondary: #1d1d20;}
 .cf-k, .cf-k *, .cf-k *::before, .cf-k *::after {box-sizing: border-box;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3, :where(.cf-k) p, :where(.cf-k) ul, :where(.cf-k) ol, :where(.cf-k) figure, :where(.cf-k) dl, :where(.cf-k) dd {margin: 0; padding: 0;}
 :where(.cf-k) h1, :where(.cf-k) h2, :where(.cf-k) h3 {text-wrap: balance; font-weight: 400; letter-spacing: -.02em; color: inherit;}
@@ -24,13 +24,13 @@
   display: grid;
   place-items: center;
   color: var(--ink-strong);
-  padding: 0 14px;
+  padding: 0 12px;
 }
 .x-pc__k {
   position: relative;
   width: min(440px, 100%);
   height: 560px;
-  border-radius: 26px;
+  border-radius: 24px;
   background: var(--surface-raised);
   box-shadow:
     0 1px 3px #0000000f,
@@ -77,17 +77,17 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  height: 48px;
-  padding: 0 20px 0 14px;
-  border-radius: 99px;
+  height: 44px;
+  padding: 0 20px 0 12px;
+  border-radius: 999px;
   background: var(--surface-raised);
   box-shadow:
     0 6px 14px -8px #2f5f8a66,
     0 0 3px #0000000f;
-  font-size: 17px;
+  font-size: 16px;
   color: var(--ink-muted);
   white-space: nowrap;
-}
+} .x-pc__p:active { scale: .97; }
 .x-pc__p i {
   width: 20px;
   height: 20px;
@@ -116,8 +116,8 @@
   display: grid;
   grid-template-columns: 16px 1fr auto;
   gap: 12px;
-  padding: 9px 0;
-  font-size: 15.5px;
+  padding: 8px 0;
+  font-size: 16px;
   align-items: center;
 }
 .x-pc__v li::before {
@@ -126,7 +126,7 @@
   height: 9px;
   border-radius: 50%;
   background: #1fc36a;
-  margin-left: 3px;
+  margin-left: 2px;
 }
 .x-pc__v li:last-child::before {
   background: var(--surface-raised);
@@ -154,10 +154,10 @@
 .x-pc__t > span {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   height: 40px;
-  padding: 0 15px 0 12px;
-  border-radius: 13px;
+  padding: 0 12px 0 12px;
+  border-radius: 12px;
   background: var(--surface-raised);
   box-shadow:
     0 5px 12px -8px #0004,
@@ -174,10 +174,10 @@
   box-shadow: 0 0 1px #0006;
 }
 .x-pc h2 {
-  font-size: 31px;
+  font-size: 32px;
   font-weight: 500;
-  letter-spacing: -0.042em;
-  margin: 14px 0 14px;
+  letter-spacing: -.035em;
+  margin: 12px 0 12px;
 }
 .x-pc__t p {
   font-size: 16px;
@@ -191,16 +191,16 @@
   bottom: 2px;
   width: 116px;
   height: 116px;
-  border-radius: 15px;
+  border-radius: 16px;
   background: #fff;
-  padding: 11px;
+  padding: 8px;
   box-shadow:
     0 8px 16px -10px #0004,
     0 0 3px #00000014;
-  transition: transform 0.5s cubic-bezier(0.2, 1.2, 0.3, 1);
+  transition: transform 0.5s cubic-bezier(0.2, 1.2, 0.3, 1), scale .3s var(--spring);
   transform-origin: 100% 100%;
   z-index: 4;
-}
+} .x-pc__q:active { scale: .97; }
 .x-pc__q[aria-pressed="true"] {
   transform: scale(2.3);
 }
@@ -214,14 +214,14 @@
     right: 18px;
   }
   .x-pc h2 {
-    font-size: 27px;
+    font-size: 24px;
   }
   .x-pc__q {
     width: 100px;
     height: 100px;
   }
   .x-pc__t p {
-    font-size: 14.5px;
+    font-size: 14px;
   }
 }
 @media (max-width: 480px) {

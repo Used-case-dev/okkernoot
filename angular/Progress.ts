@@ -15,7 +15,7 @@ import { mount } from "./okkernoot.js";
     padding: 24px 28px;
     display: flex;
     flex-direction: column;
-    gap: 26px;
+    gap: 24px;
     width: 100%;
     max-width: 560px;
     margin: 0 auto;
@@ -24,17 +24,17 @@ import { mount } from "./okkernoot.js";
     >
       <div class="flex flex-col gap-2">
         <div
-          class="flex items-baseline justify-between gap-3 text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+          class="flex items-baseline justify-between gap-3 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
         >Storage<span class="text-(--ink-muted) tabular-nums">7 of 10 GB</span></div>
         <div
-          class="cf-pbar-track flex gap-0.5 h-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+          class="cf-pbar-track flex gap-0.5 h-px overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
         >
           <i style="width: 41%"></i>
           <i class="[&&]:bg-(--ink-muted)" style="width: 23%"></i>
           <i class="[&&]:bg-(--ink-faint)" style="width: 6%"></i>
         </div>
         <div
-          class="flex flex-wrap gap-y-1 gap-x-4 text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="flex flex-wrap gap-y-1 gap-x-4 text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
         >
           <span
             class="inline-flex items-center gap-1.5 before:size-2 before:rounded-[2px] before:bg-(--c)"
@@ -52,25 +52,25 @@ import { mount } from "./okkernoot.js";
       </div>
       <div class="flex flex-col gap-2">
         <div
-          class="flex items-baseline justify-between gap-3 text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+          class="flex items-baseline justify-between gap-3 text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
         >AI credit this month<span class="text-(--ink-muted) tabular-nums">8,420 of 10,000</span></div>
         <div
-          class="cf-pbar-track flex gap-0.5 h-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out) [&_i]:bg-(--chart-mark)"
+          class="cf-pbar-track flex gap-0.5 h-px overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out) [&_i]:bg-(--chart-mark)"
         >
           <i style="width: 84.2%"></i>
         </div>
         <div
-          class="flex flex-wrap gap-y-1 gap-x-4 text-[12.5px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="flex flex-wrap gap-y-1 gap-x-4 text-[12px]/[16px] font-normal text-(--ink-muted) [font-feature-settings:normal]"
         >Full again on January 1. After that a new question waits until next month.</div>
       </div>
       <div>
         <div
-          class="text-[13px]/[18px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
+          class="text-[14px]/[20px] font-normal tracking-normal text-(--ink-muted) [font-feature-settings:normal]"
           style="margin-bottom: 4px"
         >Uploading</div>
         <div class="[&[hidden]]:hidden" id="pgu">
           <div
-            class="cf-upfile flex items-center gap-3 min-h-13 [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+            class="cf-upfile flex items-center gap-3 min-h-13 [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
           >
             <svg
               class="text-(--ink-muted)"
@@ -89,12 +89,12 @@ import { mount } from "./okkernoot.js";
             </svg>
             <div class="flex-1 min-w-0">
               <b
-                class="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                class="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
               >spring-brief.pdf<small>Ready</small></b>
             </div>
           </div>
           <div
-            class="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+            class="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
           >
             <svg
               class="text-(--ink-muted)"
@@ -114,17 +114,17 @@ import { mount } from "./okkernoot.js";
             </svg>
             <div class="flex-1 min-w-0">
               <b
-                class="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                class="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
               >morning-room.jpg<small data-p>38%</small></b>
               <div
-                class="cf-pbar-track flex gap-0.5 h-[3px] mt-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+                class="cf-pbar-track flex gap-0.5 h-px mt-1.5 overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
               >
                 <i style="width: 38%"></i>
               </div>
             </div>
           </div>
           <div
-            class="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12.5px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
+            class="cf-upfile flex items-center gap-3 min-h-13 shadow-[0_-1px_0_var(--line)] [&_b_small]:text-[12px] [&_b_small]:text-(--ink-faint) [&_b_small]:tabular-nums"
           >
             <svg
               class="text-(--ink-muted)"
@@ -143,10 +143,10 @@ import { mount } from "./okkernoot.js";
             </svg>
             <div class="flex-1 min-w-0">
               <b
-                class="flex justify-between text-[13.5px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
+                class="flex justify-between text-[14px]/[20px] font-normal text-(--ink-strong) [font-feature-settings:normal]"
               >vinyasa-class.mp4<small>Waiting</small></b>
               <div
-                class="cf-pbar-track flex gap-0.5 h-[3px] mt-1.5 overflow-hidden rounded-[3px] bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--ink-strong) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
+                class="cf-pbar-track flex gap-0.5 h-px mt-1.5 overflow-hidden rounded-full bg-(--surface-chip) [&_i]:rounded-[3px] [&_i]:block [&_i]:h-full [&_i]:bg-(--data) [&_i]:transition-[width] [&_i]:duration-600 [&_i]:ease-(--ease-out)"
               >
                 <i style="width: 0"></i>
               </div>
